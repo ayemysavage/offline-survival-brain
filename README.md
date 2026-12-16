@@ -7,9 +7,9 @@ and scripts to fetch permitted manuals and compact guides for context.
 
 It also ships a second, standalone **Offline Web App / Mobile PWA** in
 `web-app/` with zero backend. Instant keyword search works immediately and
-needs no AI; an optional sub-1B in-browser model runs on WebGPU when available,
-and on the phone CPU (wllama WASM, no GPU needed) on iPhone and other browsers
-without WebGPU after a one-time download.
+needs no AI; an optional sub-1B in-browser model runs on the CPU with
+Transformers.js and SmolLM2 (ONNX Runtime WebAssembly) after a one-time
+download. It runs entirely on the CPU.
 
 **Built for the real world, not the apocalypse fantasy.** The knowledge base
 covers trauma medicine, water and sanitation, shelter and fire, food and
@@ -30,7 +30,7 @@ mixes current 2026 guidance with practical, lesser-known field skills.
 | `pals/` | 6 PocketPal v2.0 Pal presets with strict safety-first rules |
 | `knowledge-base/` | 28 original field guides + category indexes, updated 2026-12-16 |
 | `desktop-server/` | Local RAG proxy and start scripts for macOS, Linux, and Windows |
-| `web-app/` | Standalone offline Web App / Mobile PWA: instant search plus optional WebGPU or phone CPU AI |
+| `web-app/` | Standalone offline Web App / Mobile PWA: instant search plus optional CPU-only Transformers.js + SmolLM2 AI |
 | `web-app-offline.zip` | Ready-to-share archive of `web-app/` for local offline use |
 | `scripts/` | Source manifest, safe manual fetcher, context/JSONL builder, web index builder |
 | `ATTRIBUTION.md` | Sources, licenses, and what is not copied |
@@ -41,7 +41,7 @@ mixes current 2026 guidance with practical, lesser-known field skills.
 | Method | Best for | AI | Setup |
 |---|---|---|---|
 | **Method 1: PocketPal AI (Native GGUF App)** | Phones with the native app and a GGUF model | Local PocketPal model (1B-12B) | Install app, load GGUF, import Pals |
-| **Method 2: Offline Web App / Mobile PWA** | Any modern phone or laptop browser; zero install or backend | Optional sub-1B WebLLM on WebGPU, or wllama WASM on the phone CPU when WebGPU is missing; keyword search always works | Open GitHub Pages or extract `web-app-offline.zip` and run a launcher |
+| **Method 2: Offline Web App / Mobile PWA** | Any modern phone or laptop browser; zero install or backend | Optional CPU-only Transformers.js + SmolLM2 360M (4-bit ONNX, about 272 MB); keyword search always works | Open GitHub Pages or extract `web-app-offline.zip` and run a launcher |
 
 ### The 6 Pals
 
@@ -149,104 +149,72 @@ The app shell and `data/survival-index.json` are pre-cached by a service
 worker, so after the first load the app opens in Airplane Mode and can be
 added to a phone's Home Screen (`display: "standalone"`).
 
-### What works without AI or a GPU
+### What works without AI
 
 - Instant keyword search across 28 manuals (112 section chunks, 7 categories)
   using the pre-built `web-app/data/survival-index.json`. Matching uses whole
   words, so "eat" does not match "heat" or "leather".
 - Category filter pills and a full offline manual reader with Danger signs /
   warnings and source metadata. Tap any result or manual card to open it.
-- Search and reading work in any modern browser, even if WebGPU is missing or
-  the AI model fails to load. A clear non-blocking banner explains the fallback,
-  and chat answers show direct excerpts from the top matching manuals instead of
-  only listing links.
-- On phones without WebGPU (including iPhone Safari), chat also offers a small
-  **phone CPU model** (wllama 4.0.0 WASM). No GPU is needed. Before the one-time
-  model download, questions still show direct manual excerpts; after it, chat
-  generates answers from those excerpts on the CPU and caches the model for
-  offline use.
+- Search and reading work in any modern browser, even before the AI model is
+  downloaded or if the model fails to load. A clear non-blocking banner
+  explains the fallback, and chat answers show direct excerpts from the top
+  matching manuals instead of only listing links.
+- Before the one-time model download, chat questions show direct manual
+  excerpts from the top matching guides. After it, chat writes short answers
+  from those excerpts on the CPU and keeps the model cached for offline use.
 
-### Optional in-browser AI (sub-1B, WebGPU or phone CPU)
+### Optional CPU-only in-browser AI (Transformers.js + SmolLM2)
 
-#### WebGPU devices
-
-- Loads [`@mlc-ai/web-llm`](https://esm.run/@mlc-ai/web-llm) as ESM from
-  `https://esm.run/@mlc-ai/web-llm` only when AI is needed.
-- Model selector:
-  - `SmolLM2-360M-Instruct-q4f16_1-MLC` - default on mobile user agents
-    (~376 MB VRAM).
-  - `Qwen2.5-0.5B-Instruct-q4f16_1-MLC` - default on desktop (~945 MB VRAM).
-  - `Llama-3.2-1B-Instruct-q4f16_1-MLC` - higher-quality third tier
-    (~879 MB VRAM).
-- At runtime the app checks `navigator.gpu` and `await requestAdapter()`,
-  verifies the exact model IDs against `prebuiltAppConfig.model_list`, and
-  selects the matching `-q4f32_1-MLC` fallback when `shader-f16` is not
-  supported (SmolLM2 ~580 MB, Qwen2.5 ~1,060 MB, Llama 3.2 ~1,129 MB VRAM).
-- Tap **Download & Cache Model** once while online. A live progress bar shows
-  weights saving to browser storage. After that, the cached model loads from
-  storage for offline answers.
-- Settings: `temperature: 0.1`, `top_p: 0.85`, and `context_window_size: 2048`
-  on mobile / `4096` on desktop.
-- `runSurvivalAgent(userQuery)` scores and retrieves the top 2-3 manual chunks
-  (2 on mobile or when `shader-f16` is unsupported, 3 otherwise), sends only
-  those excerpts and the user's question to the local model, and asks for
-  concise numbered life-safety steps with `WARNING:` lines first and exact
-  manual titles cited. If the excerpts do not cover the question, it must reply
+- **Engine:** Transformers.js (`@huggingface/transformers` 4.3.2) bundled
+  locally with the ONNX Runtime Web 1.31 CPU/WebAssembly build and vendored in
+  `web-app/vendor/transformers/`. There is no CDN dependency;
+  the runtime is pre-cached by the service worker.
+- **Model:** `SmolLM2-360M-Instruct-ONNX` with `q4f16` weights (file
+  `onnx/model_q4f16.onnx`, about 272 MB). Download once while online by tapping
+  **Download & Cache Model**. A live progress bar shows the one-time download
+  saving to browser storage (`osb-transformers-cache`). After that, the cached
+  model loads from storage for offline answers.
+- **Older-device tuning:** runs in a background Web Worker so the page stays
+  responsive, uses WebAssembly SIMD on one thread (`numThreads: 1`, no
+  cross-origin isolation needed), retrieves only the top two manual excerpts,
+  trims them to the most relevant lines, asks for 2-3 copied lines, and limits
+  output to 96 new tokens. Tap **Stop** to cancel an answer and free the worker;
+  tap **Load Cached Model** or ask a question to load it again.
+- **Generation settings:** `temperature: 0.1`, `top_p: 0.85`, and
+  `repetition_penalty: 1.15`.
+- `runSurvivalAgent(userQuery)` scores manual chunks, cleans and trims only
+  those excerpts (tables become plain text lines), sends them and the user's
+  question to the local model, and asks it to copy 2-3 exact lines with
+  `WARNING:` lines first and exact numbers, amounts, and units. If the excerpts
+  do not cover the question, it must reply
   `INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS`.
-- Answers stream into chat with quick-tap emergency prompts and a collapsible
-  **Sources Consulted** list. Each citation opens the full manual.
+- **Answer safety:** each answer streams into chat with **Sources Consulted**
+  links and a collapsible **Exact manual excerpts used (check these)** section.
+  Small CPU models can miss or mix up details, so always check the exact excerpt
+  or open the cited manual. Answers that reach the 96-token limit are trimmed to
+  the last complete line. An answer that repeats itself, cannot be completed, or
+  uses a number or unit not found in the retrieved excerpts is replaced with the
+  exact manual excerpts (shown open).
 - Plain-language questions find the right guides through a small built-in
   synonym list (for example hungry/eat/food, bleed/blood/wound, drink/water).
-- If the local AI engine stops after a graphics error (for example after a
-  phone suspends the tab), the app unloads it, shows direct manual excerpts for
-  that question, and asks for a page reload. The button changes to **Reload Page
-  to Restart AI**; until you reload, later questions keep showing manual
-  excerpts without retrying the failed GPU session. Keyword search and manuals
-  stay available.
-- Turn on **Low-Battery / Search-Only Mode** to disable AI inference
-  completely and conserve battery. Keyword search stays instant, and chat
-  questions show keyword matches instead of calling the model.
+- **Speed and memory:** CPU answers are slower than a desktop-class machine,
+  often 30-120 seconds or more on an older phone. The model and runtime can use
+  several hundred MB of memory. Keep the page open while it writes, and close
+  other tabs if the phone reloads the page. Direct manual excerpts always remain
+  available without the model.
+- **Low-Battery / Search-Only Mode:** turn it on to disable AI inference
+  completely, stop any running worker, and conserve battery. Keyword search
+  stays instant, and chat questions show keyword matches and manual excerpts
+  instead of calling the model.
 
-#### Phone CPU mode (no GPU, including iPhone)
-
-When `navigator.gpu` or a WebGPU adapter is missing, the app automatically
-switches the chat to wllama WASM on the CPU. The runtime is vendored locally in
-`web-app/vendor/wllama/` (wllama 4.0.0, MIT), so there is no CDN dependency:
-
-- **Phone CPU model:** SmolLM2 360M Instruct Q4_K_M (~271 MB). The selector
-  lists it when WebGPU is unavailable. If an older phone cannot load it, direct
-  manual excerpts and keyword search still work without the model.
-- **One-time download:** turn off Search-Only mode and tap **Download & Cache
-  Phone Model** while online. A progress bar shows MB downloaded. The GGUF
-  weight file is saved in this browser (OPFS) for offline use. The first CPU
-  use also caches the wllama runtime (~28 MB: standard and Safari-compat WASM).
-- **Safari / iOS support:** on browsers that lack JSPI or relaxed SIMD (common
-  on iPhone Safari), wllama automatically uses the vendored compatibility WASM
-  build (`wllama-compat.wasm`). The app runs single-threaded (GitHub Pages has
-  no cross-origin isolation headers), with `n_ctx: 2048`, `temperature: 0.1`,
-  and `top_p: 0.85`.
-- **Speed and memory:** CPU answers are slower than WebGPU, often 30-90 seconds
-  or more on a phone. Expect roughly 400-700 MB of tab memory for the 360M
-  model. Keep the page open while it writes, and close other tabs if iOS reloads
-  the page. Direct manual excerpts always remain available without the model.
-- **Answer safety:** each phone CPU answer adds a collapsible **Exact manual
-  excerpts used (check these)** section and **Sources Consulted** links. Small
-  CPU models can miss or mix up details, so always check the exact excerpt or
-  open the cited manual for doses, measurements, and step order. A repeat
-  penalty of 1.15 reduces looped output, and an answer that still repeats
-  itself is replaced with the exact manual excerpts (shown open).
-- **Before download or offline without the model:** questions show direct
-  excerpts from the top matching manuals, plus a note to download the CPU model.
-  Keyword search and the full manual reader never depend on the model.
-- **No GPU required:** the model runs through WebAssembly SIMD in a worker. The
-  phone CPU does the work; WebGL, WebGPU, and Metal are not used.
-
-Tested with the CPU path in desktop Chromium (with WebGPU disabled) using the
-actual wllama 4.0.0 runtime and SmolLM2 360M GGUF, including the standard WASM
-build, the Safari-compat WASM build, and offline reload/inference from the
-cached model. A physical iPhone was not available in the build environment;
-real iPhone speed, memory limits, and iOS storage behavior may vary by model
-and iOS version.
+Tested in desktop Chromium using the vendored Transformers.js CPU bundle and
+SmolLM2 360M `q4f16` model, including the one-time download, cached reload,
+streaming answers, answer guards, stop button, and search-only mode. The checks
+confirmed that all shell files and model files are present in browser storage
+for offline use. A physical iPhone and a full Airplane Mode reload were not
+available in the build environment; real iPhone speed, memory limits, and iOS
+storage behavior may vary by model and iOS version.
 
 ### Run it from `web-app-offline.zip` (local, no GitHub Pages)
 
@@ -265,10 +233,9 @@ and iOS version.
    offline caching and local data/storage requests there. Python 3 is the only
    requirement for the launchers.
 5. For offline AI, turn off Search-Only mode, tap **Download & Cache Model**
-   (or **Download & Cache Phone Model** on a browser without WebGPU) while
-   online, and wait for the progress bar to finish. Model weights stay in the
-   browser; nothing is uploaded. On a no-GPU browser, the CPU runtime is cached
-   on first use; connect once online before going to Airplane Mode.
+   while online, and wait for the progress bar to finish. Model weights stay in
+   the browser; nothing is uploaded. Connect once online before going to
+   Airplane Mode so the app shell and CPU runtime are cached.
 
 ### Open it via GitHub Pages
 
@@ -280,10 +247,9 @@ and iOS version.
   are relative, so it works at a domain root or a project subpath.
 - On a phone, open the Pages URL in Chrome or Safari and choose **Add to Home
   Screen / Install app** for the standalone PWA. Open it once online so the
-  service worker caches the app, index, WebLLM library, and (on no-GPU phones)
-  the wllama CPU runtime. Download the model from the page if you want offline
-  AI: **Download & Cache Model** on WebGPU devices, or **Download & Cache Phone
-  Model** on iPhone and other browsers without WebGPU.
+  service worker caches the app shell, index, and the Transformers.js CPU
+  runtime. Download the model from the page if you want offline AI: tap
+  **Download & Cache Model** once while online.
 
 ### Rebuild the search index
 
@@ -318,13 +284,13 @@ from the table above. Example:
 
 ```bash
 llama-server -m models/Qwen3-8B-Q4_K_M.gguf \
-  --host 127.0.0.1 --port 9931 -c 8192 -ngl 99 --alias survival-laptop
+  --host 127.0.0.1 --port 9931 -c 8192 --alias survival-laptop
 ```
 
 - Keep llama-server on `127.0.0.1`; only the proxy is exposed to the LAN.
 - Use `-c 8192` or more. The proxy adds about 3,000-3,700 tokens of context.
-- `-ngl 99` offloads layers to a GPU/Metal. Remove it or lower it for
-  CPU-only laptops.
+- This example runs on the CPU. Add `-ngl` only if your build supports it and
+  you want to offload layers; it is not needed.
 
 ### 2. Start the proxy
 
@@ -492,11 +458,11 @@ See [`ATTRIBUTION.md`](ATTRIBUTION.md) for the full source table and
 - Download actual model files and permitted PDFs on a normal connection
   before an outage. Keep the repo, Pals, maps, and offline references
   updated a few times a year.
-- The web app's AI is optional. WebGPU support and browser storage limits vary
-  by device and browser; keyword search and manual reading always work without
-  either. The first library load (WebLLM or wllama) and model download need an
-  internet connection. Test Airplane Mode after downloading. Phone CPU mode is
-  slower than WebGPU and can be stopped by iOS if memory runs low; direct manual
-  excerpts still work. The sub-1B models are a small helper and can miss
-  details, so always read the cited manual. SmolLM2 model weights are Apache
-  2.0; wllama is MIT (license included in `web-app/vendor/wllama/`).
+- The web app's AI is optional. Browser storage limits and CPU speed vary by
+  device and browser; keyword search and manual reading always work without
+  the AI model. The first model download needs an internet connection. Test
+  Airplane Mode after downloading. CPU inference is slow and can be stopped by
+  iOS if memory runs low; direct manual excerpts still work. The sub-1B model is
+  a small helper and can miss details, so always read the cited manual.
+  SmolLM2 model weights are Apache 2.0; Transformers.js is Apache 2.0 and ONNX
+  Runtime Web is MIT (licenses included in `web-app/vendor/transformers/`).

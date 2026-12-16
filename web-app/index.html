@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Offline Survival Brain: instant offline keyword search for 28 field survival manuals, plus optional sub-1B in-browser AI with WebGPU or phone CPU.">
+  <meta name="description" content="Offline Survival Brain: instant offline keyword search for 28 field survival manuals, plus optional CPU-only AI with Transformers.js and SmolLM2.">
   <title>Offline Survival Brain</title>
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
@@ -36,10 +36,6 @@
           <span class="badge-dot" aria-hidden="true"></span>
           <span><span class="badge-name">Service Worker:</span> <strong id="status-sw">Checking…</strong></span>
         </div>
-        <div class="badge" id="badge-gpu" data-state="checking">
-          <span class="badge-dot" aria-hidden="true"></span>
-          <span><span class="badge-name">WebGPU:</span> <strong id="status-gpu">Checking…</strong></span>
-        </div>
         <div class="badge" id="badge-model" data-state="warn">
           <span class="badge-dot" aria-hidden="true"></span>
           <span><span class="badge-name">AI Model:</span> <strong id="status-model">Not Downloaded</strong></span>
@@ -67,7 +63,7 @@
       <section class="panel search-panel" id="search-panel" aria-labelledby="search-heading">
         <div class="panel-head">
           <div>
-            <p class="eyebrow">No AI · No GPU · Works offline</p>
+            <p class="eyebrow">No AI · Works offline</p>
             <h2 id="search-heading">Instant manual search</h2>
           </div>
           <span class="pill pill-green" id="search-speed">Loading…</span>
@@ -96,20 +92,16 @@
       <section class="panel ai-panel" id="ai-panel" aria-labelledby="ai-heading">
         <div class="panel-head">
           <div>
-            <p class="eyebrow" id="ai-eyebrow">Optional sub-1B model · WebGPU or phone CPU</p>
+            <p class="eyebrow" id="ai-eyebrow">Transformers.js + SmolLM2 · CPU only</p>
             <h2 id="ai-heading">Survival AI chat</h2>
           </div>
           <span class="pill pill-amber" id="ai-ready-pill" data-state="fallback">Search fallback</span>
         </div>
 
-        <div id="ai-fallback-note" class="notice notice-amber" hidden></div>
+        <div id="ai-fallback-note" class="notice notice-amber">Runs on the CPU with Transformers.js and SmolLM2 (4-bit). Answers are short and can take 30–120 seconds on older devices. Keyword search and direct manual excerpts work right away.</div>
 
         <div class="model-controls">
-          <div class="field">
-            <label for="model-select">In-browser model</label>
-            <select id="model-select" aria-describedby="model-info"></select>
-          </div>
-          <p id="model-info" class="model-info">Checking WebGPU and model list…</p>
+          <p id="model-info" class="model-info">Checking the saved AI model…</p>
           <div class="model-actions">
             <button type="button" id="cache-model-btn" class="btn btn-primary">Download &amp; Cache Model</button>
           </div>
@@ -139,7 +131,7 @@
         <div id="chat-log" class="chat-log" role="log" aria-live="polite" aria-label="Survival AI chat messages">
           <div class="msg msg-assistant">
             <div class="msg-head">Offline Survival Brain</div>
-            <div class="msg-body">Ask a question, or tap a quick prompt. For a life-threatening emergency, call your local emergency number now. The keyword search on the left works with no AI model, no GPU, and no connection. If WebGPU is missing (for example on iPhone), the chat can use a small phone CPU model instead: download it once while online, then ask without a GPU.</div>
+            <div class="msg-body">Ask a question, or tap a quick prompt. For a life-threatening emergency, call your local emergency number now. The keyword search on the left works with no AI model and no connection. For chat answers, download the small SmolLM2 CPU model once while online, then ask. The CPU writes short answers from the manual excerpts.</div>
           </div>
         </div>
 
