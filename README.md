@@ -7,8 +7,9 @@ and scripts to fetch permitted manuals and compact guides for context.
 
 It also ships a second, standalone **Offline Web App / Mobile PWA** in
 `web-app/` with zero backend. Instant keyword search works immediately and
-needs no AI; an optional sub-1B in-browser model runs on WebGPU after a
-one-time download.
+needs no AI; an optional sub-1B in-browser model runs on WebGPU when available,
+and on the phone CPU (wllama WASM, no GPU needed) on iPhone and other browsers
+without WebGPU after a one-time download.
 
 **Built for the real world, not the apocalypse fantasy.** The knowledge base
 covers trauma medicine, water and sanitation, shelter and fire, food and
@@ -29,7 +30,7 @@ mixes current 2026 guidance with practical, lesser-known field skills.
 | `pals/` | 6 PocketPal v2.0 Pal presets with strict safety-first rules |
 | `knowledge-base/` | 28 original field guides + category indexes, updated 2026-12-16 |
 | `desktop-server/` | Local RAG proxy and start scripts for macOS, Linux, and Windows |
-| `web-app/` | Standalone offline Web App / Mobile PWA: instant search plus optional WebGPU AI |
+| `web-app/` | Standalone offline Web App / Mobile PWA: instant search plus optional WebGPU or phone CPU AI |
 | `web-app-offline.zip` | Ready-to-share archive of `web-app/` for local offline use |
 | `scripts/` | Source manifest, safe manual fetcher, context/JSONL builder, web index builder |
 | `ATTRIBUTION.md` | Sources, licenses, and what is not copied |
@@ -40,7 +41,7 @@ mixes current 2026 guidance with practical, lesser-known field skills.
 | Method | Best for | AI | Setup |
 |---|---|---|---|
 | **Method 1: PocketPal AI (Native GGUF App)** | Phones with the native app and a GGUF model | Local PocketPal model (1B-12B) | Install app, load GGUF, import Pals |
-| **Method 2: Offline Web App / Mobile PWA** | Any modern phone or laptop browser; zero install or backend | Optional sub-1B WebLLM on WebGPU; keyword search always works | Open GitHub Pages or extract `web-app-offline.zip` and run a launcher |
+| **Method 2: Offline Web App / Mobile PWA** | Any modern phone or laptop browser; zero install or backend | Optional sub-1B WebLLM on WebGPU, or wllama WASM on the phone CPU when WebGPU is missing; keyword search always works | Open GitHub Pages or extract `web-app-offline.zip` and run a launcher |
 
 ### The 6 Pals
 
@@ -159,8 +160,15 @@ added to a phone's Home Screen (`display: "standalone"`).
   the AI model fails to load. A clear non-blocking banner explains the fallback,
   and chat answers show direct excerpts from the top matching manuals instead of
   only listing links.
+- On phones without WebGPU (including iPhone Safari), chat also offers a small
+  **phone CPU model** (wllama 4.0.0 WASM). No GPU is needed. Before the one-time
+  model download, questions still show direct manual excerpts; after it, chat
+  generates answers from those excerpts on the CPU and caches the model for
+  offline use.
 
-### Optional in-browser AI (sub-1B, WebGPU)
+### Optional in-browser AI (sub-1B, WebGPU or phone CPU)
+
+#### WebGPU devices
 
 - Loads [`@mlc-ai/web-llm`](https://esm.run/@mlc-ai/web-llm) as ESM from
   `https://esm.run/@mlc-ai/web-llm` only when AI is needed.
@@ -199,6 +207,47 @@ added to a phone's Home Screen (`display: "standalone"`).
   completely and conserve battery. Keyword search stays instant, and chat
   questions show keyword matches instead of calling the model.
 
+#### Phone CPU mode (no GPU, including iPhone)
+
+When `navigator.gpu` or a WebGPU adapter is missing, the app automatically
+switches the chat to wllama WASM on the CPU. The runtime is vendored locally in
+`web-app/vendor/wllama/` (wllama 4.0.0, MIT), so there is no CDN dependency:
+
+- **Phone CPU model:** SmolLM2 360M Instruct Q4_K_M (~271 MB). The selector
+  lists it when WebGPU is unavailable. If an older phone cannot load it, direct
+  manual excerpts and keyword search still work without the model.
+- **One-time download:** turn off Search-Only mode and tap **Download & Cache
+  Phone Model** while online. A progress bar shows MB downloaded. The GGUF
+  weight file is saved in this browser (OPFS) for offline use. The first CPU
+  use also caches the wllama runtime (~28 MB: standard and Safari-compat WASM).
+- **Safari / iOS support:** on browsers that lack JSPI or relaxed SIMD (common
+  on iPhone Safari), wllama automatically uses the vendored compatibility WASM
+  build (`wllama-compat.wasm`). The app runs single-threaded (GitHub Pages has
+  no cross-origin isolation headers), with `n_ctx: 2048`, `temperature: 0.1`,
+  and `top_p: 0.85`.
+- **Speed and memory:** CPU answers are slower than WebGPU, often 30-90 seconds
+  or more on a phone. Expect roughly 400-700 MB of tab memory for the 360M
+  model. Keep the page open while it writes, and close other tabs if iOS reloads
+  the page. Direct manual excerpts always remain available without the model.
+- **Answer safety:** each phone CPU answer adds a collapsible **Exact manual
+  excerpts used (check these)** section and **Sources Consulted** links. Small
+  CPU models can miss or mix up details, so always check the exact excerpt or
+  open the cited manual for doses, measurements, and step order. A repeat
+  penalty of 1.15 reduces looped output, and an answer that still repeats
+  itself is replaced with the exact manual excerpts (shown open).
+- **Before download or offline without the model:** questions show direct
+  excerpts from the top matching manuals, plus a note to download the CPU model.
+  Keyword search and the full manual reader never depend on the model.
+- **No GPU required:** the model runs through WebAssembly SIMD in a worker. The
+  phone CPU does the work; WebGL, WebGPU, and Metal are not used.
+
+Tested with the CPU path in desktop Chromium (with WebGPU disabled) using the
+actual wllama 4.0.0 runtime and SmolLM2 360M GGUF, including the standard WASM
+build, the Safari-compat WASM build, and offline reload/inference from the
+cached model. A physical iPhone was not available in the build environment;
+real iPhone speed, memory limits, and iOS storage behavior may vary by model
+and iOS version.
+
 ### Run it from `web-app-offline.zip` (local, no GitHub Pages)
 
 1. Download `web-app-offline.zip` from the repository root and extract it.
@@ -216,8 +265,10 @@ added to a phone's Home Screen (`display: "standalone"`).
    offline caching and local data/storage requests there. Python 3 is the only
    requirement for the launchers.
 5. For offline AI, turn off Search-Only mode, tap **Download & Cache Model**
-   while online, and wait for the progress bar to finish. Model weights stay
-   in the browser; nothing is uploaded.
+   (or **Download & Cache Phone Model** on a browser without WebGPU) while
+   online, and wait for the progress bar to finish. Model weights stay in the
+   browser; nothing is uploaded. On a no-GPU browser, the CPU runtime is cached
+   on first use; connect once online before going to Airplane Mode.
 
 ### Open it via GitHub Pages
 
@@ -229,8 +280,10 @@ added to a phone's Home Screen (`display: "standalone"`).
   are relative, so it works at a domain root or a project subpath.
 - On a phone, open the Pages URL in Chrome or Safari and choose **Add to Home
   Screen / Install app** for the standalone PWA. Open it once online so the
-  service worker caches the app, index, and WebLLM library. Download the AI
-  model from the page if you want offline AI.
+  service worker caches the app, index, WebLLM library, and (on no-GPU phones)
+  the wllama CPU runtime. Download the model from the page if you want offline
+  AI: **Download & Cache Model** on WebGPU devices, or **Download & Cache Phone
+  Model** on iPhone and other browsers without WebGPU.
 
 ### Rebuild the search index
 
@@ -441,6 +494,9 @@ See [`ATTRIBUTION.md`](ATTRIBUTION.md) for the full source table and
   updated a few times a year.
 - The web app's AI is optional. WebGPU support and browser storage limits vary
   by device and browser; keyword search and manual reading always work without
-  either. The first WebLLM library load and model download need an internet
-  connection. Test Airplane Mode after downloading. The sub-1B model is a small
-  helper and can miss details, so always read the cited manual.
+  either. The first library load (WebLLM or wllama) and model download need an
+  internet connection. Test Airplane Mode after downloading. Phone CPU mode is
+  slower than WebGPU and can be stopped by iOS if memory runs low; direct manual
+  excerpts still work. The sub-1B models are a small helper and can miss
+  details, so always read the cited manual. SmolLM2 model weights are Apache
+  2.0; wllama is MIT (license included in `web-app/vendor/wllama/`).

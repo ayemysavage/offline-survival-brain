@@ -1,6 +1,9 @@
 /* Offline Survival Brain — standalone offline PWA logic
  * Zero backend. Keyword search works with no AI, no GPU, and no network.
- * The optional in-browser AI loads @mlc-ai/web-llm via ESM only when needed.
+ * Optional in-browser AI:
+ * - With WebGPU: @mlc-ai/web-llm loads via ESM only when needed.
+ * - Without WebGPU (for example iPhone Safari): wllama runs a small GGUF
+ *   model on the phone CPU with WASM. No GPU is needed.
  */
 
 // Current WebLLM (0.2.86+) includes the upstream fix for the shape-cache
@@ -8,10 +11,16 @@
 // after a phone suspends the tab, answerQuestion shows direct manual excerpts and
 // asks for a page reload before trying the local AI again.
 const WEBLLM_ESM_URL = "https://esm.run/@mlc-ai/web-llm";
+const WLLAMA_ESM_URL = "./vendor/wllama/index.js";
+const SMOL_CHAT_TEMPLATE = "{% for message in messages %}{{'<|im_start|>' + message['role'] + '\\n' + message['content'] + '<|im_end|>' + '\\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\\n' }}{% endif %}";
+const CPU_CONTEXT_SIZE = 2048;
 const INSUFFICIENT_TEXT = "INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS";
+const THINKING_TEXT = "Searching the survival index and writing an answer…";
+const CPU_THINKING_TEXT = "Phone CPU is reading the manual excerpts and writing an answer… (no GPU; this can take 30–90 seconds.)";
 const STORAGE_KEYS = {
   searchOnly: "osb.searchOnly",
   tier: "osb.selectedTier",
+  cpuTier: "osb.selectedCpuTier",
   cachedByTier: "osb.cachedByTier"
 };
 
@@ -47,6 +56,20 @@ const MODEL_TIERS = {
     label: "Llama 3.2 1B — higher quality · ~879 MB"
   }
 };
+
+// Phone CPU tiers use wllama (WASM) on devices without WebGPU, such as iPhone
+// Safari. Small quantized GGUF files keep memory use low enough for mobile tabs.
+const CPU_TIERS = {
+  cpu360: {
+    key: "cpu360",
+    name: "SmolLM2 360M",
+    file: "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    url: "https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/resolve/main/SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    sizeMB: 271,
+    label: "SmolLM2 360M — phone CPU (no GPU) · ~271 MB"
+  }
+};
+const ALL_TIERS = { ...MODEL_TIERS, ...CPU_TIERS };
 
 const SEARCH_STOPWORDS = new Set([
   "a", "an", "and", "any", "are", "as", "at", "be", "been", "before", "being", "between",
@@ -107,7 +130,10 @@ const state = {
   busy: false,
   aiNeedsReload: false,
   selectedTier: "balanced",
+  selectedCpuTier: "cpu360",
   cachedByTier: {},
+  wllamaModule: null,
+  wllamaPromise: null,
   modelResolution: null,
   modelListVerification: null,
   lastFocused: null,
@@ -142,6 +168,7 @@ function cacheElements() {
   els.searchResults = byId("search-results");
   els.searchEmpty = byId("search-empty");
   els.indexError = byId("index-error");
+  els.aiEyebrow = byId("ai-eyebrow");
   els.aiReadyPill = byId("ai-ready-pill");
   els.aiFallbackNote = byId("ai-fallback-note");
   els.modelSelect = byId("model-select");
@@ -228,6 +255,14 @@ function friendlyAiError(error) {
   if (/compatible gpu|requestadapter|requestdevice|no adapter/.test(text)) return "WebGPU could not start on this device.";
   if (/disposed|device.*lost|device.*hung/.test(text)) return "The graphics device stopped responding.";
   return `The local AI hit an error (${describeError(error)}).`;
+}
+
+function friendlyCpuError(error) {
+  const text = String((error && error.message) || error || "").toLowerCase();
+  if (/quota|storage|opfs|space/.test(text)) return "This browser does not have enough free storage for the phone CPU model";
+  if (/403|404|fetch|network|load failed|download/.test(text)) return "The phone CPU model could not be downloaded; connect to the internet once and try again";
+  if (/memory|out of bounds|alloc|oom/.test(text)) return "The phone CPU model ran out of memory in this browser";
+  return `The phone CPU model hit an error (${describeError(error)})`;
 }
 
 function announce(message) {
@@ -343,6 +378,24 @@ function formatMB(value) {
   return Number.isFinite(number) ? `${Math.round(number)} MB` : "size unknown";
 }
 
+/* ---------- Model tier helpers ---------- */
+
+function cpuModeActive() {
+  return state.gpuChecked && !state.webgpu.available;
+}
+
+function tiersForMode() {
+  return cpuModeActive() ? CPU_TIERS : MODEL_TIERS;
+}
+
+function currentTierKey() {
+  return cpuModeActive() ? state.selectedCpuTier : state.selectedTier;
+}
+
+function cachedModelForTier(tierKey) {
+  return state.cachedByTier[tierKey] || "";
+}
+
 /* ---------- Badges, banner, mode ---------- */
 
 function setBadge(which, value, stateName) {
@@ -358,7 +411,7 @@ function setBadge(which, value, stateName) {
 }
 
 function setModelBadgeFromState() {
-  const cached = Boolean(state.cachedByTier[state.selectedTier]);
+  const cached = Boolean(state.cachedByTier[currentTierKey()]);
   setBadge("model", cached ? "Cached" : "Not Downloaded", cached ? "ok" : "warn");
 }
 
@@ -1058,21 +1111,212 @@ function loadWebLLM() {
   return state.webllmPromise;
 }
 
+/* ---------- Phone CPU model management (wllama WASM, no GPU) ---------- */
+
+function wllamaWasmUrl() {
+  return new URL("./vendor/wllama/wllama.wasm", document.baseURI).href;
+}
+
+function wllamaCompatWasmUrl() {
+  return new URL("./vendor/wllama/wllama-compat.wasm", document.baseURI).href;
+}
+
+function requestCpuCache() {
+  if (!("serviceWorker" in navigator) || navigator.onLine === false) return;
+  navigator.serviceWorker.ready.then((registration) => {
+    const worker = registration.active || navigator.serviceWorker.controller;
+    if (worker) worker.postMessage({ type: "CACHE_PHONE_CPU" });
+  }).catch(() => {
+    // Service worker caching is optional.
+  });
+}
+
+function loadWllama() {
+  if (state.wllamaModule) return Promise.resolve(state.wllamaModule);
+  if (!state.wllamaPromise) {
+    state.wllamaPromise = import(WLLAMA_ESM_URL)
+      .then((module) => {
+        if (!module || typeof module.Wllama !== "function") {
+          throw new Error("wllama loaded, but the Wllama class was not found.");
+        }
+        state.wllamaModule = module;
+        return module;
+      })
+      .catch((error) => {
+        state.wllamaPromise = null;
+        throw error;
+      });
+  }
+  return state.wllamaPromise;
+}
+
+function createCpuEngine(wllama, tier) {
+  let activeAbort = null;
+  return {
+    kind: "cpu",
+    modelId: tier.url,
+    tierKey: tier.key,
+    name: tier.name,
+    unload: async () => {
+      if (activeAbort) activeAbort.abort();
+      try {
+        await wllama.exit();
+      } catch (error) {
+        console.warn("Phone CPU unload warning:", describeError(error));
+      }
+    },
+    interruptGenerate: async () => {
+      if (activeAbort) activeAbort.abort();
+    },
+    chat: {
+      completions: {
+        create: async (request) => {
+          if (activeAbort) activeAbort.abort();
+          const controller = new AbortController();
+          activeAbort = controller;
+          let stream;
+          try {
+            stream = await wllama.createChatCompletion({
+              ...request,
+              stream: true,
+              abortSignal: controller.signal,
+              penalty_repeat: 1.15,
+              penalty_last_n: 128
+            });
+          } catch (error) {
+            if (activeAbort === controller) activeAbort = null;
+            throw error;
+          }
+          return (async function* () {
+            try {
+              for await (const part of stream) yield part;
+            } finally {
+              if (activeAbort === controller) activeAbort = null;
+            }
+          })();
+        }
+      }
+    }
+  };
+}
+
+function loadCpuModel() {
+  if (state.loadPromise) return state.loadPromise;
+  if (state.searchOnly) return Promise.reject(new Error("Search-only mode is ON. Turn it off to use the AI model."));
+  if (!cpuModeActive()) return Promise.reject(new Error("Phone CPU mode is only used when WebGPU is unavailable."));
+  const tier = CPU_TIERS[state.selectedCpuTier];
+  if (!tier) return Promise.reject(new Error("Unknown phone CPU model tier."));
+
+  state.loadingModel = true;
+  updateModelControls();
+  updateChatModeUI();
+
+  state.loadPromise = (async () => {
+    try {
+      requestCpuCache();
+      if (state.engine && state.loadedTier === tier.key && state.loadedModelId === tier.url) {
+        setProgress(100, "Phone CPU model ready", `${tier.file} is running on the phone CPU with a ${CPU_CONTEXT_SIZE}-token context.`);
+        return { tierKey: tier.key, modelId: tier.file, url: tier.url, name: tier.name, cpu: true };
+      }
+      if (state.engine) await unloadEngine();
+
+      els.progressWrap.hidden = false;
+      setProgress(0, "Preparing phone CPU model", `Loading the CPU engine and checking ${tier.file} (${tier.sizeMB} MB)…`);
+
+      const module = await loadWllama();
+      const wllama = new module.Wllama(
+        { default: wllamaWasmUrl() },
+        { suppressNativeLog: true, logger: console, allowOffline: true }
+      );
+      if (typeof wllama.setCompat === "function") {
+        // iPhone Safari lacks JSPI or relaxed SIMD. Use the vendored compat WASM
+        // so the phone CPU model also works offline without a CDN request.
+        wllama.setCompat({ wasm: wllamaCompatWasmUrl() });
+      }
+
+      const engine = createCpuEngine(wllama, tier);
+      setProgress(0, "Checking cached phone CPU model", `${tier.file} (${tier.sizeMB} MB). The first download is saved in this browser for offline use.`);
+      await wllama.loadModelFromUrl(tier.url, {
+        useCache: true,
+        n_ctx: CPU_CONTEXT_SIZE,
+        n_threads: 1,
+        n_gpu_layers: 0,
+        jinja: true,
+        chat_template: SMOL_CHAT_TEMPLATE,
+        progressCallback: (progress) => {
+          const loaded = progress && Number(progress.loaded) ? Number(progress.loaded) : 0;
+          const total = progress && Number(progress.total) ? Number(progress.total) : tier.sizeMB * 1024 * 1024;
+          const pct = total > 0 ? (loaded / total) * 100 : 0;
+          const done = loaded >= total;
+          const loadedMB = Math.round(loaded / 1048576);
+          const totalMB = Math.round(total / 1048576);
+          setProgress(
+            pct,
+            done ? "Loading phone CPU model" : "Downloading phone CPU model (one-time)",
+            done ? `${tier.file} is saved. Starting it on the phone CPU…` : `${loadedMB} MB of ${totalMB} MB — keep this page open.`
+          );
+        }
+      });
+
+      state.cachedByTier[tier.key] = tier.file;
+      persistCachedByTier();
+      setModelBadgeFromState();
+
+      if (state.searchOnly) {
+        try {
+          await wllama.exit();
+        } catch (error) {
+          console.warn("Unload after search-only toggle:", describeError(error));
+        }
+        setProgress(100, "Phone CPU model cached offline", "The model is cached. Search-only mode is ON, so it was unloaded.");
+        return { tierKey: tier.key, modelId: tier.file, url: tier.url, name: tier.name, cpu: true };
+      }
+
+      state.engine = engine;
+      state.loadedModelId = tier.url;
+      state.loadedTier = tier.key;
+      setProgress(100, "Phone CPU model ready", `${tier.file} is ready on the phone CPU with a ${CPU_CONTEXT_SIZE}-token context.`);
+      announce(`Phone CPU model ready: ${tier.name}. AI answers now work without a GPU.`);
+      return { tierKey: tier.key, modelId: tier.file, url: tier.url, name: tier.name, cpu: true };
+    } catch (error) {
+      els.progressWrap.hidden = false;
+      els.progressLabel.textContent = "Phone CPU model load failed";
+      els.progressDetail.textContent = `${friendlyCpuError(error)}.`;
+      els.modelCacheNote.textContent = "The phone CPU model could not load. Direct manual excerpts and keyword search still work offline.";
+      els.modelCacheNote.classList.remove("is-ready");
+      throw error;
+    } finally {
+      state.loadingModel = false;
+      state.loadPromise = null;
+      setModelBadgeFromState();
+      updateModelInfo();
+      updateModelControls();
+      updateChatModeUI();
+    }
+  })();
+
+  return state.loadPromise;
+}
+
 function updateModelInfo() {
   if (!els.modelInfo) return;
-  const tier = MODEL_TIERS[state.selectedTier];
   if (state.aiNeedsReload) {
     els.modelInfo.textContent = "The local AI stopped after a graphics error. Reload the page to restart it. Keyword search and direct manual excerpts still work offline.";
     return;
   }
   if (!state.gpuChecked) {
-    els.modelInfo.textContent = "Checking WebGPU and the WebLLM model list…";
+    els.modelInfo.textContent = "Checking WebGPU. If it is missing, chat switches to a small phone CPU model (no GPU needed).";
     return;
   }
   if (!state.webgpu.available) {
-    els.modelInfo.textContent = `AI is off: WebGPU is not available in this browser. Configured IDs: ${tier.idF16} and fallback ${tier.idF32}. Keyword search and the full manual reader work offline.`;
+    const cpuTier = CPU_TIERS[state.selectedCpuTier];
+    const cachedNote = state.cachedByTier[cpuTier.key]
+      ? "Cached in this browser; it loads on the phone CPU when needed."
+      : "Download it once while online; weights are saved in this browser for offline use.";
+    els.modelInfo.textContent = `WebGPU is not available, so chat uses the phone CPU (wllama WASM, no GPU). ${cpuTier.name} · ${formatMB(cpuTier.sizeMB)} · context ${CPU_CONTEXT_SIZE} tokens · single thread. ${cachedNote}`;
     return;
   }
+  const tier = MODEL_TIERS[state.selectedTier];
   if (!state.webllm) {
     const expectedId = state.webgpu.supportsF16 ? tier.idF16 : tier.idF32;
     const expectedVram = state.webgpu.supportsF16 ? tier.vramF16 : tier.vramF32;
@@ -1144,6 +1388,7 @@ function updateGpuUi(options) {
   if (!state.gpuChecked) {
     setBadge("gpu", "Checking…", "checking");
     els.aiFallbackNote.hidden = true;
+    populateModelSelect();
     updateModelInfo();
     updateModelControls();
     updateChatModeUI();
@@ -1154,13 +1399,16 @@ function updateGpuUi(options) {
     els.aiFallbackNote.hidden = true;
     els.aiFallbackNote.textContent = "";
   } else {
-    setBadge("gpu", "Fallback", "warn");
+    setBadge("gpu", "CPU mode", "warn");
     els.aiFallbackNote.hidden = false;
-    els.aiFallbackNote.textContent = `WebGPU is not available in this browser, so AI chat is off. Keyword search and the full manual reader still work offline.${state.webgpu.error ? ` (${state.webgpu.error})` : ""}`;
+    els.aiFallbackNote.textContent = "WebGPU is not available in this browser, so AI chat uses a small phone CPU model instead (no GPU needed). Direct manual excerpts and keyword search work right now. Download the CPU model once while online for AI answers.";
+    requestCpuCache();
     if (opts.notifyFallback) {
-      showBanner("WebGPU is not available in this browser. AI chat is off, but keyword search and every manual still work offline.", "warn");
+      showBanner("WebGPU is not available here, so AI chat now uses a small phone CPU model (no GPU needed). Search and direct manual excerpts work now. Download the phone CPU model once while online for AI answers.", "warn");
     }
   }
+  populateModelSelect();
+  setModelBadgeFromState();
   updateModelInfo();
   updateModelControls();
   updateChatModeUI();
@@ -1241,6 +1489,7 @@ async function unloadEngine() {
 }
 
 async function loadSelectedModel() {
+  if (cpuModeActive()) return loadCpuModel();
   if (state.loadPromise) return state.loadPromise;
   if (state.searchOnly) throw new Error("Search-only mode is ON. Turn it off to use the AI model.");
   if (!state.webgpu.available) throw new Error("WebGPU is not available in this browser.");
@@ -1333,12 +1582,16 @@ async function loadSelectedModel() {
 
 function updateModelControls() {
   if (!els.cacheModelBtn) return;
-  const tier = MODEL_TIERS[state.selectedTier];
+  const cpuMode = cpuModeActive();
+  const tierKey = currentTierKey();
+  const tier = ALL_TIERS[tierKey];
   const gpuReady = state.gpuChecked && state.webgpu.available;
   const idle = !state.loadingModel && !state.generating && !state.busy;
-  const aiAllowed = state.aiNeedsReload ? (!state.searchOnly && idle) : (gpuReady && !state.searchOnly && idle);
-  const cached = Boolean(state.cachedByTier[state.selectedTier]);
-  const loaded = Boolean(state.engine && state.loadedTier === state.selectedTier);
+  const modeReady = cpuMode || gpuReady;
+  const aiAllowed = state.aiNeedsReload ? (!state.searchOnly && idle) : (modeReady && !state.searchOnly && idle);
+  const cached = Boolean(state.cachedByTier[tierKey]);
+  const loaded = Boolean(state.engine && state.loadedTier === tierKey);
+  const resolvedId = cachedModelForTier(tierKey);
 
   els.modelSelect.disabled = !idle || state.aiNeedsReload;
   els.cacheModelBtn.disabled = !aiAllowed;
@@ -1348,8 +1601,6 @@ function updateModelControls() {
     buttonText = "AI Off (Search-Only)";
   } else if (state.aiNeedsReload) {
     buttonText = "Reload Page to Restart AI";
-  } else if (state.gpuChecked && !state.webgpu.available) {
-    buttonText = "AI Unavailable (WebGPU Fallback)";
   } else if (state.loadingModel) {
     buttonText = "Downloading / Loading…";
   } else if (state.generating || state.busy) {
@@ -1358,6 +1609,8 @@ function updateModelControls() {
     buttonText = "Model Cached & Loaded";
   } else if (cached) {
     buttonText = "Load Cached Model";
+  } else if (cpuMode) {
+    buttonText = "Download & Cache Phone Model";
   }
   els.cacheModelBtn.textContent = buttonText;
 
@@ -1367,7 +1620,19 @@ function updateModelControls() {
     els.cacheModelBtn.title = "Reload the page to create a fresh WebGPU session and restart the local AI.";
   } else if (!state.gpuChecked) {
     els.cacheModelBtn.title = "Checking WebGPU…";
-  } else if (!state.webgpu.available) {
+  } else if (cpuMode) {
+    if (!tier) {
+      els.cacheModelBtn.title = "The phone CPU model is not configured.";
+    } else if (state.loadingModel) {
+      els.cacheModelBtn.title = "The phone CPU model is loading from browser storage or downloading.";
+    } else if (state.generating || state.busy) {
+      els.cacheModelBtn.title = "Wait for the current answer to finish.";
+    } else if (cached) {
+      els.cacheModelBtn.title = "Load the cached phone CPU model; no download is needed and no GPU is used.";
+    } else {
+      els.cacheModelBtn.title = `Download and cache ${tier.name} (about ${tier.sizeMB} MB) to run AI on the phone CPU with no GPU.`;
+    }
+  } else if (!gpuReady) {
     els.cacheModelBtn.title = "WebGPU is not available in this browser.";
   } else if (state.loadingModel) {
     els.cacheModelBtn.title = "The model is loading from browser storage or downloading.";
@@ -1381,10 +1646,20 @@ function updateModelControls() {
   }
 
   if (!state.loadingModel) {
-    const resolvedId = state.cachedByTier[state.selectedTier];
     if (state.aiNeedsReload) {
       els.modelCacheNote.textContent = "The local AI stopped after a graphics error. Reload the page (or tap “Reload Page to Restart AI”) to try it again. Manual excerpts and search still work.";
       els.modelCacheNote.classList.remove("is-ready");
+    } else if (cpuMode) {
+      if (!resolvedId) {
+        els.modelCacheNote.textContent = "No GPU needed. Tap “Download & Cache Phone Model” once while online. The weights are saved in this browser for offline use.";
+        els.modelCacheNote.classList.remove("is-ready");
+      } else if (loaded) {
+        els.modelCacheNote.textContent = `Ready without a GPU: ${resolvedId} is running on the phone CPU.`;
+        els.modelCacheNote.classList.add("is-ready");
+      } else {
+        els.modelCacheNote.textContent = `Cached in this browser: ${resolvedId}. It loads from storage when you ask a question or tap Load Cached Model.`;
+        els.modelCacheNote.classList.add("is-ready");
+      }
     } else if (!resolvedId) {
       els.modelCacheNote.textContent = "The AI model is optional. Downloading requires one internet connection; weights are saved in this browser for offline use.";
       els.modelCacheNote.classList.remove("is-ready");
@@ -1405,14 +1680,22 @@ function updateModelControls() {
 
 function updateChatModeUI() {
   if (!els.aiReadyPill) return;
+  const cpuMode = cpuModeActive();
   const gpuReady = state.gpuChecked && state.webgpu.available;
-  const cached = Boolean(state.cachedByTier[state.selectedTier]);
-  const loaded = Boolean(state.engine && state.loadedTier === state.selectedTier);
+  const tierKey = currentTierKey();
+  const tier = ALL_TIERS[tierKey];
+  const cached = Boolean(state.cachedByTier[tierKey]);
+  const loaded = Boolean(state.engine && state.loadedTier === tierKey);
   let pillText = "Search fallback";
   let pillClass = "pill pill-amber";
   let placeholder = "Ask a survival question…";
   let sendLabel = "Ask AI";
   let hint = "The AI uses only retrieved manual excerpts. It replies with “INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS” when the guides do not cover your question.";
+  if (els.aiEyebrow) {
+    els.aiEyebrow.textContent = cpuMode
+      ? "No GPU needed · Phone CPU (wllama WASM)"
+      : (!state.gpuChecked ? "Optional sub-1B model · WebGPU or phone CPU" : "Optional sub-1B model · WebGPU");
+  }
 
   if (state.searchOnly) {
     pillText = "Search-only";
@@ -1429,6 +1712,33 @@ function updateChatModeUI() {
   } else if (!state.gpuChecked) {
     pillText = "Checking WebGPU…";
     pillClass = "pill pill-blue";
+  } else if (cpuMode) {
+    placeholder = "Ask a survival question…";
+    sendLabel = cached || loaded ? "Ask AI" : "Ask";
+    if (state.loadingModel) {
+      pillText = "Loading CPU model…";
+      pillClass = "pill pill-blue";
+      hint = `The phone CPU model is loading. The first download is about ${tier ? formatMB(tier.sizeMB) : "271 MB"}. Keep this page open; no GPU is used.`;
+    } else if (state.generating) {
+      pillText = "CPU writing answer…";
+      pillClass = "pill pill-blue";
+      hint = "The phone CPU is writing an answer from the manual excerpts. No GPU is used; this can take 30–90 seconds.";
+    } else if (state.busy) {
+      pillText = "Preparing answer…";
+      pillClass = "pill pill-blue";
+    } else if (loaded) {
+      pillText = "CPU AI ready";
+      pillClass = "pill pill-green";
+      hint = "Phone CPU AI is ready without a GPU. Answers use only retrieved manual excerpts and cite the manuals.";
+    } else if (cached) {
+      pillText = "CPU model cached";
+      pillClass = "pill pill-blue";
+      hint = "The cached phone CPU model loads from storage on your first question. No GPU is needed.";
+    } else {
+      pillText = "Download CPU model";
+      pillClass = "pill pill-amber";
+      hint = "No GPU needed. Download the phone CPU model once while online for AI answers. Until then, questions show direct manual excerpts and keyword matches.";
+    }
   } else if (!gpuReady) {
     pillText = "Search fallback";
     pillClass = "pill pill-amber";
@@ -1466,24 +1776,34 @@ function updateChatModeUI() {
 
 async function handleModelChange() {
   if (state.aiNeedsReload) {
-    els.modelSelect.value = state.selectedTier;
+    els.modelSelect.value = currentTierKey();
     return;
   }
   if (state.busy || state.loadingModel) {
-    els.modelSelect.value = state.selectedTier;
+    els.modelSelect.value = currentTierKey();
     return;
   }
+  const cpuMode = cpuModeActive();
+  const tiers = tiersForMode();
+  const previousKey = currentTierKey();
   const newTier = els.modelSelect.value;
-  if (!MODEL_TIERS[newTier] || newTier === state.selectedTier) {
-    els.modelSelect.value = state.selectedTier;
+  if (!tiers[newTier] || newTier === previousKey) {
+    els.modelSelect.value = previousKey;
     return;
   }
-  state.selectedTier = newTier;
-  safeSetStorage(STORAGE_KEYS.tier, newTier);
+  if (cpuMode) {
+    state.selectedCpuTier = newTier;
+    safeSetStorage(STORAGE_KEYS.cpuTier, newTier);
+  } else {
+    state.selectedTier = newTier;
+    safeSetStorage(STORAGE_KEYS.tier, newTier);
+  }
   state.modelResolution = null;
   els.progressWrap.hidden = true;
   els.modelCacheNote.classList.remove("is-ready");
-  els.modelCacheNote.textContent = "The AI model is optional. Downloading requires one internet connection; weights are saved in this browser for offline use.";
+  els.modelCacheNote.textContent = cpuMode
+    ? "No GPU needed. Tap “Download & Cache Phone Model” once while online. The weights are saved in this browser for offline use."
+    : "The AI model is optional. Downloading requires one internet connection; weights are saved in this browser for offline use.";
   if (state.generating) {
     try {
       if (state.engine && typeof state.engine.interruptGenerate === "function") await state.engine.interruptGenerate();
@@ -1497,7 +1817,7 @@ async function handleModelChange() {
   updateModelControls();
   updateChatModeUI();
 
-  if (state.webllm) {
+  if (!cpuMode && state.webllm) {
     try {
       verifyRuntimeModelList(state.webllm);
       const resolved = resolveSelectedModel(state.webllm);
@@ -1526,7 +1846,8 @@ async function handleCacheClick() {
     window.location.reload();
     return;
   }
-  if (!state.webgpu.available) {
+  if (!state.gpuChecked) return;
+  if (!cpuModeActive() && !state.webgpu.available) {
     showBanner("WebGPU is not available in this browser. Keyword search and manuals still work offline.", "warn");
     return;
   }
@@ -1534,9 +1855,14 @@ async function handleCacheClick() {
 
   try {
     hideBanner();
+    if (cpuModeActive()) requestCpuCache();
     const resolved = await loadSelectedModel();
     if (state.searchOnly) return;
-    els.modelCacheNote.textContent = `Ready offline: ${resolved.modelId} is cached in this browser and loaded for WebGPU answers.`;
+    if (resolved && resolved.cpu) {
+      els.modelCacheNote.textContent = `Ready offline: ${resolved.name} (${resolved.modelId}) is cached in this browser and loaded on the phone CPU. No GPU is needed.`;
+    } else {
+      els.modelCacheNote.textContent = `Ready offline: ${resolved.modelId} is cached in this browser and loaded for WebGPU answers.`;
+    }
     els.modelCacheNote.classList.add("is-ready");
     updateModelControls();
     updateChatModeUI();
@@ -1545,6 +1871,10 @@ async function handleCacheClick() {
       els.modelCacheNote.textContent = "The local AI stopped after a graphics error. Reload the page to restart it. Keyword search and manuals still work offline.";
       els.modelCacheNote.classList.remove("is-ready");
       showBanner("The local AI could not restart because the graphics device did not respond. Reload the page to try again. Keyword search and manuals still work.", "error");
+    } else if (cpuModeActive()) {
+      els.modelCacheNote.textContent = "Phone CPU model not ready. Direct manual excerpts and keyword search still work offline.";
+      els.modelCacheNote.classList.remove("is-ready");
+      showBanner(`Could not download or load the phone CPU model: ${friendlyCpuError(error)}. Direct manual excerpts and keyword search still work.`, "error");
     } else {
       els.modelCacheNote.textContent = "Model not cached. Keyword search and manuals still work offline.";
       els.modelCacheNote.classList.remove("is-ready");
@@ -1640,6 +1970,35 @@ function renderFallbackExcerpts(root, chunks) {
   root.appendChild(wrap);
 }
 
+function hasRunawayRepetition(text) {
+  const words = normalizeText(text).match(/[a-z0-9,%.]+/g) || [];
+  if (words.length < 24) return false;
+  const counts = new Map();
+  for (let i = 0; i + 4 <= words.length; i += 1) {
+    const gram = words.slice(i, i + 4).join(" ");
+    const next = (counts.get(gram) || 0) + 1;
+    if (next >= 3) return true;
+    counts.set(gram, next);
+  }
+  return false;
+}
+
+function renderCpuAnswerExcerpts(root, chunks, startOpen) {
+  const shown = pickTopPair(chunks);
+  if (!shown.length) return;
+  const details = document.createElement("details");
+  details.className = "msg-sources msg-cpu-excerpts";
+  details.open = Boolean(startOpen);
+  const summary = document.createElement("summary");
+  summary.textContent = "Exact manual excerpts used (check these)";
+  const note = document.createElement("p");
+  note.className = "fallback-note";
+  note.textContent = "The phone CPU model is small and can miss or mix up details. Check this exact text or open the cited manual.";
+  details.append(summary, note);
+  renderFallbackExcerpts(details, shown);
+  root.appendChild(details);
+}
+
 function appendFallbackAnswer(reason, question) {
   const chunks = retrieveAgentChunks(question);
   const message = appendAssistantMessage(reason);
@@ -1692,6 +2051,7 @@ function buildAgentMessages(userQuery, chunks) {
     "- Give concise numbered life-safety steps.",
     "- If there is danger, put every WARNING: line first, before the steps.",
     "- Cite exact manual titles in square brackets, for example [\"Bleeding and Trauma — First Actions\"].",
+    "- Copy numbers, units, and altitudes exactly from the excerpts. Never add or repeat a number or phrase.",
     `- If the excerpts do not clearly cover the question, or a needed dose, measurement, or identification is missing, reply exactly: ${INSUFFICIENT_TEXT}`,
     "- Do not invent facts, doses, measurements, or citations.",
     "- End with: This is not a substitute for professional care.",
@@ -1760,6 +2120,108 @@ async function askQuestion(rawQuestion) {
   }
 }
 
+async function prepareAndRunCpuQuestion(question) {
+  const tier = CPU_TIERS[state.selectedCpuTier];
+  if (!tier) {
+    appendFallbackAnswer("The phone CPU model is not configured. Direct excerpts from the closest manuals:", question);
+    return;
+  }
+  const alreadyLoaded = Boolean(state.engine && state.engine.kind === "cpu" && state.loadedTier === tier.key);
+  if (!alreadyLoaded && !state.cachedByTier[tier.key]) {
+    appendFallbackAnswer(`The ${tier.name} phone CPU model (about ${formatMB(tier.sizeMB)}) is not downloaded yet. Tap “Download & Cache Phone Model” once while online to turn on AI answers without a GPU. Direct excerpts from the closest manuals:`, question);
+    return;
+  }
+
+  const assistant = appendAssistantMessage("Preparing phone CPU answer…");
+  if (!alreadyLoaded) {
+    assistant.body.textContent = "Loading the cached phone CPU model…";
+    let modelLoadFailed = null;
+    try {
+      await loadSelectedModel();
+    } catch (error) {
+      modelLoadFailed = error;
+    }
+    if (modelLoadFailed) {
+      assistant.root.remove();
+      const problem = friendlyCpuError(modelLoadFailed);
+      showBanner(`The phone CPU model could not load: ${problem}. Direct manual excerpts and keyword search still work offline.`, "error");
+      appendFallbackAnswer(`The phone CPU model could not load: ${problem}. Direct excerpts from the closest manuals:`, question);
+      return;
+    }
+  }
+
+  if (state.searchOnly) {
+    assistant.body.textContent = "Stopped: search-only mode is ON. AI inference is disabled.";
+    scrollChat();
+    updateModelControls();
+    updateChatModeUI();
+    return;
+  }
+
+  await runLoadedAssistant(question, assistant);
+}
+
+async function runLoadedAssistant(question, assistant) {
+  const cpuEngine = Boolean(state.engine && state.engine.kind === "cpu");
+  const thinking = cpuEngine ? CPU_THINKING_TEXT : THINKING_TEXT;
+  state.generating = true;
+  assistant.root.classList.add("streaming");
+  assistant.body.textContent = thinking;
+  updateModelControls();
+  updateChatModeUI();
+
+  try {
+    const result = await runSurvivalAgent(question, (delta, fullText) => {
+      assistant.body.textContent = fullText;
+      scrollChat();
+    });
+    let finalText = result && result.text ? result.text : INSUFFICIENT_TEXT;
+    let repeated = false;
+    if (cpuEngine && finalText !== INSUFFICIENT_TEXT && hasRunawayRepetition(finalText)) {
+      repeated = true;
+      finalText = "The phone CPU model started repeating itself, so the generated answer was replaced with exact manual excerpts. Read the excerpts and Sources Consulted below.";
+    }
+    assistant.root.classList.remove("streaming");
+    assistant.body.textContent = finalText;
+    if (result && result.chunks && result.chunks.length) {
+      renderSources(assistant.root, result.chunks);
+      if (cpuEngine) renderCpuAnswerExcerpts(assistant.root, result.chunks, repeated);
+    }
+  } catch (error) {
+    assistant.root.classList.remove("streaming");
+    if (state.searchOnly || isAbortError(error)) {
+      const current = assistant.body.textContent ? assistant.body.textContent.trim() : "";
+      const partial = current === thinking ? "" : current;
+      assistant.body.textContent = `${partial ? `${partial}\n\n` : ""}Stopped — search-only mode is ON.`;
+    } else {
+      assistant.root.remove();
+      const wasCpu = Boolean(state.engine && state.engine.kind === "cpu");
+      await unloadEngine();
+      let reason;
+      if (wasCpu) {
+        const problem = friendlyCpuError(error);
+        reason = `The phone CPU model could not finish: ${problem}.`;
+        showBanner(`Phone CPU generation failed: ${problem}. Direct manual excerpts and keyword search still work.`, "error");
+      } else if (isGpuSessionError(error)) {
+        state.aiNeedsReload = true;
+        reason = "The local AI engine stopped after a graphics error. Reload the page (or tap “Reload Page to Restart AI”) to try it again.";
+        showBanner("The local AI stopped after a graphics error. Reload the page to restart it. Manual excerpts and search still work.", "error");
+      } else {
+        reason = `The local AI model could not finish (${friendlyAiError(error)}).`;
+        showBanner(`AI generation failed: ${friendlyAiError(error)} Keyword search and manuals still work.`, "error");
+      }
+      updateModelInfo();
+      appendFallbackAnswer(`${reason} Direct excerpts from the closest manuals:`, question);
+    }
+  } finally {
+    state.generating = false;
+    assistant.root.classList.remove("streaming");
+    updateModelControls();
+    updateChatModeUI();
+    scrollChat();
+  }
+}
+
 async function answerQuestion(question) {
   appendUserMessage(question);
   els.chatInput.value = "";
@@ -1781,6 +2243,10 @@ async function answerQuestion(question) {
 
   if (!state.gpuChecked) {
     await detectWebGPU();
+  }
+  if (cpuModeActive()) {
+    await prepareAndRunCpuQuestion(question);
+    return;
   }
   if (!state.webgpu.available) {
     appendFallbackAnswer("WebGPU is not available in this browser, so AI chat is off. Direct excerpts from the closest manuals:", question);
@@ -1869,51 +2335,7 @@ async function answerQuestion(question) {
     return;
   }
 
-  state.generating = true;
-  assistant.root.classList.add("streaming");
-  assistant.body.textContent = "Searching the survival index and writing an answer…";
-  updateModelControls();
-  updateChatModeUI();
-
-  try {
-    const result = await runSurvivalAgent(question, (delta, fullText) => {
-      assistant.body.textContent = fullText;
-      scrollChat();
-    });
-    const finalText = result && result.text ? result.text : INSUFFICIENT_TEXT;
-    assistant.root.classList.remove("streaming");
-    assistant.body.textContent = finalText;
-    if (result && result.chunks && result.chunks.length) {
-      renderSources(assistant.root, result.chunks);
-    }
-  } catch (error) {
-    assistant.root.classList.remove("streaming");
-    if (state.searchOnly || isAbortError(error)) {
-      const current = assistant.body.textContent ? assistant.body.textContent.trim() : "";
-      const partial = current === "Searching the survival index and writing an answer…" ? "" : current;
-      assistant.body.textContent = `${partial ? `${partial}\n\n` : ""}Stopped — search-only mode is ON.`;
-    } else {
-      assistant.root.remove();
-      await unloadEngine();
-      let reason;
-      if (isGpuSessionError(error)) {
-        state.aiNeedsReload = true;
-        reason = "The local AI engine stopped after a graphics error. Reload the page (or tap “Reload Page to Restart AI”) to try it again.";
-        showBanner("The local AI stopped after a graphics error. Reload the page to restart it. Manual excerpts and search still work.", "error");
-      } else {
-        reason = `The local AI model could not finish (${friendlyAiError(error)}).`;
-        showBanner(`AI generation failed: ${friendlyAiError(error)} Keyword search and manuals still work.`, "error");
-      }
-      updateModelInfo();
-      appendFallbackAnswer(`${reason} Direct excerpts from the closest manuals:`, question);
-    }
-  } finally {
-    state.generating = false;
-    assistant.root.classList.remove("streaming");
-    updateModelControls();
-    updateChatModeUI();
-    scrollChat();
-  }
+  await runLoadedAssistant(question, assistant);
 }
 
 function handleChatSubmit(event) {
@@ -1978,14 +2400,16 @@ async function watchBattery() {
 /* ---------- Events and boot ---------- */
 
 function populateModelSelect() {
+  const tiers = tiersForMode();
+  const currentKey = currentTierKey();
   els.modelSelect.innerHTML = "";
-  Object.values(MODEL_TIERS).forEach((tier) => {
+  Object.values(tiers).forEach((tier) => {
     const option = document.createElement("option");
     option.value = tier.key;
     option.textContent = tier.label;
     els.modelSelect.appendChild(option);
   });
-  els.modelSelect.value = state.selectedTier;
+  els.modelSelect.value = currentKey;
 }
 
 function loadPreferences() {
@@ -1993,6 +2417,8 @@ function loadPreferences() {
   state.searchOnly = safeGetStorage(STORAGE_KEYS.searchOnly) === "1";
   const savedTier = safeGetStorage(STORAGE_KEYS.tier);
   state.selectedTier = MODEL_TIERS[savedTier] ? savedTier : (state.isMobile ? "small" : "balanced");
+  const savedCpuTier = safeGetStorage(STORAGE_KEYS.cpuTier);
+  state.selectedCpuTier = CPU_TIERS[savedCpuTier] ? savedCpuTier : "cpu360";
   try {
     const parsed = JSON.parse(safeGetStorage(STORAGE_KEYS.cachedByTier) || "{}");
     if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
@@ -2003,7 +2429,7 @@ function loadPreferences() {
   }
   // Keep only well-formed cached tier entries.
   Object.keys(state.cachedByTier).forEach((key) => {
-    if (!MODEL_TIERS[key] || typeof state.cachedByTier[key] !== "string") {
+    if (!ALL_TIERS[key] || typeof state.cachedByTier[key] !== "string") {
       delete state.cachedByTier[key];
     }
   });
@@ -2074,6 +2500,7 @@ function bindEvents() {
   document.addEventListener("keydown", handleGlobalKeydown);
 
   window.addEventListener("online", () => {
+    if (cpuModeActive()) requestCpuCache();
     maybeBackgroundPreflight();
     announce("Back online.");
   });

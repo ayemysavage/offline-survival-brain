@@ -1,13 +1,21 @@
 /* Offline Survival Brain — service worker
  * Pre-caches the app shell and survival index so the app opens in Airplane Mode.
  * Also runtime-caches the WebLLM ESM bundle after its first successful load.
- * Model weights are cached by WebLLM itself in browser Cache API storage.
+ * On devices without WebGPU, caches the vendored wllama CPU runtime on demand
+ * so phone CPU chat works offline too. Model weights are cached in browser
+ * storage (Cache API for WebLLM, OPFS for wllama).
  */
-const VERSION = "offline-survival-v3";
+const VERSION = "offline-survival-v4";
 const SHELL_CACHE = VERSION + "-shell";
 const RUNTIME_CACHE = VERSION + "-runtime";
 // Keep this URL in step with WEBLLM_ESM_URL in app.js.
 const WEBLLM_ESM = "https://esm.run/@mlc-ai/web-llm";
+// Vendored phone CPU runtime (wllama 4.0.0). Cached only when a no-GPU device asks for it.
+const WLLAMA_ASSETS = [
+  "./vendor/wllama/index.js",
+  "./vendor/wllama/wllama.wasm",
+  "./vendor/wllama/wllama-compat.wasm"
+];
 const PRECACHE_PATHS = [
   "./",
   "./index.html",
@@ -67,6 +75,37 @@ async function cacheWebLLMScript() {
   }
 }
 
+async function cachePhoneCpuRuntime() {
+  try {
+    const cache = await caches.open(RUNTIME_CACHE);
+    for (const path of WLLAMA_ASSETS) {
+      const url = new URL(path, self.location.href).href;
+      if (await cache.match(url)) continue;
+      try {
+        const response = await fetch(new Request(url, { cache: "reload" }));
+        if (!response || !response.ok) continue;
+        // Buffer before storing. Some hosts send large compressed WASM bodies
+        // without Content-Length, which makes Cache.put() reject a live stream.
+        const buffer = await response.arrayBuffer();
+        const contentType = path.endsWith(".js")
+          ? "text/javascript; charset=utf-8"
+          : "application/wasm";
+        await cache.put(url, new Response(buffer, {
+          status: 200,
+          headers: {
+            "Content-Type": contentType,
+            "Content-Length": String(buffer.byteLength)
+          }
+        }));
+      } catch (error) {
+        // Not fatal: try the next asset; search and manuals are unaffected.
+      }
+    }
+  } catch (error) {
+    // Caching the optional phone CPU runtime is best-effort; search and manuals are unaffected.
+  }
+}
+
 self.addEventListener("message", (event) => {
   if (!event.data) return;
   if (event.data.type === "SKIP_WAITING") {
@@ -74,6 +113,9 @@ self.addEventListener("message", (event) => {
   }
   if (event.data.type === "CACHE_WEBLLM") {
     event.waitUntil(cacheWebLLMScript());
+  }
+  if (event.data.type === "CACHE_PHONE_CPU") {
+    event.waitUntil(cachePhoneCpuRuntime());
   }
 });
 

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Offline Survival Brain: instant offline keyword search for 28 field survival manuals, plus optional sub-1B in-browser AI with WebGPU.">
+  <meta name="description" content="Offline Survival Brain: instant offline keyword search for 28 field survival manuals, plus optional sub-1B in-browser AI with WebGPU or phone CPU.">
   <title>Offline Survival Brain</title>
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
@@ -96,7 +96,7 @@
       <section class="panel ai-panel" id="ai-panel" aria-labelledby="ai-heading">
         <div class="panel-head">
           <div>
-            <p class="eyebrow">Optional sub-1B model · WebGPU</p>
+            <p class="eyebrow" id="ai-eyebrow">Optional sub-1B model · WebGPU or phone CPU</p>
             <h2 id="ai-heading">Survival AI chat</h2>
           </div>
           <span class="pill pill-amber" id="ai-ready-pill" data-state="fallback">Search fallback</span>
@@ -139,7 +139,7 @@
         <div id="chat-log" class="chat-log" role="log" aria-live="polite" aria-label="Survival AI chat messages">
           <div class="msg msg-assistant">
             <div class="msg-head">Offline Survival Brain</div>
-            <div class="msg-body">Ask a question, or tap a quick prompt. For a life-threatening emergency, call your local emergency number now. The keyword search on the left works with no AI model, no GPU, and no connection.</div>
+            <div class="msg-body">Ask a question, or tap a quick prompt. For a life-threatening emergency, call your local emergency number now. The keyword search on the left works with no AI model, no GPU, and no connection. If WebGPU is missing (for example on iPhone), the chat can use a small phone CPU model instead: download it once while online, then ask without a GPU.</div>
           </div>
         </div>
 
