@@ -5,7 +5,8 @@
 
 // Current WebLLM (0.2.86+) includes the upstream fix for the shape-cache
 // disposal bug (mlc-ai/web-llm#844). If the engine still stops, for example
-// after a phone suspends the tab, askQuestion resets it and falls back to search.
+// after a phone suspends the tab, answerQuestion shows direct manual excerpts and
+// asks for a page reload before trying the local AI again.
 const WEBLLM_ESM_URL = "https://esm.run/@mlc-ai/web-llm";
 const INSUFFICIENT_TEXT = "INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS";
 const STORAGE_KEYS = {
@@ -65,10 +66,10 @@ const SEARCH_STOPWORDS = new Set([
 // Expansion terms get a lower score than the user's exact words.
 const QUERY_TERM_GROUPS = [
   ["bleed", "bleeding", "bleeds", "blood", "hemorrhage", "wound", "wounds", "cut", "cuts", "laceration", "tourniquet", "bandage", "dressing", "pressure"],
-  ["eat", "eats", "eating", "ate", "eaten", "food", "foods", "meal", "meals", "hungry", "hunger", "starving", "starvation", "ration", "rations", "forage", "foraging", "nutrition", "cook", "cooking"],
+  ["eat", "eats", "eating", "ate", "eaten", "food", "foods", "meal", "meals", "hungry", "hunger", "starving", "starvation", "ration", "rations", "forage", "foraging", "nutrition", "cook", "cooking", "wild", "fishing", "fish", "traps", "trapping", "trap", "snares", "snare", "insects", "insect", "acorns", "acorn", "cattails", "edible", "plants", "plant", "roots", "berries", "hunting", "hunt", "game"],
   ["water", "drink", "drinks", "drinking", "thirst", "thirsty", "dehydration", "dehydrated", "hydrate", "hydration", "boil", "boiling", "purify", "purifying", "purification", "filter", "filtration", "disinfect", "disinfection", "bleach"],
   ["fire", "fires", "burn", "burns", "burning", "scald", "scalds", "smoke", "flame", "flames", "stove", "stoves", "campfire"],
-  ["cold", "freezing", "hypothermia", "frostbite", "frozen", "shelter", "warm", "warmth", "blanket", "blankets"],
+  ["cold", "freezing", "hypothermia", "frostbite", "frozen", "shelter", "warm", "warmth", "blanket", "blankets", "fire", "dry", "wet", "clothes", "shivering", "wind", "rain", "snow", "insulation", "sleeping"],
   ["heat", "hot", "heatstroke", "overheating", "sunburn", "cooling", "cool"],
   ["smoke", "carbon", "monoxide", "fumes", "fume", "co", "ventilation", "ventilate", "generator", "generators", "detector"],
   ["sick", "sickness", "ill", "illness", "vomit", "vomiting", "diarrhea", "fever", "infect", "infected", "infection", "infections", "disease", "poison", "poisoning", "poisoned", "nausea"],
@@ -79,7 +80,8 @@ const QUERY_TERM_GROUPS = [
   ["toilet", "latrine", "pee", "poop", "urine", "feces", "sanitation", "hygiene", "soap", "wash", "washing", "handwashing", "disposal"],
   ["signal", "signaling", "signalling", "sos", "radio", "communication", "communications", "help", "emergency", "evacuate", "evacuation"],
   ["baby", "babies", "infant", "infants", "child", "children", "kid", "kids", "breastfeeding", "formula", "pregnancy", "pregnant"],
-  ["lost", "afraid", "scared", "stress", "panic", "anxiety", "fear", "grief", "shock", "calm"]
+  ["lost", "afraid", "scared", "stress", "panic", "anxiety", "fear", "grief", "shock", "calm"],
+  ["outside", "outdoors", "outdoor", "wilderness", "wild", "woods", "forest", "camping", "camp", "exposure", "weather"]
 ];
 
 const state = {
@@ -103,6 +105,7 @@ const state = {
   loadPromise: null,
   generating: false,
   busy: false,
+  aiNeedsReload: false,
   selectedTier: "balanced",
   cachedByTier: {},
   modelResolution: null,
@@ -213,6 +216,18 @@ function isAbortError(error) {
   const name = String((error && error.name) || "");
   const message = String((error && error.message) || error || "").toLowerCase();
   return name === "AbortError" || message.includes("abort") || message.includes("interrupt");
+}
+
+function isGpuSessionError(error) {
+  const text = String((error && error.message) || error || "").toLowerCase();
+  return /disposed|device.*lost|device.*hung|compatible gpu|requestadapter|requestdevice|gpu.*(lost|hang|fail)|no adapter/.test(text);
+}
+
+function friendlyAiError(error) {
+  const text = String((error && error.message) || error || "").toLowerCase();
+  if (/compatible gpu|requestadapter|requestdevice|no adapter/.test(text)) return "WebGPU could not start on this device.";
+  if (/disposed|device.*lost|device.*hung/.test(text)) return "The graphics device stopped responding.";
+  return `The local AI hit an error (${describeError(error)}).`;
 }
 
 function announce(message) {
@@ -511,19 +526,37 @@ function retrieveChunks(query, limit) {
   }
   if (!hits.length) return [];
 
-  // Prefer chunks that contain the user's exact words. Add synonym-only
-  // matches only when fewer than two exact hits exist.
-  const exactHits = hits.filter((hit) => hit.originalHits > 0);
-  const pool = exactHits.length >= 2
-    ? exactHits
-    : exactHits.concat(hits.filter((hit) => hit.originalHits === 0));
-  pool.sort((a, b) => {
-    const exactFirst = (b.originalHits > 0) - (a.originalHits > 0);
-    return exactFirst || (b.score - a.score) || (a.chunk._order - b.chunk._order);
+  // Exact-word hits keep a small edge, but strong synonym matches can still
+  // enter the top results. This keeps natural questions such as "what can I
+  // do for warmth" from being limited to chunks that contain the noun "warmth".
+  const expansionFactor = 0.85;
+  hits.forEach((hit) => {
+    hit.rankScore = hit.originalHits > 0 ? hit.score : hit.score * expansionFactor;
   });
-  const topScore = pool[0].score;
-  const selected = pool.filter((hit) => hit.score >= topScore * 0.22).slice(0, max);
-  return selected.map((hit) => ({ ...hit.chunk, _score: Math.round(hit.score * 10) / 10 }));
+  hits.sort((a, b) => {
+    return (b.rankScore - a.rankScore) || (b.originalHits - a.originalHits) || (a.chunk._order - b.chunk._order);
+  });
+  const topScore = hits[0].rankScore;
+  const selected = hits.filter((hit) => hit.rankScore >= topScore * 0.22).slice(0, max);
+  return selected.map((hit) => ({ ...hit.chunk, _score: Math.round(hit.rankScore * 10) / 10 }));
+}
+
+function pickTopPair(chunks) {
+  if (chunks.length <= 2) return chunks.slice(0, 2);
+  const top = chunks[0];
+  const sameManual = chunks.slice(1).filter((chunk) => chunk.manual_id === top.manual_id);
+  const actionChunk = sameManual.find((chunk) => /^do this now$/i.test(String(chunk.section || "").trim()))
+    || sameManual.find((chunk) => /\bdo this now\b/i.test(String(chunk.section || "")));
+  return [top, actionChunk || chunks[1]];
+}
+
+function retrieveAgentChunks(query) {
+  const hits = retrieveChunks(query, 3);
+  if (hits.length <= 2) return hits;
+  // Mobile and devices without shader-f16 have less GPU headroom or use the
+  // heavier q4f32 path. Send two chunks instead of three to reduce prefill work.
+  if (!state.isMobile && state.webgpu.supportsF16) return hits;
+  return pickTopPair(hits);
 }
 
 function termPattern(tokens) {
@@ -728,6 +761,7 @@ function renderMarkdown(markdown) {
   let paragraph = [];
   let listType = null;
   let listItems = [];
+  let orderedStart = null;
   let tableRows = [];
 
   const flushParagraph = () => {
@@ -738,10 +772,12 @@ function renderMarkdown(markdown) {
 
   const flushList = () => {
     if (listType && listItems.length) {
-      out.push(`<${listType}>${listItems.map((item) => `<li>${renderInlineMarkdown(item)}</li>`).join("")}</${listType}>`);
+      const startAttr = listType === "ol" && orderedStart && orderedStart !== 1 ? ` start="${orderedStart}"` : "";
+      out.push(`<${listType}${startAttr}>${listItems.map((item) => `<li>${renderInlineMarkdown(item)}</li>`).join("")}</${listType}>`);
     }
     listType = null;
     listItems = [];
+    orderedStart = null;
   };
 
   const flushTable = () => {
@@ -804,14 +840,15 @@ function renderMarkdown(markdown) {
       continue;
     }
 
-    const orderedMatch = trimmed.match(/^\d+[.)]\s+(.+)$/);
+    const orderedMatch = trimmed.match(/^(\d+)[.)]\s+(.+)$/);
     if (orderedMatch) {
       flushParagraph();
       if (listType !== "ol") {
         flushList();
         listType = "ol";
+        orderedStart = Number(orderedMatch[1]);
       }
-      listItems.push(orderedMatch[1]);
+      listItems.push(orderedMatch[2]);
       continue;
     }
 
@@ -1024,6 +1061,10 @@ function loadWebLLM() {
 function updateModelInfo() {
   if (!els.modelInfo) return;
   const tier = MODEL_TIERS[state.selectedTier];
+  if (state.aiNeedsReload) {
+    els.modelInfo.textContent = "The local AI stopped after a graphics error. Reload the page to restart it. Keyword search and direct manual excerpts still work offline.";
+    return;
+  }
   if (!state.gpuChecked) {
     els.modelInfo.textContent = "Checking WebGPU and the WebLLM model list…";
     return;
@@ -1268,8 +1309,14 @@ async function loadSelectedModel() {
     } catch (error) {
       els.progressWrap.hidden = false;
       els.progressLabel.textContent = "Model load failed";
-      els.progressDetail.textContent = describeError(error);
-      els.modelCacheNote.textContent = "Model not cached. Keyword search and manuals still work offline.";
+      els.progressDetail.textContent = isGpuSessionError(error) ? friendlyAiError(error) : describeError(error);
+      if (isGpuSessionError(error)) {
+        state.aiNeedsReload = true;
+        updateModelInfo();
+      }
+      els.modelCacheNote.textContent = state.aiNeedsReload
+        ? "The local AI stopped after a graphics error. Reload the page to restart it. Keyword search and manuals still work offline."
+        : "Model not cached. Keyword search and manuals still work offline.";
       els.modelCacheNote.classList.remove("is-ready");
       throw error;
     } finally {
@@ -1288,16 +1335,19 @@ function updateModelControls() {
   if (!els.cacheModelBtn) return;
   const tier = MODEL_TIERS[state.selectedTier];
   const gpuReady = state.gpuChecked && state.webgpu.available;
-  const aiAllowed = gpuReady && !state.searchOnly && !state.loadingModel && !state.generating && !state.busy;
+  const idle = !state.loadingModel && !state.generating && !state.busy;
+  const aiAllowed = state.aiNeedsReload ? (!state.searchOnly && idle) : (gpuReady && !state.searchOnly && idle);
   const cached = Boolean(state.cachedByTier[state.selectedTier]);
   const loaded = Boolean(state.engine && state.loadedTier === state.selectedTier);
 
-  els.modelSelect.disabled = state.loadingModel || state.generating || state.busy;
+  els.modelSelect.disabled = !idle || state.aiNeedsReload;
   els.cacheModelBtn.disabled = !aiAllowed;
 
   let buttonText = "Download & Cache Model";
   if (state.searchOnly) {
     buttonText = "AI Off (Search-Only)";
+  } else if (state.aiNeedsReload) {
+    buttonText = "Reload Page to Restart AI";
   } else if (state.gpuChecked && !state.webgpu.available) {
     buttonText = "AI Unavailable (WebGPU Fallback)";
   } else if (state.loadingModel) {
@@ -1311,10 +1361,12 @@ function updateModelControls() {
   }
   els.cacheModelBtn.textContent = buttonText;
 
-  if (!state.gpuChecked) {
-    els.cacheModelBtn.title = "Checking WebGPU…";
-  } else if (state.searchOnly) {
+  if (state.searchOnly) {
     els.cacheModelBtn.title = "Turn off Search-Only mode to download or use the AI model.";
+  } else if (state.aiNeedsReload) {
+    els.cacheModelBtn.title = "Reload the page to create a fresh WebGPU session and restart the local AI.";
+  } else if (!state.gpuChecked) {
+    els.cacheModelBtn.title = "Checking WebGPU…";
   } else if (!state.webgpu.available) {
     els.cacheModelBtn.title = "WebGPU is not available in this browser.";
   } else if (state.loadingModel) {
@@ -1330,7 +1382,10 @@ function updateModelControls() {
 
   if (!state.loadingModel) {
     const resolvedId = state.cachedByTier[state.selectedTier];
-    if (!resolvedId) {
+    if (state.aiNeedsReload) {
+      els.modelCacheNote.textContent = "The local AI stopped after a graphics error. Reload the page (or tap “Reload Page to Restart AI”) to try it again. Manual excerpts and search still work.";
+      els.modelCacheNote.classList.remove("is-ready");
+    } else if (!resolvedId) {
       els.modelCacheNote.textContent = "The AI model is optional. Downloading requires one internet connection; weights are saved in this browser for offline use.";
       els.modelCacheNote.classList.remove("is-ready");
     } else if (loaded) {
@@ -1364,7 +1419,13 @@ function updateChatModeUI() {
     pillClass = "pill pill-amber";
     placeholder = "Search manuals instead (AI is off)…";
     sendLabel = "Search";
-    hint = "Search-only mode is ON. AI inference is disabled to save battery; questions show instant keyword matches from the survival index.";
+    hint = "Search-only mode is ON. AI inference is disabled to save battery; questions show direct manual excerpts and keyword matches from the survival index.";
+  } else if (state.aiNeedsReload) {
+    pillText = "Reload page for AI";
+    pillClass = "pill pill-amber";
+    placeholder = "Search manuals instead (reload to restart AI)…";
+    sendLabel = "Search";
+    hint = "The local AI stopped after a graphics error. Reload the page to restart it. Until then, questions show direct manual excerpts and keyword matches.";
   } else if (!state.gpuChecked) {
     pillText = "Checking WebGPU…";
     pillClass = "pill pill-blue";
@@ -1373,7 +1434,7 @@ function updateChatModeUI() {
     pillClass = "pill pill-amber";
     placeholder = "Search manuals instead (WebGPU unavailable)…";
     sendLabel = "Search";
-    hint = "WebGPU is not available in this browser. AI chat is off; questions show instant keyword matches. Keyword search and manuals work offline.";
+    hint = "WebGPU is not available in this browser. AI chat is off; questions show direct manual excerpts and keyword matches. Keyword search and manuals work offline.";
   } else if (state.loadingModel) {
     pillText = "Loading model…";
     pillClass = "pill pill-blue";
@@ -1393,7 +1454,7 @@ function updateChatModeUI() {
   } else {
     pillText = "Download model first";
     pillClass = "pill pill-amber";
-    hint = "Download the model once while online to enable AI. Until then, questions fall back to instant manual matches. The AI replies with “INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS” when the guides do not cover a question.";
+    hint = "Download the model once while online to enable AI. Until then, questions show direct manual excerpts. The AI replies with “INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS” when the guides do not cover a question.";
   }
 
   els.aiReadyPill.textContent = pillText;
@@ -1404,6 +1465,10 @@ function updateChatModeUI() {
 }
 
 async function handleModelChange() {
+  if (state.aiNeedsReload) {
+    els.modelSelect.value = state.selectedTier;
+    return;
+  }
   if (state.busy || state.loadingModel) {
     els.modelSelect.value = state.selectedTier;
     return;
@@ -1457,6 +1522,10 @@ async function handleCacheClick() {
     showBanner("Search-only mode is ON. Turn it off to download or load the AI model.", "info");
     return;
   }
+  if (state.aiNeedsReload) {
+    window.location.reload();
+    return;
+  }
   if (!state.webgpu.available) {
     showBanner("WebGPU is not available in this browser. Keyword search and manuals still work offline.", "warn");
     return;
@@ -1472,9 +1541,18 @@ async function handleCacheClick() {
     updateModelControls();
     updateChatModeUI();
   } catch (error) {
-    els.modelCacheNote.textContent = "Model not cached. Keyword search and manuals still work offline.";
-    els.modelCacheNote.classList.remove("is-ready");
-    showBanner(`Could not download or load the model (${describeError(error)}). Keyword search and manuals still work. Connect once to the internet for the first download, then try again.`, "error");
+    if (state.aiNeedsReload) {
+      els.modelCacheNote.textContent = "The local AI stopped after a graphics error. Reload the page to restart it. Keyword search and manuals still work offline.";
+      els.modelCacheNote.classList.remove("is-ready");
+      showBanner("The local AI could not restart because the graphics device did not respond. Reload the page to try again. Keyword search and manuals still work.", "error");
+    } else {
+      els.modelCacheNote.textContent = "Model not cached. Keyword search and manuals still work offline.";
+      els.modelCacheNote.classList.remove("is-ready");
+      showBanner(`Could not download or load the model (${describeError(error)}). Keyword search and manuals still work. Connect once to the internet for the first download, then try again.`, "error");
+    }
+    updateModelControls();
+    updateChatModeUI();
+    updateModelInfo();
   }
 }
 
@@ -1537,11 +1615,37 @@ function renderSources(root, chunks) {
   root.appendChild(details);
 }
 
+function renderFallbackExcerpts(root, chunks) {
+  const shown = pickTopPair(chunks);
+  if (!shown.length) return;
+  const wrap = document.createElement("div");
+  wrap.className = "fallback-excerpts";
+  shown.forEach((chunk, index) => {
+    const section = document.createElement("section");
+    section.className = "fallback-excerpt";
+    const head = document.createElement("button");
+    head.type = "button";
+    head.className = "fallback-excerpt-head";
+    head.textContent = `${index + 1}. ${chunk.manual_title} — ${chunk.section}`;
+    const meta = document.createElement("span");
+    meta.textContent = `${chunk.category_name} · tap to open the full manual`;
+    head.appendChild(meta);
+    head.addEventListener("click", () => openManual(chunk.manual_id));
+    const body = document.createElement("div");
+    body.className = "manual-content fallback-excerpt-body";
+    body.innerHTML = renderMarkdown(chunk.text);
+    section.append(head, body);
+    wrap.appendChild(section);
+  });
+  root.appendChild(wrap);
+}
+
 function appendFallbackAnswer(reason, question) {
-  const chunks = retrieveChunks(question, 3);
+  const chunks = retrieveAgentChunks(question);
   const message = appendAssistantMessage(reason);
 
   if (chunks.length) {
+    renderFallbackExcerpts(message.root, chunks);
     const links = document.createElement("div");
     links.className = "fallback-links";
     chunks.forEach((chunk, index) => {
@@ -1577,24 +1681,22 @@ function appendFallbackAnswer(reason, question) {
 function buildAgentMessages(userQuery, chunks) {
   const excerpts = chunks.map((chunk, index) => [
     `[${index + 1}] MANUAL TITLE: "${chunk.manual_title}"`,
-    `CATEGORY: ${chunk.category_name}`,
     `SECTION: ${chunk.section}`,
-    "EXCERPT:",
     chunk.text
   ].join("\n")).join("\n\n---\n\n");
 
   const system = [
-    "You are the Offline Survival Brain, a strict offline emergency field assistant.",
-    "Use ONLY the manual excerpts and the user's question below. Do not use outside knowledge and do not guess.",
-    "Output rules:",
-    "- Write concise, numbered life-safety steps.",
-    "- If there is danger, write every WARNING: line first, before the numbered steps.",
-    "- Cite the exact manual titles in square brackets, for example [\"Bleeding and Trauma — First Actions\"].",
+    "You are Offline Survival Brain, a strict emergency field assistant.",
+    "Use ONLY the manual excerpts below and the user's question. Do not use outside knowledge and do not guess.",
+    "Rules:",
+    "- Give concise numbered life-safety steps.",
+    "- If there is danger, put every WARNING: line first, before the steps.",
+    "- Cite exact manual titles in square brackets, for example [\"Bleeding and Trauma — First Actions\"].",
     `- If the excerpts do not clearly cover the question, or a needed dose, measurement, or identification is missing, reply exactly: ${INSUFFICIENT_TEXT}`,
     "- Do not invent facts, doses, measurements, or citations.",
-    "- End with one short line: This is not a substitute for professional care.",
+    "- End with: This is not a substitute for professional care.",
     "",
-    "MANUAL EXCERPTS (the only allowed source material):",
+    "MANUAL EXCERPTS (only allowed source):",
     excerpts
   ].join("\n");
 
@@ -1602,13 +1704,13 @@ function buildAgentMessages(userQuery, chunks) {
     { role: "system", content: system },
     {
       role: "user",
-      content: `${userQuery}\n\nReminder: use only the manual excerpts above. Give numbered steps. Put every WARNING: line first. Cite exact manual titles in square brackets. If the excerpts do not clearly cover this question, reply exactly: ${INSUFFICIENT_TEXT}`
+      content: `${userQuery}\n\nUse only the excerpts. Numbered steps. WARNING: lines first. Cite exact manual titles. If not clearly covered, reply exactly: ${INSUFFICIENT_TEXT}`
     }
   ];
 }
 
 async function runSurvivalAgent(userQuery, onToken) {
-  const chunks = retrieveChunks(userQuery, 3);
+  const chunks = retrieveAgentChunks(userQuery);
   if (!chunks.length) {
     return { text: INSUFFICIENT_TEXT, chunks: [], skippedModel: true };
   }
@@ -1668,7 +1770,12 @@ async function answerQuestion(question) {
   }
 
   if (state.searchOnly) {
-    appendFallbackAnswer("Search-only mode is ON. AI inference is disabled to save battery. Here are the closest manual matches:", question);
+    appendFallbackAnswer("Search-only mode is ON. AI inference is disabled to save battery. Direct excerpts from the closest manuals:", question);
+    return;
+  }
+
+  if (state.aiNeedsReload) {
+    appendFallbackAnswer("The local AI stopped after a graphics error. Reload the page (or tap “Reload Page to Restart AI”) to try it again. Direct excerpts from the closest manuals:", question);
     return;
   }
 
@@ -1676,7 +1783,7 @@ async function answerQuestion(question) {
     await detectWebGPU();
   }
   if (!state.webgpu.available) {
-    appendFallbackAnswer("WebGPU is not available in this browser, so AI chat is off. Here are the closest manual matches:", question);
+    appendFallbackAnswer("WebGPU is not available in this browser, so AI chat is off. Direct excerpts from the closest manuals:", question);
     return;
   }
 
@@ -1685,7 +1792,7 @@ async function answerQuestion(question) {
     webllm = await loadWebLLM();
   } catch (error) {
     updateModelInfo();
-    appendFallbackAnswer(`The local AI library could not load (${describeError(error)}). Connect to the internet once to cache it, or keep using keyword search. Here are the closest manual matches:`, question);
+    appendFallbackAnswer(`The local AI library could not load (${describeError(error)}). Connect to the internet once to cache it, or keep using keyword search. Direct excerpts from the closest manuals:`, question);
     return;
   }
 
@@ -1713,7 +1820,7 @@ async function answerQuestion(question) {
     updateModelControls();
     updateChatModeUI();
     const tier = MODEL_TIERS[state.selectedTier];
-    appendFallbackAnswer(`The ${tier.name} model is not downloaded yet. Tap “Download & Cache Model” once while online to enable AI. Showing instant keyword matches now:`, question);
+    appendFallbackAnswer(`The ${tier.name} model is not downloaded yet. Tap “Download & Cache Model” once while online to enable AI. Direct excerpts from the closest manuals:`, question);
     return;
   }
 
@@ -1722,7 +1829,7 @@ async function answerQuestion(question) {
   setModelBadgeFromState();
 
   if (state.searchOnly) {
-    appendFallbackAnswer("Search-only mode is ON. AI inference is disabled to save battery. Here are the closest manual matches:", question);
+    appendFallbackAnswer("Search-only mode is ON. AI inference is disabled to save battery. Direct excerpts from the closest manuals:", question);
     return;
   }
 
@@ -1740,8 +1847,17 @@ async function answerQuestion(question) {
 
   if (modelLoadFailed) {
     assistant.root.remove();
-    showBanner(`The local AI model could not load (${describeError(modelLoadFailed)}). Keyword search and manuals still work offline.`, "error");
-    appendFallbackAnswer(`The local AI model could not load (${describeError(modelLoadFailed)}). Showing manual matches instead:`, question);
+    if (isGpuSessionError(modelLoadFailed)) {
+      state.aiNeedsReload = true;
+      updateModelInfo();
+    }
+    if (state.aiNeedsReload) {
+      showBanner("The local AI could not start because the graphics device did not respond. Reload the page to try again. Manual excerpts and search still work.", "error");
+      appendFallbackAnswer("The local AI could not start because the graphics device did not respond. Reload the page (or tap “Reload Page to Restart AI”) to try again. Direct excerpts from the closest manuals:", question);
+    } else {
+      showBanner(`The local AI model could not load (${describeError(modelLoadFailed)}). Keyword search and manuals still work offline.`, "error");
+      appendFallbackAnswer(`The local AI model could not load (${describeError(modelLoadFailed)}). Direct excerpts from the closest manuals:`, question);
+    }
     return;
   }
 
@@ -1778,16 +1894,18 @@ async function answerQuestion(question) {
       assistant.body.textContent = `${partial ? `${partial}\n\n` : ""}Stopped — search-only mode is ON.`;
     } else {
       assistant.root.remove();
-      // Drop the failed engine so the next question loads a clean one.
       await unloadEngine();
-      const engineStopped = /disposed|device.*lost|device.*hung/i.test(String((error && error.message) || error || ""));
-      const reason = engineStopped
-        ? "The local AI engine stopped unexpectedly. It was reset and will reload on your next question."
-        : `The local AI model could not finish (${describeError(error)}).`;
-      showBanner(engineStopped
-        ? "The local AI engine stopped unexpectedly. It was reset; keyword search and manuals still work."
-        : `AI generation failed: ${describeError(error)}. Keyword search and manuals still work.`, "error");
-      appendFallbackAnswer(`${reason} Showing manual matches instead:`, question);
+      let reason;
+      if (isGpuSessionError(error)) {
+        state.aiNeedsReload = true;
+        reason = "The local AI engine stopped after a graphics error. Reload the page (or tap “Reload Page to Restart AI”) to try it again.";
+        showBanner("The local AI stopped after a graphics error. Reload the page to restart it. Manual excerpts and search still work.", "error");
+      } else {
+        reason = `The local AI model could not finish (${friendlyAiError(error)}).`;
+        showBanner(`AI generation failed: ${friendlyAiError(error)} Keyword search and manuals still work.`, "error");
+      }
+      updateModelInfo();
+      appendFallbackAnswer(`${reason} Direct excerpts from the closest manuals:`, question);
     }
   } finally {
     state.generating = false;

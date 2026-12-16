@@ -3,7 +3,7 @@
  * Also runtime-caches the WebLLM ESM bundle after its first successful load.
  * Model weights are cached by WebLLM itself in browser Cache API storage.
  */
-const VERSION = "offline-survival-v2";
+const VERSION = "offline-survival-v3";
 const SHELL_CACHE = VERSION + "-shell";
 const RUNTIME_CACHE = VERSION + "-runtime";
 // Keep this URL in step with WEBLLM_ESM_URL in app.js.

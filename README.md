@@ -156,7 +156,9 @@ added to a phone's Home Screen (`display: "standalone"`).
 - Category filter pills and a full offline manual reader with Danger signs /
   warnings and source metadata. Tap any result or manual card to open it.
 - Search and reading work in any modern browser, even if WebGPU is missing or
-  the AI model fails to load. A clear non-blocking banner explains the fallback.
+  the AI model fails to load. A clear non-blocking banner explains the fallback,
+  and chat answers show direct excerpts from the top matching manuals instead of
+  only listing links.
 
 ### Optional in-browser AI (sub-1B, WebGPU)
 
@@ -177,18 +179,22 @@ added to a phone's Home Screen (`display: "standalone"`).
   storage for offline answers.
 - Settings: `temperature: 0.1`, `top_p: 0.85`, and `context_window_size: 2048`
   on mobile / `4096` on desktop.
-- `runSurvivalAgent(userQuery)` scores and retrieves the top 2-3 manual chunks,
-  sends only those excerpts and the user's question to the local model, and
-  asks for concise numbered life-safety steps with `WARNING:` lines first and
-  exact manual titles cited. If the excerpts do not cover the question, it
-  must reply `INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS`.
+- `runSurvivalAgent(userQuery)` scores and retrieves the top 2-3 manual chunks
+  (2 on mobile or when `shader-f16` is unsupported, 3 otherwise), sends only
+  those excerpts and the user's question to the local model, and asks for
+  concise numbered life-safety steps with `WARNING:` lines first and exact
+  manual titles cited. If the excerpts do not cover the question, it must reply
+  `INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS`.
 - Answers stream into chat with quick-tap emergency prompts and a collapsible
   **Sources Consulted** list. Each citation opens the full manual.
 - Plain-language questions find the right guides through a small built-in
   synonym list (for example hungry/eat/food, bleed/blood/wound, drink/water).
-- If the local AI engine stops (for example after a phone suspends the tab),
-  the app resets it and shows manual matches for that question. The next
-  question loads a fresh engine; keyword search and manuals stay available.
+- If the local AI engine stops after a graphics error (for example after a
+  phone suspends the tab), the app unloads it, shows direct manual excerpts for
+  that question, and asks for a page reload. The button changes to **Reload Page
+  to Restart AI**; until you reload, later questions keep showing manual
+  excerpts without retrying the failed GPU session. Keyword search and manuals
+  stay available.
 - Turn on **Low-Battery / Search-Only Mode** to disable AI inference
   completely and conserve battery. Keyword search stays instant, and chat
   questions show keyword matches instead of calling the model.
