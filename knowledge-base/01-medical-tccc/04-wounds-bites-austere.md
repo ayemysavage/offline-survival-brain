@@ -1,0 +1,85 @@
+---
+title: Wounds, Bites, and Austere Care
+category: 01-medical-tccc
+updated: 2026-12-16
+confidence: medium
+sources:
+  - "TCCC Guidelines for Medical Personnel (2026-05-01)"
+  - "ATP 4-02.11, Casualty Care (Mar 2026)"
+  - "WHO basic emergency and wound care guidance"
+  - "CDC tick, rabies, and animal bite guidance"
+---
+
+# Wounds, Bites, and Austere Care
+
+## Danger signs
+
+- Fever, spreading redness, red streaks, pus, or pain that gets worse.
+- A wound that feels tight and very painful out of proportion to its size,
+  with numbness or a cold, pale limb. This may be compartment syndrome.
+- Bites on the face, hands, feet, or genitals; deep puncture wounds.
+- Snakebite with swelling, bleeding gums, trouble breathing, weakness, or
+  drooping eyelids.
+- Trouble breathing, swelling of lips or tongue, or fainting after a sting
+  or food: anaphylaxis.
+- A knocked-out adult tooth, a broken bone through the skin, or a wound
+  with visible fat, muscle, or bone.
+
+## Do this now
+
+1. Wash your hands or wear gloves. Stop bleeding with firm direct pressure.
+2. Clean the wound by flushing it well with clean drinking water. Remove
+   dirt with clean gauze or tweezers. Do not dig deep into the wound.
+3. Cover with a clean dressing. Change it at least once a day and when wet
+   or dirty. Check for infection daily.
+4. **Animal or human bite:** wash with soap and running water for 15
+   minutes. Get medical care for rabies and antibiotic decisions. Do not
+   sew a bite shut yourself.
+5. **Snakebite:** move away from the snake. Keep the person calm and
+   still. Remove rings and tight items. Splint the limb at heart level or
+   below. Get to a hospital with antivenom. Do not cut, suck, use ice, use
+   a tourniquet, or shock the wound.
+6. **Tick:** pull straight out with fine tweezers close to the skin. Clean
+   the area. Watch for fever or a spreading rash for 30 days.
+7. **Knocked-out tooth:** handle it by the crown, not the root. Rinse
+   gently. Put it back in the socket if the person is awake and calm, or
+   keep it in milk or saline. See a dentist within an hour.
+8. **Anaphylaxis:** use the person's prescribed epinephrine auto-injector,
+   call emergency services, and keep them lying down with legs raised if
+   breathing is okay. If breathing is hard, let them sit up. A second dose
+   may be needed after 5-15 minutes per prescription.
+
+## Do not
+
+- Do not put aspirin on the gums; it burns tissue. Do not squeeze an
+  abscess.
+- Do not give aspirin to children or teens with a fever (Reye syndrome
+  risk).
+- Do not use leftover antibiotics, "fish antibiotics," or pressure
+  injectors without instructions. Doses and drug choice need a clinician.
+- Do not close a dirty puncture wound yourself.
+- Do not bring a live snake to the hospital. Take a photo from a safe
+  distance if possible.
+
+## Lesser-known
+
+- **Tetanus:** a dirty wound needs a booster if it has been more than 5
+  years since your last dose, or 10 years for a clean wound. Local rules
+  vary; ask a clinic.
+- **Rabies:** a bat in a room with a sleeping person counts as a possible
+  exposure. Get advice even without a clear bite.
+- **Warm saltwater wounds** can carry Vibrio bacteria. Seek care early
+  for rapidly spreading redness or blisters.
+- **Medical history matters:** diabetes, poor circulation, immune
+  suppression, and malnutrition make infection more likely and faster.
+- **Open fracture** means bone is visible or the bone poked skin. Cover
+  with a clean dressing, do not push it back, and go to surgery.
+- **Tourniquets and snakebites** do not mix in standard field care unless
+  a local protocol says otherwise.
+
+## Limits
+
+This guide does not cover stitches, abscess drainage, antibiotics,
+antivenom, or surgery. Those need trained professionals. In an austere
+setting, clean water, good dressings, splints, and early evacuation save
+more lives than improvised procedures.

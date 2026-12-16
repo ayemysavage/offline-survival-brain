@@ -1,0 +1,26 @@
+# Large model files and downloaded manuals (fetch them locally)
+*.gguf
+*.bin
+models/
+knowledge-base/raw/*
+!knowledge-base/raw/.gitkeep
+
+# Local RAG build output and logs
+desktop-server/logs/
+desktop-server/index/
+desktop-server/.venv/
+.venv/
+__pycache__/
+*.log
+*.pyc
+
+# Secrets and local config
+.env
+*.key
+api-key.txt
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,78 @@
+---
+title: Urban Disasters and Utilities
+category: 03-shelter-fire-cold
+updated: 2026-12-16
+confidence: high
+sources:
+  - "FEMA Ready.gov, Power Outages, Earthquakes, Floods"
+  - "FEMA Are You Ready? P-2064 (2020)"
+  - "CDC, Boil Water Notices and CO Safety"
+---
+
+# Urban Disasters and Utilities
+
+## Danger signs
+
+- Smell of rotten eggs or gas, or a hissing sound.
+- Downed power lines, sparking wires, or water near electrical outlets.
+- Water rising fast, or water moving fast enough to carry debris.
+- Building leaning, wide cracks, sagging roof, or doors that suddenly
+  stick after a quake.
+- Boil-water notice, loss of water pressure, or cloudy tap water.
+
+## Do this now
+
+1. **Power outage:** use flashlights, not candles. Keep the fridge and
+   freezer closed. Keep phones charged. Check on neighbors who need help.
+2. **Food safety:** a closed fridge keeps food cold about 4 hours. A
+   full freezer holds about 48 hours; half-full about 24 hours. Discard
+   meat, dairy, eggs, and leftovers left above 4 C (40 F) for more than
+   2 hours.
+3. **Gas leak:** leave the building right away. Do not flip switches,
+   use a phone, or open the garage door from inside. Call the gas utility
+   or emergency services from outside. Do not re-enter until cleared.
+4. **Downed line:** stay at least 35 ft (10 m) away. Keep others and pets
+   back. Call the utility and emergency services. Do not drive over it.
+5. **Earthquake:** drop to hands and knees, cover your head and neck
+   under a sturdy table, and hold on. Stay away from windows. Outdoors,
+   move away from buildings, walls, and poles. Expect aftershocks.
+6. **Tsunami warning:** if you feel strong shaking at the coast or hear
+   a warning, go uphill or far inland right away. Do not stay to watch.
+7. **Flood:** never walk or drive through floodwater. Six inches (15 cm)
+   of fast water can knock you down; 12 inches (30 cm) can move a car.
+   Go to higher ground early. Avoid basements.
+8. **Boil-water notice:** boil or use bottled water for drinking,
+   brushing teeth, ice, coffee, cooking, and pets. Follow local notice
+   until it is lifted.
+
+## Do not
+
+- Do not use elevators during a fire, after an earthquake, or in a power
+  outage unless directed.
+- Do not shut off your gas meter unless the utility tells you to, or you
+  smell gas or hear hissing and can reach the valve safely.
+- Do not turn the gas back on yourself after it is shut off.
+- Do not drink, cook with, or brush teeth with tap water under a
+  do-not-drink notice.
+- Do not clean up floodwater with open cuts, bare feet, or bare hands.
+
+## Lesser-known
+
+- **Text messages often get through when voice calls fail.** Send short
+  texts instead of repeated calls.
+- **Keep small bills and coins.** Card readers and ATMs may be offline.
+- **Traffic lights out:** treat the intersection as a four-way stop.
+- **Candles cause fires.** Use battery lanterns or flashlights.
+- **Photograph damage** before you move or clean anything, if it is safe,
+  for insurance and aid claims.
+- **Floodwater can hide live wires, sharp metal, snakes, and sewage.**
+  Wear waterproof boots and gloves.
+- **Outage medical plan:** keep a written medicine list, backup power, or
+  a plan to move to a shelter if someone uses home oxygen, dialysis, or
+  refrigerated medicine.
+
+## Limits
+
+Follow evacuation orders and official utility notices. This guide does
+not cover structural inspection, gas repair, or electrical work. Trained
+professionals and local authorities make those decisions.
