@@ -5,6 +5,11 @@ an optional **laptop RAG bridge** for `llama-server`. It includes 6 strict
 PocketPal Pals, 28 field guides in 7 categories, source and copyright notes,
 and scripts to fetch permitted manuals and compact guides for context.
 
+It also ships a second, standalone **Offline Web App / Mobile PWA** in
+`web-app/` with zero backend. Instant keyword search works immediately and
+needs no AI; an optional sub-1B in-browser model runs on WebGPU after a
+one-time download.
+
 **Built for the real world, not the apocalypse fantasy.** The knowledge base
 covers trauma medicine, water and sanitation, shelter and fire, food and
 foraging, radio and power, tools and crafting, and people and community. It
@@ -24,9 +29,18 @@ mixes current 2026 guidance with practical, lesser-known field skills.
 | `pals/` | 6 PocketPal v2.0 Pal presets with strict safety-first rules |
 | `knowledge-base/` | 28 original field guides + category indexes, updated 2026-12-16 |
 | `desktop-server/` | Local RAG proxy and start scripts for macOS, Linux, and Windows |
-| `scripts/` | Source manifest, safe manual fetcher, context/JSONL builder |
+| `web-app/` | Standalone offline Web App / Mobile PWA: instant search plus optional WebGPU AI |
+| `web-app-offline.zip` | Ready-to-share archive of `web-app/` for local offline use |
+| `scripts/` | Source manifest, safe manual fetcher, context/JSONL builder, web index builder |
 | `ATTRIBUTION.md` | Sources, licenses, and what is not copied |
 | `LICENSE` | MIT license for this repository's original work |
+
+### Choose an offline method
+
+| Method | Best for | AI | Setup |
+|---|---|---|---|
+| **Method 1: PocketPal AI (Native GGUF App)** | Phones with the native app and a GGUF model | Local PocketPal model (1B-12B) | Install app, load GGUF, import Pals |
+| **Method 2: Offline Web App / Mobile PWA** | Any modern phone or laptop browser; zero install or backend | Optional sub-1B WebLLM on WebGPU; keyword search always works | Open GitHub Pages or extract `web-app-offline.zip` and run a launcher |
 
 ### The 6 Pals
 
@@ -59,7 +73,10 @@ Each guide starts with danger signs, then numbered actions, mistakes to
 avoid, lesser-known tips, and limits. Every file has source citations and a
 confidence tag in its frontmatter.
 
-## Quick start: phone only (no laptop)
+## Method 1: PocketPal AI (Native GGUF App)
+
+PocketPal AI is the native GGUF option for iPhone and Android. It needs no
+web browser and no local server for phone-only chat.
 
 ### 1. Install PocketPal AI
 
@@ -122,6 +139,98 @@ from the supplied reference.
 
 Each guide is short enough to fit most phone contexts. The laptop RAG bridge
 below does the retrieval automatically.
+
+## Method 2: Offline Web App / Mobile PWA (GitHub Pages or web-app-offline.zip)
+
+A second, standalone option lives in `web-app/`. It has **zero backend**:
+no server code, no accounts, no API keys, and no pip or npm installs to run.
+The app shell and `data/survival-index.json` are pre-cached by a service
+worker, so after the first load the app opens in Airplane Mode and can be
+added to a phone's Home Screen (`display: "standalone"`).
+
+### What works without AI or a GPU
+
+- Instant keyword search across 28 manuals (112 section chunks, 7 categories)
+  using the pre-built `web-app/data/survival-index.json`.
+- Category filter pills and a full offline manual reader with Danger signs /
+  warnings and source metadata. Tap any result or manual card to open it.
+- Search and reading work in any modern browser, even if WebGPU is missing or
+  the AI model fails to load. A clear non-blocking banner explains the fallback.
+
+### Optional in-browser AI (sub-1B, WebGPU)
+
+- Loads [`@mlc-ai/web-llm`](https://esm.run/@mlc-ai/web-llm) as ESM from
+  `https://esm.run/@mlc-ai/web-llm` only when AI is needed.
+- Model selector:
+  - `SmolLM2-360M-Instruct-q4f16_1-MLC` - default on mobile user agents
+    (~376 MB VRAM).
+  - `Qwen2.5-0.5B-Instruct-q4f16_1-MLC` - default on desktop (~945 MB VRAM).
+  - `Llama-3.2-1B-Instruct-q4f16_1-MLC` - higher-quality third tier
+    (~879 MB VRAM).
+- At runtime the app checks `navigator.gpu` and `await requestAdapter()`,
+  verifies the exact model IDs against `prebuiltAppConfig.model_list`, and
+  selects the matching `-q4f32_1-MLC` fallback when `shader-f16` is not
+  supported (SmolLM2 ~580 MB, Qwen2.5 ~1,060 MB, Llama 3.2 ~1,129 MB VRAM).
+- Tap **Download & Cache Model** once while online. A live progress bar shows
+  weights saving to browser storage. After that, the cached model loads from
+  storage for offline answers.
+- Settings: `temperature: 0.1`, `top_p: 0.85`, and `context_window_size: 2048`
+  on mobile / `4096` on desktop.
+- `runSurvivalAgent(userQuery)` scores and retrieves the top 2-3 manual chunks,
+  sends only those excerpts and the user's question to the local model, and
+  asks for concise numbered life-safety steps with `WARNING:` lines first and
+  exact manual titles cited. If the excerpts do not cover the question, it
+  must reply `INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS`.
+- Answers stream into chat with quick-tap emergency prompts and a collapsible
+  **Sources Consulted** list. Each citation opens the full manual.
+- Turn on **Low-Battery / Search-Only Mode** to disable AI inference
+  completely and conserve battery. Keyword search stays instant, and chat
+  questions show keyword matches instead of calling the model.
+
+### Run it from `web-app-offline.zip` (local, no GitHub Pages)
+
+1. Download `web-app-offline.zip` from the repository root and extract it.
+2. Open the extracted `web-app` folder.
+3. Start the local HTTP server and open the browser:
+   - **macOS:** double-click `start-mac.command` (or run
+     `./start-mac.command`). It serves `http://localhost:8080/` and opens
+     your default browser. If double-click is blocked, run
+     `chmod +x start-mac.command` first.
+   - **Windows:** double-click `start-windows.bat`. It starts a local server
+     window on `http://localhost:8080/` and opens your default browser.
+   - **Manual fallback:** from the `web-app` folder, run
+     `python3 -m http.server 8080`, then open `http://localhost:8080/`.
+4. Do not open `index.html` via `file://`: browsers block Service Worker
+   offline caching and local data/storage requests there. Python 3 is the only
+   requirement for the launchers.
+5. For offline AI, turn off Search-Only mode, tap **Download & Cache Model**
+   while online, and wait for the progress bar to finish. Model weights stay
+   in the browser; nothing is uploaded.
+
+### Open it via GitHub Pages
+
+- Live app: `https://ayemysavage.github.io/offline-survival-brain/web-app/`
+- The repository Pages source is **`main` branch / root (`/`)**. To enable or
+  redeploy it yourself: **Settings -> Pages -> Build and deployment -> Deploy
+  from a branch -> `main` / `/`**, then open the `/web-app/` path above.
+- You can also copy the `web-app/` folder to any static HTTPS host. All paths
+  are relative, so it works at a domain root or a project subpath.
+- On a phone, open the Pages URL in Chrome or Safari and choose **Add to Home
+  Screen / Install app** for the standalone PWA. Open it once online so the
+  service worker caches the app, index, and WebLLM library. Download the AI
+  model from the page if you want offline AI.
+
+### Rebuild the search index
+
+```bash
+python3 scripts/build_survival_index.py
+```
+
+This uses only Python standard library modules (`os`, `json`, `re`,
+`pathlib`), auto-detects Markdown/text manuals in `knowledge-base/`, extracts
+titles/categories/warnings, chunks the text into ~1,000-character segments,
+and rewrites `web-app/data/survival-index.json`. Run it again whenever you add
+or edit a guide.
 
 ## Optional: laptop RAG bridge with llama-server
 
@@ -228,6 +337,9 @@ python3 scripts/fetch_public_manuals.py --verify
 # Compact guides (and PDFs with pypdf) into section-aware ~2,000-token JSONL chunks
 python3 scripts/compress_for_context.py
 python3 scripts/compress_for_context.py knowledge-base/raw/FM_21-76_Survival_1992.pdf
+
+# Rebuild the offline Web App search index from knowledge-base/
+python3 scripts/build_survival_index.py
 ```
 
 - The fetcher uses the allowlist in `scripts/sources.json`, rejects link-only
@@ -315,3 +427,8 @@ See [`ATTRIBUTION.md`](ATTRIBUTION.md) for the full source table and
 - Download actual model files and permitted PDFs on a normal connection
   before an outage. Keep the repo, Pals, maps, and offline references
   updated a few times a year.
+- The web app's AI is optional. WebGPU support and browser storage limits vary
+  by device and browser; keyword search and manual reading always work without
+  either. The first WebLLM library load and model download need an internet
+  connection. Test Airplane Mode after downloading. The sub-1B model is a small
+  helper and can miss details, so always read the cited manual.

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Offline Survival Brain: instant offline keyword search for 28 field survival manuals, plus optional sub-1B in-browser AI with WebGPU.">
+  <title>Offline Survival Brain</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Survival Brain">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#search-input">Skip to manual search</a>
+  <noscript>
+    <p class="noscript">JavaScript is required for instant manual search and offline AI. The guides are also readable as plain Markdown in <code>knowledge-base/</code>.</p>
+  </noscript>
+
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <img class="brand-icon" src="./icon-192.png" alt="" width="48" height="48">
+        <div class="brand-copy">
+          <p class="eyebrow">Zero-backend · Offline-first</p>
+          <h1>Offline Survival Brain</h1>
+        </div>
+      </div>
+      <div class="status-bar" role="status" aria-live="polite" aria-label="Offline app status">
+        <div class="badge" id="badge-sw" data-state="checking">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span><span class="badge-name">Service Worker:</span> <strong id="status-sw">Checking…</strong></span>
+        </div>
+        <div class="badge" id="badge-gpu" data-state="checking">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span><span class="badge-name">WebGPU:</span> <strong id="status-gpu">Checking…</strong></span>
+        </div>
+        <div class="badge" id="badge-model" data-state="warn">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span><span class="badge-name">AI Model:</span> <strong id="status-model">Not Downloaded</strong></span>
+        </div>
+      </div>
+    </header>
+
+    <div id="banner" class="banner" role="alert" hidden>
+      <span id="banner-text"></span>
+      <button type="button" id="banner-close" class="icon-btn banner-close" aria-label="Dismiss message">✕</button>
+    </div>
+
+    <section class="mode-strip" aria-label="Battery and AI mode">
+      <label class="switch-label" for="search-only-toggle">
+        <input type="checkbox" id="search-only-toggle" role="switch" aria-describedby="mode-hint">
+        <span class="switch-copy">
+          <strong>Low-Battery / Search-Only Mode</strong>
+          <span id="mode-hint">OFF — AI is allowed when available. Keyword search is always instant.</span>
+        </span>
+      </label>
+      <p id="battery-hint" class="battery-hint" hidden></p>
+    </section>
+
+    <main class="main-grid">
+      <section class="panel search-panel" id="search-panel" aria-labelledby="search-heading">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">No AI · No GPU · Works offline</p>
+            <h2 id="search-heading">Instant manual search</h2>
+          </div>
+          <span class="pill pill-green" id="search-speed">Loading…</span>
+        </div>
+
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+          </span>
+          <label class="sr-only" for="search-input">Search survival manuals</label>
+          <input id="search-input" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Search 28 manuals: bleeding, bleach drops, snakebite…">
+          <button type="button" id="search-clear" class="icon-btn clear-btn" aria-label="Clear search" hidden>✕</button>
+        </div>
+
+        <div class="filter-row">
+          <span class="filter-label" id="filter-label">Category</span>
+          <div id="category-pills" class="pills" role="group" aria-labelledby="filter-label"></div>
+        </div>
+
+        <div id="search-meta" class="search-meta" role="status" aria-live="polite">Loading survival index…</div>
+        <div id="search-results" class="results" aria-live="polite"></div>
+        <div id="search-empty" class="empty-state" hidden></div>
+        <div id="index-error" class="error-state" hidden></div>
+      </section>
+
+      <section class="panel ai-panel" id="ai-panel" aria-labelledby="ai-heading">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Optional sub-1B model · WebGPU</p>
+            <h2 id="ai-heading">Survival AI chat</h2>
+          </div>
+          <span class="pill pill-amber" id="ai-ready-pill" data-state="fallback">Search fallback</span>
+        </div>
+
+        <div id="ai-fallback-note" class="notice notice-amber" hidden></div>
+
+        <div class="model-controls">
+          <div class="field">
+            <label for="model-select">In-browser model</label>
+            <select id="model-select" aria-describedby="model-info"></select>
+          </div>
+          <p id="model-info" class="model-info">Checking WebGPU and model list…</p>
+          <div class="model-actions">
+            <button type="button" id="cache-model-btn" class="btn btn-primary">Download &amp; Cache Model</button>
+          </div>
+          <div id="progress-wrap" class="progress-wrap" hidden>
+            <div class="progress-head">
+              <span id="progress-label">Preparing offline model…</span>
+              <strong id="progress-percent">0%</strong>
+            </div>
+            <progress id="model-progress" max="100" value="0" aria-label="Model download and cache progress">0%</progress>
+            <p id="progress-detail" class="progress-detail"></p>
+          </div>
+          <p id="model-cache-note" class="model-cache-note">The AI model is optional. Downloading requires one internet connection; weights are saved in this browser for offline use.</p>
+        </div>
+
+        <div class="quick-prompts-wrap">
+          <p class="quick-label" id="quick-label">Quick emergency prompts</p>
+          <div id="quick-prompts" class="quick-prompts" role="group" aria-labelledby="quick-label">
+            <button type="button" class="quick-btn" data-prompt="How do I stop severe bleeding?">Stop severe bleeding</button>
+            <button type="button" class="quick-btn" data-prompt="How do I disinfect drinking water?">Disinfect drinking water</button>
+            <button type="button" class="quick-btn" data-prompt="How do I do CPR on an adult?">Adult CPR</button>
+            <button type="button" class="quick-btn" data-prompt="What should I do for a snakebite?">Snakebite</button>
+            <button type="button" class="quick-btn" data-prompt="Generator fumes in the house — carbon monoxide danger?">Carbon monoxide / generator fumes</button>
+            <button type="button" class="quick-btn" data-prompt="How do I stay warm in wet cold conditions?">Wet cold / hypothermia</button>
+          </div>
+        </div>
+
+        <div id="chat-log" class="chat-log" role="log" aria-live="polite" aria-label="Survival AI chat messages">
+          <div class="msg msg-assistant">
+            <div class="msg-head">Offline Survival Brain</div>
+            <div class="msg-body">Ask a question, or tap a quick prompt. For a life-threatening emergency, call your local emergency number now. The keyword search on the left works with no AI model, no GPU, and no connection.</div>
+          </div>
+        </div>
+
+        <form id="chat-form" class="chat-form" autocomplete="off">
+          <label class="sr-only" for="chat-input">Ask a survival question</label>
+          <textarea id="chat-input" rows="2" placeholder="Ask a survival question…" enterkeyhint="send" aria-describedby="chat-hint"></textarea>
+          <button type="submit" id="chat-send-btn" class="btn btn-primary send-btn">Ask AI</button>
+        </form>
+        <p id="chat-hint" class="chat-hint">The AI uses only retrieved manual excerpts. It replies with “INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS” when the guides do not cover your question.</p>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>28 manuals · 7 categories · Built from <code>knowledge-base/</code>. Educational backup only — call local emergency services first.</p>
+      <p id="footer-storage">Runs fully in your browser. No server, no account, no API keys.</p>
+    </footer>
+  </div>
+
+  <div id="manual-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="manual-modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="document">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow" id="manual-modal-category"></p>
+          <h2 id="manual-modal-title"></h2>
+          <p id="manual-modal-meta" class="modal-meta"></p>
+        </div>
+        <button type="button" id="manual-modal-close" class="icon-btn close-btn" aria-label="Close manual">✕</button>
+      </div>
+      <div id="manual-modal-warnings" class="warnings" hidden></div>
+      <div id="manual-modal-content" class="manual-content"></div>
+    </div>
+  </div>
+
+  <div id="sr-announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

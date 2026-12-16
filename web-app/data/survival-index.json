@@ -1,0 +1,3165 @@
+{
+ "title": "Offline Survival Brain — Survival Manual Index",
+ "version": 1,
+ "category_source": "knowledge-base",
+ "updated": "2026-12-16",
+ "target_chunk_chars": 1000,
+ "max_chunk_chars": 1050,
+ "avg_chunk_chars": 827,
+ "max_observed_chunk_chars": 1049,
+ "manual_count": 28,
+ "chunk_count": 112,
+ "categories": [
+  {
+   "id": "01-medical-tccc",
+   "folder": "01-medical-tccc",
+   "name": "Medical and Trauma",
+   "guide_count": 4,
+   "chunk_count": 16
+  },
+  {
+   "id": "02-water-sanitation",
+   "folder": "02-water-sanitation",
+   "name": "Water and Sanitation",
+   "guide_count": 4,
+   "chunk_count": 15
+  },
+  {
+   "id": "03-shelter-fire-cold",
+   "folder": "03-shelter-fire-cold",
+   "name": "Shelter, Fire, Cold, and Urban Disaster",
+   "guide_count": 4,
+   "chunk_count": 16
+  },
+  {
+   "id": "04-food-foraging",
+   "folder": "04-food-foraging",
+   "name": "Food and Foraging",
+   "guide_count": 4,
+   "chunk_count": 17
+  },
+  {
+   "id": "05-radio-solar-repair",
+   "folder": "05-radio-solar-repair",
+   "name": "Radio, Solar, and Repair",
+   "guide_count": 4,
+   "chunk_count": 16
+  },
+  {
+   "id": "06-tools-crafting",
+   "folder": "06-tools-crafting",
+   "name": "Tools and Crafting",
+   "guide_count": 4,
+   "chunk_count": 15
+  },
+  {
+   "id": "07-people-community",
+   "folder": "07-people-community",
+   "name": "People and Community",
+   "guide_count": 4,
+   "chunk_count": 17
+  }
+ ],
+ "manuals": [
+  {
+   "id": "01-medical-tccc/01-bleeding-trauma",
+   "title": "Bleeding and Trauma — First Actions",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/01-medical-tccc/01-bleeding-trauma.md",
+   "warnings": [
+    "Blood spurts, pools, or soaks through dressings.",
+    "Pale, cold, clammy skin; fast weak pulse; confusion; fainting.",
+    "A chest wound that \"sucks air,\" or worsening trouble breathing.",
+    "Blood from the mouth or nose after chest injury; severe abdominal pain.",
+    "A limb crushed for more than 15 minutes; a partial or complete amputation."
+   ],
+   "sources": [
+    "TCCC Guidelines for Medical Personnel (2026-05-01), JSOM",
+    "ATP 4-02.11, Casualty Care (Mar 2026), U.S. Army",
+    "TCCC Handbook v5 (2017), historical reference"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "01-medical-tccc/02-airway-cpr",
+   "title": "Airway, Choking, and CPR",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/01-medical-tccc/02-airway-cpr.md",
+   "warnings": [
+    "No response when tapped and shouted at.",
+    "No normal breathing, or only slow gasping (\"agonal\" breaths).",
+    "Choking: cannot speak, cough weakly, or breathe; clutching the throat;",
+    "Drowning, electrocution, suspected opioid overdose, or collapse."
+   ],
+   "sources": [
+    "AHA 2025 CPR and ECC Guidelines",
+    "TCCC Guidelines for Medical Personnel (2026-05-01)",
+    "ATP 4-02.11, Casualty Care (Mar 2026)"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "01-medical-tccc/03-environmental-burns",
+   "title": "Burns, Smoke, Heat, and Cold",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/01-medical-tccc/03-environmental-burns.md",
+   "warnings": [
+    "Burn: deep white or leathery skin; burns to the face, hands, feet,",
+    "Smoke: hoarse voice, cough, soot around nose or mouth, singed hair,",
+    "Heat stroke: confusion, fainting, seizure, hot skin, very high body",
+    "Severe hypothermia: shivering stops, confusion, stiff muscles,"
+   ],
+   "sources": [
+    "AHA 2025 CPR and ECC Guidelines (first aid)",
+    "TCCC Guidelines for Medical Personnel (2026-05-01)",
+    "CDC Carbon Monoxide and Heating Safety",
+    "FEMA Ready.gov extreme heat"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "01-medical-tccc/04-wounds-bites-austere",
+   "title": "Wounds, Bites, and Austere Care",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "updated": "2026-12-16",
+   "confidence": "medium",
+   "path": "knowledge-base/01-medical-tccc/04-wounds-bites-austere.md",
+   "warnings": [
+    "Fever, spreading redness, red streaks, pus, or pain that gets worse.",
+    "A wound that feels tight and very painful out of proportion to its size,",
+    "Bites on the face, hands, feet, or genitals; deep puncture wounds.",
+    "Snakebite with swelling, bleeding gums, trouble breathing, weakness, or",
+    "Trouble breathing, swelling of lips or tongue, or fainting after a sting",
+    "A knocked-out adult tooth, a broken bone through the skin, or a wound"
+   ],
+   "sources": [
+    "TCCC Guidelines for Medical Personnel (2026-05-01)",
+    "ATP 4-02.11, Casualty Care (Mar 2026)",
+    "WHO basic emergency and wound care guidance",
+    "CDC tick, rabies, and animal bite guidance"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "02-water-sanitation/01-water-disinfection",
+   "title": "Drinking Water Disinfection",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/02-water-sanitation/01-water-disinfection.md",
+   "warnings": [
+    "Water has a fuel, chemical, or rotten-egg smell; a sheen; dead fish; or",
+    "A boil-water notice is active for your area.",
+    "Water stays cloudy after settling and cloth filtering.",
+    "Anyone gets diarrhea, vomiting, or fever soon after drinking untreated"
+   ],
+   "sources": [
+    "EPA, Emergency Disinfection of Drinking Water (2017)",
+    "CDC, Water Emergency guidance",
+    "ATP 4-25.12, Field Water Supply (Aug 2025)",
+    "WHO drinking-water guidance"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "02-water-sanitation/02-water-storage-supply",
+   "title": "Water Storage and Emergency Supply",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/02-water-sanitation/02-water-storage-supply.md",
+   "warnings": [
+    "Tap pressure drops, or the water is cloudy or smells odd.",
+    "Local officials issue a boil-water or do-not-drink notice.",
+    "Stored water has algae, a strange smell, or was kept near fuel or",
+    "You have less than 1 gallon (3.8 L) per person per day."
+   ],
+   "sources": [
+    "FEMA Ready.gov, Water",
+    "EPA, Emergency Disinfection of Drinking Water",
+    "CDC, Water Storage guidance",
+    "ATP 4-25.12, Field Water Supply (Aug 2025)"
+   ],
+   "chunk_count": 3
+  },
+  {
+   "id": "02-water-sanitation/03-sanitation-hygiene",
+   "title": "Sanitation, Hygiene, and Waste",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/02-water-sanitation/03-sanitation-hygiene.md",
+   "warnings": [
+    "Blood in stool, persistent vomiting, high fever, or signs of dehydration.",
+    "No handwashing station near toilets, food, or kitchens.",
+    "A latrine or animal waste is close to a well, stream, or kitchen.",
+    "Floodwater is near living or cooking areas.",
+    "Confusion, very little urine, sunken eyes, or unable to drink: severe"
+   ],
+   "sources": [
+    "TC 4-02.3, Field Hygiene and Sanitation (May 2015)",
+    "WHO, Sanitation and hand hygiene facts",
+    "FEMA Ready.gov, Sanitation",
+    "CDC, Handwashing and hygiene guidance"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "02-water-sanitation/04-disease-outbreak",
+   "title": "Diarrhea, Cholera, and Outbreak Control",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/02-water-sanitation/04-disease-outbreak.md",
+   "warnings": [
+    "Profuse, watery \"rice-water\" stools or repeated vomiting. Think",
+    "Bloody diarrhea or high fever.",
+    "Confusion, very little urine, sunken eyes, no tears, slow skin pinch,",
+    "A cluster of similar illness in one camp or street: report it.",
+    "Fever with rash and cough; yellow eyes with dark urine; fever with"
+   ],
+   "sources": [
+    "WHO, Diarrhoea fact sheet and ORS guidance",
+    "CDC, Cholera and outbreak guidance",
+    "ATP 4-25.12 (Aug 2025)",
+    "TC 4-02.3 (May 2015)"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "03-shelter-fire-cold/01-shelter-exposure",
+   "title": "Emergency Shelter and Exposure Protection",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/03-shelter-fire-cold/01-shelter-exposure.md",
+   "warnings": [
+    "Rising water, a wildfire, a tornado warning, or a tsunami warning.",
+    "Your shelter is in a dry creek bed, below a cliff, or under a dead tree.",
+    "Shivering, wet clothes, numbness, confusion, or slurred speech.",
+    "A damaged building that is leaning, cracking, or smells of gas.",
+    "Wildfire smoke, or fire inside a small shelter."
+   ],
+   "sources": [
+    "TC 21-3, Survival (Sep 2025)",
+    "FM 21-76, Survival Manual (1992, historical)",
+    "FEMA Are You Ready? P-2064 (2020)",
+    "FEMA Ready.gov disasters"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "03-shelter-fire-cold/02-fire-safety",
+   "title": "Fire Safety and Fire Making",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/03-shelter-fire-cold/02-fire-safety.md",
+   "warnings": [
+    "High wind, dry grass, a fire ban, or nearby brush.",
+    "Fire under low branches or inside a tent or unvented shelter.",
+    "Anyone with headache, dizziness, or confusion near a fire or stove.",
+    "Embers still warm after you \"put it out.\"",
+    "Gasoline, lighter fluid, or a pressurized can near the fire."
+   ],
+   "sources": [
+    "TC 21-3, Survival (Sep 2025)",
+    "FM 21-76, Survival Manual (1992, historical)",
+    "FEMA Ready.gov fire safety",
+    "U.S. Forest Service campfire rules"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "03-shelter-fire-cold/03-cold-heat-co",
+   "title": "Carbon Monoxide, Cold, and Heat",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/03-shelter-fire-cold/03-cold-heat-co.md",
+   "warnings": [
+    "Carbon monoxide (CO): headache, dizziness, nausea, weakness,",
+    "Hypothermia: shivering, cold pale skin, clumsiness, slurred speech,",
+    "Frostbite: numb, white, gray, or blue skin; hard or waxy feeling.",
+    "Heat stroke: confusion, fainting, seizure, hot skin, very high body"
+   ],
+   "sources": [
+    "CDC, Carbon Monoxide Safety",
+    "TCCC Guidelines (2026-05-01) hypothermia",
+    "AHA 2025 CPR and ECC Guidelines",
+    "FEMA Ready.gov, Extreme Heat"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "03-shelter-fire-cold/04-urban-disaster-utilities",
+   "title": "Urban Disasters and Utilities",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/03-shelter-fire-cold/04-urban-disaster-utilities.md",
+   "warnings": [
+    "Smell of rotten eggs or gas, or a hissing sound.",
+    "Downed power lines, sparking wires, or water near electrical outlets.",
+    "Water rising fast, or water moving fast enough to carry debris.",
+    "Building leaning, wide cracks, sagging roof, or doors that suddenly",
+    "Boil-water notice, loss of water pressure, or cloudy tap water."
+   ],
+   "sources": [
+    "FEMA Ready.gov, Power Outages, Earthquakes, Floods",
+    "FEMA Are You Ready? P-2064 (2020)",
+    "CDC, Boil Water Notices and CO Safety"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "04-food-foraging/01-food-safety-supply",
+   "title": "Food Safety and Emergency Food Supply",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/04-food-foraging/01-food-safety-supply.md",
+   "warnings": [
+    "Power has been out more than 4 hours and the fridge was not opened much.",
+    "Thawed meat, dairy, eggs, or leftovers are warmer than 4 C (40 F) for",
+    "A can is bulging, leaking, or badly dented at a seam.",
+    "Food has mold, slime, a strange smell, or a \"fizzy\" home-canned jar.",
+    "After eating suspect food: double vision, drooping eyelids, trouble"
+   ],
+   "sources": [
+    "USDA FSIS, Food Safety During a Power Outage",
+    "FoodSafety.gov, storage and cooking charts",
+    "FEMA Ready.gov, Food",
+    "CDC, Infant Feeding in Emergencies"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "04-food-foraging/02-foraging-safety",
+   "title": "Foraging Safety and Poisonous Lookalikes",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/04-food-foraging/02-foraging-safety.md",
+   "warnings": [
+    "You cannot name the plant with certainty, including its lookalikes.",
+    "Anyone with vomiting, cramps, diarrhea, drooling, confusion,",
+    "Children or pets have been near or chewing unknown plants or berries.",
+    "A mushroom has an \"unknown brown cap,\" white gills, a ring, or a cup",
+    "The site is near a road, industry, sprayed fields, or polluted water."
+   ],
+   "sources": [
+    "CDC, Foraging Safety guidance (Apr 2026)",
+    "USDA Forest Service, North Idaho native plant references (Dec 2025)",
+    "TC 21-3, Survival (Sep 2025)",
+    "FM 21-76, Survival Manual (1992, historical)"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "04-food-foraging/03-wild-food-trapping-fishing",
+   "title": "Wild Food — Fishing, Small Game, Insects, Acorns",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "updated": "2026-12-16",
+   "confidence": "medium",
+   "path": "knowledge-base/04-food-foraging/03-wild-food-trapping-fishing.md",
+   "warnings": [
+    "Red tide, harmful algal bloom, or a closed fishing or shellfish area.",
+    "Fish floating dead, acting strangely, or found in warm, low water.",
+    "An animal that is unusually tame, aggressive, drooling, or found dead.",
+    "Deep bites or scratches from any wild animal. Get care; rabies and",
+    "Shellfish allergy after eating insects, or any allergy signs: hives,"
+   ],
+   "sources": [
+    "TC 21-3, Survival (Sep 2025)",
+    "FM 21-76, Survival Manual (1992, historical)",
+    "USDA FSIS, game and fish cooking temperatures",
+    "USDA Forest Service, native plant references (Dec 2025)"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "04-food-foraging/04-preservation-nutrition-diets",
+   "title": "Food Preservation, Nutrition, and Special Diets",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/04-food-foraging/04-preservation-nutrition-diets.md",
+   "warnings": [
+    "Bulging, leaking, or spurting jar or can; cloudy liquid; strange smell.",
+    "After eating: double vision, drooping eyelids, trouble swallowing or",
+    "Signs of dehydration: thirst, dark urine, dry mouth, weakness,",
+    "A baby, older adult, or sick person stops eating or becomes weak.",
+    "Anyone with an allergy has hives, swelling, or trouble breathing. Use"
+   ],
+   "sources": [
+    "USDA FSIS and National Center for Home Food Preservation",
+    "CDC, Botulism and home canning guidance",
+    "WHO, infant and young child feeding in emergencies",
+    "FEMA Ready.gov, Food"
+   ],
+   "chunk_count": 5
+  },
+  {
+   "id": "05-radio-solar-repair/01-radio-mesh-comms",
+   "title": "Radio, Phone, and Mesh Communications",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/05-radio-solar-repair/01-radio-mesh-comms.md",
+   "warnings": [
+    "A life-threatening emergency: stop configuring and call, text, or use",
+    "You are about to transmit on a frequency you are not licensed or",
+    "You plan to share medical, location, or safety details on a default",
+    "Interference, jamming, or a transmitter that gets hot or smells like"
+   ],
+   "sources": [
+    "CISA NIFOG 2.02 (Jan 2025) and AUXFOG 1.1 (2016)",
+    "Meshtastic documentation (2026)",
+    "TAC RADIOS, ATP 6-02.72 / MCRP 3-40.3A (2013)",
+    "FCC amateur radio and emergency communications rules"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "05-radio-solar-repair/02-satellite-offline-apps",
+   "title": "Satellite SOS and Offline Apps",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/05-radio-solar-repair/02-satellite-offline-apps.md",
+   "warnings": [
+    "You need rescue and have no cellular or Wi-Fi service.",
+    "Satellite SOS is unavailable on your device, region, or plan.",
+    "Heavy tree cover, canyon, or indoor location blocks the sky.",
+    "Battery under 20% and no charger.",
+    "You are about to rely on an offline map or file you never tested."
+   ],
+   "sources": [
+    "Apple Support, Emergency SOS via satellite",
+    "Google Pixel Support, Satellite SOS",
+    "Organic Maps, OsmAnd, Kiwix documentation",
+    "FEMA Ready.gov, Emergency Alerts"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "05-radio-solar-repair/03-solar-batteries",
+   "title": "Solar Power, Batteries, and Generators",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/05-radio-solar-repair/03-solar-batteries.md",
+   "warnings": [
+    "A lithium battery is swollen, hot, smoking, or making noise.",
+    "Generator running indoors, in a garage, or near a window or vent.",
+    "Carbon monoxide symptoms: headache, dizziness, confusion, nausea.",
+    "Solar panel wiring loose, sparks, or a burning smell.",
+    "Lead-acid battery hissing or leaking; hydrogen gas near a flame."
+   ],
+   "sources": [
+    "Sandia SAND87-7023, Stand-Alone Photovoltaic Systems (1995)",
+    "NREL PV operations guidance (concepts only)",
+    "Battery University BU-410, charging at low temperatures",
+    "CDC and FEMA generator and CO safety"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "05-radio-solar-repair/04-electronics-repair",
+   "title": "Basic Electronics and Gear Repair",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "updated": "2026-12-16",
+   "confidence": "medium",
+   "path": "knowledge-base/05-radio-solar-repair/04-electronics-repair.md",
+   "warnings": [
+    "A swollen, hot, or smoking battery. Evacuate and call the fire service.",
+    "Water inside a device that is plugged in or turned on.",
+    "Microwave, CRT television, mains power supply, or EV battery: stop.",
+    "Soldering iron or hot glue near fuel, tents, or children.",
+    "Data you cannot lose on a device that is failing."
+   ],
+   "sources": [
+    "iFixit repair guides (link only; CC BY-NC-SA)",
+    "U.S. Navy NEETS electronics fundamentals (public domain)",
+    "Manufacturer safety notices for batteries and chargers"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "06-tools-crafting/01-tool-kit-care",
+   "title": "Tool Kit, Sharpening, and Tool Care",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/06-tools-crafting/01-tool-kit-care.md",
+   "warnings": [
+    "A cracked axe handle, loose head, or mushroomed hammer face.",
+    "A blade with a burr, chip, or loose lock.",
+    "Rust or deep pitting on a cutting edge or moving joint.",
+    "Sparks near fuel, dry grass, or tents.",
+    "A power tool or grinder without eye protection."
+   ],
+   "sources": [
+    "TC 21-3, Survival (Sep 2025)",
+    "FM 21-76, Survival Manual (1992, historical)",
+    "FM 21-76-1, Survival, Evasion, and Recovery (1999)",
+    "FEMA Ready.gov, Build a Kit"
+   ],
+   "chunk_count": 3
+  },
+  {
+   "id": "06-tools-crafting/02-knots-lashings-cordage",
+   "title": "Knots, Lashings, and Cordage",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/06-tools-crafting/02-knots-lashings-cordage.md",
+   "warnings": [
+    "A knot or lashing is for a person's weight, climbing, or rescue.",
+    "Rope is cut, frayed, stiff, or has a melted or glazed spot.",
+    "Fingers or loose clothing are near a line under tension.",
+    "You are using poison ivy, poison oak, or stinging plants for cordage.",
+    "A tarp line crosses a trail, tent door, or fire lane."
+   ],
+   "sources": [
+    "FM 21-76, Survival Manual (1992, historical)",
+    "FM 21-76-1, Survival, Evasion, and Recovery (1999)",
+    "TC 21-3, Survival (Sep 2025)",
+    "U.S. Army field cordage and lashing instruction"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "06-tools-crafting/03-sewing-leather-repairs",
+   "title": "Sewing, Leather, and Field Repairs",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/06-tools-crafting/03-sewing-leather-repairs.md",
+   "warnings": [
+    "A glued repair on climbing gear, a rope, or a harness.",
+    "Adhesive fumes in an unventilated tent or room.",
+    "A needle near an eye, or a broken needle in fabric.",
+    "Fire from a lighter used to seal synthetic rope near a tent or fuel.",
+    "A repair that fails while carrying a heavy load."
+   ],
+   "sources": [
+    "FM 21-76, Survival Manual (1992, historical)",
+    "FM 21-76-1, Survival, Evasion, and Recovery (1999)",
+    "TC 21-3, Survival (Sep 2025)",
+    "Manufacturer instructions for adhesives and fabrics"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "06-tools-crafting/04-field-crafts-stoves",
+   "title": "Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "updated": "2026-12-16",
+   "confidence": "medium",
+   "path": "knowledge-base/06-tools-crafting/04-field-crafts-stoves.md",
+   "warnings": [
+    "Any stove or fire inside a tent, house, or unvented shelter.",
+    "Galvanized metal, painted cans, or coated metal in a hot stove or",
+    "Wet or river rocks in a fire ring; they can explode.",
+    "Food held warm but below 60 C (140 F) for hours.",
+    "Melting pine resin near a flame, or on hot skin."
+   ],
+   "sources": [
+    "TC 21-3, Survival (Sep 2025)",
+    "FM 21-76, Survival Manual (1992, historical)",
+    "FM 21-76-1, Survival, Evasion, and Recovery (1999)",
+    "Solar Cookers International and WAPI technical notes"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "07-people-community/01-survival-psychology-pfa",
+   "title": "Survival Psychology and Psychological First Aid",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/07-people-community/01-survival-psychology-pfa.md",
+   "warnings": [
+    "Immediate danger: assault, abuse, self-harm, or a medical emergency.",
+    "Someone talks about wanting to die, feeling trapped, or being a burden.",
+    "Confusion, hallucinations, inability to care for a child, or not",
+    "A person is not improving after a month, or cannot work, sleep, or care"
+   ],
+   "sources": [
+    "WHO, Psychological First Aid: Guide for Field Workers (2011)",
+    "VA / National Child Traumatic Stress Network, PFA field guide",
+    "FEMA Ready.gov, Coping with Disaster",
+    "CDC, Mental Health and Stress guidance"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "07-people-community/02-group-roles-decisions",
+   "title": "Group Roles, Decisions, and Fair Rationing",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "updated": "2026-12-16",
+   "confidence": "medium",
+   "path": "knowledge-base/07-people-community/02-group-roles-decisions.md",
+   "warnings": [
+    "No one is responsible for water, medical care, or sanitation.",
+    "One person is exhausted, making every decision, or hiding supplies.",
+    "A group is split by rumors, favors, or threats.",
+    "Children, older adults, or people with disabilities are left out.",
+    "Someone is stealing, harassing, or abusing others."
+   ],
+   "sources": [
+    "FEMA Ready.gov and Community Emergency Response Team principles",
+    "WHO, Psychological First Aid (2011)",
+    "Disaster Research Center findings on cooperative behavior",
+    "FEMA National Incident Management System concepts"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "07-people-community/03-conflict-deescalation-scams",
+   "title": "De-escalation, Mediation, and Scam Defense",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/07-people-community/03-conflict-deescalation-scams.md",
+   "warnings": [
+    "A weapon, a direct threat, or physical violence. Move away and call",
+    "Domestic violence or child abuse. Do not mediate violence as a",
+    "Someone is confused, hallucinating, very hot, or injured. Aggression",
+    "A caller demands gift cards, crypto, wire transfers, or a one-time",
+    "A stranger asks for a child's name, photo, or school, or offers to"
+   ],
+   "sources": [
+    "WHO, Psychological First Aid (2011)",
+    "FEMA Ready.gov, fraud and disaster scams",
+    "U.S. Federal Trade Commission, consumer scam guidance",
+    "National Domestic Violence Hotline safety guidance"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "07-people-community/04-mutual-aid-reunification-vulnerable",
+   "title": "Mutual Aid, Reunification, and People with Extra Needs",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/07-people-community/04-mutual-aid-reunification-vulnerable.md",
+   "warnings": [
+    "A missing child or a child separated from a caregiver. Report to",
+    "Someone who needs oxygen, dialysis, insulin, or another time-critical",
+    "A person with dementia is missing or wandering.",
+    "A caregiver is exhausted, sick, or unable to continue care.",
+    "Someone is controlling another person's money, documents, or movement."
+   ],
+   "sources": [
+    "FEMA Ready.gov, children, older adults, and disability preparedness",
+    "American Red Cross, Safe and Well reunification",
+    "WHO, Psychological First Aid (2011)",
+    "CDC, emergency care for people with disabilities"
+   ],
+   "chunk_count": 5
+  }
+ ],
+ "chunks": [
+  {
+   "manual_id": "01-medical-tccc/01-bleeding-trauma",
+   "manual_title": "Bleeding and Trauma — First Actions",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- Blood spurts, pools, or soaks through dressings.\n\n- Pale, cold, clammy skin; fast weak pulse; confusion; fainting.\n\n- A chest wound that \"sucks air,\" or worsening trouble breathing.\n\n- Blood from the mouth or nose after chest injury; severe abdominal pain.\n\n- A limb crushed for more than 15 minutes; a partial or complete amputation.\n\n## Do this now\n\n1. Make the scene safe. Call your local emergency number. Send for an AED\n   and first-aid kit.\n\n2. **Stop the bleeding first.** Press directly on the wound with both hands\n   and a cloth or dressing. Hold steady.\n\n3. For a deep limb wound, **pack the wound** tightly with hemostatic gauze\n   or clean cloth and keep pressure. For a life-threatening limb bleed, use\n   a tourniquet if packing fails or cannot be done. Place it high and tight\n   above the bleed. Note the time. If one tourniquet does not stop the\n   bleed, add a second above it.",
+   "keywords": [
+    "wound",
+    "bleed",
+    "limb",
+    "above",
+    "bleeding",
+    "blood",
+    "chest",
+    "cloth",
+    "danger",
+    "signs"
+   ],
+   "id": "01-medical-tccc-01-bleeding-trauma-c01",
+   "chars": 916
+  },
+  {
+   "manual_id": "01-medical-tccc/01-bleeding-trauma",
+   "manual_title": "Bleeding and Trauma — First Actions",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now + Do not",
+   "text": "4. **Junction wounds** (groin, armpit, neck) cannot use a tourniquet. Pack\n   them tightly and press hard. Do not remove an impaled object; pad around\n   it.\n\n5. **Open chest wound:** cover with a vented chest seal or a clean airtight\n   dressing, as the supplies allow. If breathing gets worse, lift the seal\n   briefly to let air escape and re-cover it. Only trained providers do\n   needle decompression. Call emergency care.\n\n6. **Shock:** lay the person flat, keep them warm, loosen tight clothing.\n   Give nothing by mouth. Recheck breathing and bleeding often.\n\n7. **Amputated part:** wrap it in clean gauze, seal it in a plastic bag,\n   and keep it cool. Never place it directly on ice and never in water.\n   Bring the part with the patient.\n\n8. **Organs out of the abdomen:** do not push them back. Cover with a clean\n   dressing kept damp with clean water and a loose cover. Get surgery fast.\n\n## Do not\n\n- Do not loosen or remove a tourniquet once it is applied unless a trained\n  clinician tells you to.",
+   "keywords": [
+    "clean",
+    "cover",
+    "seal",
+    "bleeding",
+    "breathing",
+    "chest",
+    "dressing",
+    "loosen",
+    "never",
+    "part"
+   ],
+   "id": "01-medical-tccc-01-bleeding-trauma-c02",
+   "chars": 1014
+  },
+  {
+   "manual_id": "01-medical-tccc/01-bleeding-trauma",
+   "manual_title": "Bleeding and Trauma — First Actions",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not remove a dressing to \"look\" at the wound unless bleeding is not\n  controlled. Add more dressing on top and keep pressure.\n\n- Do not probe wounds, pour powders or dirt on them, or give food or drink.\n\n- Do not move a person with a suspected spine injury unless needed for\n  safety or to open the airway.\n\n## Lesser-known\n\n- **TXA (tranexamic acid):** current trauma guidelines support early use\n  for significant bleeding. It is given by trained providers under\n  protocol. It is not a home remedy; do not guess a dose.\n\n- **Tourniquets hurt and that is expected.** A working tourniquet stops\n  the pulse below it.\n\n- **Keep a written log:** injury time, tourniquet time, medicine allergies,\n  and what was given. Hand it to responding medics.\n\n- **Head-to-toe check:** look for hidden bleeding under clothing, at the\n  back, and at the groin.\n\n- **Permissive hypotension:** in major bleeding, a lower blood pressure\n  can be safer until surgery. This is a paramedic or hospital decision.",
+   "keywords": [
+    "bleeding",
+    "dressing",
+    "given",
+    "injury",
+    "lesser-known",
+    "look",
+    "pressure",
+    "time",
+    "tourniquet",
+    "trauma"
+   ],
+   "id": "01-medical-tccc-01-bleeding-trauma-c03",
+   "chars": 996
+  },
+  {
+   "manual_id": "01-medical-tccc/01-bleeding-trauma",
+   "manual_title": "Bleeding and Trauma — First Actions",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Limits",
+   "text": "## Limits\n\nMajor trauma needs a hospital. Tourniquets, chest seals, and TXA buy time;\nthey do not replace surgery or blood products.",
+   "keywords": [
+    "limits",
+    "trauma",
+    "actions",
+    "bleeding",
+    "blood",
+    "chest",
+    "hospital",
+    "major",
+    "needs",
+    "products"
+   ],
+   "id": "01-medical-tccc-01-bleeding-trauma-c04",
+   "chars": 132
+  },
+  {
+   "manual_id": "01-medical-tccc/02-airway-cpr",
+   "manual_title": "Airway, Choking, and CPR",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- No response when tapped and shouted at.\n\n- No normal breathing, or only slow gasping (\"agonal\" breaths).\n\n- Choking: cannot speak, cough weakly, or breathe; clutching the throat;\n  blue lips.\n\n- Drowning, electrocution, suspected opioid overdose, or collapse.\n\n## Do this now\n\n1. **Check safety and response.** Tap the shoulders and shout. Call your\n   local emergency number or tell someone nearby to call. Get an AED.\n\n2. **Check breathing** for no more than 10 seconds. Gasping is not normal\n   breathing. If not breathing normally, start CPR.\n\n3. **Adult CPR:** 30 chest compressions, then 2 rescue breaths if trained\n   and willing. Compress the center of the chest 5-6 cm (2-2.4 in) at\n   100-120 per minute. Let the chest come fully back up. Switch\n   compressors about every 2 minutes. Use the AED as soon as it arrives\n   and follow its voice prompts.",
+   "keywords": [
+    "breathing",
+    "chest",
+    "breaths",
+    "call",
+    "check",
+    "choking",
+    "danger",
+    "gasping",
+    "normal",
+    "response"
+   ],
+   "id": "01-medical-tccc-02-airway-cpr-c01",
+   "chars": 879
+  },
+  {
+   "manual_id": "01-medical-tccc/02-airway-cpr",
+   "manual_title": "Airway, Choking, and CPR",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now + Do not",
+   "text": "4. **Unresponsive adult who is breathing normally:** roll them onto their\n   side (recovery position), tilt the head back slightly, and keep checking\n   breathing until help arrives.\n\n5. **Choking adult or child over 1 year:** give 5 back blows between the\n   shoulder blades, then 5 abdominal thrusts (upward and inward). Repeat.\n   If they collapse, start CPR.\n\n6. **Choking infant under 1 year:** give 5 back blows (face down on your\n   forearm, head low), then 5 chest thrusts with two fingers. Do not give\n   abdominal thrusts. If the infant collapses, start CPR.\n\n7. **Children:** give rescue breaths. Use 30:2 if you are alone; trained\n   pairs can use 15:2. Follow the dispatcher.\n\n8. **Suspected opioid overdose:** give naloxone if available, call\n   emergency services, and give rescue breaths or CPR.\n\n## Do not\n\n- Do not do blind finger sweeps in the mouth. Remove only something you\n  can clearly see.\n\n- Do not give water, food, or pills to an unconscious person.",
+   "keywords": [
+    "back",
+    "choking",
+    "thrusts",
+    "abdominal",
+    "adult",
+    "blows",
+    "breathing",
+    "breaths",
+    "head",
+    "infant"
+   ],
+   "id": "01-medical-tccc-02-airway-cpr-c02",
+   "chars": 977
+  },
+  {
+   "manual_id": "01-medical-tccc/02-airway-cpr",
+   "manual_title": "Airway, Choking, and CPR",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not stop CPR when someone with a pulse starts gasping, or because\n  \"they look dead.\" Follow the AED and dispatcher.\n\n- Do not use a tourniquet or pressure on the neck for choking.\n\n## Lesser-known\n\n- **Hands-only CPR** is safe for untrained adult bystanders: push hard and\n  fast, with no breaths. Add breaths if trained.\n\n- **Drowning and children** need rescue breaths because the cause is often\n  lack of oxygen.\n\n- **Rescue breathing:** tilt the head, lift the chin, pinch the nose, seal\n  your mouth over theirs, give 2 smooth breaths of about 1 second each.\n  If the chest does not rise, reopen the airway and try again.\n\n- **Recovery position:** lower arm out, upper knee bent, upper hand under\n  the cheek. Check breathing every few minutes.\n\n- **Hypothermia:** a cold, very slow person may need prolonged CPR. Keep\n  going until medics take over.\n\n- **Naloxone** can be sprayed into one nostril. It wears off in 30-90\n  minutes, so keep watching.",
+   "keywords": [
+    "breaths",
+    "airway",
+    "breathing",
+    "choking",
+    "lesser-known",
+    "minutes",
+    "rescue",
+    "upper",
+    "adult",
+    "bent"
+   ],
+   "id": "01-medical-tccc-02-airway-cpr-c03",
+   "chars": 961
+  },
+  {
+   "manual_id": "01-medical-tccc/02-airway-cpr",
+   "manual_title": "Airway, Choking, and CPR",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Limits",
+   "text": "## Limits\n\nCPR is a bridge to advanced care. If you are alone, do not delay the\nemergency call. Untrained rescuers should follow the dispatcher's\ninstructions.",
+   "keywords": [
+    "limits",
+    "advanced",
+    "airway",
+    "alone",
+    "bridge",
+    "call",
+    "care",
+    "choking",
+    "delay",
+    "dispatcher's"
+   ],
+   "id": "01-medical-tccc-02-airway-cpr-c04",
+   "chars": 159
+  },
+  {
+   "manual_id": "01-medical-tccc/03-environmental-burns",
+   "manual_title": "Burns, Smoke, Heat, and Cold",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- **Burn:** deep white or leathery skin; burns to the face, hands, feet,\n  groin, or joints; burns all around a limb; any burn larger than the\n  person's palm; electrical or chemical burns.\n\n- **Smoke:** hoarse voice, cough, soot around nose or mouth, singed hair,\n  trouble breathing, confusion, or sleepiness.\n\n- **Heat stroke:** confusion, fainting, seizure, hot skin, very high body\n  temperature, or collapse after heat exposure.\n\n- **Severe hypothermia:** shivering stops, confusion, stiff muscles,\n  slow pulse, or unconsciousness.\n\n## Do this now\n\n1. **Stop the burning.** Remove the person from danger. For electrical\n   injury, cut power at a safe distance; do not touch the person until\n   power is off. Call emergency services for severe cases.\n\n2. **Thermal burn:** cool with cool running water for 20 minutes. Remove\n   rings, watches, and tight clothes before swelling. Cover loosely with\n   clean plastic wrap or a nonstick dressing. Keep the rest of the person\n   warm.",
+   "keywords": [
+    "burns",
+    "burn",
+    "confusion",
+    "danger",
+    "heat",
+    "person",
+    "around",
+    "cool",
+    "electrical",
+    "power"
+   ],
+   "id": "01-medical-tccc-03-environmental-burns-c01",
+   "chars": 1003
+  },
+  {
+   "manual_id": "01-medical-tccc/03-environmental-burns",
+   "manual_title": "Burns, Smoke, Heat, and Cold",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now",
+   "text": "3. **Chemical burn:** brush off dry powder first, then flush with lots of\n   water for at least 20 minutes. Follow the product's safety data sheet.\n   For eye splashes, flush with water and get eye care now.\n\n4. **Smoke inhalation:** move to fresh air. Sit the person up. Call\n   emergency services even if they feel better. Carbon monoxide and cyanide\n   can poison without warning.\n\n5. **Heat exhaustion:** move to shade, loosen clothing, give cool water if\n   fully alert, cool with wet cloths and fanning.\n\n6. **Heat stroke:** call emergency services. Cool fast: cold water\n   immersion is best for exertional heat stroke if safe; otherwise ice\n   packs at the neck, armpits, and groin, plus water and fanning. Do not\n   give fluids if confused.\n\n7. **Mild hypothermia:** move to warmth, remove wet clothes, insulate the\n   trunk and head, and give warm sweet drinks only if fully alert.",
+   "keywords": [
+    "water",
+    "heat",
+    "cool",
+    "move",
+    "alert",
+    "call",
+    "cold",
+    "emergency",
+    "fanning",
+    "flush"
+   ],
+   "id": "01-medical-tccc-03-environmental-burns-c02",
+   "chars": 891
+  },
+  {
+   "manual_id": "01-medical-tccc/03-environmental-burns",
+   "manual_title": "Burns, Smoke, Heat, and Cold",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now + 2 more",
+   "text": "8. **Frostbite:** warm the part in 37-39°C (98.6-102.2°F) water for 15-30\n   minutes. Do not refreeze. Do not rub. Separate fingers or toes with\n   clean dressings.\n\n## Do not\n\n- Do not use ice, butter, toothpaste, oil, or eggs on burns. Do not break\n  blisters.\n\n- Do not give alcohol to a cold person. Do not rub or massage cold limbs.\n\n- Do not thaw frostbite if there is a risk it will freeze again on the way\n  out.\n\n- Do not give anything by mouth to a confused or unconscious person.\n\n- Do not re-enter a smoke-filled area without a breathing apparatus.\n\n## Lesser-known\n\n- **Burns worsen over hours.** Recheck a burn after cooling and cover it\n  cleanly.\n\n- **Electrical burns** can hide deep muscle damage. All electrical burns\n  need medical review, even small skin marks.\n\n- **Hypothermia:** handle a severe case gently. Rough movement can trigger\n  a dangerous heart rhythm.\n\n- **Cold water shock:** get the person horizontal and out of the water if\n  safe. Keep them still and call for help.",
+   "keywords": [
+    "burns",
+    "cold",
+    "person",
+    "water",
+    "electrical",
+    "frostbite",
+    "alcohol",
+    "anything",
+    "apparatus",
+    "area"
+   ],
+   "id": "01-medical-tccc-03-environmental-burns-c03",
+   "chars": 1004
+  },
+  {
+   "manual_id": "01-medical-tccc/03-environmental-burns",
+   "manual_title": "Burns, Smoke, Heat, and Cold",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Lesser-known + Limits",
+   "text": "- **All burns in children and older adults** have a lower threshold for\n  medical review.\n\n- **Alternative warmers** such as hand warmers never touch bare skin; they\n  can cause burns on numb skin.\n\n## Limits\n\nSevere burns, smoke inhalation, heat stroke, and moderate-to-severe\nhypothermia need hospital care. Field care only buys time.",
+   "keywords": [
+    "burns",
+    "care",
+    "heat",
+    "limits",
+    "skin",
+    "smoke",
+    "warmers",
+    "adults",
+    "alternative",
+    "bare"
+   ],
+   "id": "01-medical-tccc-03-environmental-burns-c04",
+   "chars": 336
+  },
+  {
+   "manual_id": "01-medical-tccc/04-wounds-bites-austere",
+   "manual_title": "Wounds, Bites, and Austere Care",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- Fever, spreading redness, red streaks, pus, or pain that gets worse.\n\n- A wound that feels tight and very painful out of proportion to its size,\n  with numbness or a cold, pale limb. This may be compartment syndrome.\n\n- Bites on the face, hands, feet, or genitals; deep puncture wounds.\n\n- Snakebite with swelling, bleeding gums, trouble breathing, weakness, or\n  drooping eyelids.\n\n- Trouble breathing, swelling of lips or tongue, or fainting after a sting\n  or food: anaphylaxis.\n\n- A knocked-out adult tooth, a broken bone through the skin, or a wound\n  with visible fat, muscle, or bone.\n\n## Do this now\n\n1. Wash your hands or wear gloves. Stop bleeding with firm direct pressure.\n\n2. Clean the wound by flushing it well with clean drinking water. Remove\n   dirt with clean gauze or tweezers. Do not dig deep into the wound.\n\n3. Cover with a clean dressing. Change it at least once a day and when wet\n   or dirty. Check for infection daily.",
+   "keywords": [
+    "clean",
+    "wound",
+    "bites",
+    "bleeding",
+    "bone",
+    "breathing",
+    "danger",
+    "deep",
+    "hands",
+    "signs"
+   ],
+   "id": "01-medical-tccc-04-wounds-bites-austere-c01",
+   "chars": 963
+  },
+  {
+   "manual_id": "01-medical-tccc/04-wounds-bites-austere",
+   "manual_title": "Wounds, Bites, and Austere Care",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now",
+   "text": "4. **Animal or human bite:** wash with soap and running water for 15\n   minutes. Get medical care for rabies and antibiotic decisions. Do not\n   sew a bite shut yourself.\n\n5. **Snakebite:** move away from the snake. Keep the person calm and\n   still. Remove rings and tight items. Splint the limb at heart level or\n   below. Get to a hospital with antivenom. Do not cut, suck, use ice, use\n   a tourniquet, or shock the wound.\n\n6. **Tick:** pull straight out with fine tweezers close to the skin. Clean\n   the area. Watch for fever or a spreading rash for 30 days.\n\n7. **Knocked-out tooth:** handle it by the crown, not the root. Rinse\n   gently. Put it back in the socket if the person is awake and calm, or\n   keep it in milk or saline. See a dentist within an hour.\n\n8. **Anaphylaxis:** use the person's prescribed epinephrine auto-injector,\n   call emergency services, and keep them lying down with legs raised if\n   breathing is okay. If breathing is hard, let them sit up. A second dose\n   may be needed after 5-15 minutes per prescription.",
+   "keywords": [
+    "bite",
+    "breathing",
+    "calm",
+    "care",
+    "minutes",
+    "person",
+    "anaphylaxis",
+    "animal",
+    "antibiotic",
+    "antivenom"
+   ],
+   "id": "01-medical-tccc-04-wounds-bites-austere-c02",
+   "chars": 1046
+  },
+  {
+   "manual_id": "01-medical-tccc/04-wounds-bites-austere",
+   "manual_title": "Wounds, Bites, and Austere Care",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do not + Lesser-known",
+   "text": "## Do not\n\n- Do not put aspirin on the gums; it burns tissue. Do not squeeze an\n  abscess.\n\n- Do not give aspirin to children or teens with a fever (Reye syndrome\n  risk).\n\n- Do not use leftover antibiotics, \"fish antibiotics,\" or pressure\n  injectors without instructions. Doses and drug choice need a clinician.\n\n- Do not close a dirty puncture wound yourself.\n\n- Do not bring a live snake to the hospital. Take a photo from a safe\n  distance if possible.\n\n## Lesser-known\n\n- **Tetanus:** a dirty wound needs a booster if it has been more than 5\n  years since your last dose, or 10 years for a clean wound. Local rules\n  vary; ask a clinic.\n\n- **Rabies:** a bat in a room with a sleeping person counts as a possible\n  exposure. Get advice even without a clear bite.\n\n- **Warm saltwater wounds** can carry Vibrio bacteria. Seek care early\n  for rapidly spreading redness or blisters.\n\n- **Medical history matters:** diabetes, poor circulation, immune\n  suppression, and malnutrition make infection more likely and faster.",
+   "keywords": [
+    "wound",
+    "antibiotics",
+    "aspirin",
+    "care",
+    "dirty",
+    "lesser-known",
+    "possible",
+    "wounds",
+    "years",
+    "abscess"
+   ],
+   "id": "01-medical-tccc-04-wounds-bites-austere-c03",
+   "chars": 1022
+  },
+  {
+   "manual_id": "01-medical-tccc/04-wounds-bites-austere",
+   "manual_title": "Wounds, Bites, and Austere Care",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Lesser-known + Limits",
+   "text": "- **Open fracture** means bone is visible or the bone poked skin. Cover\n  with a clean dressing, do not push it back, and go to surgery.\n\n- **Tourniquets and snakebites** do not mix in standard field care unless\n  a local protocol says otherwise.\n\n## Limits\n\nThis guide does not cover stitches, abscess drainage, antibiotics,\nantivenom, or surgery. Those need trained professionals. In an austere\nsetting, clean water, good dressings, splints, and early evacuation save\nmore lives than improvised procedures.",
+   "keywords": [
+    "austere",
+    "bone",
+    "care",
+    "clean",
+    "cover",
+    "limits",
+    "surgery",
+    "abscess",
+    "antibiotics",
+    "antivenom"
+   ],
+   "id": "01-medical-tccc-04-wounds-bites-austere-c04",
+   "chars": 508
+  },
+  {
+   "manual_id": "02-water-sanitation/01-water-disinfection",
+   "manual_title": "Drinking Water Disinfection",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- Water has a fuel, chemical, or rotten-egg smell; a sheen; dead fish; or\n  comes from floodwater or a harmful algal bloom.\n\n- A boil-water notice is active for your area.\n\n- Water stays cloudy after settling and cloth filtering.\n\n- Anyone gets diarrhea, vomiting, or fever soon after drinking untreated\n  water.\n\n## Do this now\n\n1. **Pick the cleanest source.** Bottled or protected municipal water is\n   best. Avoid floodwater, runoff near animal waste, and water near\n   industry or fuel spills. Let sediment settle, then filter through a\n   clean cloth.\n\n2. **Boil — the most reliable small-scale method.** Bring water to a\n   rolling boil for **1 minute**. Boil for **3 minutes above 6,500 ft\n   (2,000 m)**. Cool covered. Do not add ice made from untreated water.\n\n3. **Chlorine bleach, only if you cannot boil.** Use plain unscented\n   household bleach (6% or 8.25% sodium hypochlorite). No fragrance,\n   color, or added cleaners. Use fresh bleach.",
+   "keywords": [
+    "water",
+    "boil",
+    "bleach",
+    "cloth",
+    "danger",
+    "drinking",
+    "floodwater",
+    "fuel",
+    "near",
+    "signs"
+   ],
+   "id": "02-water-sanitation-01-water-disinfection-c01",
+   "chars": 972
+  },
+  {
+   "manual_id": "02-water-sanitation/01-water-disinfection",
+   "manual_title": "Drinking Water Disinfection",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now",
+   "text": "| Water | 6% bleach | 8.25% bleach |\n|---|---|---|\n| 1 quart / 1 L | 2 drops | 2 drops |\n| 1 gallon | 8 drops | 6 drops |\n| 2 gallons | 16 drops (1/4 tsp) | 12 drops (1/8 tsp) |\n| 4 gallons | 1/3 tsp | 1/4 tsp |\n| 8 gallons | 2/3 tsp | 1/2 tsp |\n\nStir and wait **30 minutes** before use. **Double the dose** for cloudy,\ncolored, or very cold water.\n\n4. **Filters:** use a filter the maker rates for bacteria and protozoa.\n   Most hollow-fiber filters do not stop viruses. For virus risk, boil or\n   use a purifier that is rated for viruses. Follow backflush and freeze\n   instructions; a frozen hollow-fiber filter can crack.\n\n5. **SODIS (sun):** use clear PET bottles, fill with filtered water, shake\n   to add air, and lay them on their side in full sun for at least **6\n   hours**. If the sky is mostly cloudy, use **2 consecutive days**.\n\n6. **WAPI (water pasteurization indicator):** a tube of soy wax that melts\n   near 70 C. It shows that water got hot enough to pasteurize. It does\n   not make chemically polluted water safe.",
+   "keywords": [
+    "water",
+    "drops",
+    "gallons",
+    "bleach",
+    "cloudy",
+    "filter",
+    "filters",
+    "hollow-fiber",
+    "viruses",
+    "backflush"
+   ],
+   "id": "02-water-sanitation-01-water-disinfection-c02",
+   "chars": 1033
+  },
+  {
+   "manual_id": "02-water-sanitation/01-water-disinfection",
+   "manual_title": "Drinking Water Disinfection",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now + 2 more",
+   "text": "7. Store treated water in clean, food-grade, sealed containers in a cool,\n   dark place.\n\n## Do not\n\n- Do not judge water by look or smell. Many pathogens are invisible.\n\n- Do not use scented, colored, \"splashless,\" or expired bleach. Never mix\n  bleach with other chemicals.\n\n- Do not rely on chlorine for **Cryptosporidium**; it survives normal\n  bleach doses. Boil, or use a filter rated for cysts.\n\n- Do not use boiling, bleach, or SODIS on water with fuel, pesticides, or\n  other chemical contamination. These methods do not remove chemicals.\n\n- Do not use a DIY sand-and-charcoal filter as your only treatment.\n\n## Lesser-known\n\n- **Turbidity blocks treatment.** Cloth-filter first; chlorine and UV\n  work poorly in cloudy water.\n\n- **Freezing does not disinfect.** Ice must be made from safe water.\n\n- **Warm, sunny days work faster** for SODIS. Put bottles on a reflective\n  surface, not in shade.\n\n- **Boiled water tastes flat.** Pour it between clean cups to add air.\n\n- **Use a clean dipper.** Do not dip a cup into the storage container.",
+   "keywords": [
+    "water",
+    "bleach",
+    "clean",
+    "chemicals",
+    "chlorine",
+    "filter",
+    "sodis",
+    "treatment",
+    "work",
+    "blocks"
+   ],
+   "id": "02-water-sanitation-01-water-disinfection-c03",
+   "chars": 1049
+  },
+  {
+   "manual_id": "02-water-sanitation/01-water-disinfection",
+   "manual_title": "Drinking Water Disinfection",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Lesser-known + Limits",
+   "text": "- **Cryptosporidium and Giardia** are common in surface water. Boiling\n  handles both.\n\n## Limits\n\nIf officials suspect chemical or radiological contamination, follow\ntheir notice and use bottled or delivered water. No household method\nmakes all chemicals safe.",
+   "keywords": [
+    "water",
+    "limits",
+    "boiling",
+    "bottled",
+    "chemical",
+    "chemicals",
+    "common",
+    "contamination",
+    "cryptosporidium",
+    "delivered"
+   ],
+   "id": "02-water-sanitation-01-water-disinfection-c04",
+   "chars": 261
+  },
+  {
+   "manual_id": "02-water-sanitation/02-water-storage-supply",
+   "manual_title": "Water Storage and Emergency Supply",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- Tap pressure drops, or the water is cloudy or smells odd.\n\n- Local officials issue a boil-water or do-not-drink notice.\n\n- Stored water has algae, a strange smell, or was kept near fuel or\n  pesticides.\n\n- You have less than 1 gallon (3.8 L) per person per day.\n\n## Do this now\n\n1. **Store enough.** Minimum: **1 gallon (3.8 L) per person per day** for\n   3 days. A 2-week supply is better. Add water for pets, heat, pregnancy,\n   illness, and children.\n\n2. **Use good containers.** Sealed commercial bottled water is best.\n   Otherwise use food-grade plastic or metal containers with tight lids.\n   Do not use old milk jugs or chemical containers.\n\n3. **Clean containers.** Wash with soap and water, rinse well, then\n   sanitize with a dilute unscented chlorine solution per CDC/EPA\n   guidance. Let them air-dry before filling.\n\n4. **Fill and label.** Fill with water you know is safe. Label with the\n   date. Leave a little space if the container will freeze.",
+   "keywords": [
+    "water",
+    "containers",
+    "danger",
+    "fill",
+    "gallon",
+    "label",
+    "person",
+    "signs",
+    "supply",
+    "air-dry"
+   ],
+   "id": "02-water-sanitation-02-water-storage-supply-c01",
+   "chars": 981
+  },
+  {
+   "manual_id": "02-water-sanitation/02-water-storage-supply",
+   "manual_title": "Water Storage and Emergency Supply",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now + Do not",
+   "text": "5. **Store smart.** Keep water cool, dark, and away from gasoline,\n   pesticides, paint, and cleaners. Rotate home-bottled water about every\n   6 months, or sooner if it looks or smells odd.\n\n6. **Collect rain safely.** Use clean gutters or a clean tarp after the\n   first rain washes the roof. Never drink untreated roof water: filter\n   and disinfect it. Check local rules.\n\n7. **Use surface water with care.** Choose flowing, clear water away from\n   animal waste and industry. Settle, cloth-filter, then boil or treat it.\n\n8. **Plan distribution.** Give each person a marked bottle or cup and\n   refill it on a schedule. Do not dip cups into the shared container.\n\n## Do not\n\n- Do not store water in containers that held fuel, oil, or chemicals.\n\n- Do not drink untreated rainwater, stream water, or floodwater.\n\n- Do not assume clear tap water is safe during a boil-water notice.\n\n- Do not use pool water for drinking; it has chemicals and pathogens.",
+   "keywords": [
+    "water",
+    "away",
+    "chemicals",
+    "clean",
+    "clear",
+    "drink",
+    "rain",
+    "roof",
+    "store",
+    "untreated"
+   ],
+   "id": "02-water-sanitation-02-water-storage-supply-c02",
+   "chars": 955
+  },
+  {
+   "manual_id": "02-water-sanitation/02-water-storage-supply",
+   "manual_title": "Water Storage and Emergency Supply",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do not + 2 more",
+   "text": "- Do not place water storage where containers can freeze, burst, or\n  fall onto people during an earthquake.\n\n## Lesser-known\n\n- **Frozen bottles add cold storage.** Leave space for ice expansion.\n\n- **Hot water heater and ice maker** hold water, but use them only if the\n  public supply is safe. Turn off power or gas before draining a heater.\n\n- **Opaque containers** reduce algae growth in stored water.\n\n- **Ice from an automatic ice maker** is not safe during a boil-water\n  notice unless the maker is cleaned and remade with safe water.\n\n- **Extra needs:** roughly 1-2 L more per person per day helps cover\n  cooking, cleaning, and pets beyond the 1-gallon drinking-and-hygiene\n  baseline.\n\n- **Graywater** (used wash water) can flush toilets if local rules allow\n  it. Never store graywater near drinking water.\n\n## Limits\n\nIf local authorities say do not drink or use tap water, follow that\nnotice exactly. For infants, use commercial formula with safe water and\nfollow label directions. Do not dilute formula.",
+   "keywords": [
+    "water",
+    "safe",
+    "maker",
+    "storage",
+    "containers",
+    "follow",
+    "formula",
+    "graywater",
+    "heater",
+    "local"
+   ],
+   "id": "02-water-sanitation-02-water-storage-supply-c03",
+   "chars": 1018
+  },
+  {
+   "manual_id": "02-water-sanitation/03-sanitation-hygiene",
+   "manual_title": "Sanitation, Hygiene, and Waste",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- Blood in stool, persistent vomiting, high fever, or signs of dehydration.\n\n- No handwashing station near toilets, food, or kitchens.\n\n- A latrine or animal waste is close to a well, stream, or kitchen.\n\n- Floodwater is near living or cooking areas.\n\n- Confusion, very little urine, sunken eyes, or unable to drink: severe\n  dehydration. Get urgent care.\n\n## Do this now\n\n1. **Build a handwashing station.** Soap, clean water, and a catchment.\n   A \"tippy tap\" is a jug with a small hole and a hanging soap on a string.\n   Wash for 20 seconds before cooking, eating, feeding a baby, and after\n   the toilet, diapers, animals, trash, or body fluids.\n\n2. **If soap is missing,** use an alcohol-based rub (at least 60%) when\n   hands are not visibly dirty. Wood ash can scrub off grease in a pinch,\n   but soap is better and ash can irritate skin. Keep ash away from food\n   and eyes.",
+   "keywords": [
+    "soap",
+    "signs",
+    "cooking",
+    "danger",
+    "dehydration",
+    "eyes",
+    "food",
+    "handwashing",
+    "near",
+    "station"
+   ],
+   "id": "02-water-sanitation-03-sanitation-hygiene-c01",
+   "chars": 899
+  },
+  {
+   "manual_id": "02-water-sanitation/03-sanitation-hygiene",
+   "manual_title": "Sanitation, Hygiene, and Waste",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now",
+   "text": "3. **Site a latrine right.** Downhill and at least **30 m (100 ft)** from\n   wells, springs, and streams. Away from cooking and sleeping areas. Not\n   in flood-prone or low-lying ground.\n\n4. **Use and maintain it.** Keep a lid, footrests, and a place for toilet\n   paper or rinse water. Cover waste with soil or ash after each use.\n   Wash hands after. Keep flies out.\n\n5. **Protect water sources.** No defecation, urination, bathing, washing,\n   or animal watering within the protection zone. Use a clean container\n   and do not dip cups into stored water.\n\n6. **Sort waste.** Separate sharps and medical waste in a sealed,\n   labeled container. Compost organics, bury food scraps, or dispose by\n   local rules. Never burn plastic, foam, painted wood, or batteries.\n\n7. **Clean body and clothes.** Wash with soap and water; air-dry clothes\n   in the sun. Keep sleeping areas dry and clean.",
+   "keywords": [
+    "waste",
+    "water",
+    "clean",
+    "areas",
+    "clothes",
+    "container",
+    "sleeping",
+    "wash",
+    "air-dry",
+    "animal"
+   ],
+   "id": "02-water-sanitation-03-sanitation-hygiene-c02",
+   "chars": 890
+  },
+  {
+   "manual_id": "02-water-sanitation/03-sanitation-hygiene",
+   "manual_title": "Sanitation, Hygiene, and Waste",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now + 2 more",
+   "text": "8. **Menstrual hygiene.** Provide clean cloths, pads, or cups, a private\n   place to change, clean water, and soap. Wash reusable cloths well,\n   boil them when possible, and dry in direct sun. Wrap waste and dispose\n   per local rules.\n\n## Do not\n\n- Do not defecate near water, in dry streambeds, or upstream of a water\n  source.\n\n- Do not use raw human or animal manure on vegetables.\n\n- Do not burn trash indoors; it causes toxic fumes and carbon monoxide.\n\n- Do not mix bleach with ammonia, vinegar, or other cleaners.\n\n- Do not let animals into kitchens or onto food preparation surfaces.\n\n- Do not handle dead bodies without gloves or protective cover.\n\n## Lesser-known\n\n- **Flies and hands are the main fecal-to-mouth routes.** Cover waste and\n  wash hands to break both.\n\n- **Ash or sawdust** over latrine waste cuts odor and flies. Wood ash is\n  not a safe drinking-water treatment.\n\n- **Norovirus resists alcohol rubs.** Soap and water, plus washing\n  laundry and surfaces, works better.",
+   "keywords": [
+    "waste",
+    "water",
+    "clean",
+    "cloths",
+    "cover",
+    "flies",
+    "hands",
+    "hygiene",
+    "soap",
+    "surfaces"
+   ],
+   "id": "02-water-sanitation-03-sanitation-hygiene-c03",
+   "chars": 997
+  },
+  {
+   "manual_id": "02-water-sanitation/03-sanitation-hygiene",
+   "manual_title": "Sanitation, Hygiene, and Waste",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Lesser-known + Limits",
+   "text": "- **Dead bodies** after disasters rarely cause epidemics by themselves,\n  but blood and feces can carry disease. Use gloves and wash hands.\n\n- **Dedicated cups and bowls** for sick people, kept away from shared\n  water, reduce spread.\n\n- **A simple dish rack** lifts clean dishes off the ground and helps them\n  dry.\n\n## Limits\n\nCholera, typhoid, hepatitis, and other outbreaks need health authority\naction: clean water distribution, vaccines, and rapid treatment. Use this\nguide to reduce risk until services return.",
+   "keywords": [
+    "clean",
+    "limits",
+    "reduce",
+    "water",
+    "action",
+    "authority",
+    "away",
+    "blood",
+    "bodies",
+    "bowls"
+   ],
+   "id": "02-water-sanitation-03-sanitation-hygiene-c04",
+   "chars": 517
+  },
+  {
+   "manual_id": "02-water-sanitation/04-disease-outbreak",
+   "manual_title": "Diarrhea, Cholera, and Outbreak Control",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- Profuse, watery \"rice-water\" stools or repeated vomiting. Think\n  **cholera**. This can kill in hours.\n\n- Bloody diarrhea or high fever.\n\n- Confusion, very little urine, sunken eyes, no tears, slow skin pinch,\n  or unable to drink: severe dehydration. Get urgent IV care.\n\n- A cluster of similar illness in one camp or street: report it.\n\n- Fever with rash and cough; yellow eyes with dark urine; fever with\n  severe belly pain or bleeding: get medical care.\n\n## Do this now\n\n1. **Give ORS first.** Mix **1 liter of safe water + 6 level teaspoons of\n   sugar + 1/2 level teaspoon of salt**. Stir well. Give small sips\n   often. Make a fresh batch daily and keep it covered.\n\n2. **Keep feeding.** Continue breastfeeding and normal food. For\n   children, health workers may add zinc for 10-14 days. Ask them.\n\n3. **Isolate the sick person** from the food and water area. Give them\n   their own cup and latrine, or a separate container. Wash hands after\n   contact.",
+   "keywords": [
+    "fever",
+    "care",
+    "cholera",
+    "danger",
+    "diarrhea",
+    "eyes",
+    "food",
+    "level",
+    "severe",
+    "signs"
+   ],
+   "id": "02-water-sanitation-04-disease-outbreak-c01",
+   "chars": 981
+  },
+  {
+   "manual_id": "02-water-sanitation/04-disease-outbreak",
+   "manual_title": "Diarrhea, Cholera, and Outbreak Control",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now + Do not",
+   "text": "4. **Get urgent care** for severe dehydration, cholera signs, blood in\n   stool, or a sick baby. ORS saves lives, but severe cases also need IV\n   fluids.\n\n5. **Report clusters.** Tell the local clinic or health authority about\n   several cases of diarrhea, clusters of fever, or deaths. Cholera needs\n   rapid public health action.\n\n6. **Treat water and food.** Boil or treat all drinking water. Cook food\n   fully, peel fruit, and wash hands before eating.\n\n7. **Clean safely.** Wash surfaces with soap and water. For norovirus or\n   body fluids, use a chlorine-based disinfectant where available, wear\n   gloves, and wash laundry in hot water.\n\n8. **Control mosquitoes.** Empty or cover standing water, cover storage\n   tanks, use screens or bed nets, and use repellent. Dengue mosquitoes\n   bite in daytime.\n\n## Do not\n\n- Do not give ORS to someone who is unconscious or cannot swallow.\n\n- Do not add extra salt or sugar \"to make it stronger.\" That can be\n  dangerous, especially for children.",
+   "keywords": [
+    "water",
+    "cholera",
+    "wash",
+    "cases",
+    "clusters",
+    "control",
+    "cover",
+    "diarrhea",
+    "fluids",
+    "food"
+   ],
+   "id": "02-water-sanitation-04-disease-outbreak-c02",
+   "chars": 997
+  },
+  {
+   "manual_id": "02-water-sanitation/04-disease-outbreak",
+   "manual_title": "Diarrhea, Cholera, and Outbreak Control",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not give plain water only, or only sugary soda, for diarrhea.\n\n- Do not give anti-diarrhea medicine to a child or to anyone with bloody\n  diarrhea unless a clinician says to.\n\n- Do not share cups, spoons, or bottles with a sick person.\n\n- Do not use leftover antibiotics or self-medicate.\n\n## Lesser-known\n\n- **Cholera follows bad water.** Stop new cases by breaking the\n  water-and-hand route first.\n\n- **Homemade ORS is a bridge.** Severe dehydration needs IV fluids and\n  trained staff.\n\n- **A simple recipe comparison:** low-sugar, correct salt. Too much\n  sugar worsens diarrhea; too much salt can harm.\n\n- **Dengue warning signs:** severe belly pain, persistent vomiting,\n  bleeding gums, sleepiness, cold clammy skin. Get care.\n\n- **Floodwater risk:** leptospirosis and other infections spread through\n  wading. Avoid touching floodwater, wear waterproof boots, and wash\n  after any contact.",
+   "keywords": [
+    "diarrhea",
+    "cholera",
+    "floodwater",
+    "lesser-known",
+    "much",
+    "salt",
+    "severe",
+    "water",
+    "anti-diarrhea",
+    "antibiotics"
+   ],
+   "id": "02-water-sanitation-04-disease-outbreak-c03",
+   "chars": 903
+  },
+  {
+   "manual_id": "02-water-sanitation/04-disease-outbreak",
+   "manual_title": "Diarrhea, Cholera, and Outbreak Control",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Lesser-known + Limits",
+   "text": "- **Measles spreads fast** among unvaccinated people. Isolate suspected\n  cases and contact health services for vaccination and vitamin A\n  guidance.\n\n## Limits\n\nOutbreaks require public health testing and treatment. This guide covers\nfirst steps only. Do not wait for a diagnosis if someone has cholera-like\nsymptoms.",
+   "keywords": [
+    "health",
+    "limits",
+    "among",
+    "cases",
+    "cholera",
+    "cholera-like",
+    "contact",
+    "control",
+    "covers",
+    "diagnosis"
+   ],
+   "id": "02-water-sanitation-04-disease-outbreak-c04",
+   "chars": 318
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/01-shelter-exposure",
+   "manual_title": "Emergency Shelter and Exposure Protection",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- Rising water, a wildfire, a tornado warning, or a tsunami warning.\n\n- Your shelter is in a dry creek bed, below a cliff, or under a dead tree.\n\n- Shivering, wet clothes, numbness, confusion, or slurred speech.\n\n- A damaged building that is leaning, cracking, or smells of gas.\n\n- Wildfire smoke, or fire inside a small shelter.\n\n## Do this now\n\n1. **Pick a safe site.** High ground above flooding, away from dead\n   limbs, loose rock, and avalanche paths. Stay out of dry stream beds.\n   Get inland and uphill from a tsunami warning.\n\n2. **Use a building first.** For storms, go to an interior room with no\n   windows. For floods, go to a higher floor or an official shelter. For\n   an earthquake, drop, cover, and hold on, then inspect before staying.\n\n3. **Make a windbreak and roof.** A tarp tied between two strong anchors\n   with a steep slope sheds rain. Overlap edges and stake them down. Use\n   rocks only where they cannot fall.",
+   "keywords": [
+    "shelter",
+    "warning",
+    "building",
+    "danger",
+    "dead",
+    "signs",
+    "tsunami",
+    "wildfire",
+    "above",
+    "anchors"
+   ],
+   "id": "03-shelter-fire-cold-01-shelter-exposure-c01",
+   "chars": 956
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/01-shelter-exposure",
+   "manual_title": "Emergency Shelter and Exposure Protection",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do this now + Do not",
+   "text": "4. **Build a debris shelter if needed.** Make a low A-frame with a ridge\n   pole, ribs, and a thick layer of dry leaves, needles, or bark. Fill it\n   well: at least 1-2 ft (30-60 cm) of insulation. Keep the opening small.\n\n5. **Insulate the floor.** Use dry leaves, pine boughs, cardboard, a\n   sleeping pad, or a backpack. Bare ground pulls heat out fast.\n\n6. **Stay dry and ventilated.** Make a small roof drip line. Leave some\n   airflow so condensation does not soak your clothes. Never burn fuel\n   inside a closed shelter.\n\n7. **Snow shelters only with training.** A quinzhee or snow cave needs\n   ventilation, a marked door, a sleeping platform above the cold sink,\n   and a pad under you. Do not sleep directly on snow.\n\n8. **Signal your location.** Leave a bright cloth or mark visible from\n   the air. Stay near your shelter unless you must move for safety.\n\n## Do not\n\n- Do not shelter under a tall lone tree, a dead tree, or a rock overhang.\n\n- Do not camp in a dry creek bed or at the mouth of a ravine.",
+   "keywords": [
+    "shelter",
+    "snow",
+    "leave",
+    "leaves",
+    "sleeping",
+    "small",
+    "stay",
+    "tree",
+    "a-frame",
+    "above"
+   ],
+   "id": "03-shelter-fire-cold-01-shelter-exposure-c02",
+   "chars": 1016
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/01-shelter-exposure",
+   "manual_title": "Emergency Shelter and Exposure Protection",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not seal a shelter completely airtight.\n\n- Do not use plastic bags over your head or burn charcoal inside.\n\n- Do not stay in a damaged building after an earthquake. Aftershocks can\n  bring it down.\n\n## Lesser-known\n\n- **Cold, wet, and windy is worse than cold alone.** A 10 C (50 F) wet\n  night can cause hypothermia.\n\n- **Huddle for heat.** Two or three people under one dry blanket with a\n  vapor barrier stay warmer than alone.\n\n- **Reflective blankets** work best as a vapor barrier or roof liner, not\n  wrapped directly on sweaty skin.\n\n- **In hot climates,** use shade and airflow. Sleep elevated, make a\n  light-colored shade roof, and rest during midday heat.\n\n- **Keep your boots and water inside your sleeping bag or shelter** so\n  they do not freeze.\n\n- **In a tornado,** the safest spot is a basement or storm shelter. If\n  none exists, an interior room on the lowest floor, away from windows.",
+   "keywords": [
+    "shelter",
+    "alone",
+    "barrier",
+    "cold",
+    "heat",
+    "inside",
+    "lesser-known",
+    "roof",
+    "shade",
+    "stay"
+   ],
+   "id": "03-shelter-fire-cold-01-shelter-exposure-c03",
+   "chars": 910
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/01-shelter-exposure",
+   "manual_title": "Emergency Shelter and Exposure Protection",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Limits",
+   "text": "## Limits\n\nOfficial warnings and evacuation orders override any improvised shelter.\nIn a wildfire, flood, tsunami, or tornado warning, move to a designated\nsafe place. Do not wait to see the danger.",
+   "keywords": [
+    "limits",
+    "shelter",
+    "danger",
+    "designated",
+    "emergency",
+    "evacuation",
+    "exposure",
+    "flood",
+    "improvised",
+    "move"
+   ],
+   "id": "03-shelter-fire-cold-01-shelter-exposure-c04",
+   "chars": 198
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/02-fire-safety",
+   "manual_title": "Fire Safety and Fire Making",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- High wind, dry grass, a fire ban, or nearby brush.\n\n- Fire under low branches or inside a tent or unvented shelter.\n\n- Anyone with headache, dizziness, or confusion near a fire or stove.\n\n- Embers still warm after you \"put it out.\"\n\n- Gasoline, lighter fluid, or a pressurized can near the fire.\n\n## Do this now\n\n1. **Check rules and conditions first.** Follow fire bans. Do not light\n   a fire in high wind or dry brush.\n\n2. **Prepare the site.** Clear a 10 ft (3 m) circle down to bare soil.\n   Remove overhanging branches. Keep water, sand or dirt, and a shovel\n   within reach.\n\n3. **Build in layers.** Tinder first: dry grass, birch bark, cedar\n   shavings, charcloth, or fatwood slivers. Add kindling the size of\n   pencils, then sticks, then split wood. Leave air gaps.\n\n4. **Light small and feed slowly.** Use a match or lighter. Shield the\n   flame from wind. Add larger fuel only after the kindling catches.",
+   "keywords": [
+    "fire",
+    "wind",
+    "branches",
+    "brush",
+    "danger",
+    "grass",
+    "high",
+    "kindling",
+    "light",
+    "lighter"
+   ],
+   "id": "03-shelter-fire-cold-02-fire-safety-c01",
+   "chars": 936
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/02-fire-safety",
+   "manual_title": "Fire Safety and Fire Making",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do this now + Do not",
+   "text": "5. **In wet weather:** look for dry dead twigs still hanging on trees.\n   Split wet wood to reach the dry core. Shave dry inner wood into curls.\n   Fatwood from a dead pine stump burns even when damp.\n\n6. **Put it out completely.** Drown with water, stir the ashes, add more\n   water, stir again. Check with the **back of your hand** before leaving.\n   It must be cold to the touch.\n\n7. **Make charcloth.** Put small squares of 100% cotton in a sealed tin\n   with a small vent hole. Heat over a small fire until smoke stops.\n   Remove from heat and let cool with the hole plugged. Charcoal-black\n   cloth catches sparks; gray ash is overcooked.\n\n8. **Use stoves outdoors.** Rocket stoves and hobo stoves burn twigs\n   efficiently, but still make carbon monoxide. Use only in open air.\n\n## Do not\n\n- Do not use gasoline or other accelerants. They flash back and burn\n  people.\n\n- Do not use river rocks or wet rocks in a fire ring. Trapped water can\n  turn them into exploding shrapnel.",
+   "keywords": [
+    "fire",
+    "small",
+    "stoves",
+    "water",
+    "back",
+    "burn",
+    "dead",
+    "heat",
+    "hole",
+    "rocks"
+   ],
+   "id": "03-shelter-fire-cold-02-fire-safety-c02",
+   "chars": 985
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/02-fire-safety",
+   "manual_title": "Fire Safety and Fire Making",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not burn plastic, trash, painted wood, or batteries. Fumes are toxic.\n\n- Do not leave a fire unattended or sleep next to a large fire.\n\n- Do not have any flame inside a tent. Tent fabric ignites fast.\n\n## Lesser-known\n\n- **Fatwood** is resin-soaked pine heartwood. A splinter lights from a\n  spark. Harvest only dead stumps and fallen wood.\n\n- **Birch bark** contains flammable oil and burns even when wet. Take it\n  only from dead or fallen birch.\n\n- **Feather sticks:** shave dry inner wood into curls but leave them\n  attached. One stick makes many fine tinder curls.\n\n- **Charcloth needs no oxygen.** Smoke must escape the vent hole. If\n  flame comes out, the hole is too big and the cloth will burn to ash.\n\n- **A fire reflector** of logs or dry stones behind the fire sends heat\n  toward your shelter. Keep it stable and never use wet rocks.\n\n- **Douse, stir, douse, feel.** Embers can stay hot for hours.",
+   "keywords": [
+    "fire",
+    "wood",
+    "birch",
+    "burn",
+    "curls",
+    "dead",
+    "douse",
+    "fallen",
+    "flame",
+    "hole"
+   ],
+   "id": "03-shelter-fire-cold-02-fire-safety-c03",
+   "chars": 916
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/02-fire-safety",
+   "manual_title": "Fire Safety and Fire Making",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Limits",
+   "text": "## Limits\n\nIf a wildfire is near, evacuate. Do not stay to protect a camp. Smoke is\na serious health hazard, especially for children, older adults, and\npeople with heart or lung disease.",
+   "keywords": [
+    "fire",
+    "limits",
+    "adults",
+    "camp",
+    "children",
+    "disease",
+    "especially",
+    "evacuate",
+    "hazard",
+    "health"
+   ],
+   "id": "03-shelter-fire-cold-02-fire-safety-c04",
+   "chars": 186
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/03-cold-heat-co",
+   "manual_title": "Carbon Monoxide, Cold, and Heat",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- **Carbon monoxide (CO):** headache, dizziness, nausea, weakness,\n  confusion, chest pain, drowsiness, or fainting. Everyone in the\n  building feels sick; pets may be affected too. CO has no smell.\n\n- **Hypothermia:** shivering, cold pale skin, clumsiness, slurred speech,\n  confusion. In severe cases shivering stops and the person is stiff or\n  unconscious.\n\n- **Frostbite:** numb, white, gray, or blue skin; hard or waxy feeling.\n\n- **Heat stroke:** confusion, fainting, seizure, hot skin, very high body\n  temperature, or collapse after heat exposure.\n\n## Do this now\n\n1. **CO alarm or suspected CO:** get everyone into fresh air. Call the\n   fire service or emergency number. Do not go back inside. Do not use\n   flames or switches if you smell gas.\n\n2. **Prevent CO:** run generators **outdoors only, at least 20 ft (6 m)\n   from houses, windows, doors, and vents**, pointed away. Never run\n   generators, charcoal grills, camp stoves, or fuel heaters indoors, in a\n   garage, or in a tent. Install and test CO alarms.",
+   "keywords": [
+    "confusion",
+    "heat",
+    "skin",
+    "carbon",
+    "cold",
+    "danger",
+    "everyone",
+    "fainting",
+    "generators",
+    "monoxide"
+   ],
+   "id": "03-shelter-fire-cold-03-cold-heat-co-c01",
+   "chars": 1042
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/03-cold-heat-co",
+   "manual_title": "Carbon Monoxide, Cold, and Heat",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do this now",
+   "text": "3. **Mild hypothermia:** move to warmth, remove wet clothes, dry the\n   person, and wrap the trunk and head in blankets. Give warm sweet\n   drinks only if the person is fully alert. Skin-to-skin contact under a\n   blanket helps.\n\n4. **Severe hypothermia:** call emergency services. Handle the person\n   gently and keep them horizontal. Do not rub limbs, give alcohol, or\n   put them in a hot bath. Start CPR if they are not breathing normally.\n\n5. **Frostbite:** move to warmth. Warm the part in **37-39 C\n   (98.6-102.2 F) water for 15-30 minutes**. Do not rub, use snow, or\n   hold near a fire. Do not thaw if it may freeze again. Separate fingers\n   and toes with dry dressings.\n\n6. **Heat exhaustion:** move to shade, loosen clothing, cool with wet\n   cloths, and give cool water if fully alert.",
+   "keywords": [
+    "move",
+    "person",
+    "alert",
+    "cool",
+    "fully",
+    "heat",
+    "hypothermia",
+    "warm",
+    "warmth",
+    "water"
+   ],
+   "id": "03-shelter-fire-cold-03-cold-heat-co-c02",
+   "chars": 799
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/03-cold-heat-co",
+   "manual_title": "Carbon Monoxide, Cold, and Heat",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do this now + 2 more",
+   "text": "7. **Heat stroke:** call emergency services and cool fast. Cold water\n   immersion is best for exertional heat stroke if safe. Otherwise apply\n   ice packs to the neck, armpits, and groin while fanning and wetting\n   the skin. Do not give fluids to a confused person.\n\n8. **Cold water immersion:** get the person out safely and keep them\n   horizontal. Remove wet clothing, insulate the trunk, and call for\n   help. Treat as hypothermia.\n\n## Do not\n\n- Do not run a generator in a garage, basement, or shed, even with the\n  door open.\n\n- Do not use a gas oven or charcoal grill to heat a home.\n\n- Do not rub frostbite, pop blisters, or use direct heat.\n\n- Do not give alcohol to a cold person or immerse a severe hypothermia\n  patient in hot water.\n\n- Do not ignore a CO alarm. Move out first, then call.\n\n## Lesser-known\n\n- **CO alarms have a life span.** Replace the unit as the maker says,\n  often every 10 years, and test batteries monthly.\n\n- **Snow can block a generator exhaust or furnace vent.** Check outside\n  vents after storms.",
+   "keywords": [
+    "heat",
+    "cold",
+    "call",
+    "person",
+    "water",
+    "generator",
+    "hypothermia",
+    "immersion",
+    "stroke",
+    "alarm"
+   ],
+   "id": "03-shelter-fire-cold-03-cold-heat-co-c03",
+   "chars": 1038
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/03-cold-heat-co",
+   "manual_title": "Carbon Monoxide, Cold, and Heat",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Lesser-known + Limits",
+   "text": "- **Hypothermia can happen above freezing** when someone is wet and\n  windy.\n\n- **A severely cold person may look dead.** Start CPR if not breathing\n  normally. Medical teams may still revive a cold patient.\n\n- **Cool first, transport second** for heat stroke. Every minute of\n  cooling matters.\n\n- **Some medicines and health conditions** raise heat and cold risk. Ask\n  a clinician or pharmacist for a personal plan.\n\n## Limits\n\nCO poisoning needs oxygen and medical evaluation. Severe hypothermia,\nfrostbite, and heat stroke need hospital care. This guide covers first\naid only.",
+   "keywords": [
+    "cold",
+    "heat",
+    "hypothermia",
+    "limits",
+    "medical",
+    "stroke",
+    "above",
+    "breathing",
+    "carbon",
+    "care"
+   ],
+   "id": "03-shelter-fire-cold-03-cold-heat-co-c04",
+   "chars": 581
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/04-urban-disaster-utilities",
+   "manual_title": "Urban Disasters and Utilities",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- Smell of rotten eggs or gas, or a hissing sound.\n\n- Downed power lines, sparking wires, or water near electrical outlets.\n\n- Water rising fast, or water moving fast enough to carry debris.\n\n- Building leaning, wide cracks, sagging roof, or doors that suddenly\n  stick after a quake.\n\n- Boil-water notice, loss of water pressure, or cloudy tap water.\n\n## Do this now\n\n1. **Power outage:** use flashlights, not candles. Keep the fridge and\n   freezer closed. Keep phones charged. Check on neighbors who need help.\n\n2. **Food safety:** a closed fridge keeps food cold about 4 hours. A\n   full freezer holds about 48 hours; half-full about 24 hours. Discard\n   meat, dairy, eggs, and leftovers left above 4 C (40 F) for more than\n   2 hours.\n\n3. **Gas leak:** leave the building right away. Do not flip switches,\n   use a phone, or open the garage door from inside. Call the gas utility\n   or emergency services from outside. Do not re-enter until cleared.",
+   "keywords": [
+    "water",
+    "hours",
+    "building",
+    "closed",
+    "danger",
+    "eggs",
+    "fast",
+    "food",
+    "freezer",
+    "fridge"
+   ],
+   "id": "03-shelter-fire-cold-04-urban-disaster-utilities-c01",
+   "chars": 971
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/04-urban-disaster-utilities",
+   "manual_title": "Urban Disasters and Utilities",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do this now + Do not",
+   "text": "4. **Downed line:** stay at least 35 ft (10 m) away. Keep others and pets\n   back. Call the utility and emergency services. Do not drive over it.\n\n5. **Earthquake:** drop to hands and knees, cover your head and neck\n   under a sturdy table, and hold on. Stay away from windows. Outdoors,\n   move away from buildings, walls, and poles. Expect aftershocks.\n\n6. **Tsunami warning:** if you feel strong shaking at the coast or hear\n   a warning, go uphill or far inland right away. Do not stay to watch.\n\n7. **Flood:** never walk or drive through floodwater. Six inches (15 cm)\n   of fast water can knock you down; 12 inches (30 cm) can move a car.\n   Go to higher ground early. Avoid basements.\n\n8. **Boil-water notice:** boil or use bottled water for drinking,\n   brushing teeth, ice, coffee, cooking, and pets. Follow local notice\n   until it is lifted.\n\n## Do not\n\n- Do not use elevators during a fire, after an earthquake, or in a power\n  outage unless directed.",
+   "keywords": [
+    "away",
+    "stay",
+    "drive",
+    "earthquake",
+    "inches",
+    "move",
+    "notice",
+    "pets",
+    "warning",
+    "water"
+   ],
+   "id": "03-shelter-fire-cold-04-urban-disaster-utilities-c02",
+   "chars": 963
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/04-urban-disaster-utilities",
+   "manual_title": "Urban Disasters and Utilities",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not shut off your gas meter unless the utility tells you to, or you\n  smell gas or hear hissing and can reach the valve safely.\n\n- Do not turn the gas back on yourself after it is shut off.\n\n- Do not drink, cook with, or brush teeth with tap water under a\n  do-not-drink notice.\n\n- Do not clean up floodwater with open cuts, bare feet, or bare hands.\n\n## Lesser-known\n\n- **Text messages often get through when voice calls fail.** Send short\n  texts instead of repeated calls.\n\n- **Keep small bills and coins.** Card readers and ATMs may be offline.\n\n- **Traffic lights out:** treat the intersection as a four-way stop.\n\n- **Candles cause fires.** Use battery lanterns or flashlights.\n\n- **Photograph damage** before you move or clean anything, if it is safe,\n  for insurance and aid claims.\n\n- **Floodwater can hide live wires, sharp metal, snakes, and sewage.**\n  Wear waterproof boots and gloves.",
+   "keywords": [
+    "bare",
+    "calls",
+    "clean",
+    "floodwater",
+    "lesser-known",
+    "shut",
+    "anything",
+    "atms",
+    "back",
+    "battery"
+   ],
+   "id": "03-shelter-fire-cold-04-urban-disaster-utilities-c03",
+   "chars": 903
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/04-urban-disaster-utilities",
+   "manual_title": "Urban Disasters and Utilities",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Lesser-known + Limits",
+   "text": "- **Outage medical plan:** keep a written medicine list, backup power, or\n  a plan to move to a shelter if someone uses home oxygen, dialysis, or\n  refrigerated medicine.\n\n## Limits\n\nFollow evacuation orders and official utility notices. This guide does\nnot cover structural inspection, gas repair, or electrical work. Trained\nprofessionals and local authorities make those decisions.",
+   "keywords": [
+    "limits",
+    "medicine",
+    "plan",
+    "authorities",
+    "backup",
+    "cover",
+    "decisions",
+    "dialysis",
+    "disasters",
+    "electrical"
+   ],
+   "id": "03-shelter-fire-cold-04-urban-disaster-utilities-c04",
+   "chars": 384
+  },
+  {
+   "manual_id": "04-food-foraging/01-food-safety-supply",
+   "manual_title": "Food Safety and Emergency Food Supply",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- Power has been out more than 4 hours and the fridge was not opened much.\n\n- Thawed meat, dairy, eggs, or leftovers are warmer than 4 C (40 F) for\n  more than 2 hours.\n\n- A can is bulging, leaking, or badly dented at a seam.\n\n- Food has mold, slime, a strange smell, or a \"fizzy\" home-canned jar.\n\n- After eating suspect food: double vision, drooping eyelids, trouble\n  swallowing or speaking, or muscle weakness. This may be botulism. Call\n  emergency services.\n\n## Do this now\n\n1. **Keep a 2-week supply** of familiar shelf-stable food: canned meat,\n   fish, beans, and fruit; nut butters; rice, oats, and pasta; dried\n   fruit; shelf-stable milk; cooking oil and salt. Add a manual can\n   opener.\n\n2. **Store it right.** Cool, dry, dark, off the floor, and away from\n   chemicals. Label dates and rotate older food to the front.\n\n3. **Power outage:** keep the fridge and freezer closed. A closed fridge\n   holds cold about **4 hours**. A full freezer holds about **48 hours**;\n   a half-full one about **24 hours**.",
+   "keywords": [
+    "food",
+    "hours",
+    "fridge",
+    "closed",
+    "danger",
+    "emergency",
+    "freezer",
+    "fruit",
+    "holds",
+    "meat"
+   ],
+   "id": "04-food-foraging-01-food-safety-supply-c01",
+   "chars": 1036
+  },
+  {
+   "manual_id": "04-food-foraging/01-food-safety-supply",
+   "manual_title": "Food Safety and Emergency Food Supply",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Do this now",
+   "text": "4. **Discard perishables** left above 4 C (40 F) for more than 2 hours,\n   or above 32 C (90 F) for more than 1 hour. Do not taste them. Throw\n   away meat, dairy, eggs, cooked leftovers, and cut fruit.\n\n5. **Frozen food:** if it still has ice crystals or is at or below 4 C\n   (40 F), it can be refrozen or cooked. If it thawed warm, discard it.\n\n6. **Cook safely:** poultry and game birds to 74 C (165 F); ground meat\n   to 71 C (160 F); fish to 63 C (145 F); leftovers reheated to 74 C\n   (165 F). Use a food thermometer if you have one.\n\n7. **Suspect cans:** discard bulging, leaking, or seam-dented cans. If a\n   home-canned low-acid food is suspect, do not taste it; discard it and\n   follow local health advice. Boil low-acid home-canned food for 10\n   minutes before eating, adding time for altitude, per CDC/NCHFP.",
+   "keywords": [
+    "food",
+    "discard",
+    "above",
+    "cans",
+    "cooked",
+    "home-canned",
+    "leftovers",
+    "low-acid",
+    "meat",
+    "suspect"
+   ],
+   "id": "04-food-foraging-01-food-safety-supply-c02",
+   "chars": 823
+  },
+  {
+   "manual_id": "04-food-foraging/01-food-safety-supply",
+   "manual_title": "Food Safety and Emergency Food Supply",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Do this now + 2 more",
+   "text": "8. **Infant formula:** use ready-to-feed if possible and safe water.\n   Do not dilute formula. Clean bottles and follow label or health-worker\n   directions. Discard prepared formula after 2 hours at room\n   temperature, or after 24 hours in the fridge.\n\n## Do not\n\n- Do not taste food to check if it is safe. \"If in doubt, throw it out.\"\n\n- Do not eat from bulging or leaking cans, or from jars with mold.\n\n- Do not give honey to a baby under 1 year.\n\n- Do not drink raw milk or eat raw or undercooked meat.\n\n- Do not use bleach, soap, or chemicals to \"wash\" food.\n\n- Do not feed an infant under 6 months anything but breast milk or\n  formula, unless a health worker directs otherwise.\n\n## Lesser-known\n\n- **Group food in the freezer.** A full freezer stays cold longer. Ice\n  packs or frozen water bottles in the fridge add margin.\n\n- **A full fridge stays colder.** Keep doors shut and open them only\n  briefly.\n\n- **Canned food can be eaten cold.** Keep a manual can opener.",
+   "keywords": [
+    "food",
+    "formula",
+    "fridge",
+    "bottles",
+    "cold",
+    "freezer",
+    "full",
+    "hours",
+    "infant",
+    "milk"
+   ],
+   "id": "04-food-foraging-01-food-safety-supply-c03",
+   "chars": 978
+  },
+  {
+   "manual_id": "04-food-foraging/01-food-safety-supply",
+   "manual_title": "Food Safety and Emergency Food Supply",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Lesser-known + Limits",
+   "text": "- **Pets and medical foods** need shelf space too. Store 2 weeks for\n  pets.\n\n- **Special diets continue in emergencies.** Keep shelf-stable food for\n  allergies, diabetes, kidney disease, and older adults.\n\n- **Powdered formula is not sterile.** Use safe water and ask a health\n  worker how to prepare it for a baby at highest risk.\n\n## Limits\n\nThis guide does not cover home food processing safety in detail. For\ncanning, drying, and fermenting, use tested USDA or National Center for\nHome Food Preservation recipes for your altitude.",
+   "keywords": [
+    "food",
+    "home",
+    "limits",
+    "pets",
+    "safety",
+    "adults",
+    "allergies",
+    "altitude",
+    "baby",
+    "canning"
+   ],
+   "id": "04-food-foraging-01-food-safety-supply-c04",
+   "chars": 536
+  },
+  {
+   "manual_id": "04-food-foraging/02-foraging-safety",
+   "manual_title": "Foraging Safety and Poisonous Lookalikes",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- You cannot name the plant with certainty, including its lookalikes.\n\n- Anyone with vomiting, cramps, diarrhea, drooling, confusion,\n  drowsiness, seizures, vision changes, or trouble breathing after eating\n  a wild plant or mushroom. Call emergency services or poison control.\n\n- Children or pets have been near or chewing unknown plants or berries.\n\n- A mushroom has an \"unknown brown cap,\" white gills, a ring, or a cup\n  at the base.\n\n- The site is near a road, industry, sprayed fields, or polluted water.\n\n## Do this now\n\n1. **Use the 100% rule.** Eat only what you can identify with certainty\n   from multiple features: leaves, stem, flowers, fruit, root, smell,\n   season, habitat, and growth pattern. Check the dangerous lookalikes.\n\n2. **Start small and simple.** Learn a few local, unmistakable foods\n   first. Eat a small amount of one new food and wait before trying more.",
+   "keywords": [
+    "lookalikes",
+    "certainty",
+    "danger",
+    "mushroom",
+    "near",
+    "plant",
+    "signs",
+    "small",
+    "unknown",
+    "amount"
+   ],
+   "id": "04-food-foraging-02-foraging-safety-c01",
+   "chars": 903
+  },
+  {
+   "manual_id": "04-food-foraging/02-foraging-safety",
+   "manual_title": "Foraging Safety and Poisonous Lookalikes",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Do this now + Do not",
+   "text": "3. **Avoid contaminated ground.** No plants from roadsides, old\n   orchards, industrial sites, golf courses, sprayed land, or near\n   polluted water. Wash all wild plants.\n\n4. **Skip wild mushrooms unless an expert confirms them.** Deadly\n   Amanita species (death cap, destroying angel) and Galerina are\n   responsible for most fatal mushroom poisonings. There is no safe\n   home test.\n\n5. **Cook risky plants.** Acorns need leaching; raw elderberries can\n   cause vomiting; raw fiddlehead ferns need cooking. Raw or undercooked\n   wild meat and slugs can carry parasites.\n\n6. **Check the law.** Some plants are protected, and some parks ban\n   foraging. Harvest only where allowed.\n\n7. **Carry the guide offline.** The local poison control number, plant\n   photos, and this file should be on your phone and on paper.\n\n## Do not\n\n- Do not use the \"universal edibility test.\" It can kill you. Many\n  deadly plants taste normal, and reactions may be delayed.",
+   "keywords": [
+    "plants",
+    "wild",
+    "carry",
+    "deadly",
+    "foraging",
+    "test",
+    "acorns",
+    "allowed",
+    "amanita",
+    "angel"
+   ],
+   "id": "04-food-foraging-02-foraging-safety-c02",
+   "chars": 957
+  },
+  {
+   "manual_id": "04-food-foraging/02-foraging-safety",
+   "manual_title": "Foraging Safety and Poisonous Lookalikes",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Do not + Common dangerous plants and lookalikes",
+   "text": "- Do not trust \"birds eat it,\" \"bugs eat it,\" \"it peels easily,\" or \"it\n  turns silver black.\" These are myths.\n\n- Do not assume cooking makes every toxic plant safe. Some toxins\n  survive boiling.\n\n- Do not rely on an AI, a plant app, or one photo for a final ID. Use\n  them only to make a shortlist, then verify with local experts and\n  detailed guides.\n\n- Do not eat dead or sick animals, or shellfish in a closed area.\n\n## Common dangerous plants and lookalikes\n\n- **Poison hemlock / water hemlock:** lacy white flowers, spotted stems;\n  deadly. Looks like wild carrot or parsley. Never eat wild carrot-like\n  plants without expert ID.\n\n- **Deadly nightshade:** shiny black berries, bell-shaped flowers;\n  deadly. Looks like edible berries.\n\n- **Yew:** red cup-shaped berries, flat dark needles; seeds and leaves\n  are toxic. Do not brew yew tea.\n\n- **Foxglove, oleander, monkshood, castor bean:** very toxic. Do not\n  use for teas or \"medicine.\"",
+   "keywords": [
+    "berries",
+    "deadly",
+    "lookalikes",
+    "plants",
+    "toxic",
+    "black",
+    "common",
+    "dangerous",
+    "flowers",
+    "hemlock"
+   ],
+   "id": "04-food-foraging-02-foraging-safety-c03",
+   "chars": 950
+  },
+  {
+   "manual_id": "04-food-foraging/02-foraging-safety",
+   "manual_title": "Foraging Safety and Poisonous Lookalikes",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Common dangerous plants and lookalikes + 2 more",
+   "text": "- **Death camas:** grass-like leaves and white flowers; looks like wild\n  onion. Wild onion smells like onion; death camas does not. Smell alone\n  is not full ID.\n\n- **Poison ivy/oak/sumac:** \"leaves of three\" for ivy/oak; smoke from\n  burning it can injure lungs.\n\n## Lesser-known\n\n- **Delayed poisoning is common.** Symptoms can start 6-24 hours after\n  a meal. Save leftovers and photos of the plant for the hospital.\n\n- **Giant hogweed** sap plus sunlight causes severe blisters. Do not\n  touch it.\n\n- **Deadly mushrooms can be pure white or brown.** White mushrooms are\n  not automatically safe.\n\n- **Some safe foods need processing.** Acorns are rich in calories but\n  need tannin leaching. Cattail roots are cooked; do not eat raw.\n\n- **Foraging is slow calories.** In an emergency, stored food and\n  fishing may beat foraging for energy.\n\n## Limits\n\nThis is not a plant identification key. No regional manual in this\nrepository is a substitute for local training. If you cannot identify a\nplant with certainty, do not eat it.",
+   "keywords": [
+    "foraging",
+    "onion",
+    "plant",
+    "white",
+    "calories",
+    "camas",
+    "common",
+    "death",
+    "leaves",
+    "like"
+   ],
+   "id": "04-food-foraging-02-foraging-safety-c04",
+   "chars": 1033
+  },
+  {
+   "manual_id": "04-food-foraging/03-wild-food-trapping-fishing",
+   "manual_title": "Wild Food — Fishing, Small Game, Insects, Acorns",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- Red tide, harmful algal bloom, or a closed fishing or shellfish area.\n\n- Fish floating dead, acting strangely, or found in warm, low water.\n\n- An animal that is unusually tame, aggressive, drooling, or found dead.\n\n- Deep bites or scratches from any wild animal. Get care; rabies and\n  tetanus are risks.\n\n- Shellfish allergy after eating insects, or any allergy signs: hives,\n  lip swelling, trouble breathing. Use epinephrine and call for help.\n\n## Do this now\n\n1. **Treat wild food as a backup.** Hunt, fish, and forage only where\n   legal and allowed. Know seasons, protected species, and park rules.\n\n2. **Fish:** cook fish to 63 C (145 F). Avoid waters with pollution,\n   fuel, or harmful algal blooms. Do not eat shellfish from a closed\n   area; filter feeders concentrate toxins.\n\n3. **Small game:** dispatch humanely, wear gloves, and cool the animal\n   fast. Cook game birds to 74 C (165 F) and ground meat to 71 C (160 F).\n   Wash hands, knives, and cutting boards with soap and hot water.",
+   "keywords": [
+    "fish",
+    "animal",
+    "game",
+    "shellfish",
+    "signs",
+    "wild",
+    "algal",
+    "allergy",
+    "area",
+    "closed"
+   ],
+   "id": "04-food-foraging-03-wild-food-trapping-fishing-c01",
+   "chars": 1019
+  },
+  {
+   "manual_id": "04-food-foraging/03-wild-food-trapping-fishing",
+   "manual_title": "Wild Food — Fishing, Small Game, Insects, Acorns",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Do this now + Do not",
+   "text": "4. **Traps and snares:** use only legal, humane designs, checked often.\n   Place them away from paths, homes, and pets. Never use poison.\n\n5. **Insects:** eat only known safe species, cooked. Remove wings and\n   hard legs. Avoid brightly colored, hairy, or bad-smelling insects, and\n   avoid those from sprayed areas. People with shellfish allergy should\n   be cautious.\n\n6. **Acorns:** shell and grind them, then soak the meal in cold water\n   and change the water until it runs clear and the bitterness is gone.\n   Cook the meal into porridge or flatbread. Never use lye or pool\n   chemicals.\n\n7. **Cattails:** peel spring shoots and cook them. Boil root fibers for\n   starch. Avoid plants from polluted water. Do not eat the fluffy seed\n   head.\n\n8. **Pine nuts and inner bark:** only from pine species you can identify.\n   Never use yew, and do not assume every evergreen is edible.\n\n## Do not\n\n- Do not eat raw wild meat, fish, shellfish, slugs, or snails.\n\n- Do not scavenge dead animals or shellfish from closed beds.",
+   "keywords": [
+    "avoid",
+    "insects",
+    "never",
+    "shellfish",
+    "water",
+    "acorns",
+    "cook",
+    "meal",
+    "pine",
+    "species"
+   ],
+   "id": "04-food-foraging-03-wild-food-trapping-fishing-c02",
+   "chars": 1024
+  },
+  {
+   "manual_id": "04-food-foraging/03-wild-food-trapping-fishing",
+   "manual_title": "Wild Food — Fishing, Small Game, Insects, Acorns",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not set floating or sharp traps that could injure people or pets.\n\n- Do not eat a plant part you have not identified; some plants have\n  edible roots and deadly leaves, or the reverse.\n\n- Do not rely on wild food alone for a long time. You may burn more\n  calories than you gather.\n\n## Lesser-known\n\n- **Acorn calories are real.** After leaching, acorn meal is a staple.\n  Cold-water leaching is safer than using chemicals.\n\n- **Cattail pollen** can be gathered in season and used as a flour\n  extender once the plant is positively identified.\n\n- **Shellfish toxins are heat-stable.** Cooking does not make toxic\n  shellfish safe.\n\n- **Rabbit starvation:** lean meat only, with no fat or carbs, can make\n  you sick. Add plant fats and carbohydrates where safe.\n\n- **Fish and game need cold storage fast.** In warm weather, bacteria\n  grow within hours.\n\n- **Leftover organ meat** can be very high in vitamin A and heavy\n  metals. Eat it in moderation, not daily.",
+   "keywords": [
+    "plant",
+    "acorn",
+    "calories",
+    "food",
+    "game",
+    "identified",
+    "leaching",
+    "lesser-known",
+    "meat",
+    "safe"
+   ],
+   "id": "04-food-foraging-03-wild-food-trapping-fishing-c03",
+   "chars": 967
+  },
+  {
+   "manual_id": "04-food-foraging/03-wild-food-trapping-fishing",
+   "manual_title": "Wild Food — Fishing, Small Game, Insects, Acorns",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Limits",
+   "text": "## Limits\n\nThis guide does not teach trapping or hunting law. Check your local\nwildlife agency. If food supply is low, prioritize stored food, safe\nstaples, and community sharing over risky wild foods.",
+   "keywords": [
+    "food",
+    "limits",
+    "wild",
+    "acorns",
+    "agency",
+    "check",
+    "community",
+    "fishing",
+    "foods",
+    "game"
+   ],
+   "id": "04-food-foraging-03-wild-food-trapping-fishing-c04",
+   "chars": 201
+  },
+  {
+   "manual_id": "04-food-foraging/04-preservation-nutrition-diets",
+   "manual_title": "Food Preservation, Nutrition, and Special Diets",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- Bulging, leaking, or spurting jar or can; cloudy liquid; strange smell.\n  Do not taste. Discard.\n\n- After eating: double vision, drooping eyelids, trouble swallowing or\n  speaking, or weak muscles. This may be botulism. Call emergency\n  services.\n\n- Signs of dehydration: thirst, dark urine, dry mouth, weakness,\n  confusion, no urine. Give fluids if alert.\n\n- A baby, older adult, or sick person stops eating or becomes weak.\n\n- Anyone with an allergy has hives, swelling, or trouble breathing. Use\n  epinephrine and call for help.\n\n## Do this now\n\n1. **Dry foods safely.** Slice thin and use a dehydrator, sun, or air\n   with good airflow and protection from insects. Use tested times for\n   each food. Store dry food in airtight jars in a cool, dark place.",
+   "keywords": [
+    "food",
+    "signs",
+    "call",
+    "danger",
+    "dark",
+    "eating",
+    "trouble",
+    "urine",
+    "weak",
+    "adult"
+   ],
+   "id": "04-food-foraging-04-preservation-nutrition-diets-c01",
+   "chars": 778
+  },
+  {
+   "manual_id": "04-food-foraging/04-preservation-nutrition-diets",
+   "manual_title": "Food Preservation, Nutrition, and Special Diets",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Do this now",
+   "text": "2. **Use tested recipes for salting, smoking, fermenting, and canning.**\n   Acid foods (fruit, pickles, tomatoes with added acid) can use a\n   boiling-water canner. Low-acid foods (meat, fish, beans, corn,\n   soups) need a pressure canner at tested pressure and time for your\n   altitude.\n\n3. **Suspect or home-canned low-acid food:** boil 10 minutes before\n   eating, adding 1 minute for each 1,000 ft above sea level. This does\n   not fix a bulging or leaking can. If in doubt, discard it.\n\n4. **Balance meals.** Include energy foods (rice, grains, beans,\n   canned fish, oil) and protein. Shelf-stable vitamin C: canned fruit\n   and vegetables, juice boxes, or supplements. Older adults and people\n   with poor intake may need a multivitamin.\n\n5. **Plan for special diets.** Keep 2 weeks of safe foods for allergies,\n   diabetes, kidney disease, celiac disease, pregnancy, infants, and\n   older adults. Read labels for ingredients.",
+   "keywords": [
+    "foods",
+    "acid",
+    "adults",
+    "beans",
+    "canned",
+    "canner",
+    "diets",
+    "disease",
+    "fish",
+    "food"
+   ],
+   "id": "04-food-foraging-04-preservation-nutrition-diets-c02",
+   "chars": 934
+  },
+  {
+   "manual_id": "04-food-foraging/04-preservation-nutrition-diets",
+   "manual_title": "Food Preservation, Nutrition, and Special Diets",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Do this now + Do not",
+   "text": "6. **Infants:** breast milk or infant formula is the main food under 6\n   months. Continue breastfeeding in emergencies; it protects against\n   infection and is safe. Do not give honey to a baby under 1 year.\n\n7. **Pregnancy:** eat safe, cooked foods and take prenatal vitamins as\n   prescribed. Avoid high-risk raw foods and contact health care early.\n\n8. **Older adults and sick people:** offer small, soft, frequent meals\n   and fluids. Check for dehydration and confusion.\n\n9. **Refrigerated foods:** freeze or cook them before they spend 2 hours\n   above 4 C (40 F).\n\n## Do not\n\n- Do not use untested canning recipes, oven canning, or open-kettle\n  canning for low-acid foods.\n\n- Do not taste a suspect jar, or \"smell it to check.\" Botulinum toxin has\n  no reliable smell or taste.\n\n- Do not store garlic or herbs in oil at room temperature. Keep oil\n  mixtures refrigerated and use quickly.\n\n- Do not feed an infant under 6 months solid food or give honey.\n\n- Do not give food or ORS to an unconscious person.",
+   "keywords": [
+    "food",
+    "foods",
+    "canning",
+    "check",
+    "honey",
+    "infant",
+    "months",
+    "refrigerated",
+    "safe",
+    "smell"
+   ],
+   "id": "04-food-foraging-04-preservation-nutrition-diets-c03",
+   "chars": 1015
+  },
+  {
+   "manual_id": "04-food-foraging/04-preservation-nutrition-diets",
+   "manual_title": "Food Preservation, Nutrition, and Special Diets",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not ignore a child's or elder's weight loss, or a chronic disease\n  diet plan.\n\n## Lesser-known\n\n- **Botulism does not always look bad.** A sealed jar can be deadly\n  while looking and smelling normal. That is why pressure canning\n  matters for low-acid foods.\n\n- **Pressure canning is not optional** for low-acid vegetables, meat,\n  and fish. A boiling-water bath cannot reach the needed temperature.\n\n- **Altitude changes canning time and pressure.** Follow a tested\n  altitude chart.\n\n- **Drying meat needs careful temperature and airflow.** Thin strips\n  and proper heat are needed; raw dried meat can carry pathogens.\n\n- **Freeze-dried foods** last years if kept dry and oxygen-free, but\n  they need safe water to eat.\n\n- **ORS** for dehydration: 1 L safe water + 6 level tsp sugar + 1/2\n  level tsp salt. Use within 24 hours.\n\n- **Breastfeeding is easier than mixing formula** in an emergency.\n  Support breastfeeding mothers with water, food, rest, and privacy.",
+   "keywords": [
+    "canning",
+    "meat",
+    "pressure",
+    "water",
+    "altitude",
+    "breastfeeding",
+    "food",
+    "foods",
+    "lesser-known",
+    "level"
+   ],
+   "id": "04-food-foraging-04-preservation-nutrition-diets-c04",
+   "chars": 973
+  },
+  {
+   "manual_id": "04-food-foraging/04-preservation-nutrition-diets",
+   "manual_title": "Food Preservation, Nutrition, and Special Diets",
+   "category": "04-food-foraging",
+   "category_name": "Food and Foraging",
+   "section": "Limits",
+   "text": "## Limits\n\nCanning, infant feeding, and medical diets need precise guidance. Use\nUSDA/NCHFP tested recipes and ask a clinician or dietitian for your\nsituation.",
+   "keywords": [
+    "diets",
+    "limits",
+    "canning",
+    "clinician",
+    "dietitian",
+    "feeding",
+    "food",
+    "guidance",
+    "infant",
+    "medical"
+   ],
+   "id": "04-food-foraging-04-preservation-nutrition-diets-c05",
+   "chars": 159
+  },
+  {
+   "manual_id": "05-radio-solar-repair/01-radio-mesh-comms",
+   "manual_title": "Radio, Phone, and Mesh Communications",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- A life-threatening emergency: stop configuring and call, text, or use\n  satellite SOS now.\n\n- You are about to transmit on a frequency you are not licensed or\n  authorized to use.\n\n- You plan to share medical, location, or safety details on a default\n  mesh channel.\n\n- Interference, jamming, or a transmitter that gets hot or smells like\n  burning.\n\n## Do this now\n\n1. **Make a simple plan.** Name a primary and backup channel, check-in\n   times, and a meeting point. Write it on paper for everyone.\n\n2. **Use phone text first when possible.** Text messages use less\n   network than calls and often get through when voice fails. Keep\n   phones in power-saving mode.\n\n3. **Keep a battery radio.** AM/FM and a NOAA weather radio give official\n   alerts when cellular and internet fail.\n\n4. **Follow radio procedure.** Say who you are, who you are calling,\n   and keep it brief. Use \"Over\" when you finish a turn and \"Out\" when\n   the exchange is done. Use the ITU phonetic alphabet (Alpha, Bravo,\n   Charlie) for callsigns.",
+   "keywords": [
+    "radio",
+    "text",
+    "channel",
+    "danger",
+    "mesh",
+    "phone",
+    "plan",
+    "signs",
+    "alerts",
+    "alpha"
+   ],
+   "id": "05-radio-solar-repair-01-radio-mesh-comms-c01",
+   "chars": 1041
+  },
+  {
+   "manual_id": "05-radio-solar-repair/01-radio-mesh-comms",
+   "manual_title": "Radio, Phone, and Mesh Communications",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now",
+   "text": "5. **Use the right channels.** In the U.S., FRS is low-power and\n   unlicensed; GMRS needs a license; amateur radio needs an amateur\n   license. Never test on aviation emergency 121.5 MHz, marine Channel\n   16, or public-safety frequencies.\n\n6. **Meshtastic / LoRa:** set the correct **Region** for your country.\n   The default **LongFast** channel with key `AQ==` is public and\n   published. Anyone nearby can read it. Create a private primary\n   channel with a random key for private messages.\n\n7. **Set realistic mesh expectations.** Default hop limit is 3. Delivered\n   messages are not guaranteed; there is no general store-and-forward\n   unless your network runs a Store & Forward server. Typical range is\n   about 1-10 km; terrain, buildings, and antenna height change it a lot.\n\n8. **Briar:** works directly over Bluetooth or Wi-Fi when internet is\n   down, and over Tor when online. Both people need Briar. Direct range\n   is short. Briar entered maintenance mode in July 2026, so check the\n   project status before depending on it.",
+   "keywords": [
+    "briar",
+    "channel",
+    "amateur",
+    "default",
+    "license",
+    "mesh",
+    "messages",
+    "needs",
+    "private",
+    "radio"
+   ],
+   "id": "05-radio-solar-repair-01-radio-mesh-comms-c02",
+   "chars": 1041
+  },
+  {
+   "manual_id": "05-radio-solar-repair/01-radio-mesh-comms",
+   "manual_title": "Radio, Phone, and Mesh Communications",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now + 2 more",
+   "text": "9. **Test before a crisis.** Run a weekly check-in, practice relaying,\n   and keep spare batteries and a simple antenna.\n\n## Do not\n\n- Do not jam, transmit on emergency-only frequencies for fun, or boost\n  power illegally.\n\n- Do not assume mesh messages are private on a default channel.\n\n- Do not send long messages or images over LoRa; its data rate is tiny.\n\n- Do not rely on Bluetooth mesh apps as a guaranteed rescue link. They\n  need the same app, close range, and working batteries.\n\n- Do not let radios delay your emergency call.\n\n## Lesser-known\n\n- **Height beats power.** A node on a hill or upper floor reaches much\n  farther than a higher-power node at ground level.\n\n- **NIFOG frequencies** are for authorized public-safety users, not\n  general chat. Know your local plan if you are a responder.\n\n- **Default mesh settings are public by design.** Encryption keys must\n  be changed for private use.\n\n- **Phone SMS often works longer than mobile data.** A short text can\n  reach family when apps fail.",
+   "keywords": [
+    "mesh",
+    "apps",
+    "batteries",
+    "data",
+    "default",
+    "frequencies",
+    "messages",
+    "node",
+    "phone",
+    "power"
+   ],
+   "id": "05-radio-solar-repair-01-radio-mesh-comms-c03",
+   "chars": 1012
+  },
+  {
+   "manual_id": "05-radio-solar-repair/01-radio-mesh-comms",
+   "manual_title": "Radio, Phone, and Mesh Communications",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Lesser-known + Limits",
+   "text": "- **Write a radio card:** names, channels, check-in times, and local\n  emergency numbers. Tape it inside the shelter.\n\n## Limits\n\nThis guide does not replace a license course, a radio manual, or your\nlocal emergency communications plan. In an emergency, call emergency\nservices first.",
+   "keywords": [
+    "emergency",
+    "radio",
+    "communications",
+    "limits",
+    "local",
+    "call",
+    "card",
+    "channels",
+    "check-in",
+    "course"
+   ],
+   "id": "05-radio-solar-repair-01-radio-mesh-comms-c04",
+   "chars": 284
+  },
+  {
+   "manual_id": "05-radio-solar-repair/02-satellite-offline-apps",
+   "manual_title": "Satellite SOS and Offline Apps",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- You need rescue and have no cellular or Wi-Fi service.\n\n- Satellite SOS is unavailable on your device, region, or plan.\n\n- Heavy tree cover, canyon, or indoor location blocks the sky.\n\n- Battery under 20% and no charger.\n\n- You are about to rely on an offline map or file you never tested.\n\n## Do this now\n\n1. **Before the crisis, download maps.** Organic Maps or OsmAnd can store\n   whole regions for offline use. Download your state or country now.\n   Keep a paper map as backup.\n\n2. **Test airplane mode.** Turn on airplane mode and check that the map,\n   GPS location, and saved guides open. GPS works without cellular, but\n   the map must be stored on the phone.\n\n3. **Learn your satellite SOS.** iPhone 14 and later support Emergency\n   SOS via satellite in some regions. Pixel 9 and later support\n   Satellite SOS in supported regions. Availability depends on model,\n   country, carrier, and software. Use the phone's demo mode if offered.",
+   "keywords": [
+    "satellite",
+    "mode",
+    "offline",
+    "regions",
+    "airplane",
+    "cellular",
+    "country",
+    "danger",
+    "download",
+    "later"
+   ],
+   "id": "05-radio-solar-repair-02-satellite-offline-apps-c01",
+   "chars": 965
+  },
+  {
+   "manual_id": "05-radio-solar-repair/02-satellite-offline-apps",
+   "manual_title": "Satellite SOS and Offline Apps",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now + Do not",
+   "text": "4. **In a real emergency:** go outdoors with a clear sky view. Open the\n   SOS screen and follow the prompts. Point the phone at the satellite\n   as shown. Keep still, answer the questions briefly, and share your\n   location and what you need. Keep the phone on.\n\n5. **Save an offline library.** Use Kiwix to store Wikipedia, WikiMed,\n   or other ZIM files on the phone or SD card. Add this repo, your Pals,\n   and important PDFs.\n\n6. **Protect your accounts offline.** Save two-factor backup codes on\n   paper or an encrypted offline USB drive. SMS codes fail without\n   cellular service.\n\n7. **Keep printed essentials:** emergency contacts, medicines list,\n   allergies, insurance, copies of ID, and a meeting plan. Put paper in\n   a waterproof bag.\n\n8. **Save battery.** Lower brightness, close apps, use airplane mode\n   when not needed, and keep a charged power bank.\n\n## Do not\n\n- Do not test satellite SOS by sending a false emergency. Use demo mode.\n\n- Do not assume a satellite call works through trees, buildings, or\n  thick cloud.",
+   "keywords": [
+    "offline",
+    "satellite",
+    "emergency",
+    "phone",
+    "save",
+    "apps",
+    "codes",
+    "mode",
+    "paper",
+    "accounts"
+   ],
+   "id": "05-radio-solar-repair-02-satellite-offline-apps-c02",
+   "chars": 1041
+  },
+  {
+   "manual_id": "05-radio-solar-repair/02-satellite-offline-apps",
+   "manual_title": "Satellite SOS and Offline Apps",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not use satellite SOS for routine calls or chats.\n\n- Do not rely only on cloud maps, cloud notes, or online password\n  managers.\n\n- Do not post your location or evacuation plan publicly.\n\n## Lesser-known\n\n- **Satellite SOS services are changing fast.** Check support pages each\n  year for new countries, carriers, and features.\n\n- **Dedicated satellite messengers and PLBs** have longer track records\n  in remote areas. A phone is not a full replacement.\n\n- **Google Maps offline areas have limits and can expire.** Organic Maps\n  and OsmAnd are built for full offline navigation.\n\n- **Kiwix files are large.** Choose the compact Wikipedia or medical ZIM\n  files that fit your storage.\n\n- **A phone's GPS can mislead indoors.** Step outside and check your\n  position against landmarks.\n\n- **Emergency alerts:** make sure Wireless Emergency Alerts are enabled\n  in phone settings.",
+   "keywords": [
+    "satellite",
+    "maps",
+    "offline",
+    "alerts",
+    "areas",
+    "check",
+    "cloud",
+    "emergency",
+    "files",
+    "full"
+   ],
+   "id": "05-radio-solar-repair-02-satellite-offline-apps-c03",
+   "chars": 884
+  },
+  {
+   "manual_id": "05-radio-solar-repair/02-satellite-offline-apps",
+   "manual_title": "Satellite SOS and Offline Apps",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Limits",
+   "text": "## Limits\n\nSatellite SOS is not a guarantee. If no signal is available, use a\npersonal locator beacon, radio, or physical signals. Follow instructions\nfrom the emergency dispatcher.",
+   "keywords": [
+    "limits",
+    "satellite",
+    "apps",
+    "available",
+    "beacon",
+    "dispatcher",
+    "emergency",
+    "follow",
+    "guarantee",
+    "instructions"
+   ],
+   "id": "05-radio-solar-repair-02-satellite-offline-apps-c04",
+   "chars": 181
+  },
+  {
+   "manual_id": "05-radio-solar-repair/03-solar-batteries",
+   "manual_title": "Solar Power, Batteries, and Generators",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- A lithium battery is swollen, hot, smoking, or making noise.\n\n- Generator running indoors, in a garage, or near a window or vent.\n\n- Carbon monoxide symptoms: headache, dizziness, confusion, nausea.\n\n- Solar panel wiring loose, sparks, or a burning smell.\n\n- Lead-acid battery hissing or leaking; hydrogen gas near a flame.\n\n## Do this now\n\n1. **Make an energy budget.** List each device's watts times hours per\n   day. A phone is about 15 Wh per charge; an LED light might use 5 W\n   for 5 hours. Add about 30% for losses.\n\n2. **Size roughly.** Daily watt-hours divided by 3-5 good sun hours,\n   then divided by 0.7, gives an approximate panel wattage. Use this\n   only for planning.\n\n3. **Battery capacity.** LiFePO4 (LFP) can use about 80% of its rated\n   capacity; lead-acid about 50%. Match the battery to your daily needs\n   and inverter idle draw.",
+   "keywords": [
+    "battery",
+    "hours",
+    "capacity",
+    "daily",
+    "danger",
+    "divided",
+    "lead-acid",
+    "near",
+    "panel",
+    "signs"
+   ],
+   "id": "05-radio-solar-repair-03-solar-batteries-c01",
+   "chars": 873
+  },
+  {
+   "manual_id": "05-radio-solar-repair/03-solar-batteries",
+   "manual_title": "Solar Power, Batteries, and Generators",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now",
+   "text": "4. **Cold charging rule.** Do not charge LiFePO4 below **0 C (32 F)**\n   unless the maker rates it for cold charging; some require 5 C (41 F).\n   Discharge limits vary, often -10 C to -20 C. Check the datasheet.\n   Warm the battery to the rated range before charging.\n\n5. **Use charge controllers and fuses.** A solar panel needs a charge\n   controller (MPPT is better in low light and cold). Fuse wiring at the\n   battery. Cover panels with an opaque cloth before connecting wires.\n\n6. **Small systems:** a 60-100 W folding panel with USB-C PD or a small\n   power station charges phones, radios, lights, and a tablet. A\n   larger system needs proper planning.\n\n7. **Generators:** run outdoors only, at least **20 ft (6 m)** from\n   windows, doors, and vents. Never backfeed a home outlet. Use a\n   transfer switch installed by an electrician and a CO alarm.",
+   "keywords": [
+    "charge",
+    "charging",
+    "cold",
+    "battery",
+    "generators",
+    "needs",
+    "panel",
+    "power",
+    "small",
+    "solar"
+   ],
+   "id": "05-radio-solar-repair-03-solar-batteries-c02",
+   "chars": 858
+  },
+  {
+   "manual_id": "05-radio-solar-repair/03-solar-batteries",
+   "manual_title": "Solar Power, Batteries, and Generators",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now + 2 more",
+   "text": "8. **Battery fire:** stop charging, unplug if safe, and evacuate. Call\n   the fire service. Do not touch a swollen or burning battery. Isolate\n   it from flammable material only if you can do so safely.\n\n## Do not\n\n- Do not charge LiFePO4 below 0 C (32 F) unless the maker allows it.\n\n- Do not connect a panel directly to a battery without a controller.\n\n- Do not short battery terminals or reverse polarity.\n\n- Do not use an indoor generator, charcoal grill, or camp stove.\n\n- Do not use a car battery in a sealed room; it can release hydrogen.\n\n- Do not open mains wiring, inverters, or high-voltage equipment.\n\n## Lesser-known\n\n- **Cold cuts battery capacity** for a while. Keep power banks in a\n  jacket pocket inside.\n\n- **Panels like cold, clear sun.** Heat reduces output; partial shade\n  can cut it sharply.\n\n- **Inverters draw power even when idle.** Turn them off when not in\n  use.\n\n- **USB-C PD devices negotiate voltage.** Use a good cable rated for\n  the power you need.",
+   "keywords": [
+    "battery",
+    "power",
+    "cold",
+    "fire",
+    "inverters",
+    "allows",
+    "banks",
+    "batteries",
+    "below",
+    "burning"
+   ],
+   "id": "05-radio-solar-repair-03-solar-batteries-c03",
+   "chars": 984
+  },
+  {
+   "manual_id": "05-radio-solar-repair/03-solar-batteries",
+   "manual_title": "Solar Power, Batteries, and Generators",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Lesser-known + Limits",
+   "text": "- **Fuses protect wires, not just devices.** Use the correct fuse and\n  wire gauge.\n\n- **Phone battery care:** keep between 20% and 80% when practical, and\n  avoid charging in hot cars.\n\n## Limits\n\nMains electrical work, generator hookups, and large solar arrays need a\nqualified electrician. For a home backup plan, get local help and follow\nthe maker's manual.",
+   "keywords": [
+    "limits",
+    "solar",
+    "arrays",
+    "avoid",
+    "backup",
+    "batteries",
+    "battery",
+    "care",
+    "cars",
+    "charging"
+   ],
+   "id": "05-radio-solar-repair-03-solar-batteries-c04",
+   "chars": 362
+  },
+  {
+   "manual_id": "05-radio-solar-repair/04-electronics-repair",
+   "manual_title": "Basic Electronics and Gear Repair",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- A swollen, hot, or smoking battery. Evacuate and call the fire service.\n\n- Water inside a device that is plugged in or turned on.\n\n- Microwave, CRT television, mains power supply, or EV battery: stop.\n  These hold deadly voltage even when unplugged.\n\n- Soldering iron or hot glue near fuel, tents, or children.\n\n- Data you cannot lose on a device that is failing.\n\n## Do this now\n\n1. **Back up first if possible.** Copy photos and files off before risky\n   repair. If a phone is failing, remove the SD card if it has one.\n\n2. **Find the simple fault.** Try a known-good cable and charger. Clean\n   the charging port gently with a wooden toothpick or soft brush. Check\n   for bent pins, lint, or corrosion. Force a restart.\n\n3. **Use the right tools.** Precision screwdrivers, plastic spudger,\n   tweezers, multimeter, soldering iron, lead-free solder, flux, heat\n   shrink, electrical tape, 90%+ isopropyl alcohol, soft brush, and eye\n   protection.",
+   "keywords": [
+    "battery",
+    "brush",
+    "danger",
+    "device",
+    "failing",
+    "iron",
+    "repair",
+    "signs",
+    "soft",
+    "soldering"
+   ],
+   "id": "05-radio-solar-repair-04-electronics-repair-c01",
+   "chars": 968
+  },
+  {
+   "manual_id": "05-radio-solar-repair/04-electronics-repair",
+   "manual_title": "Basic Electronics and Gear Repair",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now",
+   "text": "4. **Map the screws.** Draw the device outline on paper and tape screws\n   in place as you remove them. Take photos at each step.\n\n5. **Multimeter basics:** use continuity with the power off. Use voltage\n   with power on, on the correct DC or AC range. Never probe a voltage\n   source with the meter set to current; it can blow the fuse or arc.\n\n6. **Water damage:** turn it off and do not charge or turn it on. If\n   trained, remove the battery and disassemble. Clean corrosion with\n   isopropyl alcohol and a soft brush. Let it dry fully. A repair shop is\n   the best choice.\n\n7. **Cable repair:** cut out the damaged part. Strip matching wire\n   gauge. Solder and cover each joint with heat-shrink tubing. Add a\n   strain relief. Replace mains cables; do not tape them.\n\n8. **Fuses:** replace only with the same rating and type. If it blows\n   again, find the cause. Never use foil or a higher-rated fuse.\n\n9. **Port repair:** clean only; do not bend pins with metal tools. A\n   loose or broken port needs a proper reflow or replacement.",
+   "keywords": [
+    "repair",
+    "clean",
+    "fuse",
+    "never",
+    "port",
+    "power",
+    "remove",
+    "replace",
+    "screws",
+    "tape"
+   ],
+   "id": "05-radio-solar-repair-04-electronics-repair-c02",
+   "chars": 1040
+  },
+  {
+   "manual_id": "05-radio-solar-repair/04-electronics-repair",
+   "manual_title": "Basic Electronics and Gear Repair",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do not + Lesser-known",
+   "text": "## Do not\n\n- Do not open microwaves, CRT TVs, mains power supplies, or EV high\n  voltage systems.\n\n- Do not power on a wet device or charge a wet port.\n\n- Do not puncture, bend, or squeeze a lithium pouch battery.\n\n- Do not bypass a fuse, use acid flux on electronics, or repair a mains\n  cord with tape.\n\n- Do not use a metal tool inside a charging port.\n\n## Lesser-known\n\n- **Cables fail at the strain relief first.** A short wrap of heat\n  shrink or tape can extend a cable's life.\n\n- **Corroded battery contacts** can be cleaned with a pencil eraser or\n  isopropyl alcohol.\n\n- **Wireless charging** can confirm a phone works when the USB port does\n  not.\n\n- **Flux residue can corrode boards.** Clean it off with isopropyl\n  alcohol after soldering.\n\n- **ESD:** touch a grounded metal object before handling circuit boards.\n\n- **Right to repair:** many devices have official guides and parts from\n  iFixit and makers. Check before you pry.\n\n- **Check the fuse first** on any dead 12 V device or power lead.",
+   "keywords": [
+    "port",
+    "power",
+    "repair",
+    "alcohol",
+    "battery",
+    "boards",
+    "charging",
+    "check",
+    "device",
+    "electronics"
+   ],
+   "id": "05-radio-solar-repair-04-electronics-repair-c03",
+   "chars": 1010
+  },
+  {
+   "manual_id": "05-radio-solar-repair/04-electronics-repair",
+   "manual_title": "Basic Electronics and Gear Repair",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Limits",
+   "text": "## Limits\n\nThis guide covers simple faults only. Screen and battery replacement\nneed device-specific guides. High-voltage devices, water-damaged\nlaptops with soldered storage, and medical or life-safety equipment need\ntrained service.",
+   "keywords": [
+    "limits",
+    "basic",
+    "battery",
+    "covers",
+    "device-specific",
+    "devices",
+    "electronics",
+    "equipment",
+    "faults",
+    "gear"
+   ],
+   "id": "05-radio-solar-repair-04-electronics-repair-c04",
+   "chars": 234
+  },
+  {
+   "manual_id": "06-tools-crafting/01-tool-kit-care",
+   "manual_title": "Tool Kit, Sharpening, and Tool Care",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- A cracked axe handle, loose head, or mushroomed hammer face.\n\n- A blade with a burr, chip, or loose lock.\n\n- Rust or deep pitting on a cutting edge or moving joint.\n\n- Sparks near fuel, dry grass, or tents.\n\n- A power tool or grinder without eye protection.\n\n## Do this now\n\n1. **Build a compact kit.** A sturdy knife, folding saw, hatchet if you\n   are trained, multi-tool, screwdrivers, pliers, locking pliers,\n   adjustable wrench, hex keys, hammer, pry bar, wire cutters, duct tape,\n   paracord, super glue, zip ties, sewing kit, sharpening stone, file,\n   oil, rags, work gloves, and safety glasses.\n\n2. **Test tools before you need them.** Use them on a camping trip or in\n   the yard. Mark your name on them. Drop low-quality tools that fail.\n\n3. **Sharpen little and often.** Use a whetstone with water or oil as\n   the stone requires. Match the blade angle. Push the edge along the\n   stone, raise a burr on one side, then remove it on the other. Finish\n   on leather or cardboard.",
+   "keywords": [
+    "stone",
+    "tool",
+    "blade",
+    "burr",
+    "danger",
+    "edge",
+    "hammer",
+    "loose",
+    "pliers",
+    "sharpening"
+   ],
+   "id": "06-tools-crafting-01-tool-kit-care-c01",
+   "chars": 1009
+  },
+  {
+   "manual_id": "06-tools-crafting/01-tool-kit-care",
+   "manual_title": "Tool Kit, Sharpening, and Tool Care",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do this now + Do not",
+   "text": "4. **Sharpen an axe with a file and stone.** Secure the head. Follow the\n   maker's bevel angle and file both sides evenly. Do not use a dry power\n   grinder; heat ruins the temper.\n\n5. **Stop rust.** Dry every tool after use. Wipe metal with a light coat\n   of oil or wax. Remove rust with fine steel wool and oil. Store in a\n   dry place, not in a damp leather sheath.\n\n6. **Check handles.** Look for cracks, loose wedges, and splinters.\n   Sand rough wood lightly and oil with boiled linseed oil. Replace a\n   cracked handle before use.\n\n7. **Use the right tool.** A pry bar for prying, a screwdriver for\n   screws, a wedge for splitting. Never hit two hardened steel faces\n   together; use wood, brass, or plastic.\n\n8. **Carry safely.** Keep blades sheathed. Store tools in a roll or cloth\n   bag, not loose with food or water.\n\n## Do not\n\n- Do not use a knife as a pry bar, screwdriver, or hammer.\n\n- Do not chop into dirt, rock, or steel wedges. Use wood or plastic\n  wedges on a stable stump.",
+   "keywords": [
+    "tool",
+    "steel",
+    "wedges",
+    "wood",
+    "file",
+    "loose",
+    "plastic",
+    "rust",
+    "screwdriver",
+    "store"
+   ],
+   "id": "06-tools-crafting-01-tool-kit-care-c02",
+   "chars": 999
+  },
+  {
+   "manual_id": "06-tools-crafting/01-tool-kit-care",
+   "manual_title": "Tool Kit, Sharpening, and Tool Care",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do not + 2 more",
+   "text": "- Do not strike a hatchet with a hammer, or baton a knife unless the\n  maker says it is safe.\n\n- Do not store tools wet, or leave batteries inside devices for months.\n\n- Do not sharpen toward your hand. Cut and file away from your body.\n\n## Lesser-known\n\n- **Clean a clogged file** with a file card or brass brush. Chalk helps\n  stop pinning.\n\n- **Leather sheaths hold moisture.** Use a plastic edge guard for long\n  storage.\n\n- **Round turn first.** Wrap a wrench or rope around a pipe for more\n  leverage without slipping.\n\n- **Striking hardened steel with hardened steel** can chip and send\n  fragments into your eyes.\n\n- **A wooden splitting wedge** is cheap, repairable, and safe. Replace\n  mushroomed heads.\n\n- **Tool roll check:** include a few hose clamps, safety wire, and\n  self-fusing silicone tape. They fix hoses, handles, and leaks.\n\n## Limits\n\nThis guide does not cover chainsaws, power tools, welding, or structural\nwork. Read the maker's manual and get training for those.",
+   "keywords": [
+    "file",
+    "tool",
+    "hardened",
+    "safe",
+    "steel",
+    "tools",
+    "around",
+    "away",
+    "baton",
+    "batteries"
+   ],
+   "id": "06-tools-crafting-01-tool-kit-care-c03",
+   "chars": 989
+  },
+  {
+   "manual_id": "06-tools-crafting/02-knots-lashings-cordage",
+   "manual_title": "Knots, Lashings, and Cordage",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- A knot or lashing is for a person's weight, climbing, or rescue.\n\n- Rope is cut, frayed, stiff, or has a melted or glazed spot.\n\n- Fingers or loose clothing are near a line under tension.\n\n- You are using poison ivy, poison oak, or stinging plants for cordage.\n\n- A tarp line crosses a trail, tent door, or fire lane.\n\n## Do this now\n\n1. **Learn these knots first.**\n\n- **Bowline:** fixed loop that unties easily. Add a stopper knot on\n     the tail.\n\n- **Figure-eight on a bight:** fixed loop that unties after a load.\n\n- **Clove hitch:** start and finish for lashings. It can slip if the\n     load changes, so add half hitches.\n\n- **Two half hitches:** tie off to a post, ring, or tree.\n\n- **Taut-line hitch:** adjustable guyline for tarps and tents.\n\n- **Sheet bend:** join two ropes of different sizes.\n\n- **Trucker's hitch:** gives a mechanical advantage to tighten a\n     ridge line or load.\n\n- **Prusik:** friction hitch for a backup or ascent. It needs cord\n     thinner than the main rope.",
+   "keywords": [
+    "hitch",
+    "line",
+    "load",
+    "cordage",
+    "danger",
+    "fixed",
+    "half",
+    "hitches",
+    "knot",
+    "knots"
+   ],
+   "id": "06-tools-crafting-02-knots-lashings-cordage-c01",
+   "chars": 1017
+  },
+  {
+   "manual_id": "06-tools-crafting/02-knots-lashings-cordage",
+   "manual_title": "Knots, Lashings, and Cordage",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do this now",
+   "text": "- **Square (reef) knot:** tie a bundle or bandage, never join\n     load-bearing ropes.\n\n2. **Lash poles correctly.** Square lashing holds crossed poles at right\n   angles; diagonal lashing braces an X-frame; shear lashing makes an\n   A-frame; tripod lashing joins three poles. Start and finish with a\n   clove hitch, wrap 4-6 tight turns, frap between the poles, then test.\n\n3. **Use 550 paracord for gear.** It is strong for its size but knots\n   can cut its strength by a third or more. It is not climbing rope.\n\n4. **Make natural cordage.** Use inner bark from downed basswood or\n   willow, dead nettle stems (wear gloves), or dogbane. Dry and separate\n   fibers. Twist them into a two-ply, reverse-wrapped cord. Test it with\n   a light load before trusting it.\n\n5. **Inspect every line.** Feel for soft or stiff spots, cuts, and\n   chafing. Retire damaged rope from any load-bearing use.\n\n6. **Tighten and check.** Tarps and shelters loosen in wind. Retie the\n   taut-line hitch and check lashings after the first hour and each day.",
+   "keywords": [
+    "lashing",
+    "poles",
+    "check",
+    "cordage",
+    "hitch",
+    "knots",
+    "lashings",
+    "load-bearing",
+    "rope",
+    "square"
+   ],
+   "id": "06-tools-crafting-02-knots-lashings-cordage-c02",
+   "chars": 1036
+  },
+  {
+   "manual_id": "06-tools-crafting/02-knots-lashings-cordage",
+   "manual_title": "Knots, Lashings, and Cordage",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do not + Lesser-known",
+   "text": "## Do not\n\n- Do not use paracord, natural cordage, or improvised rope for climbing\n  or rescue. Use certified gear and training.\n\n- Do not join two ropes with a square knot. Use a sheet bend, double\n  sheet bend, or a proper bend.\n\n- Do not use poison ivy or poison oak vines. They cause a severe rash.\n\n- Do not saw rope over a branch without protection; use webbing or a\n  smooth anchor to reduce chafe.\n\n- Do not stand under a heavy load tied with an untested knot.\n\n## Lesser-known\n\n- **Trucker's hitch** gives a big tightening advantage for ridgelines and\n  roof tarps.\n\n- **Whip or melt synthetic rope ends** to stop fraying. Use a low flame\n  outdoors and do not breathe the smoke.\n\n- **A thimble or smooth ring** reduces wear at an eye loop.\n\n- **Round turn plus two half hitches** is easier to untie than a tight\n  simple wrap around a tree.\n\n- **A stopper knot** keeps a bowline tail from pulling back through.\n\n- **Friction hitches** grip one way and slide the other. Test yours under\n  light load before relying on it.",
+   "keywords": [
+    "bend",
+    "knot",
+    "rope",
+    "cordage",
+    "hitches",
+    "lesser-known",
+    "load",
+    "poison",
+    "sheet",
+    "smooth"
+   ],
+   "id": "06-tools-crafting-02-knots-lashings-cordage-c03",
+   "chars": 1030
+  },
+  {
+   "manual_id": "06-tools-crafting/02-knots-lashings-cordage",
+   "manual_title": "Knots, Lashings, and Cordage",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Lesser-known + Limits",
+   "text": "- **Mark rope length and purpose** with tape so you do not use a\n  rescue-rated rope for a clothesline.\n\n## Limits\n\nKnots hold only if tied, dressed, set, and inspected. For climbing,\nrescue, or anything above a person's head, use certified equipment and\nhands-on training.",
+   "keywords": [
+    "knots",
+    "limits",
+    "rope",
+    "above",
+    "anything",
+    "certified",
+    "climbing",
+    "clothesline",
+    "cordage",
+    "dressed"
+   ],
+   "id": "06-tools-crafting-02-knots-lashings-cordage-c04",
+   "chars": 273
+  },
+  {
+   "manual_id": "06-tools-crafting/03-sewing-leather-repairs",
+   "manual_title": "Sewing, Leather, and Field Repairs",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- A glued repair on climbing gear, a rope, or a harness.\n\n- Adhesive fumes in an unventilated tent or room.\n\n- A needle near an eye, or a broken needle in fabric.\n\n- Fire from a lighter used to seal synthetic rope near a tent or fuel.\n\n- A repair that fails while carrying a heavy load.\n\n## Do this now\n\n1. **Pack a repair kit.** Heavy needles, nylon thread, waxed dental floss,\n   an awl, small scissors, thimble, seam ripper, buttons, safety pins,\n   canvas and nylon patches, adhesive patches, zipper pulls, leather\n   lace, beeswax, duct tape, and a small tube of flexible glue.\n\n2. **Pick the right stitch.**\n\n- Running stitch: quick seams and hems.\n\n- Backstitch: strong seams that take a load.\n\n- Whip stitch: edges, hems, and joining two pieces.\n\n- Saddle stitch: leather with two needles and waxed thread.\n\n3. **Patch fabric.** Clean and dry the area. Glue or stitch a patch with\n   a backstitch around the edge. In high-stress spots, patch both sides.",
+   "keywords": [
+    "stitch",
+    "leather",
+    "patch",
+    "repair",
+    "adhesive",
+    "backstitch",
+    "danger",
+    "fabric",
+    "glue",
+    "heavy"
+   ],
+   "id": "06-tools-crafting-03-sewing-leather-repairs-c01",
+   "chars": 978
+  },
+  {
+   "manual_id": "06-tools-crafting/03-sewing-leather-repairs",
+   "manual_title": "Sewing, Leather, and Field Repairs",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do this now + Do not",
+   "text": "4. **Fix tarps and pads.** Clean with alcohol, then apply the maker's\n   adhesive patch. For a tent pole, slip a metal tube or split tube over\n   the break and tape or lash it.\n\n5. **Repair shoes and boots.** Clean and dry them. Use flexible shoe\n   adhesive for a lifting sole. Replace laces and insoles. For a split\n   seam, stitch with an awl and waxed thread.\n\n6. **Fix zippers.** Clean the teeth with a toothbrush. If the pull is\n   gone, use a safety pin, wire ring, or cord. If the slider is spread,\n   replace it or see a repair shop.\n\n7. **Use glue correctly.** Cyanoacrylate (super glue) is for small,\n   non-load-bearing repairs. Two-part epoxy is for hard plastic and\n   metal: rough the surface, mix equal parts, clamp, and wait. Silicone\n   seals leaks but needs full cure time. Ventilate.\n\n8. **Whip or melt synthetic rope ends** outdoors, carefully, to stop\n   fraying. For natural rope, whip with thread.\n\n## Do not\n\n- Do not glue climbing ropes, harnesses, or load-bearing straps.",
+   "keywords": [
+    "clean",
+    "glue",
+    "adhesive",
+    "metal",
+    "repair",
+    "repairs",
+    "replace",
+    "rope",
+    "split",
+    "thread"
+   ],
+   "id": "06-tools-crafting-03-sewing-leather-repairs-c02",
+   "chars": 998
+  },
+  {
+   "manual_id": "06-tools-crafting/03-sewing-leather-repairs",
+   "manual_title": "Sewing, Leather, and Field Repairs",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not use super glue on a wound; medical skin glue is different.\n\n- Do not breathe adhesive or solvent fumes in a closed shelter.\n\n- Do not use heat near synthetic tent fabric; it melts fast.\n\n- Do not pull stitches so tight that the fabric puckers and leaks.\n\n## Lesser-known\n\n- **Waxed dental floss** is strong thread for buttons, packs, and seams.\n\n- **Waxed thread** pulls through leather more easily and holds stitches.\n\n- **Saddle stitch** uses two needles and one thread; if one stitch\n  breaks, the other still holds.\n\n- **Clean with alcohol first** for any adhesive patch.\n\n- **A plastic straw** makes a good field needle holder and keeps a\n  repair kit dry.\n\n- **Leather:** clean with a damp cloth, dry away from heat, and use a\n  little conditioner. Too much oil makes it weak and sticky.\n\n- **Safety pins** can replace zipper pulls, buttons, and knee cuffs.",
+   "keywords": [
+    "leather",
+    "thread",
+    "adhesive",
+    "buttons",
+    "clean",
+    "fabric",
+    "field",
+    "glue",
+    "heat",
+    "holds"
+   ],
+   "id": "06-tools-crafting-03-sewing-leather-repairs-c03",
+   "chars": 872
+  },
+  {
+   "manual_id": "06-tools-crafting/03-sewing-leather-repairs",
+   "manual_title": "Sewing, Leather, and Field Repairs",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Limits",
+   "text": "## Limits\n\nRepairs are temporary unless done properly. For shoes, tents, packs, and\nwinter gear that must hold weight or keep you dry, test the repair\nbefore field use or use a professional repair service.",
+   "keywords": [
+    "field",
+    "limits",
+    "repair",
+    "repairs",
+    "done",
+    "gear",
+    "hold",
+    "leather",
+    "packs",
+    "professional"
+   ],
+   "id": "06-tools-crafting-03-sewing-leather-repairs-c04",
+   "chars": 205
+  },
+  {
+   "manual_id": "06-tools-crafting/04-field-crafts-stoves",
+   "manual_title": "Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- Any stove or fire inside a tent, house, or unvented shelter.\n\n- Galvanized metal, painted cans, or coated metal in a hot stove or\n  chimney.\n\n- Wet or river rocks in a fire ring; they can explode.\n\n- Food held warm but below 60 C (140 F) for hours.\n\n- Melting pine resin near a flame, or on hot skin.\n\n## Do this now\n\n1. **Rocket stove (outdoors only).** Build an L-shaped feed and chimney\n   from brick or stone. Feed dry pencil-thin sticks into the bottom.\n   Insulate around the chimney for better combustion. Put the pot on\n   top. Use only dry wood. It burns hot and clean but still makes CO.\n\n2. **Haybox (thermal cooker).** Boil rice, beans, or stew for 5-10\n   minutes. Put the lidded pot in a box or bag packed with blankets,\n   straw, or foam. Leave it closed for the cooking time. The food must\n   stay above 60 C (140 F). If it drops below that for more than 2 hours,\n   discard it. Reheat fully before eating.",
+   "keywords": [
+    "chimney",
+    "stove",
+    "below",
+    "danger",
+    "feed",
+    "fire",
+    "food",
+    "haybox",
+    "hours",
+    "metal"
+   ],
+   "id": "06-tools-crafting-04-field-crafts-stoves-c01",
+   "chars": 941
+  },
+  {
+   "manual_id": "06-tools-crafting/04-field-crafts-stoves",
+   "manual_title": "Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do this now",
+   "text": "3. **WAPI (water pasteurization indicator).** A clear tube with soy wax\n   and a metal weight floats in the pot. The wax melts near 70 C, and\n   the weight makes the wax fall to the bottom. That shows the water\n   reached pasteurization heat. It does not make turbid or chemical\n   water safe; filter first.\n\n4. **Charcloth.** Put 100% cotton squares in a sealed tin with a small\n   hole. Heat gently over a small outdoor fire until smoke stops. Let it\n   cool plugged. It should be black, not gray. Catch a spark on it with\n   flint and steel or a ferro rod.\n\n5. **Pine pitch glue.** Collect pine resin from dead wood. Melt it\n   slowly outdoors with a heat-safe stick. Add charcoal powder and dry\n   plant fiber. Use it hot to set stone points on shafts or seal cord\n   wrapping. Keep away from skin and flames.\n\n6. **Fatwood.** Splinters from resin-rich dead pine stumps light with\n   one match, even in damp weather. Keep a small bundle in a dry kit.",
+   "keywords": [
+    "pine",
+    "small",
+    "water",
+    "charcloth",
+    "dead",
+    "heat",
+    "pasteurization",
+    "pitch",
+    "wapi",
+    "weight"
+   ],
+   "id": "06-tools-crafting-04-field-crafts-stoves-c02",
+   "chars": 954
+  },
+  {
+   "manual_id": "06-tools-crafting/04-field-crafts-stoves",
+   "manual_title": "Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do this now + 2 more",
+   "text": "7. **Bow drill.** A dry spindle and hearth, a bearing block, and a\n   bowed string make an ember from friction. It takes practice. Empty\n   the ember into charcloth or fine tinder and blow gently.\n\n8. **Natural cordage.** Twist inner bark or dead nettle fibers into a\n   strong two-ply cord. Wear gloves. Test with a light load first.\n\n## Do not\n\n- Do not use galvanized or painted metal in a hot stove or pot support.\n\n- Do not use a haybox for canning, or leave food in the danger zone.\n\n- Do not use a WAPI as proof that chemically polluted water is safe.\n\n- Do not harvest live trees for fatwood or bark. Use dead wood.\n\n- Do not use DIY charcoal or sand filters as drinking-water treatment.\n\n## Lesser-known\n\n- **Haybox rule:** boil, insulate, and keep above 60 C. A thermometer\n  removes the guesswork.\n\n- **WAPI is reusable.** Flip the wax and use it again.\n\n- **Charcloth needs a small vent.** The gases must escape, but no flame\n  should enter.\n\n- **Pitch glue is brittle alone.** Charcoal and fiber make it stronger\n  and less sticky.",
+   "keywords": [
+    "charcloth",
+    "haybox",
+    "wapi",
+    "bark",
+    "charcoal",
+    "dead",
+    "ember",
+    "lesser-known",
+    "pitch",
+    "above"
+   ],
+   "id": "06-tools-crafting-04-field-crafts-stoves-c03",
+   "chars": 1044
+  },
+  {
+   "manual_id": "06-tools-crafting/04-field-crafts-stoves",
+   "manual_title": "Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Lesser-known + Limits",
+   "text": "- **Rocket stoves save fuel.** Small twigs burn efficiently. Keep the\n  fuel dry and the feed clear.\n\n## Limits\n\nOpen flames and stoves kill through CO and fire. Use them outdoors\nonly. Craft skills need practice before an emergency. Test stoves and\ncooking gear on a normal day first.",
+   "keywords": [
+    "stoves",
+    "fuel",
+    "lesser-known",
+    "limits",
+    "burn",
+    "charcloth",
+    "clear",
+    "cooking",
+    "craft",
+    "crafts"
+   ],
+   "id": "06-tools-crafting-04-field-crafts-stoves-c04",
+   "chars": 285
+  },
+  {
+   "manual_id": "07-people-community/01-survival-psychology-pfa",
+   "manual_title": "Survival Psychology and Psychological First Aid",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- Immediate danger: assault, abuse, self-harm, or a medical emergency.\n  Call emergency services.\n\n- Someone talks about wanting to die, feeling trapped, or being a burden.\n  Take it seriously. Ask directly: \"Are you thinking about suicide?\"\n\n- Confusion, hallucinations, inability to care for a child, or not\n  eating or drinking for a long time.\n\n- A person is not improving after a month, or cannot work, sleep, or care\n  for themselves.\n\n## Do this now\n\n1. **Make people safe first.** Move them from danger. Stay with a\n   suicidal person and call a crisis line or emergency services. If you\n   can do so safely, remove firearms, medicines, or other means.\n\n2. **Use PFA: look, listen, link.** Look for safety, medical, and basic\n   needs. Listen with respect and without pressure. Link people to\n   family, services, and honest information.",
+   "keywords": [
+    "danger",
+    "emergency",
+    "services",
+    "call",
+    "care",
+    "link",
+    "listen",
+    "look",
+    "medical",
+    "people"
+   ],
+   "id": "07-people-community-01-survival-psychology-pfa-c01",
+   "chars": 862
+  },
+  {
+   "manual_id": "07-people-community/01-survival-psychology-pfa",
+   "manual_title": "Survival Psychology and Psychological First Aid",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now",
+   "text": "3. **Calm and ground.** Speak slowly. Give simple facts. Try grounding:\n   name 5 things you can see, 4 you can touch, 3 you can hear, 2 you can\n   smell, and 1 you can taste. Breathe out slowly and longer.\n\n4. **Cover basic needs.** Water, food, warmth, rest, a toilet, a safe\n   place, a charger, glasses, hearing aids, and medicine.\n\n5. **Connect people.** Keep families and neighbors together. Pair\n   someone who is alone with a buddy. A familiar routine helps.\n\n6. **Help with one step at a time.** Make a short list. Handle the next\n   hour, then the day. Help with forms, phone calls, or childcare.\n\n7. **Children:** give simple, honest answers. Keep routines. Limit scary\n   news. Offer closeness, play, and chores. Do not force them to talk.\n\n8. **Limit overload.** News and social media can increase fear. Set\n   times to check official updates and turn off the rest.\n\n9. **Care for helpers.** Rotate rest, food, and breaks. Guilt and anger\n   are common; listen without blame.",
+   "keywords": [
+    "rest",
+    "food",
+    "help",
+    "limit",
+    "news",
+    "simple",
+    "slowly",
+    "aids",
+    "alone",
+    "anger"
+   ],
+   "id": "07-people-community-01-survival-psychology-pfa-c02",
+   "chars": 988
+  },
+  {
+   "manual_id": "07-people-community/01-survival-psychology-pfa",
+   "manual_title": "Survival Psychology and Psychological First Aid",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do not + Lesser-known",
+   "text": "## Do not\n\n- Do not say \"at least,\" \"calm down,\" \"be strong,\" or \"it could be\n  worse.\" Do not promise what you cannot control.\n\n- Do not force a person to tell the full story or do a \"debrief.\" Most\n  people do not need it and it can hurt.\n\n- Do not diagnose mental illness or tell people to start or stop\n  medicine. A clinician must decide.\n\n- Do not share someone's story or location without consent.\n\n- Do not promise secrecy if someone is in danger. Tell them you need to\n  get help to keep them safe.\n\n## Lesser-known\n\n- **Acute stress is common and often fades.** A fast heartbeat, numbness,\n  anger, headaches, and poor sleep happen to many healthy people after\n  danger.\n\n- **Asking about suicide does not plant the idea.** It opens the door\n  and lets you help.\n\n- **Panic is rare; cooperation is common.** Clear, calm information\n  reduces fear.\n\n- **Guilt is common among survivors.** Let them speak without blame.\n  \"You did what you could with what you had.\"",
+   "keywords": [
+    "common",
+    "people",
+    "tell",
+    "calm",
+    "danger",
+    "help",
+    "lesser-known",
+    "promise",
+    "story",
+    "acute"
+   ],
+   "id": "07-people-community-01-survival-psychology-pfa-c03",
+   "chars": 973
+  },
+  {
+   "manual_id": "07-people-community/01-survival-psychology-pfa",
+   "manual_title": "Survival Psychology and Psychological First Aid",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Lesser-known + Limits",
+   "text": "- **Continuity matters.** The same glasses, hearing aids, medication,\n  and bedtime routine can calm a person more than a long talk.\n\n- **Food, sleep, and water** are mental health care too.\n\n## Limits\n\nPsychological first aid is not therapy. Refer to a doctor, counselor,\ncrisis line, or emergency services if there is danger, severe distress,\nor no improvement. Support is a sign of strength, not weakness.",
+   "keywords": [
+    "limits",
+    "psychological",
+    "aids",
+    "bedtime",
+    "calm",
+    "care",
+    "continuity",
+    "counselor",
+    "crisis",
+    "danger"
+   ],
+   "id": "07-people-community-01-survival-psychology-pfa-c04",
+   "chars": 408
+  },
+  {
+   "manual_id": "07-people-community/02-group-roles-decisions",
+   "manual_title": "Group Roles, Decisions, and Fair Rationing",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- No one is responsible for water, medical care, or sanitation.\n\n- One person is exhausted, making every decision, or hiding supplies.\n\n- A group is split by rumors, favors, or threats.\n\n- Children, older adults, or people with disabilities are left out.\n\n- Someone is stealing, harassing, or abusing others.\n\n## Do this now\n\n1. **Hold a 10-minute huddle.** Ask: What happened? What do we need?\n   What do we have? What are the top three priorities today?\n\n2. **Choose roles by skill, not status.** Coordinator, medical, water\n   and food, shelter and fire safety, communications, logistics and\n   inventory, sanitation, care for children and vulnerable people, and\n   records. Rotate rest and double up on key roles.\n\n3. **Set a short schedule.** Morning briefing, evening check-in, quiet\n   hours, and a night watch if needed. Write it where everyone can see.\n\n4. **Make decisions clearly.**\n\n- Safety decisions: the trained person on the spot may act, then\n     report.",
+   "keywords": [
+    "decisions",
+    "roles",
+    "care",
+    "children",
+    "danger",
+    "group",
+    "medical",
+    "people",
+    "person",
+    "safety"
+   ],
+   "id": "07-people-community-02-group-roles-decisions-c01",
+   "chars": 989
+  },
+  {
+   "manual_id": "07-people-community/02-group-roles-decisions",
+   "manual_title": "Group Roles, Decisions, and Fair Rationing",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now + Do not",
+   "text": "- Resource decisions: hear everyone, list options, let the\n     coordinator decide if time is short, and write down why.\n\n- Seek consensus where possible; if not, let the majority choose\n     between two workable options while protecting basic rights.\n\n5. **Track supplies openly.** Count water, food, medicine, fuel, and\n   batteries. Post the numbers. Use written rations with clear, fair\n   rules. Give extra to people who are sick, pregnant, or doing hard\n   labor.\n\n6. **Include everyone.** Ask each person what they can do and what they\n   need. Provide interpreters, step-free access, quiet spaces, and\n   childcare. Respect culture, privacy, and religion.\n\n7. **Write a handover note.** Record the date, decisions, needs, and\n   who is responsible. It helps if leadership changes.\n\n8. **Set basic rules against violence, harassment, and theft.** Enforce\n   them fairly. Protect children and vulnerable people. Use mediation\n   before blame.\n\n## Do not\n\n- Do not use force, humiliation, or threats to lead.",
+   "keywords": [
+    "decisions",
+    "basic",
+    "everyone",
+    "fair",
+    "options",
+    "people",
+    "rules",
+    "write",
+    "access",
+    "against"
+   ],
+   "id": "07-people-community-02-group-roles-decisions-c02",
+   "chars": 1013
+  },
+  {
+   "manual_id": "07-people-community/02-group-roles-decisions",
+   "manual_title": "Group Roles, Decisions, and Fair Rationing",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not create armed patrols. Untrained, armed groups raise the risk of\n  accidents and violence. Use calm, unarmed watch and de-escalation.\n\n- Do not make decisions for a person with a disability without asking\n  them. Support their own choices.\n\n- Do not hide supplies or keep a \"leader's share.\"\n\n- Do not ignore rumors. Check them against official sources and share\n  the facts.\n\n## Lesser-known\n\n- **Research shows most disaster survivors help each other.** Plan for\n  cooperation, not panic.\n\n- **Rumors of widespread looting are often exaggerated.** Local crime\n  usually drops after disaster, though scams and some crimes increase.\n\n- **A daily huddle** prevents most misunderstandings and double work.\n\n- **Rationing should be transparent.** People accept limits more when\n  rules are clear and applied equally.\n\n- **Plan in three time frames:** first 24 hours (life safety), 3 days\n  (stabilize), 2 weeks (recover).\n\n- **Assign a buddy** for people at risk of isolation.",
+   "keywords": [
+    "armed",
+    "decisions",
+    "disaster",
+    "lesser-known",
+    "people",
+    "plan",
+    "rationing",
+    "risk",
+    "rumors",
+    "share"
+   ],
+   "id": "07-people-community-02-group-roles-decisions-c03",
+   "chars": 981
+  },
+  {
+   "manual_id": "07-people-community/02-group-roles-decisions",
+   "manual_title": "Group Roles, Decisions, and Fair Rationing",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Lesser-known + Limits",
+   "text": "- **Document choices when resources are scarce.** Record the facts,\n  the decision, and how it was reviewed. Uncomfortable triage decisions\n  must not be made in secret.\n\n## Limits\n\nThis guide is for small groups, shelters, and neighborhoods, not a\nreplacement for a formal emergency command system. Work with local\nauthorities and first responders. Report abuse or violence to them.",
+   "keywords": [
+    "decisions",
+    "limits",
+    "abuse",
+    "authorities",
+    "choices",
+    "command",
+    "decision",
+    "document",
+    "emergency",
+    "facts"
+   ],
+   "id": "07-people-community-02-group-roles-decisions-c04",
+   "chars": 383
+  },
+  {
+   "manual_id": "07-people-community/03-conflict-deescalation-scams",
+   "manual_title": "De-escalation, Mediation, and Scam Defense",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Danger signs + De-escalation steps",
+   "text": "## Danger signs\n\n- A weapon, a direct threat, or physical violence. Move away and call\n  emergency services.\n\n- Domestic violence or child abuse. Do not mediate violence as a\n  \"disagreement.\" Help the person get to safety and contact services.\n\n- Someone is confused, hallucinating, very hot, or injured. Aggression\n  may be a medical problem.\n\n- A caller demands gift cards, crypto, wire transfers, or a one-time\n  code. Hang up.\n\n- A stranger asks for a child's name, photo, or school, or offers to\n  \"take them to their parents.\" Verify with authorities.\n\n## De-escalation steps\n\n1. **Check your safety first.** Keep an exit path. Call for backup or\n   emergency services if there is a weapon or a threat. Do not try to\n   physically take a weapon.\n\n2. **Lower the heat.** Use a calm, quiet voice. Say your name. Keep your\n   hands open and visible. Give the person space.\n\n3. **Listen first.** \"I hear that you are angry about the water.\" Do not\n   argue about who is right or humiliate the person.",
+   "keywords": [
+    "de-escalation",
+    "person",
+    "services",
+    "violence",
+    "weapon",
+    "call",
+    "danger",
+    "emergency",
+    "name",
+    "safety"
+   ],
+   "id": "07-people-community-03-conflict-deescalation-scams-c01",
+   "chars": 1003
+  },
+  {
+   "manual_id": "07-people-community/03-conflict-deescalation-scams",
+   "manual_title": "De-escalation, Mediation, and Scam Defense",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "De-escalation steps + Mediation and negotiation",
+   "text": "4. **Set a clear boundary and offer choices.** \"I cannot let you take\n   the shared water. You can have your ration now, or we can walk to the\n   coordinator together.\"\n\n5. **Give a face-saving exit.** A time-out, a drink, a seat, or a walk\n   can end a standoff.\n\n6. **Get medical help** if confusion, head injury, heat, low blood\n   sugar, or carbon monoxide may be involved. Do not argue with\n   delusions. Reduce noise and get help.\n\n## Mediation and negotiation\n\n- Mediation is voluntary. Both people agree to rules: no insults, no\n  interrupting, no violence. Each tells their side. You paraphrase.\n  Find shared interests. Brainstorm options. Write an agreement and\n  review it later.\n\n- Negotiation: separate the person from the problem. Focus on needs,\n  not positions. Offer fair options. Avoid lying or pressure. Treat\n  rationing rules the same for everyone.\n\n- Do not force a victim to face an abuser. Safety planning first.",
+   "keywords": [
+    "mediation",
+    "negotiation",
+    "de-escalation",
+    "help",
+    "offer",
+    "options",
+    "rules",
+    "shared",
+    "walk",
+    "abuser"
+   ],
+   "id": "07-people-community-03-conflict-deescalation-scams-c02",
+   "chars": 937
+  },
+  {
+   "manual_id": "07-people-community/03-conflict-deescalation-scams",
+   "manual_title": "De-escalation, Mediation, and Scam Defense",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Scam defense + Lesser-known",
+   "text": "## Scam defense\n\n1. **Verify through an official channel you find yourself.** Call the\n   number on your utility bill, the government website, or the back of\n   your card. Do not use a number or link from the message.\n\n2. **Never share one-time codes, passwords, or PINs.** No real agency\n   or bank asks for them.\n\n3. **Never pay by gift card, crypto, or urgent wire transfer.** Real\n   disaster aid and government services do not ask for upfront fees by\n   gift card.\n\n4. **Beware voice cloning.** If a \"relative\" calls in trouble and asks\n   for money, hang up and call the person's known number.\n\n5. **Check charities.** Use official charity registries and donate on\n   the official site, not through a link.\n\n6. **Contractor fraud:** get a written quote, license, insurance, and\n   never pay the full price upfront in cash. Ask a local aid group.\n\n7. **Report** to local police, the FTC, or your national fraud agency.\n   Warn neighbors.\n\n## Lesser-known\n\n- **Secrecy and urgency are the two biggest scam signals.**",
+   "keywords": [
+    "scam",
+    "card",
+    "defense",
+    "never",
+    "number",
+    "official",
+    "agency",
+    "asks",
+    "call",
+    "fraud"
+   ],
+   "id": "07-people-community-03-conflict-deescalation-scams-c03",
+   "chars": 1020
+  },
+  {
+   "manual_id": "07-people-community/03-conflict-deescalation-scams",
+   "manual_title": "De-escalation, Mediation, and Scam Defense",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Lesser-known + Limits",
+   "text": "- **Domestic violence risk rises in stress and displacement.** Do not\n  share a victim's location. Use a shelter or hotline.\n\n- **Human trafficking risk rises after disasters.** Be alert to\n  strangers controlling someone's documents, money, or movement.\n\n- **In shelters, use one verified check-in desk.** Do not let anyone\n  pick up a child without verified identity.\n\n- **Fake evacuation orders and fake official alerts** spread online.\n  Check official emergency management accounts and local radio.\n\n- **Phones with no service can still call emergency numbers.** Keep a\n  charged phone.\n\n## Limits\n\nThis guide does not replace police, crisis negotiators, domestic\nviolence advocates, or medical care. In immediate danger, call emergency\nservices.",
+   "keywords": [
+    "emergency",
+    "call",
+    "domestic",
+    "fake",
+    "limits",
+    "official",
+    "rises",
+    "risk",
+    "verified",
+    "violence"
+   ],
+   "id": "07-people-community-03-conflict-deescalation-scams-c04",
+   "chars": 751
+  },
+  {
+   "manual_id": "07-people-community/04-mutual-aid-reunification-vulnerable",
+   "manual_title": "Mutual Aid, Reunification, and People with Extra Needs",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Danger signs + Do this now",
+   "text": "## Danger signs\n\n- A missing child or a child separated from a caregiver. Report to\n  police right away; do not wait 24 hours.\n\n- Someone who needs oxygen, dialysis, insulin, or another time-critical\n  medical service cannot get it.\n\n- A person with dementia is missing or wandering.\n\n- A caregiver is exhausted, sick, or unable to continue care.\n\n- Someone is controlling another person's money, documents, or movement.\n\n## Do this now\n\n1. **Plan reunification before you need it.** Pick a meeting point\n   inside and outside the neighborhood, an out-of-area contact, and a\n   check-in time. Give each child a card with the contact's phone number\n   and a recent photo in their bag. Teach children not to go with\n   strangers without a verified caregiver or police.\n\n2. **Mark yourself safe.** Use the Red Cross Safe and Well site or local\n   reunification hotline. Check shelters, hospitals, schools, and\n   friends. Report a missing child to police immediately.",
+   "keywords": [
+    "child",
+    "caregiver",
+    "missing",
+    "police",
+    "reunification",
+    "another",
+    "danger",
+    "needs",
+    "report",
+    "safe"
+   ],
+   "id": "07-people-community-04-mutual-aid-reunification-vulnerable-c01",
+   "chars": 964
+  },
+  {
+   "manual_id": "07-people-community/04-mutual-aid-reunification-vulnerable",
+   "manual_title": "Mutual Aid, Reunification, and People with Extra Needs",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now",
+   "text": "3. **Use a missing-person fact sheet.** Name, age, photo, description,\n   clothing, last seen place and time, medical needs, and medicines. Do\n   not post a child's full name and address publicly; share privately\n   with responders and trusted networks.\n\n4. **Build a vulnerable-person list.** Include children, older adults,\n   people with disabilities, pregnant or new parents, people with\n   chronic illness, and anyone who needs help with mobility, hearing,\n   vision, speech, or thinking. Note medicines, devices, caregivers,\n   animals, and language needs. Keep it private.\n\n5. **Keep medicines going.** Bring a medicine list, doses, and\n   prescriber. Ask a pharmacist or doctor about emergency refills. Do\n   not share prescription pills. Keep insulin from freezing and follow\n   its label. Plan cold storage and power for medical devices.\n\n6. **Make shelters accessible.** Step-free entry, seating, charging for\n   devices, quiet space, plain language, interpreters, large print, and\n   service animals. Ask each person what they need.",
+   "keywords": [
+    "needs",
+    "devices",
+    "medicines",
+    "people",
+    "animals",
+    "language",
+    "list",
+    "medical",
+    "name",
+    "share"
+   ],
+   "id": "07-people-community-04-mutual-aid-reunification-vulnerable-c02",
+   "chars": 1044
+  },
+  {
+   "manual_id": "07-people-community/04-mutual-aid-reunification-vulnerable",
+   "manual_title": "Mutual Aid, Reunification, and People with Extra Needs",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now + Do not",
+   "text": "7. **Mutual aid works best with a needs-and-offers board.** One\n   whiteboard or paper list: needs, offers, names, and contact. Pair\n   helpers in twos. Use a buddy system for housebound people and for\n   deliveries. Verify a helper through a neighbor or group when you can.\n\n8. **Give cash or flexible aid** when possible. It preserves dignity and\n   lets people buy what they actually need. Ask before donating goods;\n   unrequested donations clog shelters.\n\n9. **Protect children and vulnerable adults.** Set up a supervised\n   child-friendly space. Use one check-in desk. Never let a non-guardian\n   pick up a child without verification and documentation.\n\n## Do not\n\n- Do not give someone else's medicine or change their doses.\n\n- Do not turn away service animals or separate a person from their\n  mobility device, glasses, hearing aids, or communication board.\n\n- Do not assume a person with a disability cannot contribute or decide.\n  Ask directly.\n\n- Do not publish names, addresses, or children's photos publicly.",
+   "keywords": [
+    "people",
+    "board",
+    "mutual",
+    "names",
+    "needs",
+    "person",
+    "actually",
+    "addresses",
+    "adults",
+    "aids"
+   ],
+   "id": "07-people-community-04-mutual-aid-reunification-vulnerable-c03",
+   "chars": 1022
+  },
+  {
+   "manual_id": "07-people-community/04-mutual-aid-reunification-vulnerable",
+   "manual_title": "Mutual Aid, Reunification, and People with Extra Needs",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not serve unlabeled food with common allergens, or perishable food\n  that was not kept cold.\n\n- Do not promise help you cannot deliver.\n\n## Lesser-known\n\n- **An out-of-area contact** is often easier to reach when local phone\n  lines are jammed. Make sure children know the number.\n\n- **Safe and Well** lets survivors mark themselves safe online. Local\n  hotlines are best for active searches.\n\n- **Text-to-911** works in some areas only. Try a call first; follow\n  local guidance.\n\n- **Dementia and autism:** a quiet, familiar person and a calm routine\n  help. Look for medical ID bracelets.\n\n- **Power-dependent devices:** register with local emergency management\n  if your area has a medical needs registry. Keep a backup plan.\n\n- **Older adults** may hide hunger, pain, or confusion. Check food,\n  fluids, medicine, and temperature often.\n\n- **Pets:** many shelters do not accept pets. Plan animal care early.\n  Service animals are not pets and must be allowed.",
+   "keywords": [
+    "local",
+    "food",
+    "pets",
+    "help",
+    "lesser-known",
+    "medical",
+    "needs",
+    "often",
+    "plan",
+    "safe"
+   ],
+   "id": "07-people-community-04-mutual-aid-reunification-vulnerable-c04",
+   "chars": 969
+  },
+  {
+   "manual_id": "07-people-community/04-mutual-aid-reunification-vulnerable",
+   "manual_title": "Mutual Aid, Reunification, and People with Extra Needs",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Limits",
+   "text": "## Limits\n\nThis guide does not replace emergency social services, medical care, or\nlaw enforcement. In immediate danger, call emergency services. Ask local\naid groups for help with reunification and disability access.",
+   "keywords": [
+    "emergency",
+    "limits",
+    "reunification",
+    "services",
+    "access",
+    "call",
+    "care",
+    "danger",
+    "disability",
+    "enforcement"
+   ],
+   "id": "07-people-community-04-mutual-aid-reunification-vulnerable-c05",
+   "chars": 217
+  }
+ ]
+}
