@@ -151,7 +151,8 @@ added to a phone's Home Screen (`display: "standalone"`).
 ### What works without AI or a GPU
 
 - Instant keyword search across 28 manuals (112 section chunks, 7 categories)
-  using the pre-built `web-app/data/survival-index.json`.
+  using the pre-built `web-app/data/survival-index.json`. Matching uses whole
+  words, so "eat" does not match "heat" or "leather".
 - Category filter pills and a full offline manual reader with Danger signs /
   warnings and source metadata. Tap any result or manual card to open it.
 - Search and reading work in any modern browser, even if WebGPU is missing or
@@ -183,6 +184,11 @@ added to a phone's Home Screen (`display: "standalone"`).
   must reply `INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS`.
 - Answers stream into chat with quick-tap emergency prompts and a collapsible
   **Sources Consulted** list. Each citation opens the full manual.
+- Plain-language questions find the right guides through a small built-in
+  synonym list (for example hungry/eat/food, bleed/blood/wound, drink/water).
+- If the local AI engine stops (for example after a phone suspends the tab),
+  the app resets it and shows manual matches for that question. The next
+  question loads a fresh engine; keyword search and manuals stay available.
 - Turn on **Low-Battery / Search-Only Mode** to disable AI inference
   completely and conserve battery. Keyword search stays instant, and chat
   questions show keyword matches instead of calling the model.

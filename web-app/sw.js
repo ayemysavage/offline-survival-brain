@@ -3,9 +3,10 @@
  * Also runtime-caches the WebLLM ESM bundle after its first successful load.
  * Model weights are cached by WebLLM itself in browser Cache API storage.
  */
-const VERSION = "offline-survival-v1";
+const VERSION = "offline-survival-v2";
 const SHELL_CACHE = VERSION + "-shell";
 const RUNTIME_CACHE = VERSION + "-runtime";
+// Keep this URL in step with WEBLLM_ESM_URL in app.js.
 const WEBLLM_ESM = "https://esm.run/@mlc-ai/web-llm";
 const PRECACHE_PATHS = [
   "./",
@@ -33,12 +34,19 @@ self.addEventListener("install", (event) => {
 self.addEventListener("activate", (event) => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(
-      keys
-        .filter((key) => key.startsWith("offline-survival-") && key !== SHELL_CACHE && key !== RUNTIME_CACHE)
-        .map((key) => caches.delete(key))
-    );
+    const oldCaches = keys.filter((key) => key.startsWith("offline-survival-") && key !== SHELL_CACHE && key !== RUNTIME_CACHE);
+    const isUpdate = oldCaches.length > 0;
+    await Promise.all(oldCaches.map((key) => caches.delete(key)));
     await self.clients.claim();
+    if (isUpdate) {
+      // An older app version was cached. Reload open tabs once so they run
+      // the new app.js right away instead of waiting for another refresh.
+      const tabs = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
+      await Promise.all(tabs.map((tab) => {
+        if (!tab.url || typeof tab.navigate !== "function") return Promise.resolve();
+        return tab.navigate(tab.url).catch(() => {});
+      }));
+    }
   })());
 });
 

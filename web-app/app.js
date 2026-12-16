@@ -3,6 +3,9 @@
  * The optional in-browser AI loads @mlc-ai/web-llm via ESM only when needed.
  */
 
+// Current WebLLM (0.2.86+) includes the upstream fix for the shape-cache
+// disposal bug (mlc-ai/web-llm#844). If the engine still stops, for example
+// after a phone suspends the tab, askQuestion resets it and falls back to search.
 const WEBLLM_ESM_URL = "https://esm.run/@mlc-ai/web-llm";
 const INSUFFICIENT_TEXT = "INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS";
 const STORAGE_KEYS = {
@@ -57,6 +60,28 @@ const SEARCH_STOPWORDS = new Set([
   "about", "after", "again", "all", "because", "should", "must", "might", "may", "get", "gets"
 ]);
 
+// Plain-language synonyms for search and retrieval. Each group links everyday
+// words to the terms used in the manuals, for example hungry -> food, eat.
+// Expansion terms get a lower score than the user's exact words.
+const QUERY_TERM_GROUPS = [
+  ["bleed", "bleeding", "bleeds", "blood", "hemorrhage", "wound", "wounds", "cut", "cuts", "laceration", "tourniquet", "bandage", "dressing", "pressure"],
+  ["eat", "eats", "eating", "ate", "eaten", "food", "foods", "meal", "meals", "hungry", "hunger", "starving", "starvation", "ration", "rations", "forage", "foraging", "nutrition", "cook", "cooking"],
+  ["water", "drink", "drinks", "drinking", "thirst", "thirsty", "dehydration", "dehydrated", "hydrate", "hydration", "boil", "boiling", "purify", "purifying", "purification", "filter", "filtration", "disinfect", "disinfection", "bleach"],
+  ["fire", "fires", "burn", "burns", "burning", "scald", "scalds", "smoke", "flame", "flames", "stove", "stoves", "campfire"],
+  ["cold", "freezing", "hypothermia", "frostbite", "frozen", "shelter", "warm", "warmth", "blanket", "blankets"],
+  ["heat", "hot", "heatstroke", "overheating", "sunburn", "cooling", "cool"],
+  ["smoke", "carbon", "monoxide", "fumes", "fume", "co", "ventilation", "ventilate", "generator", "generators", "detector"],
+  ["sick", "sickness", "ill", "illness", "vomit", "vomiting", "diarrhea", "fever", "infect", "infected", "infection", "infections", "disease", "poison", "poisoning", "poisoned", "nausea"],
+  ["hurt", "injured", "injury", "injuries", "pain", "fracture", "broken", "sprain"],
+  ["breathe", "breathing", "breath", "airway", "choking", "cpr", "rescue", "respiration"],
+  ["snake", "snakebite", "snakes", "bite", "bites", "bitten", "spider", "scorpion", "rabies", "animal", "animals"],
+  ["power", "electricity", "electric", "solar", "battery", "batteries", "charger", "charge", "charging", "grid", "blackout"],
+  ["toilet", "latrine", "pee", "poop", "urine", "feces", "sanitation", "hygiene", "soap", "wash", "washing", "handwashing", "disposal"],
+  ["signal", "signaling", "signalling", "sos", "radio", "communication", "communications", "help", "emergency", "evacuate", "evacuation"],
+  ["baby", "babies", "infant", "infants", "child", "children", "kid", "kids", "breastfeeding", "formula", "pregnancy", "pregnant"],
+  ["lost", "afraid", "scared", "stress", "panic", "anxiety", "fear", "grief", "shock", "calm"]
+];
+
 const state = {
   index: null,
   manualById: new Map(),
@@ -77,6 +102,7 @@ const state = {
   loadingModel: false,
   loadPromise: null,
   generating: false,
+  busy: false,
   selectedTier: "balanced",
   cachedByTier: {},
   modelResolution: null,
@@ -218,6 +244,85 @@ function tokenize(text) {
   return tokens.filter((token) => token.length >= 2 && !SEARCH_STOPWORDS.has(token));
 }
 
+function stemToken(token) {
+  let word = token;
+  if (word.length > 4 && word.endsWith("ies")) {
+    word = `${word.slice(0, -3)}y`;
+  } else if (word.length > 3 && word.endsWith("s") && !/(ss|us|is)$/.test(word)) {
+    word = word.slice(0, -1);
+  }
+  if (word.length > 5 && word.endsWith("ing")) {
+    word = word.slice(0, -3);
+    if (/([bcdfghjklmnpqrstvwxyz])\1$/.test(word)) word = word.slice(0, -1);
+  } else if (word.length > 4 && word.endsWith("ed") && !word.endsWith("eed")) {
+    word = word.slice(0, -2);
+    if (/([bcdfghjklmnpqrstvwxyz])\1$/.test(word)) word = word.slice(0, -1);
+  } else if (word.length > 5 && word.endsWith("ion")) {
+    // infected / infection -> infect
+    word = word.slice(0, -3);
+  }
+  return word;
+}
+
+function tokenKeys(token) {
+  const stem = stemToken(token);
+  const keys = new Set([stem]);
+  // Lets "fire" match "firing": firing -> fir -> fire.
+  if (stem.length >= 3 && !stem.endsWith("e")) keys.add(`${stem}e`);
+  return keys;
+}
+
+function collectTokenKeys(text) {
+  const keys = new Set();
+  tokenize(text).forEach((token) => {
+    tokenKeys(token).forEach((key) => keys.add(key));
+  });
+  return keys;
+}
+
+function collectTokenCounts(text) {
+  const counts = new Map();
+  tokenize(text).forEach((token) => {
+    tokenKeys(token).forEach((key) => counts.set(key, (counts.get(key) || 0) + 1));
+  });
+  return counts;
+}
+
+function keysOverlap(a, b) {
+  for (const key of a) {
+    if (b.has(key)) return true;
+  }
+  return false;
+}
+
+function buildQueryInfo(query) {
+  const tokens = tokenize(query);
+  const seen = new Map();
+  tokens.forEach((token) => {
+    if (!seen.has(token)) seen.set(token, { term: token, weight: 1, original: true });
+  });
+  tokens.forEach((token) => {
+    const keys = tokenKeys(token);
+    QUERY_TERM_GROUPS.forEach((group) => {
+      if (!group.some((term) => keysOverlap(tokenKeys(term), keys))) return;
+      group.forEach((term) => {
+        if (!seen.has(term)) seen.set(term, { term, weight: 0.45, original: false });
+      });
+    });
+  });
+  const terms = Array.from(seen.values());
+  const phrase = normalizeText(query);
+  const phraseRegex = tokens.length > 1 && phrase.includes(" ")
+    ? new RegExp(`\\b${escapeRegExp(phrase)}\\b`, "i")
+    : null;
+  return {
+    tokens,
+    terms,
+    expansionTerms: terms.filter((entry) => !entry.original).map((entry) => entry.term),
+    phraseRegex
+  };
+}
+
 function formatMB(value) {
   const number = Number(value);
   return Number.isFinite(number) ? `${Math.round(number)} MB` : "size unknown";
@@ -311,7 +416,10 @@ async function loadIndex() {
         _titleLower: normalizeText(chunk.manual_title || ""),
         _sectionLower: normalizeText(chunk.section || ""),
         _textLower: normalizeText(chunk.text || ""),
-        _keywords: new Set(Array.isArray(chunk.keywords) ? chunk.keywords.map((word) => String(word).toLowerCase()) : [])
+        _titleKeys: collectTokenKeys(chunk.manual_title || ""),
+        _sectionKeys: collectTokenKeys(chunk.section || ""),
+        _keywordKeys: collectTokenKeys(Array.isArray(chunk.keywords) ? chunk.keywords.join(" ") : ""),
+        _textKeyCounts: collectTokenCounts(chunk.text || "")
       };
     });
 
@@ -357,83 +465,103 @@ function renderCategoryPills() {
   });
 }
 
-function scoreChunk(chunk, tokens, phrase) {
-  if (!tokens.length) return 0;
+function scoreChunk(chunk, queryInfo) {
+  if (!queryInfo.terms.length) return { score: 0, originalHits: 0 };
   let score = 0;
-  let matched = 0;
+  let originalHits = 0;
+  let matchedOriginals = 0;
 
-  for (const token of tokens) {
-    const stems = new Set([token]);
-    if (token.length > 4 && token.endsWith("s")) stems.add(token.slice(0, -1));
-    if (token.length > 6 && token.endsWith("ing")) stems.add(token.slice(0, -3));
-    if (token.length > 5 && token.endsWith("ed")) stems.add(token.slice(0, -2));
-    const stemList = Array.from(stems);
+  for (const entry of queryInfo.terms) {
+    const keys = tokenKeys(entry.term);
     let hit = 0;
-
-    if (stemList.some((stem) => chunk._titleLower.includes(stem))) hit += 6;
-    if (stemList.some((stem) => chunk._sectionLower.includes(stem))) hit += 3;
-    if (stemList.some((stem) => chunk._keywords.has(stem))) hit += 2;
+    if (keysOverlap(keys, chunk._titleKeys)) hit += 6;
+    if (keysOverlap(keys, chunk._sectionKeys)) hit += 3;
+    if (keysOverlap(keys, chunk._keywordKeys)) hit += 2;
 
     let textHits = 0;
-    for (const stem of stemList) {
-      let index = 0;
-      while ((index = chunk._textLower.indexOf(stem, index)) !== -1) {
-        textHits += 1;
-        index += stem.length;
-        if (textHits >= 12) break;
-      }
-    }
+    for (const key of keys) textHits += chunk._textKeyCounts.get(key) || 0;
     if (textHits > 0) hit += Math.min(textHits, 6);
-    if (hit > 0) matched += 1;
-    score += hit;
+    if (!hit) continue;
+
+    score += hit * entry.weight;
+    if (entry.original) {
+      originalHits += 1;
+      matchedOriginals += 1;
+    }
   }
 
-  if (phrase.length >= 3) {
-    if (chunk._titleLower.includes(phrase)) score += 8;
-    if (chunk._sectionLower.includes(phrase)) score += 4;
-    if (chunk._textLower.includes(phrase)) score += 3;
+  score += matchedOriginals * matchedOriginals * 2;
+  if (queryInfo.tokens.length && matchedOriginals === queryInfo.tokens.length) score += 8;
+  if (queryInfo.phraseRegex) {
+    if (queryInfo.phraseRegex.test(chunk._titleLower)) score += 8;
+    if (queryInfo.phraseRegex.test(chunk._sectionLower)) score += 4;
+    if (queryInfo.phraseRegex.test(chunk._textLower)) score += 3;
   }
-  score += matched * matched * 2;
-  if (matched === tokens.length) score += 8;
-  return score;
+  return { score, originalHits };
 }
 
 function retrieveChunks(query, limit) {
   const max = typeof limit === "number" ? limit : 3;
-  const tokens = tokenize(query);
-  if (!tokens.length || !state.searchChunks.length) return [];
-  const phrase = normalizeText(query);
+  const queryInfo = buildQueryInfo(query);
+  if (!queryInfo.tokens.length || !state.searchChunks.length) return [];
   const hits = [];
   for (const chunk of state.searchChunks) {
-    const score = scoreChunk(chunk, tokens, phrase);
-    if (score > 0) hits.push({ chunk, score });
+    const result = scoreChunk(chunk, queryInfo);
+    if (result.score > 0) hits.push({ chunk, score: result.score, originalHits: result.originalHits });
   }
   if (!hits.length) return [];
-  hits.sort((a, b) => (b.score - a.score) || (a.chunk._order - b.chunk._order));
-  const topScore = hits[0].score;
-  const selected = hits.filter((hit) => hit.score >= topScore * 0.22).slice(0, max);
+
+  // Prefer chunks that contain the user's exact words. Add synonym-only
+  // matches only when fewer than two exact hits exist.
+  const exactHits = hits.filter((hit) => hit.originalHits > 0);
+  const pool = exactHits.length >= 2
+    ? exactHits
+    : exactHits.concat(hits.filter((hit) => hit.originalHits === 0));
+  pool.sort((a, b) => {
+    const exactFirst = (b.originalHits > 0) - (a.originalHits > 0);
+    return exactFirst || (b.score - a.score) || (a.chunk._order - b.chunk._order);
+  });
+  const topScore = pool[0].score;
+  const selected = pool.filter((hit) => hit.score >= topScore * 0.22).slice(0, max);
   return selected.map((hit) => ({ ...hit.chunk, _score: Math.round(hit.score * 10) / 10 }));
+}
+
+function termPattern(tokens) {
+  const unique = Array.from(new Set(tokens
+    .map((token) => String(token || "").toLowerCase().trim())
+    .filter((token) => token.length > 0)))
+    .sort((a, b) => b.length - a.length);
+  if (!unique.length) return "";
+  return unique.map((term) => `${escapeRegExp(term)}(?:s|es|d|ed|ing|en|er|ers)?`).join("|");
 }
 
 function highlightSafe(text, tokens) {
   const escaped = escapeHtml(text);
-  const unique = Array.from(new Set(tokens.filter((token) => token.length > 0))).sort((a, b) => b.length - a.length);
-  if (!unique.length) return escaped;
-  const regex = new RegExp(`(${unique.map(escapeRegExp).join("|")})`, "gi");
+  const pattern = termPattern(tokens);
+  if (!pattern) return escaped;
+  const regex = new RegExp(`\\b(${pattern})\\b`, "gi");
   return escaped.replace(regex, "<mark>$1</mark>");
 }
 
-function makeSnippet(text, tokens) {
+function findTermIndex(text, tokens) {
+  const pattern = termPattern(tokens);
+  if (!pattern) return -1;
+  const regex = new RegExp(`\\b(?:${pattern})\\b`, "i");
+  const match = regex.exec(text);
+  return match ? match.index : -1;
+}
+
+function makeSnippet(text, tokens, extraTerms) {
   const clean = String(text || "")
     .replace(/^#{1,6}\s+/gm, "")
     .replace(/\*\*|__|`/g, "")
     .replace(/\s+/g, " ")
     .trim();
-  const lower = clean.toLowerCase();
-  let position = -1;
-  for (const token of tokens) {
-    const found = lower.indexOf(token);
-    if (found !== -1 && (position === -1 || found < position)) position = found;
+  let usedTerms = tokens || [];
+  let position = findTermIndex(clean, usedTerms);
+  if (position === -1 && extraTerms && extraTerms.length) {
+    usedTerms = extraTerms;
+    position = findTermIndex(clean, usedTerms);
   }
   let start = 0;
   if (position > 70) start = position - 70;
@@ -441,7 +569,7 @@ function makeSnippet(text, tokens) {
   let snippet = clean.slice(start, end);
   if (start > 0) snippet = `…${snippet}`;
   if (end < clean.length) snippet = `${snippet}…`;
-  return { text: snippet, html: highlightSafe(snippet, tokens) };
+  return { text: snippet, html: highlightSafe(snippet, usedTerms) };
 }
 
 function makeResultCard(manual, options) {
@@ -473,7 +601,7 @@ function makeResultCard(manual, options) {
   if (opts.chunk) {
     const snippet = document.createElement("span");
     snippet.className = "result-snippet";
-    const made = makeSnippet(opts.chunk.text, opts.tokens || []);
+    const made = makeSnippet(opts.chunk.text, opts.tokens || [], opts.extraTerms || []);
     snippet.innerHTML = made.html;
     card.appendChild(snippet);
   }
@@ -503,16 +631,16 @@ function makeResultCard(manual, options) {
 function runSearch() {
   if (!state.index) return;
   const query = state.query.trim();
-  const tokens = tokenize(query);
-  const phrase = normalizeText(query);
+  const queryInfo = buildQueryInfo(query);
+  const tokens = queryInfo.tokens;
   const started = performance.now();
   let scored = [];
 
   if (query && tokens.length) {
     for (const chunk of state.searchChunks) {
       if (state.activeCategory !== "all" && chunk.category !== state.activeCategory) continue;
-      const score = scoreChunk(chunk, tokens, phrase);
-      if (score > 0) scored.push({ chunk, score });
+      const result = scoreChunk(chunk, queryInfo);
+      if (result.score > 0) scored.push({ chunk, score: result.score });
     }
     scored.sort((a, b) => (b.score - a.score) || (a.chunk._order - b.chunk._order));
   }
@@ -560,7 +688,7 @@ function runSearch() {
   for (const item of display) {
     const manual = item.chunk._manual;
     if (!manual) continue;
-    fragment.appendChild(makeResultCard(manual, { chunk: item.chunk, tokens }));
+    fragment.appendChild(makeResultCard(manual, { chunk: item.chunk, tokens, extraTerms: queryInfo.expansionTerms }));
   }
   els.searchResults.appendChild(fragment);
 }
@@ -870,7 +998,7 @@ function loadWebLLM() {
   if (state.webllm) return Promise.resolve(state.webllm);
   if (!state.webllmPromise) {
     state.webllmError = "";
-    state.webllmPromise = import("https://esm.run/@mlc-ai/web-llm")
+    state.webllmPromise = import(WEBLLM_ESM_URL)
       .then((module) => {
         const api = module && typeof module.CreateMLCEngine === "function"
           ? module
@@ -1160,11 +1288,11 @@ function updateModelControls() {
   if (!els.cacheModelBtn) return;
   const tier = MODEL_TIERS[state.selectedTier];
   const gpuReady = state.gpuChecked && state.webgpu.available;
-  const aiAllowed = gpuReady && !state.searchOnly && !state.loadingModel && !state.generating;
+  const aiAllowed = gpuReady && !state.searchOnly && !state.loadingModel && !state.generating && !state.busy;
   const cached = Boolean(state.cachedByTier[state.selectedTier]);
   const loaded = Boolean(state.engine && state.loadedTier === state.selectedTier);
 
-  els.modelSelect.disabled = state.loadingModel || state.generating;
+  els.modelSelect.disabled = state.loadingModel || state.generating || state.busy;
   els.cacheModelBtn.disabled = !aiAllowed;
 
   let buttonText = "Download & Cache Model";
@@ -1174,6 +1302,8 @@ function updateModelControls() {
     buttonText = "AI Unavailable (WebGPU Fallback)";
   } else if (state.loadingModel) {
     buttonText = "Downloading / Loading…";
+  } else if (state.generating || state.busy) {
+    buttonText = "Preparing Answer…";
   } else if (cached && loaded) {
     buttonText = "Model Cached & Loaded";
   } else if (cached) {
@@ -1189,7 +1319,7 @@ function updateModelControls() {
     els.cacheModelBtn.title = "WebGPU is not available in this browser.";
   } else if (state.loadingModel) {
     els.cacheModelBtn.title = "The model is loading from browser storage or downloading.";
-  } else if (state.generating) {
+  } else if (state.generating || state.busy) {
     els.cacheModelBtn.title = "Wait for the current answer to finish.";
   } else if (cached) {
     els.cacheModelBtn.title = "Load the cached model into WebGPU; no download is needed.";
@@ -1213,9 +1343,9 @@ function updateModelControls() {
   }
 
   els.quickPrompts.querySelectorAll(".quick-btn").forEach((button) => {
-    button.disabled = state.generating;
+    button.disabled = state.generating || state.busy;
   });
-  els.chatSendBtn.disabled = state.generating;
+  els.chatSendBtn.disabled = state.generating || state.busy;
 }
 
 function updateChatModeUI() {
@@ -1250,6 +1380,9 @@ function updateChatModeUI() {
   } else if (state.generating) {
     pillText = "Writing answer…";
     pillClass = "pill pill-blue";
+  } else if (state.busy) {
+    pillText = "Preparing answer…";
+    pillClass = "pill pill-blue";
   } else if (loaded) {
     pillText = "AI ready";
     pillClass = "pill pill-green";
@@ -1271,6 +1404,10 @@ function updateChatModeUI() {
 }
 
 async function handleModelChange() {
+  if (state.busy || state.loadingModel) {
+    els.modelSelect.value = state.selectedTier;
+    return;
+  }
   const newTier = els.modelSelect.value;
   if (!MODEL_TIERS[newTier] || newTier === state.selectedTier) {
     els.modelSelect.value = state.selectedTier;
@@ -1324,7 +1461,7 @@ async function handleCacheClick() {
     showBanner("WebGPU is not available in this browser. Keyword search and manuals still work offline.", "warn");
     return;
   }
-  if (state.loadingModel) return;
+  if (state.loadingModel || state.busy) return;
 
   try {
     hideBanner();
@@ -1463,7 +1600,10 @@ function buildAgentMessages(userQuery, chunks) {
 
   return [
     { role: "system", content: system },
-    { role: "user", content: userQuery }
+    {
+      role: "user",
+      content: `${userQuery}\n\nReminder: use only the manual excerpts above. Give numbered steps. Put every WARNING: line first. Cite exact manual titles in square brackets. If the excerpts do not clearly cover this question, reply exactly: ${INSUFFICIENT_TEXT}`
+    }
   ];
 }
 
@@ -1505,8 +1645,20 @@ async function runSurvivalAgent(userQuery, onToken) {
 
 async function askQuestion(rawQuestion) {
   const question = String(rawQuestion || "").trim();
-  if (!question || state.generating) return;
+  if (!question || state.generating || state.busy) return;
+  state.busy = true;
+  updateModelControls();
+  updateChatModeUI();
+  try {
+    await answerQuestion(question);
+  } finally {
+    state.busy = false;
+    updateModelControls();
+    updateChatModeUI();
+  }
+}
 
+async function answerQuestion(question) {
   appendUserMessage(question);
   els.chatInput.value = "";
 
@@ -1626,8 +1778,16 @@ async function askQuestion(rawQuestion) {
       assistant.body.textContent = `${partial ? `${partial}\n\n` : ""}Stopped — search-only mode is ON.`;
     } else {
       assistant.root.remove();
-      showBanner(`AI generation failed: ${describeError(error)}. Keyword search and manuals still work.`, "error");
-      appendFallbackAnswer(`The local AI model could not finish (${describeError(error)}). Showing manual matches instead:`, question);
+      // Drop the failed engine so the next question loads a clean one.
+      await unloadEngine();
+      const engineStopped = /disposed|device.*lost|device.*hung/i.test(String((error && error.message) || error || ""));
+      const reason = engineStopped
+        ? "The local AI engine stopped unexpectedly. It was reset and will reload on your next question."
+        : `The local AI model could not finish (${describeError(error)}).`;
+      showBanner(engineStopped
+        ? "The local AI engine stopped unexpectedly. It was reset; keyword search and manuals still work."
+        : `AI generation failed: ${describeError(error)}. Keyword search and manuals still work.`, "error");
+      appendFallbackAnswer(`${reason} Showing manual matches instead:`, question);
     }
   } finally {
     state.generating = false;
@@ -1640,7 +1800,7 @@ async function askQuestion(rawQuestion) {
 
 function handleChatSubmit(event) {
   event.preventDefault();
-  if (state.generating) return;
+  if (state.generating || state.busy) return;
   const question = els.chatInput.value.trim();
   if (!question) {
     els.chatInput.focus();
@@ -1772,7 +1932,7 @@ function bindEvents() {
   els.chatInput.addEventListener("keydown", (event) => {
     if (event.key === "Enter" && !event.shiftKey && !event.isComposing) {
       event.preventDefault();
-      if (state.generating) return;
+      if (state.generating || state.busy) return;
       if (typeof els.chatForm.requestSubmit === "function") {
         els.chatForm.requestSubmit();
       } else {
@@ -1783,7 +1943,7 @@ function bindEvents() {
 
   els.quickPrompts.addEventListener("click", (event) => {
     const button = event.target.closest(".quick-btn");
-    if (!button || button.disabled || state.generating) return;
+    if (!button || button.disabled || state.generating || state.busy) return;
     const prompt = button.dataset.prompt || button.textContent.trim();
     askQuestion(prompt);
   });
