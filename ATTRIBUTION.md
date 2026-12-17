@@ -1,8 +1,8 @@
 # Attribution and Source Policy
 
-All field guides, Pals, and code in this repository are original work. Facts
-are summarized from the sources below. No third-party PDFs, logos, or long
-quotes are stored in this repository.
+All field guides, PWA code, and scripts in this repository are original work.
+Facts are summarized from the sources below. No third-party PDFs, logos, or
+long quotes are stored in this repository.
 
 The user requested the most useful current information regardless of site
 wording. This project still follows a simple rule: **facts and links are
@@ -83,7 +83,7 @@ and general disaster-behavior research. Modern safety notes are original.
 
 ## License summary
 
-- Repository code, Pals, and original guides: MIT (see `LICENSE`).
+- Repository PWA code and original guides: MIT (see `LICENSE`).
 - Third-party sources keep their own terms. A link or summary here does not
   relicense them.
 - If you reuse this repository, keep this file and the credit lines.

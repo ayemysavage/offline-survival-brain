@@ -22,4 +22,5 @@ traditional public-domain craft knowledge.
 - **Waxed dental floss** is strong repair thread for gear and buttons.
 
 **Out of scope:** weapons, traps meant to harm people, explosives, lock
-bypassing, mains wiring, and gas appliance repair. This Pal refuses those.
+bypassing, mains wiring, and gas appliance repair. This guide does not cover
+those.

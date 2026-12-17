@@ -1,15 +1,15 @@
 # Offline Survival Brain
 
-An offline emergency brain for **PocketPal AI** on iPhone and Android, with
-an optional **laptop RAG bridge** for `llama-server`. It includes 6 strict
-PocketPal Pals, 28 field guides in 7 categories, source and copyright notes,
-and scripts to fetch permitted manuals and compact guides for context.
+Offline Survival Brain is a pure offline **Progressive Web App (PWA)** for
+phones and laptops. It has zero backend: no server code, no accounts, no API
+keys, and no install. It currently includes 28 original field guides in 7
+categories, source and copyright notes, and simple scripts so you can add more
+guides.
 
-It also ships a second, standalone **Offline Web App / Mobile PWA** in
-`web-app/` with zero backend. Instant keyword search works immediately and
-needs no AI; an optional sub-1B in-browser model runs on the CPU with
-Transformers.js and SmolLM2 (ONNX Runtime WebAssembly) after a one-time
-download. It runs entirely on the CPU.
+Keyword search and the manual reader work immediately and offline. An optional
+small in-browser AI model runs on the CPU with Transformers.js and SmolLM2
+(ONNX Runtime WebAssembly) after a one-time download. Everything runs in the
+browser.
 
 **Built for the real world, not the apocalypse fantasy.** The knowledge base
 covers trauma medicine, water and sanitation, shelter and fire, food and
@@ -27,38 +27,14 @@ mixes current 2026 guidance with practical, lesser-known field skills.
 
 | Path | What it is |
 |---|---|
-| `pals/` | 6 PocketPal v2.0 Pal presets with strict safety-first rules |
-| `knowledge-base/` | 28 original field guides + category indexes, updated 2026-12-16 |
-| `desktop-server/` | Local RAG proxy and start scripts for macOS, Linux, and Windows |
-| `web-app/` | Standalone offline Web App / Mobile PWA: instant search plus optional CPU-only Transformers.js + SmolLM2 AI |
-| `web-app-offline.zip` | Ready-to-share archive of `web-app/` for local offline use |
-| `scripts/` | Source manifest, safe manual fetcher, context/JSONL builder, web index builder |
-| `ATTRIBUTION.md` | Sources, licenses, and what is not copied |
-| `LICENSE` | MIT license for this repository's original work |
+| [`web-app/`](web-app/) | Complete standalone PWA: instant search, manual reader, and optional CPU-only Transformers.js + SmolLM2 AI |
+| [`web-app-offline.zip`](web-app-offline.zip) | Ready-to-share archive of `web-app/` for local offline use |
+| [`knowledge-base/`](knowledge-base/) | Currently 28 original field guides + category indexes, updated 2026-12-16 |
+| [`scripts/`](scripts/) | Guide maker, index/zip builder, source manifest, and safe source fetcher |
+| [`ATTRIBUTION.md`](ATTRIBUTION.md) | Sources, licenses, and what is not copied |
+| [`LICENSE`](LICENSE) | MIT license for this repository's original work |
 
-### Choose an offline method
-
-| Method | Best for | AI | Setup |
-|---|---|---|---|
-| **Method 1: PocketPal AI (Native GGUF App)** | Phones with the native app and a GGUF model | Local PocketPal model (1B-12B) | Install app, load GGUF, import Pals |
-| **Method 2: Offline Web App / Mobile PWA** | Any modern phone or laptop browser; zero install or backend | Optional CPU-only Transformers.js + SmolLM2 360M (4-bit ONNX, about 272 MB); keyword search always works | Open GitHub Pages or extract `web-app-offline.zip` and run a launcher |
-
-### The 6 Pals
-
-| File | Use it for |
-|---|---|
-| `pals/01-trauma-medic-pal.json` | Bleeding, airway, CPR, burns, wounds, austere first aid |
-| `pals/02-water-shelter-pal.json` | Water treatment, storage, sanitation, shelter, fire, CO |
-| `pals/03-foraging-food-pal.json` | Food safety, wild food, foraging, preservation, diets |
-| `pals/04-comms-power-pal.json` | Radio, mesh, satellite SOS, offline apps, solar, batteries, repair |
-| `pals/05-tools-crafting-pal.json` | Tools, sharpening, knots, lashings, sewing, field crafts |
-| `pals/06-people-community-pal.json` | Stress, psychological first aid, groups, conflict, scams, mutual aid |
-
-Each Pal uses `temperature: 0.1`, `top_p: 0.85`, and repeat penalty `1.15`.
-All use the same fallback when a fact is not supported:
-`INSUFFICIENT DATA — DO NOT GUESS`.
-
-### The 7 knowledge base categories
+## The 7 knowledge base categories
 
 | Folder | Guides |
 |---|---|
@@ -74,92 +50,19 @@ Each guide starts with danger signs, then numbered actions, mistakes to
 avoid, lesser-known tips, and limits. Every file has source citations and a
 confidence tag in its frontmatter.
 
-## Method 1: PocketPal AI (Native GGUF App)
+## What the PWA does
 
-PocketPal AI is the native GGUF option for iPhone and Android. It needs no
-web browser and no local server for phone-only chat.
+### Works without AI
 
-### 1. Install PocketPal AI
-
-- iPhone/iPad: [App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498)
-- Android: [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai)
-- Source and releases: [a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)
-
-Core offline chat is free. The App Store and Google Play builds offer an
-optional one-time **PocketPal Plus** purchase for hands-free voice and the
-local API server. Builds from source, and the GitHub APK after v1.23.0,
-include the Plus features. You do not need Plus for offline text chat or
-for Pals.
-
-### 2. Get a GGUF model (not stored in this repo)
-
-Pick a Q4_K_M model that fits your RAM. Leave room for the app and context:
-a 4 GB phone runs best with a 1B model; 6-8 GB phones handle a 4B model.
-
-| Device | Model | Direct file | Size (about) | Context |
-|---|---|---|---|---|
-| Phone, 4 GB RAM | Gemma 3 1B IT | [gemma-3-1b-it-Q4_K_M.gguf](https://huggingface.co/unsloth/gemma-3-1b-it-GGUF/resolve/main/gemma-3-1b-it-Q4_K_M.gguf) | 0.8 GB | 4096 |
-| Phone, 6-8 GB RAM | Gemma 3 4B IT | [gemma-3-4b-it-Q4_K_M.gguf](https://huggingface.co/unsloth/gemma-3-4b-it-GGUF/resolve/main/gemma-3-4b-it-Q4_K_M.gguf) | 2.5 GB | 4096 |
-| Phone, 6-8 GB RAM | Qwen3 4B Instruct 2507 | [Qwen3-4B-Instruct-2507-Q4_K_M.gguf](https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf) | 2.5 GB | 4096 |
-| Laptop, 16 GB RAM | Qwen3 8B | [Qwen3-8B-Q4_K_M.gguf](https://huggingface.co/unsloth/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q4_K_M.gguf) | 5 GB | 8192 |
-| Laptop, 16 GB RAM | Gemma 3 12B IT | [gemma-3-12b-it-Q4_K_M.gguf](https://huggingface.co/unsloth/gemma-3-12b-it-GGUF/resolve/main/gemma-3-12b-it-Q4_K_M.gguf) | 7.3 GB | 8192 |
-
-The non-thinking 4B models are recommended for fast, short emergency answers.
-Check each model's license and the model card before use. Gemma has its own
-license; Qwen models are Apache 2.0.
-
-**Load the model**
-
-1. Open PocketPal, tap the menu (☰) → **Models**.
-2. Tap **+** to add a local file, or search Hugging Face inside the app.
-3. Tap **Load**, then open the model's settings and set **context size
-   (`n_ctx`)** to 4096 on a phone or 8192 on a laptop. Larger uses more RAM.
-4. Keep the model file on your phone. Turn on airplane mode and send a test
-   message to confirm offline chat works.
-
-### 3. Import the Pals
-
-1. Copy the JSON files from `pals/` to your phone (Files app, AirDrop, USB,
-   or cloud drive before you go offline).
-2. Open PocketPal → **Pals** screen → tap the **Import pals** button at the
-   top right. Pick one JSON file at a time.
-3. To import all six at once, put the six JSON objects inside one JSON array
-   (`[ {...}, {...} ]`) and import that file. PocketPal accepts one object or
-   an array of Pals.
-4. Select a Pal in a chat. If the app asks for a model, pick your loaded
-   local model. The temperature, top-p, and repeat penalty in the Pal are
-   applied from `generation_settings`.
-
-### 4. Use the guides on the phone
-
-Offline models do not know these guides unless you give them the text. To get
-exact numbers (bleach drops, boil times, compression depth, temperatures),
-paste the relevant guide into the chat when your PocketPal version supports
-text or file attachments. Ask a specific question and tell the Pal to answer
-from the supplied reference.
-
-Each guide is short enough to fit most phone contexts. The laptop RAG bridge
-below does the retrieval automatically.
-
-## Method 2: Offline Web App / Mobile PWA (GitHub Pages or web-app-offline.zip)
-
-A second, standalone option lives in `web-app/`. It has **zero backend**:
-no server code, no accounts, no API keys, and no pip or npm installs to run.
-The app shell and `data/survival-index.json` are pre-cached by a service
-worker, so after the first load the app opens in Airplane Mode and can be
-added to a phone's Home Screen (`display: "standalone"`).
-
-### What works without AI
-
-- Instant keyword search across 28 manuals (112 section chunks, 7 categories)
-  using the pre-built `web-app/data/survival-index.json`. Matching uses whole
-  words, so "eat" does not match "heat" or "leather".
+- Instant keyword search across all guides using the pre-built
+  `web-app/data/survival-index.json`. Matching uses whole words, so "eat"
+  does not match "heat" or "leather".
 - Category filter pills and a full offline manual reader with Danger signs /
   warnings and source metadata. Tap any result or manual card to open it.
 - Search and reading work in any modern browser, even before the AI model is
   downloaded or if the model fails to load. A clear non-blocking banner
   explains the fallback, and chat answers show direct excerpts from the top
-  matching manuals instead of only listing links.
+  matching guides instead of only listing links.
 - Before the one-time model download, chat questions show direct manual
   excerpts from the top matching guides. After it, chat writes short answers
   from those excerpts on the CPU and keeps the model cached for offline use.
@@ -168,8 +71,8 @@ added to a phone's Home Screen (`display: "standalone"`).
 
 - **Engine:** Transformers.js (`@huggingface/transformers` 4.3.2) bundled
   locally with the ONNX Runtime Web 1.31 CPU/WebAssembly build and vendored in
-  `web-app/vendor/transformers/`. There is no CDN dependency;
-  the runtime is pre-cached by the service worker.
+  `web-app/vendor/transformers/`. There is no CDN dependency; the runtime is
+  pre-cached by the service worker.
 - **Model:** `SmolLM2-360M-Instruct-ONNX` with `q4f16` weights (file
   `onnx/model_q4f16.onnx`, about 272 MB). Download once while online by tapping
   **Download & Cache Model**. A live progress bar shows the one-time download
@@ -216,6 +119,22 @@ for offline use. A physical iPhone and a full Airplane Mode reload were not
 available in the build environment; real iPhone speed, memory limits, and iOS
 storage behavior may vary by model and iOS version.
 
+## Run or install the PWA
+
+### Open it via GitHub Pages
+
+- Live app: `https://ayemysavage.github.io/offline-survival-brain/web-app/`
+- The repository Pages source is **`main` branch / root (`/`)**. To enable or
+  redeploy it yourself: **Settings -> Pages -> Build and deployment -> Deploy
+  from a branch -> `main` / `/`**, then open the `/web-app/` path above.
+- You can also copy the `web-app/` folder to any static HTTPS host. All paths
+  are relative, so it works at a domain root or a project subpath.
+- On a phone, open the Pages URL in Chrome or Safari and choose **Add to Home
+  Screen / Install app** for the standalone PWA. Open it once online so the
+  service worker caches the app shell, index, and the Transformers.js CPU
+  runtime. Download the model from the page if you want offline AI: tap
+  **Download & Cache Model** once while online.
+
 ### Run it from `web-app-offline.zip` (local, no GitHub Pages)
 
 1. Download `web-app-offline.zip` from the repository root and extract it.
@@ -237,124 +156,141 @@ storage behavior may vary by model and iOS version.
    the browser; nothing is uploaded. Connect once online before going to
    Airplane Mode so the app shell and CPU runtime are cached.
 
-### Open it via GitHub Pages
+## Add or extend the knowledge base
 
-- Live app: `https://ayemysavage.github.io/offline-survival-brain/web-app/`
-- The repository Pages source is **`main` branch / root (`/`)**. To enable or
-  redeploy it yourself: **Settings -> Pages -> Build and deployment -> Deploy
-  from a branch -> `main` / `/`**, then open the `/web-app/` path above.
-- You can also copy the `web-app/` folder to any static HTTPS host. All paths
-  are relative, so it works at a domain root or a project subpath.
-- On a phone, open the Pages URL in Chrome or Safari and choose **Add to Home
-  Screen / Install app** for the standalone PWA. Open it once online so the
-  service worker caches the app shell, index, and the Transformers.js CPU
-  runtime. Download the model from the page if you want offline AI: tap
-  **Download & Cache Model** once while online.
+The PWA builds its search and AI excerpts from Markdown/text files in
+`knowledge-base/`. You do not need to edit the web app to add a guide, a whole
+new category, or a new source.
 
-### Rebuild the search index
+### Quick method: create a guide from the template
+
+From the repository root, run:
+
+```bash
+python3 scripts/new_guide.py
+```
+
+It lists the existing categories and asks for a title, category (choose a
+number or type a new folder name such as `08-weather`), file name, and
+sources. It creates a new guide with the right frontmatter and sections. For a
+new category, it also creates the category folder and its `README.md`.
+
+You can also pass flags for a non-interactive run:
+
+```bash
+python3 scripts/new_guide.py \
+  --category 02-water-sanitation \
+  --title "Water Filters" \
+  --slug 05-water-filters \
+  --source "CDC: Water Treatment" \
+  --source "EPA: Emergency Disinfection"
+```
+
+Then edit the new file and replace the placeholder text with checked facts and
+real sources.
+
+### Manual method: add or copy a guide
+
+1. Put a `.md` or `.txt` file inside an existing category folder, for example
+   `knowledge-base/02-water-sanitation/05-water-filters.md`.
+   You can also copy an existing guide as a starting point.
+2. Start the file with frontmatter and an H1 title:
+
+   ```markdown
+   ---
+   title: Water Filters — Field Methods
+   category: 02-water-sanitation
+   updated: 2026-12-17
+   confidence: medium
+   sources:
+     - "CDC: Water Treatment"
+     - "EPA: Emergency Disinfection of Drinking Water"
+   ---
+
+   # Water Filters — Field Methods
+
+   ## Danger signs
+
+   - List warning signs here.
+
+   ## Do this now
+
+   1. Write numbered actions with exact numbers and units only when a source
+      supports them.
+
+   ## Do not
+
+   - List common mistakes.
+
+   ## Lesser-known
+
+   - Add practical details.
+
+   ## Limits
+
+   - Say when to get expert help.
+   ```
+
+3. Keep `## Danger signs` near the top. The PWA uses those bullets for the
+   warning box and gives the assistant these lines first. The builder accepts
+   any `##` sections, but the standard sections are: Danger signs, Do this now,
+   Do not, Lesser-known, Limits, and Sources.
+4. Set `category` to the folder name. Set `updated` to the review date
+   (`YYYY-MM-DD`) and `confidence` to `high`, `medium`, or `low`.
+5. Size: aim for short sections. The builder splits long sections into chunks
+   of about 1,000 characters, so smaller sections give better search results.
+
+### Add a new category
+
+Use a numbered folder name so it sorts after the existing categories, for
+example `knowledge-base/08-weather/`. Add a `README.md` whose first line is the
+display name, for example `# 08 — Weather and Floods`. The PWA reads that
+heading for the category pill and filter. The quick guide maker does this for
+you when you type a new folder name.
+
+### Rebuild the index and zip
+
+After adding or editing any guide, run one command from the repository root:
 
 ```bash
 python3 scripts/build_survival_index.py
 ```
 
-This uses only Python standard library modules (`os`, `json`, `re`,
-`pathlib`), auto-detects Markdown/text manuals in `knowledge-base/`, extracts
-titles/categories/warnings, chunks the text into ~1,000-character segments,
-and rewrites `web-app/data/survival-index.json`. Run it again whenever you add
-or edit a guide.
+This uses only Python 3 standard library modules (no `pip` or `npm`). It:
 
-## Optional: laptop RAG bridge with llama-server
+- scans all guides in `knowledge-base/` (except `README.md` files and
+  `knowledge-base/raw/`),
+- extracts titles, categories, warnings, sources, and search keywords,
+- rewrites `web-app/data/survival-index.json`, and
+- refreshes `web-app-offline.zip` so the shareable archive has the new index.
 
-Stock `llama-server` does not retrieve documents. This proxy adds a small
-offline BM25 retriever: it finds the top guides for the last user message,
-adds them to the system prompt, and forwards the request to `llama-server`.
-The model answers with citations like `[1]`, `[2]` and keeps its Pal rules.
-Streaming SSE responses pass straight through.
+The command prints guide warnings if a file is missing frontmatter fields, has
+a category that does not match its folder, or has no Danger signs. Fix those
+warnings and run it again. Use `--no-zip` if you want to rebuild only the
+index: `python3 scripts/build_survival_index.py --no-zip`.
 
-```
-Phone (PocketPal)  ->  Wi-Fi  ->  rag_proxy.py :8080  ->  llama-server :9931
-                                        |
-                                        +--> knowledge-base guides (BM25)
-```
+### Test and publish your change
 
-### 1. Start llama-server on the laptop
+1. Open the live PWA or run the local launcher from `web-app/`.
+2. Search for a phrase from your new guide and open the manual card.
+3. Ask the AI a question about the new guide (the model needs its one-time
+   download first).
+4. Publish the updated files (`web-app/data/survival-index.json`,
+   `web-app-offline.zip`, and the changed guide files). When the PWA is online,
+   its service worker fetches `data/survival-index.json` from the network first,
+   so the new guide appears on the next online open without reinstalling the
+   app. Offline, it uses the last cached copy.
+5. If you change app files (`index.html`, `app.js`, `styles.css`, `ai-worker.js`,
+   or the vendor runtime), bump `VERSION` in `web-app/sw.js` so installed PWAs
+   replace their cached app shell.
 
-Install [llama.cpp](https://github.com/ggml-org/llama.cpp) and use a model
-from the table above. Example:
+### Optional: add plain-language search words
 
-```bash
-llama-server -m models/Qwen3-8B-Q4_K_M.gguf \
-  --host 127.0.0.1 --port 9931 -c 8192 --alias survival-laptop
-```
+Exact words in a new guide are searchable immediately. If a new topic uses
+words people may not type, add a related word group to `QUERY_TERM_GROUPS` near
+the top of `web-app/app.js`, then bump `VERSION` in `web-app/sw.js`.
 
-- Keep llama-server on `127.0.0.1`; only the proxy is exposed to the LAN.
-- Use `-c 8192` or more. The proxy adds about 3,000-3,700 tokens of context.
-- This example runs on the CPU. Add `-ngl` only if your build supports it and
-  you want to offload layers; it is not needed.
-
-### 2. Start the proxy
-
-**macOS / Linux**
-
-```bash
-chmod +x desktop-server/start-local-server.sh
-./desktop-server/start-local-server.sh --lan
-```
-
-**Windows PowerShell**
-
-```powershell
-.\desktop-server\start-local-server.ps1 --lan
-```
-
-If PowerShell blocks scripts, run:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\desktop-server\start-local-server.ps1 --lan
-```
-
-The first run creates `desktop-server/.venv` and installs `qrcode` (QR) and
-`pypdf` (PDF extraction). On first `--lan` run the proxy generates an API key,
-saves it to `desktop-server/api-key.txt` (ignored by git), and prints:
-
-- the phone URL, for example `http://192.168.1.50:8080`
-- the API key
-- a QR code in the terminal and in `desktop-server/logs/connect-qr.svg`
-  (PNG too if imaging support is installed)
-
-The QR contains the URL only, never the API key. Both devices must be on the
-same trusted Wi-Fi. Allow Python through the firewall if prompted. Some
-routers block device-to-device traffic ("AP isolation" or "guest network");
-turn that off or use a phone hotspot on the laptop instead.
-
-### 3. Connect PocketPal to the proxy
-
-1. In PocketPal open **Models** → **+** → **Add Remote Model**.
-2. Scan the QR, or enter the base URL `http://<laptop-ip>:8080` (do not add
-   `/v1`; PocketPal adds it and strips a trailing `/v1` if present).
-3. If PocketPal shows a server type, pick **llama.cpp** (the proxy advertises
-   `Server: llama.cpp` for auto-detection and proxies `/props`). PocketPal
-   v1.20.0 or newer is needed for QR scanning. Current release at build
-   time: v1.25.1.
-4. Paste the API key from the terminal or `desktop-server/api-key.txt`.
-5. Fetch/select the model alias (for example `survival-laptop`), then chat.
-   Pick a Pal and ask a question. The proxy injects reference excerpts on
-   every turn when matches are found.
-
-**Security:** never port-forward this proxy to the internet. `--lan` binds
-`0.0.0.0` only with a required API key. For local testing without a phone,
-run `python3 desktop-server/rag_proxy.py` (binds `127.0.0.1:8080`, no key).
-Use `--port` and `--upstream` to change defaults. Stop with Ctrl+C.
-
-### Manual checks
-
-```bash
-curl -s http://127.0.0.1:8080/health
-curl -s -H "Authorization: Bearer $(cat desktop-server/api-key.txt)" \
-  http://127.0.0.1:8080/v1/models
-```
-
-## Tools for updating and compacting sources
+## Tools for updating sources
 
 ```bash
 # List all sources, rights status, and links
@@ -364,27 +300,14 @@ python3 scripts/fetch_public_manuals.py
 python3 scripts/fetch_public_manuals.py --id tc4-02.3-2015
 python3 scripts/fetch_public_manuals.py --all
 python3 scripts/fetch_public_manuals.py --verify
-
-# Compact guides (and PDFs with pypdf) into section-aware ~2,000-token JSONL chunks
-python3 scripts/compress_for_context.py
-python3 scripts/compress_for_context.py knowledge-base/raw/FM_21-76_Survival_1992.pdf
-
-# Rebuild the offline Web App search index from knowledge-base/
-python3 scripts/build_survival_index.py
 ```
 
 - The fetcher uses the allowlist in `scripts/sources.json`, rejects link-only
   and restricted items, saves SHA-256 checksums in
   `knowledge-base/raw/checksums.json`, and keeps raw PDFs out of git.
-- PDF mode needs `pypdf`: use `desktop-server/.venv/bin/python` after the
-  start script runs once, or `pip install pypdf`. Markdown mode works with
-  plain Python.
-- `compress_for_context.py` removes repeated headers/footers and page numbers,
-  compacts Markdown tables, chunks at headings up to 2,000 estimated tokens
-  with 200-token overlap for long sections, and embeds source/date/confidence
-  provenance in every chunk. Output defaults to
-  `desktop-server/index/chunks.jsonl` (ignored by git). If that index is
-  missing, the proxy builds an in-memory index from the Markdown guides.
+- Downloaded files in `knowledge-base/raw/` are reference material only. The
+  PWA does not index PDFs. Read them, write or update a short Markdown guide in
+  the matching category folder, then run the index builder again.
 - Some official sites block automated downloads from some networks (for
   example, ready.gov or army.mil may return 403/timeouts). The script reports
   failures and continues; open the link in a browser and download manually
@@ -448,21 +371,18 @@ See [`ATTRIBUTION.md`](ATTRIBUTION.md) for the full source table and
 
 - This repo is for offline education and backup use. Local emergency
   numbers and local laws override anything here.
-- No model is perfect. The Pals are instructed to say
-  `INSUFFICIENT DATA — DO NOT GUESS` when a number, dose, identification, or
-  fact is not supported by the supplied reference. Test your setup before
-  you rely on it.
-- In development, the proxy was checked with a mock OpenAI-compatible
-  upstream; it still needs a real-world test with your `llama-server` and
-  phone.
+- No model is perfect. The assistant is instructed to say
+  `INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS` when a number, dose,
+  identification, or fact is not supported by the supplied excerpts. Test your
+  setup before you rely on it.
 - Download actual model files and permitted PDFs on a normal connection
-  before an outage. Keep the repo, Pals, maps, and offline references
+  before an outage. Keep the repo, guides, maps, and offline references
   updated a few times a year.
 - The web app's AI is optional. Browser storage limits and CPU speed vary by
   device and browser; keyword search and manual reading always work without
   the AI model. The first model download needs an internet connection. Test
   Airplane Mode after downloading. CPU inference is slow and can be stopped by
-  iOS if memory runs low; direct manual excerpts still work. The sub-1B model is
-  a small helper and can miss details, so always read the cited manual.
+  iOS if memory runs low; direct manual excerpts still work. The model is a
+  small helper and can miss details, so always read the cited manual.
   SmolLM2 model weights are Apache 2.0; Transformers.js is Apache 2.0 and ONNX
   Runtime Web is MIT (licenses included in `web-app/vendor/transformers/`).

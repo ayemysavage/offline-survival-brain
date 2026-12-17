@@ -2221,7 +2221,7 @@
    "category": "05-radio-solar-repair",
    "category_name": "Radio, Solar, and Repair",
    "section": "Do this now + Do not",
-   "text": "4. **In a real emergency:** go outdoors with a clear sky view. Open the\n   SOS screen and follow the prompts. Point the phone at the satellite\n   as shown. Keep still, answer the questions briefly, and share your\n   location and what you need. Keep the phone on.\n\n5. **Save an offline library.** Use Kiwix to store Wikipedia, WikiMed,\n   or other ZIM files on the phone or SD card. Add this repo, your Pals,\n   and important PDFs.\n\n6. **Protect your accounts offline.** Save two-factor backup codes on\n   paper or an encrypted offline USB drive. SMS codes fail without\n   cellular service.\n\n7. **Keep printed essentials:** emergency contacts, medicines list,\n   allergies, insurance, copies of ID, and a meeting plan. Put paper in\n   a waterproof bag.\n\n8. **Save battery.** Lower brightness, close apps, use airplane mode\n   when not needed, and keep a charged power bank.\n\n## Do not\n\n- Do not test satellite SOS by sending a false emergency. Use demo mode.\n\n- Do not assume a satellite call works through trees, buildings, or\n  thick cloud.",
+   "text": "4. **In a real emergency:** go outdoors with a clear sky view. Open the\n   SOS screen and follow the prompts. Point the phone at the satellite\n   as shown. Keep still, answer the questions briefly, and share your\n   location and what you need. Keep the phone on.\n\n5. **Save an offline library.** Use Kiwix to store Wikipedia, WikiMed,\n   or other ZIM files on the phone or SD card. Add this repo, your saved\n   notes, and important PDFs.\n\n6. **Protect your accounts offline.** Save two-factor backup codes on\n   paper or an encrypted offline USB drive. SMS codes fail without\n   cellular service.\n\n7. **Keep printed essentials:** emergency contacts, medicines list,\n   allergies, insurance, copies of ID, and a meeting plan. Put paper in\n   a waterproof bag.\n\n8. **Save battery.** Lower brightness, close apps, use airplane mode\n   when not needed, and keep a charged power bank.\n\n## Do not\n\n- Do not test satellite SOS by sending a false emergency. Use demo mode.\n\n- Do not assume a satellite call works through trees, buildings, or\n  thick cloud.",
    "keywords": [
     "offline",
     "satellite",
@@ -2235,7 +2235,7 @@
     "accounts"
    ],
    "id": "05-radio-solar-repair-02-satellite-offline-apps-c02",
-   "chars": 1041
+   "chars": 1048
   },
   {
    "manual_id": "05-radio-solar-repair/02-satellite-offline-apps",

@@ -1,6 +1,0 @@
-# Offline RAG proxy + context builder
-# rag_proxy.py itself uses only the Python standard library. qrcode is optional
-# for the --lan mode QR code. pypdf is needed only by scripts/compress_for_context.py
-# for PDF extraction.
-qrcode>=7.4,<9
-pypdf>=4.0,<7

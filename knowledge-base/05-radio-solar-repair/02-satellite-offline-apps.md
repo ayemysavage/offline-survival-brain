@@ -37,8 +37,8 @@ sources:
    as shown. Keep still, answer the questions briefly, and share your
    location and what you need. Keep the phone on.
 5. **Save an offline library.** Use Kiwix to store Wikipedia, WikiMed,
-   or other ZIM files on the phone or SD card. Add this repo, your Pals,
-   and important PDFs.
+   or other ZIM files on the phone or SD card. Add this repo, your saved
+   notes, and important PDFs.
 6. **Protect your accounts offline.** Save two-factor backup codes on
    paper or an encrypted offline USB drive. SMS codes fail without
    cellular service.

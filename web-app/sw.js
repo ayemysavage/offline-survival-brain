@@ -3,7 +3,7 @@
  * runtime so search and AI run without a network. Model weights are cached in
  * browser storage by Transformers.js ("osb-transformers-cache").
  */
-const VERSION = "offline-survival-v5";
+const VERSION = "offline-survival-v6";
 const SHELL_CACHE = VERSION + "-shell";
 const PRECACHE_REQUIRED = [
   "./",
@@ -115,8 +115,36 @@ self.addEventListener("fetch", (event) => {
     }
   }
 
-  // Same-origin app assets, worker, runtime, and survival index: cache-first with runtime fill.
+  // Same-origin app assets, worker, runtime, and survival index.
   if (url.origin === self.location.origin) {
+    const indexUrl = new URL("./data/survival-index.json", self.location.href).href;
+    const indexParsed = new URL(indexUrl);
+    const isSurvivalIndex = url.origin === indexParsed.origin && url.pathname === indexParsed.pathname;
+    if (isSurvivalIndex) {
+      // Network-first for the knowledge base index: online users get new guides
+      // on the next open; offline users get the last cached index.
+      event.respondWith((async () => {
+        try {
+          const response = await fetch(request, { cache: "no-store" });
+          if (response && response.ok) {
+            const body = await response.clone().arrayBuffer();
+            const cache = await caches.open(SHELL_CACHE);
+            await cache.put(indexUrl, new Response(body, { status: 200, headers: response.headers }));
+          }
+          return response;
+        } catch (error) {
+          const cached = await caches.match(indexUrl);
+          if (cached) return cached;
+          return new Response(JSON.stringify({ error: "Offline and survival index is not cached yet." }), {
+            status: 503,
+            headers: { "Content-Type": "application/json; charset=utf-8" }
+          });
+        }
+      })());
+      return;
+    }
+
+    // Cache-first with runtime fill for the app shell, worker, and runtime files.
     event.respondWith((async () => {
       const cached = await caches.match(request);
       if (cached) return cached;

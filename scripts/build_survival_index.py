@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
-"""Build web-app/data/survival-index.json from the offline knowledge base.
+"""Build the PWA search index and refresh the offline app zip.
 
-Uses ONLY Python standard library modules: os, json, re, pathlib.
-No pip installs are required.
+Uses ONLY Python standard library modules. No pip installs are required.
 
 The builder auto-detects Markdown/text survival manuals under knowledge-base/
 (ignoring knowledge-base/raw and index README files), extracts each manual's
@@ -10,18 +9,27 @@ title, category, frontmatter metadata and Danger signs (warnings), then splits
 the text into section-aware chunks of about 1,000 characters for instant
 keyword search and in-browser retrieval.
 
+It writes:
+- web-app/data/survival-index.json (the PWA search index)
+- web-app-offline.zip (ready-to-share copy of web-app/)
+
 Run from anywhere:
     python3 scripts/build_survival_index.py
+    python3 scripts/build_survival_index.py --no-zip
 """
 
+import argparse
 import json
 import os
 import re
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 KNOWLEDGE_BASE = ROOT / "knowledge-base"
-OUTPUT_PATH = ROOT / "web-app" / "data" / "survival-index.json"
+WEB_APP_DIR = ROOT / "web-app"
+OUTPUT_PATH = WEB_APP_DIR / "data" / "survival-index.json"
+ZIP_PATH = ROOT / "web-app-offline.zip"
 TARGET_CHUNK_CHARS = 1000
 MAX_CHUNK_CHARS = 1050
 MANUAL_SUFFIXES = {".md", ".txt"}
@@ -436,8 +444,11 @@ def build_index():
     all_chunks = []
     categories = {}
     updated_values = []
+    guide_warnings = []
 
     for path in files:
+        rel = path.relative_to(KNOWLEDGE_BASE)
+        rel_display = str(rel).replace(os.sep, "/")
         try:
             raw = path.read_text(encoding="utf-8")
         except (OSError, UnicodeDecodeError) as exc:
@@ -445,17 +456,28 @@ def build_index():
             continue
         meta, body = parse_frontmatter(raw)
         if not body.strip():
+            guide_warnings.append(f"{rel_display}: skipped because the guide body is empty")
             continue
         title = extract_title(meta, body, path)
-        rel = path.relative_to(KNOWLEDGE_BASE)
         folder = rel.parts[0] if len(rel.parts) > 1 else "general"
-        category = str(meta.get("category") or folder).strip()
+        meta_category = str(meta.get("category") or "").strip()
+        category = meta_category or folder
+        if not raw.startswith("---\n"):
+            guide_warnings.append(f"{rel_display}: no frontmatter; using the heading as title and the folder as category")
+        missing_fields = [key for key in ("title", "category", "updated", "confidence", "sources") if not meta.get(key)]
+        if missing_fields and raw.startswith("---\n"):
+            guide_warnings.append(f"{rel_display}: frontmatter is missing {', '.join(missing_fields)}")
+        if meta_category and folder != "general" and meta_category != folder:
+            guide_warnings.append(f"{rel_display}: category '{meta_category}' does not match folder '{folder}'")
         category_dir = KNOWLEDGE_BASE / folder
         category_name = category_name_for(folder, category_dir) if category_dir.is_dir() else CATEGORY_NAMES.get(category, category.replace("-", " ").title())
         manual_id = str(rel.with_suffix("")).replace(os.sep, "/")
         warnings = extract_warnings(meta, body)
+        if not warnings:
+            guide_warnings.append(f"{rel_display}: no Danger signs section or warnings found; the manual card will have no warning list")
         cleaned_body = clean_body(body, title)
         if not cleaned_body:
+            guide_warnings.append(f"{rel_display}: skipped because the guide has no body text after the title")
             continue
 
         chunks = make_chunks(cleaned_body, manual_id, title, category, category_name)
@@ -519,14 +541,36 @@ def build_index():
         "manuals": manuals,
         "chunks": all_chunks,
     }
-    return index, len(files), skipped_index
+    return index, len(files), skipped_index, guide_warnings
 
 
-def main():
+def build_zip():
+    """Refresh web-app-offline.zip from the current web-app/ folder."""
+    tmp = ZIP_PATH.with_suffix(".zip.tmp")
+    with zipfile.ZipFile(tmp, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+        for path in sorted(WEB_APP_DIR.rglob("*")):
+            rel = path.relative_to(ROOT)
+            parts = rel.parts
+            if any(part.startswith(".") or part == "__pycache__" for part in parts):
+                continue
+            name = str(rel).replace(os.sep, "/")
+            if path.is_dir():
+                archive.writestr(name + "/", "")
+            elif path.is_file():
+                archive.write(path, name)
+    tmp.replace(ZIP_PATH)
+    return ZIP_PATH.stat().st_size
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Rebuild the PWA search index from knowledge-base/ guides.")
+    parser.add_argument("--no-zip", action="store_true", help="do not refresh web-app-offline.zip")
+    args = parser.parse_args(argv)
+
     if not KNOWLEDGE_BASE.is_dir():
         print(f"Knowledge base folder not found: {KNOWLEDGE_BASE}")
         return 1
-    index, scanned, skipped_index = build_index()
+    index, scanned, skipped_index, guide_warnings = build_index()
     if not index["manuals"]:
         print("No survival manuals found in knowledge-base/.")
         return 1
@@ -538,6 +582,17 @@ def main():
     print(f"Manuals: {index['manual_count']} across {len(index['categories'])} categories")
     print(f"Chunks: {index['chunk_count']} (avg {index['avg_chunk_chars']} chars, max {index['max_observed_chunk_chars']} chars; target ~{TARGET_CHUNK_CHARS})")
     print(f"Wrote {OUTPUT_PATH.relative_to(ROOT)} ({OUTPUT_PATH.stat().st_size} bytes)")
+    if guide_warnings:
+        print(f"\n{len(guide_warnings)} guide warning(s):")
+        for issue in guide_warnings:
+            print(f"  - {issue}")
+        print("Fix these if needed, then run the builder again.")
+    else:
+        print("Guide check passed: every guide has frontmatter and Danger signs/warnings.")
+    if not args.no_zip and WEB_APP_DIR.is_dir():
+        zip_size = build_zip()
+        print(f"Refreshed {ZIP_PATH.relative_to(ROOT)} ({zip_size} bytes)")
+    print("Next: open the PWA and search for your new or edited guide.")
     return 0
 
 

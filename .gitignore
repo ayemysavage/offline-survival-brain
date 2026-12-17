@@ -1,23 +1,11 @@
-# Large model files and downloaded manuals (fetch them locally)
-*.gguf
-*.bin
-models/
+# Downloaded source documents (reference only; not indexed)
 knowledge-base/raw/*
 !knowledge-base/raw/.gitkeep
 
-# Local RAG build output and logs
-desktop-server/logs/
-desktop-server/index/
-desktop-server/.venv/
+# Local tools and cache files
 .venv/
 __pycache__/
-*.log
 *.pyc
-
-# Secrets and local config
-.env
-*.key
-api-key.txt
 
 # OS and editor files
 .DS_Store

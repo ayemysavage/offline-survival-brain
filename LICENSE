@@ -20,6 +20,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Note: this license covers the original Pals, field guides, scripts, and
-server code in this repository. Third-party documents keep their own licenses.
-See ATTRIBUTION.md.
+Note: this license covers the original field guides, PWA code, and scripts in
+this repository. Third-party documents keep their own licenses. See
+ATTRIBUTION.md.

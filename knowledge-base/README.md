@@ -1,9 +1,10 @@
 # Knowledge Base
 
-This folder is a concise offline field library. Every guide is original
-writing. Facts come from public-domain, open-license, or clearly permitted
-official sources, plus current 2026 updates. The repository does not copy
-link-only, noncommercial, or all-rights-reserved documents.
+This folder is a concise offline field library for the Offline Survival Brain
+PWA. Every guide is original writing. Facts come from public-domain,
+open-license, or clearly permitted official sources, plus current 2026
+updates. The repository does not copy link-only, noncommercial, or
+all-rights-reserved documents.
 
 > **Safety first.** These guides are for education and backup use. They do
 > not replace training, a dispatcher, a doctor, or local emergency services.
@@ -21,9 +22,9 @@ link-only, noncommercial, or all-rights-reserved documents.
 | `06-tools-crafting/` | Tool kits, sharpening, knots, cordage, sewing, field crafts |
 | `07-people-community/` | Survival psychology, PFA, group decisions, conflict, mutual aid |
 
-Each folder has a `README.md` index and short topic files. Each topic file
-has YAML-style frontmatter with `title`, `category`, `updated`, `sources`,
-and `confidence`, then quick sections:
+Each folder has a `README.md` index and short topic files. Each topic file has
+YAML-style frontmatter with `title`, `category`, `updated`, `sources`, and
+`confidence`, then quick sections:
 
 - **Danger signs** first.
 - **Do this now** as a numbered list.
@@ -31,17 +32,60 @@ and `confidence`, then quick sections:
 - **Lesser-known** for useful details most guides miss.
 - **Limits** for when to get expert help.
 
-## How to use with PocketPal
+## Use in the PWA
 
-1. Pick the Pal for the topic (`pals/01-...` to `pals/06-...`).
-2. Load a small model that fits your phone RAM (see root `README.md`).
-3. Ask a specific question. Add the matching guide text as context when the
-   app supports file or text attachments.
-4. Without retrieval, the model answers from its training and the Pal
-   rules. Treat numbers (doses, water treatment amounts, temperatures) as
-   unverified unless they appear in the reference text you supplied.
-5. The laptop RAG bridge in `desktop-server/` retrieves relevant guides
-   automatically. It works with `llama-server` on the same Wi-Fi.
+The PWA reads `web-app/data/survival-index.json`. That file is built from the
+guides in these category folders, not from the PDFs in `raw/`. The search page
+and manual reader work without AI. The optional CPU-only AI answers from the
+top matching guide excerpts and shows those exact excerpts below each answer.
+
+After you add or edit a guide, run:
+
+```bash
+python3 scripts/build_survival_index.py
+```
+
+It rebuilds the PWA search index and refreshes `web-app-offline.zip`.
+
+## Add or edit a guide
+
+### Quick start
+
+Run the guide maker from the repository root:
+
+```bash
+python3 scripts/new_guide.py
+```
+
+It asks for a title, category, file name, and sources. Type a category number
+or a new folder name such as `08-weather`. It creates the Markdown guide with
+the correct frontmatter and template sections. For a new category, it also
+creates the folder and its `README.md`.
+
+### Manual steps
+
+1. Copy an existing guide in the category folder, or make a new `.md` or `.txt`
+   file there.
+2. Update the frontmatter fields: `title`, `category` (the folder name),
+   `updated` (`YYYY-MM-DD`), `confidence` (`high`, `medium`, or `low`), and
+   `sources` (a YAML list of source names, dates, and links).
+3. Keep `## Danger signs` near the top with short bullet warnings. The PWA uses
+   those bullets for the warning box and sends them first to the AI.
+4. Put checked facts, exact numbers, and units in the standard sections.
+5. For a new category, use a numbered folder such as `08-weather/` and add a
+   `README.md` whose first line is the display name, for example
+   `# 08 — Weather and Floods`.
+6. Update the category `README.md` table if you want the new guide listed
+   there. The PWA does not require this table; it builds its own list from the
+   guide files.
+7. Rebuild the index and zip:
+   `python3 scripts/build_survival_index.py`
+8. Open the PWA and search for a phrase from the new guide. If you publish the
+   updated repo, the online PWA fetches the new index on its next online open.
+
+The builder prints a warning when a guide has missing frontmatter fields, a
+category name that does not match its folder, or no Danger signs/warnings.
+The guide is still indexed, but fix the warning before you rely on it.
 
 ## Source rules
 
@@ -54,6 +98,8 @@ and `confidence`, then quick sections:
   permission. Only sources marked as public domain or openly reusable are
   downloaded by the helper script. Link-only items stay links.
 - `ATTRIBUTION.md` gives credit and license summaries.
+- Raw downloads in `knowledge-base/raw/` are reference material only. Summarize
+  what you need into a guide before expecting the PWA to search it.
 
 ## Date and confidence tags
 
@@ -63,12 +109,11 @@ and `confidence`, then quick sections:
 - Rules change. Radio frequencies, phone satellite features, battery specs,
   and public health advice must be checked for your country and device.
 
-## Refresh and rebuild
+## Refresh sources
 
 ```bash
 python scripts/fetch_public_manuals.py            # list sources and status
 python scripts/fetch_public_manuals.py --all      # download permitted PDFs
-python scripts/compress_for_context.py --help     # compact guides for RAG
 ```
 
 Downloaded files go to `knowledge-base/raw/` and are ignored by git.

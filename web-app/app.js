@@ -757,7 +757,7 @@ async function handleCacheClick() {
 
 async function loadIndex() {
   try {
-    const response = await fetch("./data/survival-index.json");
+    const response = await fetch("./data/survival-index.json", { cache: "no-store" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!data || !Array.isArray(data.manuals) || !Array.isArray(data.chunks)) {
