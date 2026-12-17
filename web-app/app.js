@@ -20,7 +20,7 @@ const REQUIRED_CACHE_FILES = [
   MODEL.modelFile
 ];
 const INSUFFICIENT_TEXT = "INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS";
-const THINKING_TEXT = "The CPU is copying the safest answer from the manual excerpts… (this can take 30–120 seconds on older devices.)";
+const THINKING_TEXT = "Finding the answer in the manuals… (this can take 30–120 seconds on older devices.)";
 const STORAGE_KEYS = {
   searchOnly: "osb.searchOnly"
 };
@@ -331,14 +331,14 @@ function applySearchOnly(enabled, options) {
   els.searchOnlyToggle.checked = state.searchOnly;
   els.modeStrip.classList.toggle("is-active", state.searchOnly);
   els.modeHint.textContent = state.searchOnly
-    ? "ON — AI inference is disabled to save battery. Keyword search stays instant; chat shows manual matches instead."
-    : "OFF — AI is allowed when available. Keyword search is always instant.";
+    ? "On. AI is off to save battery."
+    : "Turns off the AI to save battery.";
   if (opts.persist !== false) {
     safeSetStorage(STORAGE_KEYS.searchOnly, state.searchOnly ? "1" : "0");
   }
   if (state.searchOnly) {
     if (state.generating || state.loadingModel || state.pendingLoad || state.pendingRequest) {
-      cancelWorkerWork("Search-only mode is ON. AI inference is disabled.");
+      cancelWorkerWork("Search only is on. AI is off.");
       state.generating = false;
     } else if (state.worker) {
       terminateWorker();
@@ -359,7 +359,7 @@ function applySearchOnly(enabled, options) {
       updateChatModeUI();
     });
   }
-  announce(state.searchOnly ? "Search-only mode on. AI inference is disabled." : "Search-only mode off. AI is allowed when available.");
+  announce(state.searchOnly ? "Search only is on. AI is off." : "Search only is off.");
 }
 
 /* ---------- CPU model cache and worker ---------- */
@@ -367,9 +367,9 @@ function applySearchOnly(enabled, options) {
 function friendlyModelError(error) {
   if (isAbortError(error)) return "Stopped";
   const text = String((error && error.message) || error || "").toLowerCase();
-  if (/quota|storage|space/.test(text)) return "This browser does not have enough free storage for the AI model";
+  if (/quota|storage|space/.test(text)) return "This browser does not have enough free space for the AI model";
   if (/memory|out of bounds|alloc|oom|out of memory/.test(text)) return "The AI model ran out of memory in this browser";
-  if (/403|404|fetch|network|load failed|download|offline|failed to fetch/.test(text)) return "The AI model could not be downloaded; connect to the internet once and try again";
+  if (/403|404|fetch|network|load failed|download|offline|failed to fetch/.test(text)) return "Could not download the AI model. Connect to the internet once and try again";
   return `The AI model hit an error (${describeError(error)})`;
 }
 
@@ -393,7 +393,7 @@ function setProgress(percent, label, detail) {
   els.progressWrap.hidden = false;
   els.modelProgress.value = value;
   els.progressPercent.textContent = `${Math.round(value)}%`;
-  els.progressLabel.textContent = label || "Preparing offline model…";
+  els.progressLabel.textContent = label || "Preparing AI model…";
   els.progressDetail.textContent = detail || "";
 }
 
@@ -439,11 +439,11 @@ function handleWorkerMessage(event) {
     if (!state.loadingModel) return;
     const percent = Math.max(0, Math.min(100, Number(message.percent) || 0));
     if (state.modelCached) {
-      setProgress(percent, "Loading cached CPU model", `Reading ${MODEL.name} from this browser…`);
+      setProgress(percent, "Loading saved AI model", "Reading the AI model from this browser…");
     } else {
       const loadedMB = Math.round((Number(message.loaded) || 0) / 1048576);
       const totalMB = Math.round((Number(message.total) || 0) / 1048576);
-      const label = percent >= 99 ? "Starting CPU model" : "Downloading CPU model (one-time)";
+      const label = percent >= 99 ? "Starting AI model" : "Downloading AI model (one time)";
       setProgress(percent, label, `${loadedMB} MB of ${totalMB} MB — keep this page open.`);
     }
     return;
@@ -470,7 +470,7 @@ function handleWorkerMessage(event) {
     return;
   }
   if (message.type === "error") {
-    const error = new Error(message.message || "The CPU model hit an error.");
+    const error = new Error(message.message || "The AI model hit an error.");
     if (message.phase === "load") {
       const pending = state.pendingLoad;
       state.pendingLoad = null;
@@ -490,7 +490,7 @@ function ensureWorker() {
   const worker = new Worker("./ai-worker.js", { type: "module" });
   worker.addEventListener("message", handleWorkerMessage);
   worker.addEventListener("error", (event) => {
-    const message = event && event.message ? event.message : "The CPU worker stopped.";
+    const message = event && event.message ? event.message : "The AI stopped.";
     const error = new Error(message);
     const pendingLoad = state.pendingLoad;
     const pendingRequest = state.pendingRequest;
@@ -512,14 +512,14 @@ function ensureWorker() {
 function loadModel() {
   if (state.workerReady) return Promise.resolve(false);
   if (state.loadPromise) return state.loadPromise;
-  if (state.searchOnly) return Promise.reject(new Error("Search-only mode is ON. Turn it off to use the AI model."));
+  if (state.searchOnly) return Promise.reject(new Error("Search only is on. Turn it off to use the AI."));
 
   state.loadingModel = true;
   els.progressWrap.hidden = false;
   if (state.modelCached) {
-    setProgress(0, "Loading cached CPU model", `Reading ${MODEL.name} from this browser…`);
+    setProgress(0, "Loading saved AI model", "Reading the AI model from this browser…");
   } else {
-    setProgress(0, "Preparing CPU model", `Checking ${MODEL.name} (about ${MODEL.approxSizeMB} MB)…`);
+    setProgress(0, "Preparing AI model", `Downloading the AI model (about ${MODEL.approxSizeMB} MB)…`);
   }
   updateModelInfo();
   updateModelControls();
@@ -541,11 +541,11 @@ function loadModel() {
     const cachedNow = await detectModelCache();
     state.modelCached = cachedNow;
     if (cachedNow) {
-      setProgress(100, "CPU model ready", `${MODEL.name} is loaded on the CPU. Answers are short and use one thread.`);
-      announce(`${MODEL.name} is ready. AI answers now work on the CPU.`);
+      setProgress(100, "AI model ready", "The AI model is ready and saved for offline use.");
+      announce("The AI model is ready.");
     } else {
-      setProgress(100, "CPU model ready (not saved offline)", "The model loaded for this session, but this browser could not save it. Free up storage and try again for offline use.");
-      showBanner("The AI model loaded, but this browser could not save it for offline use. Free up storage and tap the button again.", "warn");
+      setProgress(100, "AI model ready (not saved offline)", "The model loaded for now, but this browser could not save it. Free up space and try again for offline use.");
+      showBanner("The AI model loaded, but this browser could not save it. Free up space and tap the button again.", "warn");
     }
     return !alreadyLoaded;
   }).catch((error) => {
@@ -554,7 +554,7 @@ function loadModel() {
     if (!isAbortError(error)) {
       terminateWorker();
       els.progressWrap.hidden = false;
-      els.progressLabel.textContent = "CPU model load failed";
+      els.progressLabel.textContent = "Could not load the AI model";
       els.progressDetail.textContent = `${friendlyModelError(error)}.`;
     }
     throw error;
@@ -571,7 +571,7 @@ function loadModel() {
 }
 
 function generateWithWorker(messages, onToken) {
-  if (!state.workerReady || !state.worker) return Promise.reject(new Error("The CPU model is not loaded."));
+  if (!state.workerReady || !state.worker) return Promise.reject(new Error("The AI model is not loaded."));
   const id = ++state.requestId;
   return new Promise((resolve, reject) => {
     state.pendingRequest = { id, resolve, reject, onToken, text: "" };
@@ -586,15 +586,15 @@ function generateWithWorker(messages, onToken) {
 
 function updateModelInfo() {
   if (!els.modelInfo) return;
-  let status = "Not downloaded yet. Tap Download & Cache Model once while online.";
+  let status = `Not downloaded. The model is about ${MODEL.approxSizeMB} MB. Download it once while online.`;
   if (state.loadingModel) {
-    status = state.modelCached ? "Loading the saved model from this browser…" : "Downloading and saving the model for offline use…";
+    status = state.modelCached ? "Loading the saved AI model…" : "Downloading the AI model and saving it for offline use…";
   } else if (state.workerReady) {
-    status = state.modelCached ? "Loaded on the CPU and cached for offline use." : "Loaded for this session only; it could not be saved for offline use.";
+    status = state.modelCached ? "Ready. The AI model is saved and works offline." : "Loaded for now, but this browser could not save it.";
   } else if (state.modelCached) {
-    status = "Cached in this browser. Tap Load Cached Model, or just ask a question.";
+    status = "Saved in this browser. Tap Load saved AI model, or just ask a question.";
   }
-  els.modelInfo.textContent = `Transformers.js + ${MODEL.name} · 4-bit ONNX · about ${MODEL.approxSizeMB} MB · CPU only · 1 thread · short answers. ${status}`;
+  els.modelInfo.textContent = status;
 }
 
 function updateModelControls() {
@@ -605,50 +605,50 @@ function updateModelControls() {
 
   els.cacheModelBtn.disabled = state.searchOnly || !idle || loaded;
 
-  let buttonText = "Download & Cache Model";
+  let buttonText = "Download AI model";
   if (state.searchOnly) {
-    buttonText = "AI Off (Search-Only)";
+    buttonText = "AI is off";
   } else if (state.loadingModel) {
-    buttonText = cached ? "Loading CPU Model…" : "Downloading / Loading…";
+    buttonText = cached ? "Loading…" : "Downloading…";
   } else if (state.generating || state.busy) {
-    buttonText = "Preparing Answer…";
+    buttonText = "Please wait…";
   } else if (loaded && cached) {
-    buttonText = "Model Cached & Loaded";
+    buttonText = "AI model ready";
   } else if (loaded) {
-    buttonText = "Model Loaded (Not Saved)";
+    buttonText = "AI model ready (not saved)";
   } else if (cached) {
-    buttonText = "Load Cached Model";
+    buttonText = "Load saved AI model";
   }
   els.cacheModelBtn.textContent = buttonText;
 
   if (state.searchOnly) {
-    els.cacheModelBtn.title = "Turn off Search-Only mode to download or use the AI model.";
+    els.cacheModelBtn.title = "Turn off Search only to use the AI.";
   } else if (state.loadingModel) {
-    els.cacheModelBtn.title = state.modelCached ? "The CPU model is loading from this browser." : "The CPU model is downloading and saving for offline use.";
+    els.cacheModelBtn.title = state.modelCached ? "The saved AI model is loading." : "The AI model is downloading and saving for offline use.";
   } else if (state.generating || state.busy) {
     els.cacheModelBtn.title = "Wait for the current answer to finish.";
   } else if (loaded && cached) {
-    els.cacheModelBtn.title = "The model is loaded on the CPU and saved in this browser for offline use.";
+    els.cacheModelBtn.title = "The AI model is ready and works offline.";
   } else if (loaded) {
-    els.cacheModelBtn.title = "Loaded for this session. Free browser storage to save it for offline use.";
+    els.cacheModelBtn.title = "Loaded for now. Free up space to save it for offline use.";
   } else if (cached) {
-    els.cacheModelBtn.title = "Load the cached CPU model; no download is needed.";
+    els.cacheModelBtn.title = "Load the saved AI model. No download is needed.";
   } else {
-    els.cacheModelBtn.title = `Download and cache ${MODEL.name} (about ${MODEL.approxSizeMB} MB) to run AI with Transformers.js on the CPU.`;
+    els.cacheModelBtn.title = `Download the AI model (about ${MODEL.approxSizeMB} MB) once while online.`;
   }
 
   if (!state.loadingModel) {
     els.modelCacheNote.classList.remove("is-ready");
     if (loaded && cached) {
-      els.modelCacheNote.textContent = `Ready offline: ${MODEL.name} is loaded on the CPU. Answers are short to save time on older devices.`;
+      els.modelCacheNote.textContent = "Ready offline. Answers can take a minute on older devices.";
       els.modelCacheNote.classList.add("is-ready");
     } else if (loaded) {
-      els.modelCacheNote.textContent = "The model is loaded for this session, but this browser could not save it. Free up storage and tap the button again for offline use.";
+      els.modelCacheNote.textContent = "The model is loaded for now, but this browser could not save it. Free up space and tap the button again for offline use.";
     } else if (cached) {
-      els.modelCacheNote.textContent = `Cached in this browser: ${MODEL.name}. It loads on the CPU when you ask a question.`;
+      els.modelCacheNote.textContent = "Saved in this browser. It loads when you ask a question.";
       els.modelCacheNote.classList.add("is-ready");
     } else {
-      els.modelCacheNote.textContent = `CPU-only AI uses Transformers.js with SmolLM2 (4-bit, about ${MODEL.approxSizeMB} MB). Download once while online. Keyword search and direct manual excerpts work now.`;
+      els.modelCacheNote.textContent = `The AI is optional (about ${MODEL.approxSizeMB} MB). Download it once while online, then it works offline. Search works without it.`;
     }
   }
 
@@ -659,52 +659,35 @@ function updateModelControls() {
 }
 
 function updateChatModeUI() {
-  if (!els.aiReadyPill) return;
+  if (!els.chatInput || !els.chatSendBtn || !els.chatHint) return;
   const cached = state.modelCached;
   const loaded = state.workerReady;
-  let pillText = "Download model first";
-  let pillClass = "pill pill-amber";
   let placeholder = "Ask a survival question…";
-  let sendLabel = cached || loaded ? "Ask AI" : "Ask";
-  let hint = "The AI uses only retrieved manual excerpts. It replies with “INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS” when the guides do not cover your question.";
-  if (els.aiEyebrow) els.aiEyebrow.textContent = "Transformers.js + SmolLM2 · CPU only";
+  let sendLabel = "Ask";
+  let hint = "The AI answers only from the manuals. If the manuals do not cover your question, it says so instead of guessing.";
 
   if (state.searchOnly) {
-    pillText = "Search-only";
-    pillClass = "pill pill-amber";
-    placeholder = "Search manuals instead (AI is off)…";
+    placeholder = "Search manuals instead…";
     sendLabel = "Search";
-    hint = "Search-only mode is ON. AI inference is disabled to save battery; questions show direct manual excerpts and keyword matches from the survival index.";
+    hint = "Search only is on. AI is off. Tap Search to see matching manual pages.";
   } else if (state.loadingModel) {
-    pillText = cached ? "Loading CPU model…" : "Downloading CPU model…";
-    pillClass = "pill pill-blue";
+    sendLabel = "Wait…";
     hint = cached
-      ? "The cached CPU model is loading from this browser. Keep this page open."
-      : `The CPU model is downloading once (about ${MODEL.approxSizeMB} MB). Keep this page open; the CPU will write short answers from the manual excerpts.`;
+      ? "Loading the saved AI model. Keep this page open."
+      : `Downloading the AI model once (about ${MODEL.approxSizeMB} MB). Keep this page open.`;
   } else if (state.generating) {
-    pillText = "Writing answer…";
-    pillClass = "pill pill-blue";
     sendLabel = "Stop";
-    hint = "The CPU is writing a short answer from the manual excerpts. This can take 30–120 seconds on older devices. Tap Stop to cancel.";
+    hint = "Writing a short answer. This can take 30–120 seconds on older devices. Tap Stop to cancel.";
   } else if (state.busy) {
-    pillText = "Preparing answer…";
-    pillClass = "pill pill-blue";
+    sendLabel = "Wait…";
   } else if (loaded) {
-    pillText = "CPU AI ready";
-    pillClass = "pill pill-green";
-    hint = "CPU AI is ready. Answers use only retrieved manual excerpts, are short, and cite the manuals. Check the exact excerpts shown under each answer.";
+    hint = "The AI is ready. Answers come only from the manuals. Check the exact text shown under each answer.";
   } else if (cached) {
-    pillText = "CPU model cached";
-    pillClass = "pill pill-blue";
-    hint = "The cached model loads from storage on your first question. The CPU makes short answers; this can take 30–120 seconds on older devices.";
+    hint = "The saved AI model loads on your first question. This can take a moment.";
   } else {
-    pillText = "Download model first";
-    pillClass = "pill pill-amber";
-    hint = `Download the CPU model once while online to turn on AI (about ${MODEL.approxSizeMB} MB). Until then, questions show direct manual excerpts and keyword matches. The AI replies with “INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS” when the guides do not cover a question.`;
+    hint = `Download the AI model once while online to turn on the AI (about ${MODEL.approxSizeMB} MB). Until then, questions show matching manual pages. If the manuals do not cover a question, the AI says so instead of guessing.`;
   }
 
-  els.aiReadyPill.textContent = pillText;
-  els.aiReadyPill.className = pillClass;
   els.chatInput.placeholder = placeholder;
   els.chatSendBtn.textContent = sendLabel;
   els.chatHint.textContent = hint;
@@ -712,7 +695,7 @@ function updateChatModeUI() {
 
 async function handleCacheClick() {
   if (state.searchOnly) {
-    showBanner("Search-only mode is ON. Turn it off to download or load the AI model.", "info");
+    showBanner("Search only is on. Turn it off to use the AI.", "info");
     return;
   }
   if (state.loadingModel || state.busy || state.generating) return;
@@ -726,11 +709,11 @@ async function handleCacheClick() {
     await loadModel();
     if (state.searchOnly) return;
     if (state.modelCached) {
-      els.modelCacheNote.textContent = `Ready offline: ${MODEL.name} is cached in this browser and loaded on the CPU.`;
+      els.modelCacheNote.textContent = "Ready offline. Answers can take a minute on older devices.";
       els.modelCacheNote.classList.add("is-ready");
       hideBanner();
     } else {
-      els.modelCacheNote.textContent = "The model is loaded for this session, but this browser could not save it. Free up storage and tap the button again for offline use.";
+      els.modelCacheNote.textContent = "The model is loaded for now, but this browser could not save it. Free up space and tap the button again for offline use.";
       els.modelCacheNote.classList.remove("is-ready");
     }
     updateModelControls();
@@ -739,11 +722,11 @@ async function handleCacheClick() {
   } catch (error) {
     if (isAbortError(error)) return;
     const problem = friendlyModelError(error);
-    els.modelCacheNote.textContent = "AI model not ready. Direct manual excerpts and keyword search still work offline.";
+    els.modelCacheNote.textContent = "AI model not ready. Search still works offline.";
     els.modelCacheNote.classList.remove("is-ready");
-    showBanner(`Could not download or load the AI model: ${problem}. Direct manual excerpts and keyword search still work.`, "error");
+    showBanner(`Could not download or load the AI model: ${problem}. Search still works.`, "error");
     els.progressWrap.hidden = false;
-    els.progressLabel.textContent = "CPU model load failed";
+    els.progressLabel.textContent = "Could not load the AI model";
     els.progressDetail.textContent = `${problem}.`;
     updateModelControls();
     updateChatModeUI();
@@ -792,11 +775,8 @@ async function loadIndex() {
     });
 
     const manualCount = data.manual_count || data.manuals.length;
-    const chunkCount = data.chunk_count || data.chunks.length;
     els.searchInput.placeholder = `Search ${manualCount} manuals: bleeding, bleach drops, snakebite…`;
-    els.footerStorage.textContent = `Index: ${manualCount} manuals · ${chunkCount} chunks · ${data.categories.length} categories. Runs fully in your browser.`;
-    els.searchSpeed.textContent = "Index ready";
-    els.searchSpeed.className = "pill pill-green";
+    els.footerStorage.textContent = `${manualCount} manuals · ${data.categories.length} categories`;
     els.indexError.hidden = true;
     renderCategoryPills();
     runSearch();
@@ -805,14 +785,12 @@ async function loadIndex() {
   }
 }
 
-function showIndexError(error) {
+function showIndexError() {
   els.searchResults.innerHTML = "";
   els.searchEmpty.hidden = true;
   els.indexError.hidden = false;
-  els.indexError.textContent = `Could not load data/survival-index.json (${describeError(error)}). If you opened index.html directly from a folder, start the local server with start-mac.command on macOS or start-windows.bat on Windows, or open the GitHub Pages URL. Browsers block local file requests.`;
-  els.searchMeta.textContent = "Survival index unavailable.";
-  els.searchSpeed.textContent = "Index error";
-  els.searchSpeed.className = "pill pill-red";
+  els.indexError.textContent = "Could not load the survival manuals. Refresh the page and try again.";
+  els.searchMeta.textContent = "Manuals unavailable.";
 }
 
 function renderCategoryPills() {
@@ -1017,7 +995,6 @@ function runSearch() {
   const query = state.query.trim();
   const queryInfo = buildQueryInfo(query);
   const tokens = queryInfo.tokens;
-  const started = performance.now();
   let scored = [];
 
   if (query && tokens.length) {
@@ -1028,8 +1005,6 @@ function runSearch() {
     }
     scored.sort((a, b) => (b.score - a.score) || (a.chunk._order - b.chunk._order));
   }
-  const elapsed = performance.now() - started;
-
   els.searchResults.innerHTML = "";
   els.indexError.hidden = true;
 
@@ -1040,10 +1015,8 @@ function runSearch() {
 
   if (!tokens.length) {
     els.searchEmpty.hidden = false;
-    els.searchEmpty.textContent = "Type a keyword to search the manuals, such as bleeding, bleach, fire, snakebite, or CPR.";
-    els.searchMeta.textContent = "No searchable keywords in the query.";
-    els.searchSpeed.textContent = "—";
-    els.searchSpeed.className = "pill pill-amber";
+    els.searchEmpty.textContent = "Type a word to search the manuals, such as bleeding, bleach, fire, snakebite, or CPR.";
+    els.searchMeta.textContent = "No searchable words in the question.";
     return;
   }
 
@@ -1053,13 +1026,10 @@ function runSearch() {
   const categoryLabel = activeCategory ? ` in ${activeCategory.name}` : "";
   const display = scored.slice(0, 50);
   const total = scored.length;
-  const ms = elapsed.toFixed(2);
 
-  els.searchSpeed.textContent = `${ms} ms`;
-  els.searchSpeed.className = elapsed < 10 ? "pill pill-green" : "pill pill-amber";
   els.searchMeta.textContent = total
-    ? `${total} match${total === 1 ? "" : "es"} for “${query}”${categoryLabel} · search ${ms} ms${total > display.length ? ` · showing top ${display.length}` : ""}`
-    : `No matches for “${query}”${categoryLabel} · search ${ms} ms`;
+    ? `${total} match${total === 1 ? "" : "es"} for “${query}”${categoryLabel}${total > display.length ? ` · top ${display.length}` : ""}`
+    : `No matches for “${query}”${categoryLabel}`;
 
   if (!total) {
     els.searchEmpty.hidden = false;
@@ -1084,9 +1054,7 @@ function renderBrowseResults() {
     : state.index.categories.find((category) => category.id === state.activeCategory);
   const manuals = state.index.manuals.filter((manual) => state.activeCategory === "all" || manual.category === state.activeCategory);
   const label = activeCategory ? activeCategory.name : "all categories";
-  els.searchMeta.textContent = `${manuals.length} manual${manuals.length === 1 ? "" : "s"} in ${label} · tap any manual to read it offline`;
-  els.searchSpeed.textContent = "Index ready";
-  els.searchSpeed.className = "pill pill-green";
+  els.searchMeta.textContent = `${manuals.length} manual${manuals.length === 1 ? "" : "s"} in ${label} · tap a manual to read it`;
 
   const fragment = document.createDocumentFragment();
   manuals.forEach((manual) => {
@@ -1225,8 +1193,6 @@ function openManual(manualId) {
 
   const metaParts = [];
   if (manual.updated) metaParts.push(`Reviewed ${manual.updated}`);
-  if (manual.confidence) metaParts.push(`Confidence: ${manual.confidence}`);
-  if (manual.path) metaParts.push(manual.path);
   els.manualModalMeta.textContent = metaParts.join(" · ");
 
   if (manual.warnings && manual.warnings.length) {
@@ -1393,10 +1359,10 @@ function renderAnswerExcerpts(root, chunks, startOpen) {
   details.className = "msg-sources msg-cpu-excerpts";
   details.open = Boolean(startOpen);
   const summary = document.createElement("summary");
-  summary.textContent = "Exact manual excerpts used (check these)";
+  summary.textContent = "Exact manual text used (check this)";
   const note = document.createElement("p");
   note.className = "fallback-note";
-  note.textContent = "The CPU model is small and can miss or mix up details. Check this exact text or open the cited manual.";
+  note.textContent = "The AI can miss or mix up details. Check this exact text or open the manual.";
   details.append(summary, note);
   renderFallbackExcerpts(details, shown);
   root.appendChild(details);
@@ -1445,12 +1411,12 @@ function appendFallbackAnswer(reason, question) {
 async function setupServiceWorker() {
   if (!("serviceWorker" in navigator)) {
     setBadge("sw", "Unavailable", "err");
-    showBanner("This browser does not support service workers, so offline app caching is unavailable. Keyword search still works after the index loads.", "warn");
+    showBanner("This browser cannot save the app for offline use. Search still works after the manuals load.", "warn");
     return;
   }
   if (window.location.protocol === "file:") {
     setBadge("sw", "Unavailable", "err");
-    showBanner("Open this app through a local server (start-mac.command or start-windows.bat) or GitHub Pages. Browsers block Service Worker caching and local data requests on file:// URLs.", "warn");
+    showBanner("Open the app from its web address to use it offline.", "warn");
     return;
   }
   setBadge("sw", "Registering…", "checking");
@@ -1463,7 +1429,7 @@ async function setupServiceWorker() {
     });
   } catch (error) {
     setBadge("sw", "Failed", "err");
-    showBanner(`Service Worker could not register (${describeError(error)}). The app still works, but offline caching may not be available. Use a modern browser on localhost or HTTPS.`, "warn");
+    showBanner("Offline saving is not ready. The app still works, but it may need a connection.", "warn");
   }
 }
 
@@ -1474,7 +1440,7 @@ async function watchBattery() {
     const update = () => {
       if (battery.level <= 0.2 && !battery.charging) {
         els.batteryHint.hidden = false;
-        els.batteryHint.textContent = `Battery is at ${Math.round(battery.level * 100)}%. Turn on Search-Only mode to save power.`;
+        els.batteryHint.textContent = `Battery is at ${Math.round(battery.level * 100)}%. Turn on Search only to save power.`;
       } else {
         els.batteryHint.hidden = true;
         els.batteryHint.textContent = "";
@@ -1779,11 +1745,11 @@ async function askQuestion(rawQuestion) {
 
 async function prepareAndRunQuestion(question) {
   if (!state.modelCached && !state.workerReady) {
-    appendFallbackAnswer(`The ${MODEL.name} CPU model (about ${MODEL.approxSizeMB} MB) is not downloaded yet. Tap “Download & Cache Model” once while online to turn on AI answers. Direct excerpts from the closest manuals:`, question);
+    appendFallbackAnswer(`The AI model (about ${MODEL.approxSizeMB} MB) is not downloaded yet. Tap “Download AI model” once while online for AI answers. Closest manual pages:`, question);
     return;
   }
 
-  const assistant = appendAssistantMessage(state.workerReady ? THINKING_TEXT : "Loading the cached CPU model…");
+  const assistant = appendAssistantMessage(state.workerReady ? THINKING_TEXT : "Loading the saved AI model…");
   if (!state.workerReady) {
     let failed = null;
     try {
@@ -1795,14 +1761,14 @@ async function prepareAndRunQuestion(question) {
       assistant.root.remove();
       if (isAbortError(failed) || state.searchOnly) return;
       const problem = friendlyModelError(failed);
-      showBanner(`The CPU model could not load: ${problem}. Direct manual excerpts and keyword search still work offline.`, "error");
-      appendFallbackAnswer(`The CPU model could not load: ${problem}. Direct excerpts from the closest manuals:`, question);
+      showBanner(`The AI model could not load: ${problem}. Search still works offline.`, "error");
+      appendFallbackAnswer(`The AI model could not load: ${problem}. Closest manual pages:`, question);
       return;
     }
   }
 
   if (state.searchOnly) {
-    assistant.body.textContent = "Stopped: search-only mode is ON. AI inference is disabled.";
+    assistant.body.textContent = "Stopped. Search only is on.";
     scrollChat();
     updateModelControls();
     updateChatModeUI();
@@ -1834,7 +1800,7 @@ async function runLoadedAssistant(question, assistant) {
         .join("\n\n");
       if (hasRunawayRepetition(finalText)) {
         replaced = true;
-        finalText = "The CPU model started repeating itself, so the generated answer was replaced with exact manual excerpts. Read the excerpts and Sources Consulted below.";
+        finalText = "The AI started repeating itself, so this answer was replaced with exact manual pages. Read the manual pages and Sources Consulted below.";
       } else {
         if (looksTruncatedAnswer(finalText)) {
           const completeText = trimToCompleteEnding(finalText);
@@ -1842,17 +1808,17 @@ async function runLoadedAssistant(question, assistant) {
             finalText = completeText;
           } else {
             replaced = true;
-            finalText = "The CPU model answer stopped before it was complete, so it was replaced with exact manual excerpts. Read the excerpts and Sources Consulted below.";
+            finalText = "The AI answer stopped early, so it was replaced with exact manual pages. Read the manual pages and Sources Consulted below.";
           }
         }
         if (!replaced) {
           const unsupported = findUnsupportedMeasurement(finalText, excerptText);
           if (unsupported) {
             replaced = true;
-            finalText = `The CPU model used a number or unit that is not in the manual excerpts (${unsupported}), so the generated answer was replaced with exact manual excerpts. Read the excerpts and Sources Consulted below.`;
+            finalText = `The AI used a number or unit that is not in the manuals (${unsupported}), so this answer was replaced with exact manual pages. Read the excerpts and Sources Consulted below.`;
           } else if (!isGroundedInExcerpts(finalText, result.focusedExcerpt || excerptText, result.queryWords || [])) {
             replaced = true;
-            finalText = "The CPU model could not copy a clear answer from the manual excerpts, so the generated answer was replaced with exact manual excerpts. Read the excerpts and Sources Consulted below.";
+            finalText = "The AI could not copy a clear answer from the manuals, so this answer was replaced with exact manual pages. Read the manual pages and Sources Consulted below.";
           }
         }
       }
@@ -1869,7 +1835,7 @@ async function runLoadedAssistant(question, assistant) {
     if (state.searchOnly) {
       const current = assistant.body.textContent ? assistant.body.textContent.trim() : "";
       const partial = current === THINKING_TEXT ? "" : current;
-      assistant.body.textContent = `${partial ? `${partial}\n\n` : ""}Stopped — search-only mode is ON.`;
+      assistant.body.textContent = `${partial ? `${partial}\n\n` : ""}Stopped. Search only is on.`;
     } else if (isAbortError(error)) {
       const current = assistant.body.textContent ? assistant.body.textContent.trim() : "";
       const partial = current === THINKING_TEXT ? "" : current;
@@ -1878,8 +1844,8 @@ async function runLoadedAssistant(question, assistant) {
       assistant.root.remove();
       terminateWorker();
       const problem = friendlyModelError(error);
-      showBanner(`AI generation failed: ${problem}. Direct manual excerpts and keyword search still work.`, "error");
-      appendFallbackAnswer(`The CPU model could not finish: ${problem}. Direct excerpts from the closest manuals:`, question);
+      showBanner(`The AI could not finish: ${problem}. Search still works.`, "error");
+      appendFallbackAnswer(`The AI could not finish: ${problem}. Closest manual pages:`, question);
     }
   } finally {
     state.generating = false;
@@ -1897,11 +1863,11 @@ async function answerQuestion(question) {
   els.chatInput.value = "";
 
   if (!state.index) {
-    appendFallbackAnswer("The survival index is not loaded yet. Reload the page or start the local server with start-mac.command or start-windows.bat.", question);
+    appendFallbackAnswer("The manuals are not loaded yet. Reload the page and try again.", question);
     return;
   }
   if (state.searchOnly) {
-    appendFallbackAnswer("Search-only mode is ON. AI inference is disabled to save battery. Direct excerpts from the closest manuals:", question);
+    appendFallbackAnswer("Search only is on. AI is off. Closest manual pages:", question);
     return;
   }
   await prepareAndRunQuestion(question);

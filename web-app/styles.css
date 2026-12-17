@@ -1416,13 +1416,6 @@ h2 {
   }
 }
 
-@media (min-width: 980px) {
-  .main-grid {
-    grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
-    gap: 16px;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
