@@ -3,8 +3,9 @@
 What to do when a specific disaster hits and no fire crew, rescue team,
 aid convoy, or emergency service is coming. These guides cover natural
 hazards, hazardous materials, community firefighting, search and rescue,
-pandemics, and temporary shelters. They assume no outside help and focus
-on what neighbors can do safely with what they have.
+pandemics, temporary shelters, and printable hazard sheets. They assume
+no outside help and focus on what neighbors can do safely with what they
+have.
 
 | File | Use for |
 |---|---|
@@ -15,6 +16,7 @@ on what neighbors can do safely with what they have.
 | `05-search-rescue-teams.md` | Search command point, grid search, clues, safe extraction limits, check-in logs |
 | `06-pandemic-community-response.md` | Home isolation, ventilation, masks, handwashing, feeding sick households, safe deaths |
 | `07-disaster-shelters-mass-care.md` | Safe site, space per person, water, toilets, registration, vulnerable people, rules |
+| `08-regional-hazard-sheets.md` | Eight fill-in printable sheets: earthquake, flood, storm, wildfire, landslide, volcano, extreme cold, extreme heat |
 
 **Core rules to remember**
 

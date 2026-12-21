@@ -1,0 +1,504 @@
+{
+ "category": {
+  "id": "03-shelter-fire-cold",
+  "folder": "03-shelter-fire-cold",
+  "name": "Shelter, Fire, Cold, and Urban Disaster",
+  "description": "Guides for protection from weather and smoke, fire safety, cold and heat injury, and utility disasters. Sources include TC 21-3 (September 2025), FM 21-76 (1992, historical), FEMA Are You Ready? (2020), and CDC.",
+  "guide_count": 4,
+  "chunk_count": 18,
+  "file": "categories/03-shelter-fire-cold.json"
+ },
+ "updated": "2026-12-21",
+ "manual_count": 4,
+ "chunk_count": 18,
+ "manuals": [
+  {
+   "id": "03-shelter-fire-cold/01-shelter-exposure",
+   "title": "Emergency Shelter and Exposure Protection",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/03-shelter-fire-cold/01-shelter-exposure.md",
+   "warnings": [
+    "Rising water, a wildfire, a tornado warning, or a tsunami warning.",
+    "Your shelter is in a dry creek bed, below a cliff, or under a dead tree.",
+    "Shivering, wet clothes, numbness, confusion, or slurred speech.",
+    "A damaged building that is leaning, cracking, or smells of gas.",
+    "Wildfire smoke, or fire inside a small shelter."
+   ],
+   "sources": [
+    "TC 21-3, Survival (Sep 2025)",
+    "FM 21-76, Survival Manual (1992, historical)",
+    "FEMA Are You Ready? P-2064 (2020)",
+    "FEMA Ready.gov disasters"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "03-shelter-fire-cold/02-fire-safety",
+   "title": "Fire Safety and Fire Making",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/03-shelter-fire-cold/02-fire-safety.md",
+   "warnings": [
+    "High wind, dry grass, a fire ban, or nearby brush.",
+    "Fire under low branches or inside a tent or unvented shelter.",
+    "Anyone with headache, dizziness, or confusion near a fire or stove.",
+    "Embers still warm after you \"put it out.\"",
+    "Gasoline, lighter fluid, or a pressurized can near the fire."
+   ],
+   "sources": [
+    "TC 21-3, Survival (Sep 2025)",
+    "FM 21-76, Survival Manual (1992, historical)",
+    "FEMA Ready.gov fire safety",
+    "U.S. Forest Service campfire rules"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "03-shelter-fire-cold/03-cold-heat-co",
+   "title": "Carbon Monoxide, Cold, and Heat",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/03-shelter-fire-cold/03-cold-heat-co.md",
+   "warnings": [
+    "Carbon monoxide (CO): headache, dizziness, nausea, weakness, confusion, chest pain, drowsiness, or fainting. Everyone in the building feels sick; pets may be affected too. CO has no smell.",
+    "Hypothermia: shivering, cold pale skin, clumsiness, slurred speech, confusion. In severe cases shivering stops and the person is stiff or unconscious.",
+    "Frostbite: numb, white, gray, or blue skin; hard or waxy feeling.",
+    "Heat stroke: confusion, fainting, seizure, hot skin, very high body temperature, or collapse after heat exposure."
+   ],
+   "sources": [
+    "CDC, Carbon Monoxide Safety",
+    "TCCC Guidelines (2026-05-01) hypothermia",
+    "AHA 2025 CPR and ECC Guidelines",
+    "FEMA Ready.gov, Extreme Heat"
+   ],
+   "chunk_count": 5
+  },
+  {
+   "id": "03-shelter-fire-cold/04-urban-disaster-utilities",
+   "title": "Urban Disasters and Utilities",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/03-shelter-fire-cold/04-urban-disaster-utilities.md",
+   "warnings": [
+    "Smell of rotten eggs or gas, or a hissing sound.",
+    "Downed power lines, sparking wires, or water near electrical outlets.",
+    "Water rising fast, or water moving fast enough to carry debris.",
+    "Building leaning, wide cracks, sagging roof, or doors that suddenly stick after a quake.",
+    "Boil-water notice, loss of water pressure, or cloudy tap water."
+   ],
+   "sources": [
+    "FEMA Ready.gov, Power Outages, Earthquakes, Floods",
+    "FEMA Are You Ready? P-2064 (2020)",
+    "CDC, Boil Water Notices and CO Safety"
+   ],
+   "chunk_count": 5
+  }
+ ],
+ "chunks": [
+  {
+   "manual_id": "03-shelter-fire-cold/01-shelter-exposure",
+   "manual_title": "Emergency Shelter and Exposure Protection",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- Rising water, a wildfire, a tornado warning, or a tsunami warning.\n\n- Your shelter is in a dry creek bed, below a cliff, or under a dead tree.\n\n- Shivering, wet clothes, numbness, confusion, or slurred speech.\n\n- A damaged building that is leaning, cracking, or smells of gas.\n\n- Wildfire smoke, or fire inside a small shelter.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Pick a safe site.** High ground above flooding, away from dead limbs, loose rock, and avalanche\n   paths. Stay out of dry stream beds. Get inland and uphill from a tsunami warning.\n\n2. **Use a building first.** For storms, go to an interior room with no windows. For floods, go to a\n   higher floor or an official shelter. For an earthquake, drop, cover, and hold on, then inspect\n   before staying.",
+   "keywords": [
+    "shelter",
+    "danger",
+    "signs",
+    "warning",
+    "below",
+    "building",
+    "dead",
+    "tsunami",
+    "wildfire",
+    "above"
+   ],
+   "id": "03-shelter-fire-cold-01-shelter-exposure-c01",
+   "chars": 981
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/01-shelter-exposure",
+   "manual_title": "Emergency Shelter and Exposure Protection",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do this now",
+   "text": "3. **Make a windbreak and roof.** A tarp tied between two strong anchors with a steep slope sheds\n   rain. Overlap edges and stake them down. Use rocks only where they cannot fall.\n\n4. **Build a debris shelter if needed.** Make a low A-frame with a ridge pole, ribs, and a thick\n   layer of dry leaves, needles, or bark. Fill it well: at least 1-2 ft (30-60 cm) of insulation.\n   Keep the opening small.\n\n5. **Insulate the floor.** Use dry leaves, pine boughs, cardboard, a sleeping pad, or a backpack.\n   Bare ground pulls heat out fast.\n\n6. **Stay dry and ventilated.** Make a small roof drip line. Leave some airflow so condensation does\n   not soak your clothes. Never burn fuel inside a closed shelter.\n\n7. **Snow shelters only with training.** A quinzhee or snow cave needs ventilation, a marked door, a\n   sleeping platform above the cold sink, and a pad under you. Do not sleep directly on snow.\n\n8. **Signal your location.** Leave a bright cloth or mark visible from the air. Stay near your\n   shelter unless you must move for safety.",
+   "keywords": [
+    "shelter",
+    "snow",
+    "leave",
+    "leaves",
+    "roof",
+    "sleeping",
+    "small",
+    "stay",
+    "a-frame",
+    "above"
+   ],
+   "id": "03-shelter-fire-cold-01-shelter-exposure-c02",
+   "chars": 1043
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/01-shelter-exposure",
+   "manual_title": "Emergency Shelter and Exposure Protection",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do not + Lesser-known",
+   "text": "## Do not\n\n- Do not shelter under a tall lone tree, a dead tree, or a rock overhang.\n\n- Do not camp in a dry creek bed or at the mouth of a ravine.\n\n- Do not seal a shelter completely airtight.\n\n- Do not use plastic bags over your head or burn charcoal inside.\n\n- Do not stay in a damaged building after an earthquake. Aftershocks can\n  bring it down.\n\n## Lesser-known\n\n- **Cold, wet, and windy is worse than cold alone.** A 10 C (50 F) wet\n  night can cause hypothermia.\n\n- **Huddle for heat.** Two or three people under one dry blanket with a vapor barrier stay warmer\n  than alone.\n\n- **Reflective blankets** work best as a vapor barrier or roof liner, not wrapped directly on sweaty\n  skin.\n\n- **In hot climates,** use shade and airflow. Sleep elevated, make a light-colored shade roof, and\n  rest during midday heat.\n\n- **Keep your boots and water inside your sleeping bag or shelter** so\n  they do not freeze.",
+   "keywords": [
+    "shelter",
+    "alone",
+    "barrier",
+    "cold",
+    "heat",
+    "inside",
+    "lesser-known",
+    "roof",
+    "shade",
+    "stay"
+   ],
+   "id": "03-shelter-fire-cold-01-shelter-exposure-c03",
+   "chars": 915
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/01-shelter-exposure",
+   "manual_title": "Emergency Shelter and Exposure Protection",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Lesser-known + 2 more",
+   "text": "- **In a tornado,** the safest spot is a basement or storm shelter. If none exists, an interior room\n  on the lowest floor, away from windows.\n\n## Limits\n\nOfficial warnings and evacuation orders override any improvised shelter.\nIn a wildfire, flood, tsunami, or tornado warning, move to a designated\nsafe place. Do not wait to see the danger.\n\n## See also\n\n- [Regional Hazard Sheets — Eight Printable Plans](../19-disaster-response/08-regional-hazard-sheets.md)\n  — Disaster Response\n\n- [Earthquakes, Tsunamis, and Landslides](../19-disaster-response/01-earthquakes-tsunamis-landslides.md)\n  — Disaster Response\n\n- [Carbon Monoxide, Cold, and Heat](../03-shelter-fire-cold/03-cold-heat-co.md) — Shelter, Fire,\n  Cold, and Urban Disaster\n\n- [Urban Disasters and Utilities](../03-shelter-fire-cold/04-urban-disaster-utilities.md) — Shelter,\n  Fire, Cold, and Urban Disaster",
+   "keywords": [
+    "shelter",
+    "disaster",
+    "cold",
+    "urban",
+    "disaster-response",
+    "fire",
+    "response",
+    "shelter-fire-cold",
+    "tornado",
+    "away"
+   ],
+   "id": "03-shelter-fire-cold-01-shelter-exposure-c04",
+   "chars": 871
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/02-fire-safety",
+   "manual_title": "Fire Safety and Fire Making",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- High wind, dry grass, a fire ban, or nearby brush.\n\n- Fire under low branches or inside a tent or unvented shelter.\n\n- Anyone with headache, dizziness, or confusion near a fire or stove.\n\n- Embers still warm after you \"put it out.\"\n\n- Gasoline, lighter fluid, or a pressurized can near the fire.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Check rules and conditions first.** Follow fire bans. Do not light a fire in high wind or dry\n   brush.\n\n2. **Prepare the site.** Clear a 10 ft (3 m) circle down to bare soil. Remove overhanging branches.\n   Keep water, sand or dirt, and a shovel within reach.\n\n3. **Build in layers.** Tinder first: dry grass, birch bark, cedar shavings, charcloth, or fatwood\n   slivers. Add kindling the size of pencils, then sticks, then split wood. Leave air gaps.",
+   "keywords": [
+    "fire",
+    "danger",
+    "near",
+    "signs",
+    "branches",
+    "brush",
+    "follow",
+    "grass",
+    "high",
+    "wind"
+   ],
+   "id": "03-shelter-fire-cold-02-fire-safety-c01",
+   "chars": 1002
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/02-fire-safety",
+   "manual_title": "Fire Safety and Fire Making",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do this now + Do not",
+   "text": "4. **Light small and feed slowly.** Use a match or lighter. Shield the flame from wind. Add larger\n   fuel only after the kindling catches.\n\n5. **In wet weather:** look for dry dead twigs still hanging on trees. Split wet wood to reach the\n   dry core. Shave dry inner wood into curls. Fatwood from a dead pine stump burns even when damp.\n\n6. **Put it out completely.** Drown with water, stir the ashes, add more water, stir again. Check\n   with the **back of your hand** before leaving. It must be cold to the touch.\n\n7. **Make charcloth.** Put small squares of 100% cotton in a sealed tin with a small vent hole. Heat\n   over a small fire until smoke stops. Remove from heat and let cool with the hole plugged.\n   Charcoal-black cloth catches sparks; gray ash is overcooked.\n\n8. **Use stoves outdoors.** Rocket stoves and hobo stoves burn twigs efficiently, but still make\n   carbon monoxide. Use only in open air.\n\n## Do not\n\n- Do not use gasoline or other accelerants. They flash back and burn\n  people.",
+   "keywords": [
+    "small",
+    "fire",
+    "stoves",
+    "back",
+    "burn",
+    "catches",
+    "dead",
+    "heat",
+    "hole",
+    "still"
+   ],
+   "id": "03-shelter-fire-cold-02-fire-safety-c02",
+   "chars": 1007
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/02-fire-safety",
+   "manual_title": "Fire Safety and Fire Making",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not use river rocks or wet rocks in a fire ring. Trapped water can turn them into exploding\n  shrapnel.\n\n- Do not burn plastic, trash, painted wood, or batteries. Fumes are toxic.\n\n- Do not leave a fire unattended or sleep next to a large fire.\n\n- Do not have any flame inside a tent. Tent fabric ignites fast.\n\n## Lesser-known\n\n- **Fatwood** is resin-soaked pine heartwood. A splinter lights from a spark. Harvest only dead\n  stumps and fallen wood.\n\n- **Birch bark** contains flammable oil and burns even when wet. Take it only from dead or fallen\n  birch.\n\n- **Feather sticks:** shave dry inner wood into curls but leave them attached. One stick makes many\n  fine tinder curls.\n\n- **Charcloth needs no oxygen.** Smoke must escape the vent hole. If flame comes out, the hole is\n  too big and the cloth will burn to ash.\n\n- **A fire reflector** of logs or dry stones behind the fire sends heat toward your shelter. Keep it\n  stable and never use wet rocks.\n\n- **Douse, stir, douse, feel.** Embers can stay hot for hours.",
+   "keywords": [
+    "fire",
+    "rocks",
+    "wood",
+    "birch",
+    "burn",
+    "curls",
+    "dead",
+    "douse",
+    "fallen",
+    "flame"
+   ],
+   "id": "03-shelter-fire-cold-02-fire-safety-c03",
+   "chars": 1026
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/02-fire-safety",
+   "manual_title": "Fire Safety and Fire Making",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Limits + See also",
+   "text": "## Limits\n\nIf a wildfire is near, evacuate. Do not stay to protect a camp. Smoke is\na serious health hazard, especially for children, older adults, and\npeople with heart or lung disease.\n\n## See also\n\n- [Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth](../06-tools-crafting/04-field-crafts-stoves.md)\n  — Tools and Crafting\n\n- [Charcoal, Briquettes, and Cooking Fuel](../11-energy-heat/02-charcoal-briquettes-cooking.md) —\n  Energy, Fuel, and Heat\n\n- [Emergency Shelter and Exposure Protection](../03-shelter-fire-cold/01-shelter-exposure.md) —\n  Shelter, Fire, Cold, and Urban Disaster\n\n- [Carbon Monoxide, Cold, and Heat](../03-shelter-fire-cold/03-cold-heat-co.md) — Shelter, Fire,\n  Cold, and Urban Disaster",
+   "keywords": [
+    "fire",
+    "cold",
+    "shelter",
+    "disaster",
+    "fuel",
+    "heat",
+    "limits",
+    "shelter-fire-cold",
+    "urban",
+    "adults"
+   ],
+   "id": "03-shelter-fire-cold-02-fire-safety-c04",
+   "chars": 730
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/03-cold-heat-co",
+   "manual_title": "Carbon Monoxide, Cold, and Heat",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- **Carbon monoxide (CO):** headache, dizziness, nausea, weakness, confusion, chest pain,\n  drowsiness, or fainting. Everyone in the building feels sick; pets may be affected too. CO has no\n  smell.\n\n- **Hypothermia:** shivering, cold pale skin, clumsiness, slurred speech, confusion. In severe cases\n  shivering stops and the person is stiff or unconscious.\n\n- **Frostbite:** numb, white, gray, or blue skin; hard or waxy feeling.\n\n- **Heat stroke:** confusion, fainting, seizure, hot skin, very high body temperature, or collapse\n  after heat exposure.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **CO alarm or suspected CO:** get everyone into fresh air. Leave the building and do not go back\n   inside. Do not use flames or switches if you smell gas.",
+   "keywords": [
+    "confusion",
+    "danger",
+    "heat",
+    "signs",
+    "skin",
+    "building",
+    "carbon",
+    "cold",
+    "everyone",
+    "fainting"
+   ],
+   "id": "03-shelter-fire-cold-03-cold-heat-co-c01",
+   "chars": 960
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/03-cold-heat-co",
+   "manual_title": "Carbon Monoxide, Cold, and Heat",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do this now",
+   "text": "2. **Prevent CO:** run generators **outdoors only, at least 20 ft (6 m) from houses, windows, doors,\n   and vents**, pointed away. Never run generators, charcoal grills, camp stoves, or fuel heaters\n   indoors, in a garage, or in a tent. Install and test CO alarms.\n\n3. **Mild hypothermia:** move to warmth, remove wet clothes, dry the person, and wrap the trunk and\n   head in blankets. Give warm sweet drinks only if the person is fully alert. Skin-to-skin contact\n   under a blanket helps.\n\n4. **Severe hypothermia:** start warming now. Handle the person gently and keep them horizontal. Do\n   not rub limbs, give alcohol, or put them in a hot bath. Start CPR if they are not breathing\n   normally.\n\n5. **Frostbite:** move to warmth. Warm the part in **37-39 C (98.6-102.2 F) water for 15-30\n   minutes**. Do not rub, use snow, or hold near a fire. Do not thaw if it may freeze again.\n   Separate fingers and toes with dry dressings.",
+   "keywords": [
+    "person",
+    "generators",
+    "hypothermia",
+    "move",
+    "start",
+    "warm",
+    "warmth",
+    "alarms",
+    "alcohol",
+    "alert"
+   ],
+   "id": "03-shelter-fire-cold-03-cold-heat-co-c02",
+   "chars": 936
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/03-cold-heat-co",
+   "manual_title": "Carbon Monoxide, Cold, and Heat",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do this now + Do not",
+   "text": "6. **Heat exhaustion:** move to shade, loosen clothing, cool with wet cloths, and give cool water if\n   fully alert.\n\n7. **Heat stroke:** cool fast without waiting for outside help. Cold water immersion is best for\n   exertional heat stroke if safe. Otherwise apply ice packs to the neck, armpits, and groin while\n   fanning and wetting the skin. Do not give fluids to a confused person.\n\n8. **Cold water immersion:** get the person out safely and keep them horizontal. Remove wet\n   clothing, insulate the trunk, and treat as hypothermia.\n\n## Do not\n\n- Do not run a generator in a garage, basement, or shed, even with the\n  door open.\n\n- Do not use a gas oven or charcoal grill to heat a home.\n\n- Do not rub frostbite, pop blisters, or use direct heat.\n\n- Do not give alcohol to a cold person or immerse a severe hypothermia\n  patient in hot water.\n\n- Do not ignore a CO alarm. Move everyone out first and stay out until the\n  building is safe.",
+   "keywords": [
+    "heat",
+    "cold",
+    "water",
+    "cool",
+    "person",
+    "clothing",
+    "hypothermia",
+    "immersion",
+    "move",
+    "safe"
+   ],
+   "id": "03-shelter-fire-cold-03-cold-heat-co-c03",
+   "chars": 945
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/03-cold-heat-co",
+   "manual_title": "Carbon Monoxide, Cold, and Heat",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Lesser-known + 2 more",
+   "text": "## Lesser-known\n\n- **CO alarms have a life span.** Replace the unit as the maker says, often every 10 years, and test\n  batteries monthly.\n\n- **Snow can block a generator exhaust or furnace vent.** Check outside\n  vents after storms.\n\n- **Hypothermia can happen above freezing** when someone is wet and\n  windy.\n\n- **A severely cold person may look dead.** Start CPR if not breathing normally. Medical teams may\n  still revive a cold patient.\n\n- **Cool first, transport second** for heat stroke. Every minute of\n  cooling matters.\n\n- **Some medicines and health conditions** raise heat and cold risk. Ask a clinician or pharmacist\n  for a personal plan.\n\n## Limits\n\nCO poisoning needs oxygen and medical evaluation. Severe hypothermia,\nfrostbite, and heat stroke need hospital care. This guide covers first\naid only.\n\n## See also\n\n- [Burns, Smoke, Heat, and Cold](../01-medical-tccc/03-environmental-burns.md) — Medical and Trauma",
+   "keywords": [
+    "cold",
+    "heat",
+    "medical",
+    "every",
+    "hypothermia",
+    "lesser-known",
+    "stroke",
+    "above",
+    "alarms",
+    "batteries"
+   ],
+   "id": "03-shelter-fire-cold-03-cold-heat-co-c04",
+   "chars": 930
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/03-cold-heat-co",
+   "manual_title": "Carbon Monoxide, Cold, and Heat",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "See also",
+   "text": "- [Winter Storms and Cold-Weather Travel](../14-weather-navigation/04-winter-storms-cold-travel.md)\n  — Weather, Navigation, and Travel\n\n- [Emergency Shelter and Exposure Protection](../03-shelter-fire-cold/01-shelter-exposure.md) —\n  Shelter, Fire, Cold, and Urban Disaster\n\n- [Fire Safety and Fire Making](../03-shelter-fire-cold/02-fire-safety.md) — Shelter, Fire, Cold,\n  and Urban Disaster",
+   "keywords": [
+    "fire",
+    "cold",
+    "shelter",
+    "disaster",
+    "shelter-fire-cold",
+    "travel",
+    "urban",
+    "carbon",
+    "cold-weather",
+    "emergency"
+   ],
+   "id": "03-shelter-fire-cold-03-cold-heat-co-c05",
+   "chars": 394
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/04-urban-disaster-utilities",
+   "manual_title": "Urban Disasters and Utilities",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- Smell of rotten eggs or gas, or a hissing sound.\n\n- Downed power lines, sparking wires, or water near electrical outlets.\n\n- Water rising fast, or water moving fast enough to carry debris.\n\n- Building leaning, wide cracks, sagging roof, or doors that suddenly\n  stick after a quake.\n\n- Boil-water notice, loss of water pressure, or cloudy tap water.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Power outage:** use flashlights, not candles. Keep the fridge and freezer closed. Keep phones\n   charged. Check on neighbors who need help.\n\n2. **Food safety:** a closed fridge keeps food cold about 4 hours. A full freezer holds about 48\n   hours; half-full about 24 hours. Discard meat, dairy, eggs, and leftovers left above 4 C (40 F)\n   for more than 2 hours.",
+   "keywords": [
+    "water",
+    "hours",
+    "danger",
+    "signs",
+    "closed",
+    "eggs",
+    "fast",
+    "food",
+    "freezer",
+    "fridge"
+   ],
+   "id": "03-shelter-fire-cold-04-urban-disaster-utilities-c01",
+   "chars": 966
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/04-urban-disaster-utilities",
+   "manual_title": "Urban Disasters and Utilities",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do this now",
+   "text": "3. **Gas leak:** leave the building right away. Do not flip switches, use a phone, or open the\n   garage door from inside. Stay outside, keep others away, and do not re-enter until the building\n   is made safe.\n\n4. **Downed line:** stay at least 35 ft (10 m) away. Keep others and pets back. Do not touch it or\n   drive over it. Warn neighbors and stay clear until the line is made safe.\n\n5. **Earthquake:** drop to hands and knees, cover your head and neck under a sturdy table, and hold\n   on. Stay away from windows. Outdoors, move away from buildings, walls, and poles. Expect\n   aftershocks.\n\n6. **Tsunami warning:** if you feel strong shaking at the coast or hear a warning, go uphill or far\n   inland right away. Do not stay to watch.\n\n7. **Flood:** never walk or drive through floodwater. Six inches (15 cm) of fast water can knock you\n   down; 12 inches (30 cm) can move a car. Go to higher ground early. Avoid basements.",
+   "keywords": [
+    "away",
+    "stay",
+    "building",
+    "drive",
+    "inches",
+    "line",
+    "made",
+    "move",
+    "others",
+    "right"
+   ],
+   "id": "03-shelter-fire-cold-04-urban-disaster-utilities-c02",
+   "chars": 930
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/04-urban-disaster-utilities",
+   "manual_title": "Urban Disasters and Utilities",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Do this now + 2 more",
+   "text": "8. **Boil-water notice:** boil or use bottled water for drinking, brushing teeth, ice, coffee,\n   cooking, and pets. Follow local notice until it is lifted.\n\n## Do not\n\n- Do not use elevators during a fire, after an earthquake, or in a power\n  outage unless directed.\n\n- Do not shut off your gas meter unless the utility tells you to, or you smell gas or hear hissing\n  and can reach the valve safely.\n\n- Do not turn the gas back on yourself after it is shut off.\n\n- Do not drink, cook with, or brush teeth with tap water under a\n  do-not-drink notice.\n\n- Do not clean up floodwater with open cuts, bare feet, or bare hands.\n\n## Lesser-known\n\n- **Text messages often get through when a phone network still works.** Send one short text instead\n  of repeated calls, and do not depend on it.\n\n- **Keep small bills and coins.** Card readers and ATMs may be offline.\n\n- **Traffic lights out:** treat the intersection as a four-way stop.\n\n- **Candles cause fires.** Use battery lanterns or flashlights.",
+   "keywords": [
+    "notice",
+    "bare",
+    "shut",
+    "teeth",
+    "text",
+    "unless",
+    "water",
+    "atms",
+    "back",
+    "battery"
+   ],
+   "id": "03-shelter-fire-cold-04-urban-disaster-utilities-c03",
+   "chars": 996
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/04-urban-disaster-utilities",
+   "manual_title": "Urban Disasters and Utilities",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Photograph damage** before you move or clean anything, if it is safe, for insurance and aid\n  claims.\n\n- **Floodwater can hide live wires, sharp metal, snakes, and sewage.** Wear waterproof boots and\n  gloves.\n\n- **Outage medical plan:** keep a written medicine list, backup power, or a plan to move to a\n  shelter if someone uses home oxygen, dialysis, or refrigerated medicine.\n\n## Limits\n\nFollow evacuation orders and official utility notices. This guide does\nnot cover structural inspection, gas repair, or electrical work. Those\njobs need trained professionals. Assume no utility crew is coming; keep\npeople away from unsafe buildings and lines.\n\n## See also\n\n- [Floods and Flash Floods](../14-weather-navigation/02-floods-flash-floods.md) — Weather,\n  Navigation, and Travel\n\n- [Earthquakes, Tsunamis, and Landslides](../19-disaster-response/01-earthquakes-tsunamis-landslides.md)\n  — Disaster Response",
+   "keywords": [
+    "floods",
+    "medicine",
+    "move",
+    "plan",
+    "utility",
+    "anything",
+    "assume",
+    "away",
+    "backup",
+    "boots"
+   ],
+   "id": "03-shelter-fire-cold-04-urban-disaster-utilities-c04",
+   "chars": 912
+  },
+  {
+   "manual_id": "03-shelter-fire-cold/04-urban-disaster-utilities",
+   "manual_title": "Urban Disasters and Utilities",
+   "category": "03-shelter-fire-cold",
+   "category_name": "Shelter, Fire, Cold, and Urban Disaster",
+   "section": "See also",
+   "text": "- [Emergency Shelter and Exposure Protection](../03-shelter-fire-cold/01-shelter-exposure.md) —\n  Shelter, Fire, Cold, and Urban Disaster\n\n- [Carbon Monoxide, Cold, and Heat](../03-shelter-fire-cold/03-cold-heat-co.md) — Shelter, Fire,\n  Cold, and Urban Disaster",
+   "keywords": [
+    "cold",
+    "shelter",
+    "urban",
+    "disaster",
+    "fire",
+    "shelter-fire-cold",
+    "carbon",
+    "cold-heat-co",
+    "disasters",
+    "emergency"
+   ],
+   "id": "03-shelter-fire-cold-04-urban-disaster-utilities-c05",
+   "chars": 262
+  }
+ ]
+}

@@ -1,0 +1,525 @@
+{
+ "category": {
+  "id": "01-medical-tccc",
+  "folder": "01-medical-tccc",
+  "name": "Medical and Trauma",
+  "description": "Quick, warnings-first guides based on the 2026 TCCC Guidelines, ATP 4-02.11 (March 2026), and the AHA 2025 guidelines. This is first aid for laypeople. It does not replace a doctor or hands-on training. Every guide assumes no outside help is coming, so start the steps with what you have.",
+  "guide_count": 4,
+  "chunk_count": 19,
+  "file": "categories/01-medical-tccc.json"
+ },
+ "updated": "2026-12-21",
+ "manual_count": 4,
+ "chunk_count": 19,
+ "manuals": [
+  {
+   "id": "01-medical-tccc/01-bleeding-trauma",
+   "title": "Bleeding and Trauma — First Actions",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/01-medical-tccc/01-bleeding-trauma.md",
+   "warnings": [
+    "Blood spurts, pools, or soaks through dressings.",
+    "Pale, cold, clammy skin; fast weak pulse; confusion; fainting.",
+    "A chest wound that \"sucks air,\" or worsening trouble breathing.",
+    "Blood from the mouth or nose after chest injury; severe abdominal pain.",
+    "A limb crushed for more than 15 minutes; a partial or complete amputation."
+   ],
+   "sources": [
+    "TCCC Guidelines for Medical Personnel (2026-05-01), JSOM",
+    "ATP 4-02.11, Casualty Care (Mar 2026), U.S. Army",
+    "TCCC Handbook v5 (2017), historical reference"
+   ],
+   "chunk_count": 5
+  },
+  {
+   "id": "01-medical-tccc/02-airway-cpr",
+   "title": "Airway, Choking, and CPR",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/01-medical-tccc/02-airway-cpr.md",
+   "warnings": [
+    "No response when tapped and shouted at.",
+    "No normal breathing, or only slow gasping (\"agonal\" breaths).",
+    "Choking: cannot speak, cough weakly, or breathe; clutching the throat; blue lips.",
+    "Drowning, electrocution, suspected opioid overdose, or collapse."
+   ],
+   "sources": [
+    "AHA 2025 CPR and ECC Guidelines",
+    "TCCC Guidelines for Medical Personnel (2026-05-01)",
+    "ATP 4-02.11, Casualty Care (Mar 2026)"
+   ],
+   "chunk_count": 5
+  },
+  {
+   "id": "01-medical-tccc/03-environmental-burns",
+   "title": "Burns, Smoke, Heat, and Cold",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/01-medical-tccc/03-environmental-burns.md",
+   "warnings": [
+    "Burn: deep white or leathery skin; burns to the face, hands, feet, groin, or joints; burns all around a limb; any burn larger than the person's palm; electrical or chemical burns.",
+    "Smoke: hoarse voice, cough, soot around nose or mouth, singed hair, trouble breathing, confusion, or sleepiness.",
+    "Heat stroke: confusion, fainting, seizure, hot skin, very high body temperature, or collapse after heat exposure.",
+    "Severe hypothermia: shivering stops, confusion, stiff muscles, slow pulse, or unconsciousness."
+   ],
+   "sources": [
+    "AHA 2025 CPR and ECC Guidelines (first aid)",
+    "TCCC Guidelines for Medical Personnel (2026-05-01)",
+    "CDC Carbon Monoxide and Heating Safety",
+    "FEMA Ready.gov extreme heat"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "01-medical-tccc/04-wounds-bites-austere",
+   "title": "Wounds, Bites, and Austere Care",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "updated": "2026-12-16",
+   "confidence": "medium",
+   "path": "knowledge-base/01-medical-tccc/04-wounds-bites-austere.md",
+   "warnings": [
+    "Fever, spreading redness, red streaks, pus, or pain that gets worse.",
+    "A wound that feels tight and very painful out of proportion to its size, with numbness or a cold, pale limb. This may be compartment syndrome.",
+    "Bites on the face, hands, feet, or genitals; deep puncture wounds.",
+    "Snakebite with swelling, bleeding gums, trouble breathing, weakness, or drooping eyelids.",
+    "Trouble breathing, swelling of lips or tongue, or fainting after a sting or food: anaphylaxis.",
+    "A knocked-out adult tooth, a broken bone through the skin, or a wound with visible fat, muscle, or bone."
+   ],
+   "sources": [
+    "TCCC Guidelines for Medical Personnel (2026-05-01)",
+    "ATP 4-02.11, Casualty Care (Mar 2026)",
+    "WHO basic emergency and wound care guidance",
+    "CDC tick, rabies, and animal bite guidance"
+   ],
+   "chunk_count": 5
+  }
+ ],
+ "chunks": [
+  {
+   "manual_id": "01-medical-tccc/01-bleeding-trauma",
+   "manual_title": "Bleeding and Trauma — First Actions",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- Blood spurts, pools, or soaks through dressings.\n\n- Pale, cold, clammy skin; fast weak pulse; confusion; fainting.\n\n- A chest wound that \"sucks air,\" or worsening trouble breathing.\n\n- Blood from the mouth or nose after chest injury; severe abdominal pain.\n\n- A limb crushed for more than 15 minutes; a partial or complete amputation.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. Make the scene safe. Start helping now. If an AED is close, send someone to get it and bring the\n   first-aid kit.\n\n2. **Stop the bleeding first.** Press directly on the wound with both hands and a cloth or dressing.\n   Hold steady.",
+   "keywords": [
+    "danger",
+    "signs",
+    "actions",
+    "bleeding",
+    "blood",
+    "chest",
+    "start",
+    "wound",
+    "abdominal",
+    "amputation"
+   ],
+   "id": "01-medical-tccc-01-bleeding-trauma-c01",
+   "chars": 819
+  },
+  {
+   "manual_id": "01-medical-tccc/01-bleeding-trauma",
+   "manual_title": "Bleeding and Trauma — First Actions",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now",
+   "text": "3. For a deep limb wound, **pack the wound** tightly with hemostatic gauze or clean cloth and keep\n   pressure. For a life-threatening limb bleed, use a tourniquet if packing fails or cannot be done.\n   Place it high and tight above the bleed. Note the time. If one tourniquet does not stop the\n   bleed, add a second above it.\n\n4. **Junction wounds** (groin, armpit, neck) cannot use a tourniquet. Pack them tightly and press\n   hard. Do not remove an impaled object; pad around it.\n\n5. **Open chest wound:** cover with a vented chest seal or a clean airtight dressing, as the\n   supplies allow. If breathing gets worse, lift the seal briefly to let air escape and re-cover it.\n   Only trained providers do needle decompression. Do not wait for outside help; keep the person\n   warm and watch their breathing.\n\n6. **Shock:** lay the person flat, keep them warm, loosen tight clothing. Give nothing by mouth.\n   Recheck breathing and bleeding often.",
+   "keywords": [
+    "bleed",
+    "breathing",
+    "tourniquet",
+    "wound",
+    "above",
+    "bleeding",
+    "cannot",
+    "chest",
+    "clean",
+    "limb"
+   ],
+   "id": "01-medical-tccc-01-bleeding-trauma-c02",
+   "chars": 949
+  },
+  {
+   "manual_id": "01-medical-tccc/01-bleeding-trauma",
+   "manual_title": "Bleeding and Trauma — First Actions",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now + 2 more",
+   "text": "7. **Amputated part:** wrap it in clean gauze, seal it in a plastic bag, and keep it cool. Never\n   place it directly on ice and never in water. Bring the part with the patient.\n\n8. **Organs out of the abdomen:** do not push them back. Cover with a clean dressing kept damp with\n   clean water and a loose cover. Get surgery fast.\n\n## Do not\n\n- Do not loosen or remove a tourniquet once it is applied unless a trained\n  clinician tells you to.\n\n- Do not remove a dressing to \"look\" at the wound unless bleeding is not controlled. Add more\n  dressing on top and keep pressure.\n\n- Do not probe wounds, pour powders or dirt on them, or give food or drink.\n\n- Do not move a person with a suspected spine injury unless needed for\n  safety or to open the airway.\n\n## Lesser-known\n\n- **TXA (tranexamic acid):** current trauma guidelines support early use for significant bleeding.\n  It is given by trained providers under protocol. It is not a home remedy; do not guess a dose.",
+   "keywords": [
+    "bleeding",
+    "clean",
+    "dressing",
+    "unless",
+    "cover",
+    "never",
+    "part",
+    "remove",
+    "trained",
+    "trauma"
+   ],
+   "id": "01-medical-tccc-01-bleeding-trauma-c03",
+   "chars": 970
+  },
+  {
+   "manual_id": "01-medical-tccc/01-bleeding-trauma",
+   "manual_title": "Bleeding and Trauma — First Actions",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Tourniquets hurt and that is expected.** A working tourniquet stops\n  the pulse below it.\n\n- **Keep a written log:** injury time, tourniquet time, medicine allergies, and what was given. Hand\n  it to responding medics.\n\n- **Head-to-toe check:** look for hidden bleeding under clothing, at the\n  back, and at the groin.\n\n- **Permissive hypotension:** in major bleeding, a lower blood pressure can be safer until surgery.\n  This is a paramedic or hospital decision.\n\n## Limits\n\nMajor trauma needs a hospital. Tourniquets, chest seals, and TXA buy time;\nthey do not replace surgery or blood products.\n\n## See also\n\n- [Pocket Cards — First 5 Minutes and Key Emergencies](../24-reference-tools/04-pocket-cards-first-5-minutes.md)\n  — Reference Tools\n\n- [Wounds, Bites, and Austere Care](../01-medical-tccc/04-wounds-bites-austere.md) — Medical and\n  Trauma\n\n- [Splints, Slings, and Recovery After Injury](../09-long-term-health/06-splints-casts-rehab.md) —\n  Long-Term Health and Care",
+   "keywords": [
+    "bleeding",
+    "time",
+    "trauma",
+    "blood",
+    "care",
+    "hospital",
+    "injury",
+    "major",
+    "surgery",
+    "tourniquet"
+   ],
+   "id": "01-medical-tccc-01-bleeding-trauma-c04",
+   "chars": 983
+  },
+  {
+   "manual_id": "01-medical-tccc/01-bleeding-trauma",
+   "manual_title": "Bleeding and Trauma — First Actions",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "See also",
+   "text": "- [Burns, Smoke, Heat, and Cold](../01-medical-tccc/03-environmental-burns.md) — Medical and Trauma",
+   "keywords": [
+    "trauma",
+    "actions",
+    "bleeding",
+    "burns",
+    "cold",
+    "environmental-burns",
+    "heat",
+    "medical",
+    "medical-tccc",
+    "smoke"
+   ],
+   "id": "01-medical-tccc-01-bleeding-trauma-c05",
+   "chars": 99
+  },
+  {
+   "manual_id": "01-medical-tccc/02-airway-cpr",
+   "manual_title": "Airway, Choking, and CPR",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- No response when tapped and shouted at.\n\n- No normal breathing, or only slow gasping (\"agonal\" breaths).\n\n- Choking: cannot speak, cough weakly, or breathe; clutching the throat;\n  blue lips.\n\n- Drowning, electrocution, suspected opioid overdose, or collapse.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Check safety and response.** Tap the shoulders and shout. Start helping now. If an AED is\n   close, get it fast; if you are alone, get it only if you can do so without delay.\n\n2. **Check breathing** for no more than 10 seconds. Gasping is not normal breathing. If not\n   breathing normally, start CPR.",
+   "keywords": [
+    "breathing",
+    "danger",
+    "signs",
+    "start",
+    "check",
+    "choking",
+    "gasping",
+    "normal",
+    "response",
+    "actions"
+   ],
+   "id": "01-medical-tccc-02-airway-cpr-c01",
+   "chars": 815
+  },
+  {
+   "manual_id": "01-medical-tccc/02-airway-cpr",
+   "manual_title": "Airway, Choking, and CPR",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now",
+   "text": "3. **Adult CPR:** 30 chest compressions, then 2 rescue breaths if trained and willing. Compress the\n   center of the chest 5-6 cm (2-2.4 in) at 100-120 per minute. Let the chest come fully back up.\n   Switch compressors about every 2 minutes. Use the AED as soon as it arrives and follow its voice\n   prompts.\n\n4. **Unresponsive adult who is breathing normally:** roll them onto their side (recovery position),\n   tilt the head back slightly, keep checking breathing, and keep them warm.\n\n5. **Choking adult or child over 1 year:** give 5 back blows between the shoulder blades, then 5\n   abdominal thrusts (upward and inward). Repeat. If they collapse, start CPR.\n\n6. **Choking infant under 1 year:** give 5 back blows (face down on your forearm, head low), then 5\n   chest thrusts with two fingers. Do not give abdominal thrusts. If the infant collapses, start\n   CPR.\n\n7. **Children:** give 2 rescue breaths first, then use 30:2 if you are alone; trained pairs can use\n   15:2. Continue without waiting for outside help.",
+   "keywords": [
+    "back",
+    "chest",
+    "adult",
+    "choking",
+    "thrusts",
+    "abdominal",
+    "blows",
+    "breathing",
+    "breaths",
+    "head"
+   ],
+   "id": "01-medical-tccc-02-airway-cpr-c02",
+   "chars": 1023
+  },
+  {
+   "manual_id": "01-medical-tccc/02-airway-cpr",
+   "manual_title": "Airway, Choking, and CPR",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now + 2 more",
+   "text": "8. **Suspected opioid overdose:** give naloxone if available, give rescue breaths or CPR, and keep\n   watching because naloxone wears off.\n\n## Do not\n\n- Do not do blind finger sweeps in the mouth. Remove only something you\n  can clearly see.\n\n- Do not give water, food, or pills to an unconscious person.\n\n- Do not stop CPR when someone with a pulse starts gasping, or because \"they look dead.\" Follow the\n  AED prompts and your first-aid training.\n\n- Do not use a tourniquet or pressure on the neck for choking.\n\n## Lesser-known\n\n- **Hands-only CPR** is safe for untrained adult bystanders: push hard and fast, with no breaths.\n  Add breaths if trained.\n\n- **Drowning and children** need rescue breaths because the cause is often\n  lack of oxygen.\n\n- **Rescue breathing:** tilt the head, lift the chin, pinch the nose, seal your mouth over theirs,\n  give 2 smooth breaths of about 1 second each. If the chest does not rise, reopen the airway and\n  try again.",
+   "keywords": [
+    "breaths",
+    "rescue",
+    "airway",
+    "choking",
+    "mouth",
+    "naloxone",
+    "adult",
+    "available",
+    "blind",
+    "breathing"
+   ],
+   "id": "01-medical-tccc-02-airway-cpr-c03",
+   "chars": 959
+  },
+  {
+   "manual_id": "01-medical-tccc/02-airway-cpr",
+   "manual_title": "Airway, Choking, and CPR",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Recovery position:** lower arm out, upper knee bent, upper hand under the cheek. Check breathing\n  every few minutes.\n\n- **Hypothermia:** a cold, very slow person may need prolonged CPR. Keep going until medics take\n  over.\n\n- **Naloxone** can be sprayed into one nostril. It wears off in 30-90\n  minutes, so keep watching.\n\n## Limits\n\nCPR is a bridge to advanced care. Assume no ambulance is coming. Start\nCPR at once and keep going until the person breathes normally, you are\ntoo exhausted to continue, or a trained helper takes over. Follow the AED\nprompts and your first-aid training.\n\n## See also\n\n- [Pocket Cards — First 5 Minutes and Key Emergencies](../24-reference-tools/04-pocket-cards-first-5-minutes.md)\n  — Reference Tools\n\n- [Addiction, Alcohol, and Substance Use](../22-family-mind/05-addiction-substance-use.md) — Family\n  and Mind\n\n- [Bleeding and Trauma — First Actions](../01-medical-tccc/01-bleeding-trauma.md) — Medical and\n  Trauma",
+   "keywords": [
+    "minutes",
+    "going",
+    "person",
+    "trauma",
+    "upper",
+    "actions",
+    "addiction",
+    "addiction-substance-use",
+    "advanced",
+    "airway"
+   ],
+   "id": "01-medical-tccc-02-airway-cpr-c04",
+   "chars": 957
+  },
+  {
+   "manual_id": "01-medical-tccc/02-airway-cpr",
+   "manual_title": "Airway, Choking, and CPR",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "See also",
+   "text": "- [Burns, Smoke, Heat, and Cold](../01-medical-tccc/03-environmental-burns.md) — Medical and Trauma",
+   "keywords": [
+    "airway",
+    "burns",
+    "choking",
+    "cold",
+    "environmental-burns",
+    "heat",
+    "medical",
+    "medical-tccc",
+    "smoke",
+    "trauma"
+   ],
+   "id": "01-medical-tccc-02-airway-cpr-c05",
+   "chars": 99
+  },
+  {
+   "manual_id": "01-medical-tccc/03-environmental-burns",
+   "manual_title": "Burns, Smoke, Heat, and Cold",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- **Burn:** deep white or leathery skin; burns to the face, hands, feet, groin, or joints; burns all\n  around a limb; any burn larger than the person's palm; electrical or chemical burns.\n\n- **Smoke:** hoarse voice, cough, soot around nose or mouth, singed hair, trouble breathing,\n  confusion, or sleepiness.\n\n- **Heat stroke:** confusion, fainting, seizure, hot skin, very high body temperature, or collapse\n  after heat exposure.\n\n- **Severe hypothermia:** shivering stops, confusion, stiff muscles,\n  slow pulse, or unconsciousness.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Stop the burning.** Remove the person from danger. For electrical injury, cut power at a safe\n   distance; do not touch the person until power is off. Do not wait for outside help; start the\n   burn steps now.",
+   "keywords": [
+    "burns",
+    "danger",
+    "burn",
+    "confusion",
+    "heat",
+    "signs",
+    "around",
+    "electrical",
+    "help",
+    "outside"
+   ],
+   "id": "01-medical-tccc-03-environmental-burns-c01",
+   "chars": 998
+  },
+  {
+   "manual_id": "01-medical-tccc/03-environmental-burns",
+   "manual_title": "Burns, Smoke, Heat, and Cold",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now",
+   "text": "2. **Thermal burn:** cool with cool running water for 20 minutes. Remove rings, watches, and tight\n   clothes before swelling. Cover loosely with clean plastic wrap or a nonstick dressing. Keep the\n   rest of the person warm.\n\n3. **Chemical burn:** brush off dry powder first, then flush with lots of water for at least 20\n   minutes. Follow the product's safety data sheet. For eye splashes, flush with water and get eye\n   care now.\n\n4. **Smoke inhalation:** move to fresh air. Sit the person up. Watch closely even if they feel\n   better, and keep them away from smoke. Carbon monoxide and cyanide can poison without warning.\n\n5. **Heat exhaustion:** move to shade, loosen clothing, give cool water if fully alert, cool with\n   wet cloths and fanning.\n\n6. **Heat stroke:** cool fast without waiting for outside help: cold water immersion is best for\n   exertional heat stroke if safe; otherwise ice packs at the neck, armpits, and groin, plus water\n   and fanning. Do not give fluids if confused.",
+   "keywords": [
+    "water",
+    "cool",
+    "heat",
+    "smoke",
+    "burn",
+    "cold",
+    "fanning",
+    "flush",
+    "minutes",
+    "move"
+   ],
+   "id": "01-medical-tccc-03-environmental-burns-c02",
+   "chars": 999
+  },
+  {
+   "manual_id": "01-medical-tccc/03-environmental-burns",
+   "manual_title": "Burns, Smoke, Heat, and Cold",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now + 2 more",
+   "text": "7. **Mild hypothermia:** move to warmth, remove wet clothes, insulate the trunk and head, and give\n   warm sweet drinks only if fully alert.\n\n8. **Frostbite:** warm the part in 37-39°C (98.6-102.2°F) water for 15-30 minutes. Do not refreeze.\n   Do not rub. Separate fingers or toes with clean dressings.\n\n## Do not\n\n- Do not use ice, butter, toothpaste, oil, or eggs on burns. Do not break\n  blisters.\n\n- Do not give alcohol to a cold person. Do not rub or massage cold limbs.\n\n- Do not thaw frostbite if there is a risk it will freeze again on the way\n  out.\n\n- Do not give anything by mouth to a confused or unconscious person.\n\n- Do not re-enter a smoke-filled area without a breathing apparatus.\n\n## Lesser-known\n\n- **Burns worsen over hours.** Recheck a burn after cooling and cover it\n  cleanly.\n\n- **Electrical burns** can hide deep muscle damage. All electrical burns need medical review, even\n  small skin marks.\n\n- **Hypothermia:** handle a severe case gently. Rough movement can trigger\n  a dangerous heart rhythm.",
+   "keywords": [
+    "burns",
+    "cold",
+    "electrical",
+    "frostbite",
+    "hypothermia",
+    "person",
+    "warm",
+    "alcohol",
+    "alert",
+    "anything"
+   ],
+   "id": "01-medical-tccc-03-environmental-burns-c03",
+   "chars": 1025
+  },
+  {
+   "manual_id": "01-medical-tccc/03-environmental-burns",
+   "manual_title": "Burns, Smoke, Heat, and Cold",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Cold water shock:** get the person horizontal and out of the water if safe. Keep them still,\n  warm them slowly, and watch breathing.\n\n- **All burns in children and older adults** have a lower threshold for\n  medical review.\n\n- **Alternative warmers** such as hand warmers never touch bare skin; they can cause burns on numb\n  skin.\n\n## Limits\n\nSevere burns, smoke inhalation, heat stroke, and moderate-to-severe\nhypothermia need hospital care. Field care only buys time.\n\n## See also\n\n- [Carbon Monoxide, Cold, and Heat](../03-shelter-fire-cold/03-cold-heat-co.md) — Shelter, Fire,\n  Cold, and Urban Disaster\n\n- [Pocket Cards — First 5 Minutes and Key Emergencies](../24-reference-tools/04-pocket-cards-first-5-minutes.md)\n  — Reference Tools\n\n- [Bleeding and Trauma — First Actions](../01-medical-tccc/01-bleeding-trauma.md) — Medical and\n  Trauma\n\n- [Wounds, Bites, and Austere Care](../01-medical-tccc/04-wounds-bites-austere.md) — Medical and\n  Trauma",
+   "keywords": [
+    "burns",
+    "cold",
+    "care",
+    "heat",
+    "medical",
+    "trauma",
+    "medical-tccc",
+    "skin",
+    "smoke",
+    "warmers"
+   ],
+   "id": "01-medical-tccc-03-environmental-burns-c04",
+   "chars": 960
+  },
+  {
+   "manual_id": "01-medical-tccc/04-wounds-bites-austere",
+   "manual_title": "Wounds, Bites, and Austere Care",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- Fever, spreading redness, red streaks, pus, or pain that gets worse.\n\n- A wound that feels tight and very painful out of proportion to its size, with numbness or a cold,\n  pale limb. This may be compartment syndrome.\n\n- Bites on the face, hands, feet, or genitals; deep puncture wounds.\n\n- Snakebite with swelling, bleeding gums, trouble breathing, weakness, or\n  drooping eyelids.\n\n- Trouble breathing, swelling of lips or tongue, or fainting after a sting\n  or food: anaphylaxis.\n\n- A knocked-out adult tooth, a broken bone through the skin, or a wound with visible fat, muscle, or\n  bone.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. Wash your hands or wear gloves. Stop bleeding with firm direct pressure.",
+   "keywords": [
+    "danger",
+    "signs",
+    "bites",
+    "bleeding",
+    "bone",
+    "breathing",
+    "hands",
+    "swelling",
+    "trouble",
+    "wound"
+   ],
+   "id": "01-medical-tccc-04-wounds-bites-austere-c01",
+   "chars": 916
+  },
+  {
+   "manual_id": "01-medical-tccc/04-wounds-bites-austere",
+   "manual_title": "Wounds, Bites, and Austere Care",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now",
+   "text": "2. Clean the wound by flushing it well with clean drinking water. Remove dirt with clean gauze or\n   tweezers. Do not dig deep into the wound.\n\n3. Cover with a clean dressing. Change it at least once a day and when wet or dirty. Check for\n   infection daily.\n\n4. **Animal or human bite:** wash with soap and running water for 15 minutes. Rabies and antibiotics\n   need trained medical help. Assume no outside help is coming; wash the wound, control bleeding,\n   and do not sew it shut yourself.\n\n5. **Snakebite:** move away from the snake. Keep the person calm and still. Remove rings and tight\n   items. Splint the limb at heart level or below. Antivenom needs a hospital and trained staff. Get\n   there if one is within reach, and do not wait for rescue. Do not cut, suck, use ice, use a\n   tourniquet, or shock the wound.\n\n6. **Tick:** pull straight out with fine tweezers close to the skin. Clean the area. Watch for fever\n   or a spreading rash for 30 days.",
+   "keywords": [
+    "clean",
+    "wound",
+    "help",
+    "remove",
+    "trained",
+    "tweezers",
+    "wash",
+    "water",
+    "animal",
+    "antibiotics"
+   ],
+   "id": "01-medical-tccc-04-wounds-bites-austere-c02",
+   "chars": 962
+  },
+  {
+   "manual_id": "01-medical-tccc/04-wounds-bites-austere",
+   "manual_title": "Wounds, Bites, and Austere Care",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now + Do not",
+   "text": "7. **Knocked-out tooth:** handle it by the crown, not the root. Rinse gently. Put it back in the\n   socket if the person is awake and calm, or keep it in milk or saline. Act within an hour if a\n   dentist is within reach; do not wait for outside help.\n\n8. **Anaphylaxis:** use the person's prescribed epinephrine auto-injector now. Keep them lying down\n   with legs raised if breathing is okay. If breathing is hard, let them sit up. A second dose may\n   be needed after 5-15 minutes per prescription. Stay with them and watch breathing.\n\n## Do not\n\n- Do not put aspirin on the gums; it burns tissue. Do not squeeze an\n  abscess.\n\n- Do not give aspirin to children or teens with a fever (Reye syndrome\n  risk).\n\n- Do not use leftover antibiotics, \"fish antibiotics,\" or pressure injectors without instructions.\n  Doses and drug choice need a clinician.\n\n- Do not close a dirty puncture wound yourself.\n\n- Do not bring a live snake to the hospital. Take a photo from a safe\n  distance if possible.",
+   "keywords": [
+    "breathing",
+    "antibiotics",
+    "aspirin",
+    "within",
+    "abscess",
+    "anaphylaxis",
+    "austere",
+    "auto-injector",
+    "awake",
+    "back"
+   ],
+   "id": "01-medical-tccc-04-wounds-bites-austere-c03",
+   "chars": 996
+  },
+  {
+   "manual_id": "01-medical-tccc/04-wounds-bites-austere",
+   "manual_title": "Wounds, Bites, and Austere Care",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Lesser-known",
+   "text": "## Lesser-known\n\n- **Tetanus:** a dirty wound needs a booster if it has been more than 5 years since your last dose,\n  or 10 years for a clean wound. Local rules vary; ask a clinic.\n\n- **Rabies:** a bat in a room with a sleeping person counts as a possible exposure. Get advice even\n  without a clear bite.\n\n- **Warm saltwater wounds** can carry Vibrio bacteria. Seek care early for rapidly spreading redness\n  or blisters.\n\n- **Medical history matters:** diabetes, poor circulation, immune suppression, and malnutrition make\n  infection more likely and faster.\n\n- **Open fracture** means bone is visible or the bone poked skin. Cover with a clean dressing, do\n  not push it back, and go to surgery.\n\n- **Tourniquets and snakebites** do not mix in standard field care unless a local protocol says\n  otherwise.",
+   "keywords": [
+    "care",
+    "bone",
+    "clean",
+    "lesser-known",
+    "local",
+    "wound",
+    "wounds",
+    "years",
+    "advice",
+    "austere"
+   ],
+   "id": "01-medical-tccc-04-wounds-bites-austere-c04",
+   "chars": 809
+  },
+  {
+   "manual_id": "01-medical-tccc/04-wounds-bites-austere",
+   "manual_title": "Wounds, Bites, and Austere Care",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Limits + See also",
+   "text": "## Limits\n\nThis guide does not cover stitches, abscess drainage, antibiotics,\nantivenom, or surgery. Those need trained professionals. In an austere\nsetting, clean water, good dressings, splints, and early evacuation save\nmore lives than improvised procedures.\n\n## See also\n\n- [Dental Pain, Tooth Injury, and Daily Care](../09-long-term-health/02-dental-pain-prevention.md) —\n  Long-Term Health and Care\n\n- [Bleeding and Trauma — First Actions](../01-medical-tccc/01-bleeding-trauma.md) — Medical and\n  Trauma\n\n- [Splints, Slings, and Recovery After Injury](../09-long-term-health/06-splints-casts-rehab.md) —\n  Long-Term Health and Care\n\n- [Burns, Smoke, Heat, and Cold](../01-medical-tccc/03-environmental-burns.md) — Medical and Trauma",
+   "keywords": [
+    "care",
+    "trauma",
+    "austere",
+    "health",
+    "injury",
+    "limits",
+    "long-term",
+    "long-term-health",
+    "medical",
+    "medical-tccc"
+   ],
+   "id": "01-medical-tccc-04-wounds-bites-austere-c05",
+   "chars": 738
+  }
+ ]
+}

@@ -1,0 +1,727 @@
+{
+ "category": {
+  "id": "02-water-sanitation",
+  "folder": "02-water-sanitation",
+  "name": "Water and Sanitation",
+  "description": "Water first, then hygiene, then sanitation. These files summarize EPA, CDC, WHO, and U.S. Army public-domain guidance, including ATP 4-25.12 (August 2025) and TC 4-02.3.",
+  "guide_count": 5,
+  "chunk_count": 27,
+  "file": "categories/02-water-sanitation.json"
+ },
+ "updated": "2026-12-21",
+ "manual_count": 5,
+ "chunk_count": 27,
+ "manuals": [
+  {
+   "id": "02-water-sanitation/01-water-disinfection",
+   "title": "Drinking Water Disinfection",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/02-water-sanitation/01-water-disinfection.md",
+   "warnings": [
+    "Water has a fuel, chemical, or rotten-egg smell; a sheen; dead fish; or comes from floodwater or a harmful algal bloom.",
+    "A boil-water notice is active for your area.",
+    "Water stays cloudy after settling and cloth filtering.",
+    "Anyone gets diarrhea, vomiting, or fever soon after drinking untreated water."
+   ],
+   "sources": [
+    "EPA, Emergency Disinfection of Drinking Water (2017)",
+    "CDC, Water Emergency guidance",
+    "ATP 4-25.12, Field Water Supply (Aug 2025)",
+    "WHO drinking-water guidance"
+   ],
+   "chunk_count": 5
+  },
+  {
+   "id": "02-water-sanitation/02-water-storage-supply",
+   "title": "Water Storage and Emergency Supply",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/02-water-sanitation/02-water-storage-supply.md",
+   "warnings": [
+    "Tap pressure drops, or the water is cloudy or smells odd.",
+    "Local officials issue a boil-water or do-not-drink notice.",
+    "Stored water has algae, a strange smell, or was kept near fuel or pesticides.",
+    "You have less than 1 gallon (3.8 L) per person per day."
+   ],
+   "sources": [
+    "FEMA Ready.gov, Water",
+    "EPA, Emergency Disinfection of Drinking Water",
+    "CDC, Water Storage guidance",
+    "ATP 4-25.12, Field Water Supply (Aug 2025)"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "02-water-sanitation/03-sanitation-hygiene",
+   "title": "Sanitation, Hygiene, and Waste",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/02-water-sanitation/03-sanitation-hygiene.md",
+   "warnings": [
+    "Blood in stool, persistent vomiting, high fever, or signs of dehydration.",
+    "No handwashing station near toilets, food, or kitchens.",
+    "A latrine or animal waste is close to a well, stream, or kitchen.",
+    "Floodwater is near living or cooking areas.",
+    "Confusion, very little urine, sunken eyes, or unable to drink: severe dehydration. Get urgent care."
+   ],
+   "sources": [
+    "TC 4-02.3, Field Hygiene and Sanitation (May 2015)",
+    "WHO, Sanitation and hand hygiene facts",
+    "FEMA Ready.gov, Sanitation",
+    "CDC, Handwashing and hygiene guidance"
+   ],
+   "chunk_count": 5
+  },
+  {
+   "id": "02-water-sanitation/04-disease-outbreak",
+   "title": "Diarrhea, Cholera, and Outbreak Control",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/02-water-sanitation/04-disease-outbreak.md",
+   "warnings": [
+    "Profuse, watery \"rice-water\" stools or repeated vomiting. Think cholera. This can kill in hours.",
+    "Bloody diarrhea or high fever.",
+    "Confusion, very little urine, sunken eyes, no tears, slow skin pinch, or unable to drink: severe dehydration. Get urgent IV care.",
+    "A cluster of similar illness in one camp or street: report it.",
+    "Fever with rash and cough; yellow eyes with dark urine; fever with severe belly pain or bleeding: get medical care."
+   ],
+   "sources": [
+    "WHO, Diarrhoea fact sheet and ORS guidance",
+    "CDC, Cholera and outbreak guidance",
+    "ATP 4-25.12 (Aug 2025)",
+    "TC 4-02.3 (May 2015)"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "02-water-sanitation/05-sanitation-gaps",
+   "title": "Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "updated": "2026-12-21",
+   "confidence": "high",
+   "path": "knowledge-base/02-water-sanitation/05-sanitation-gaps.md",
+   "warnings": [
+    "Blood in stool, persistent vomiting, high fever, or signs of dehydration such as very little urine, sunken eyes, or confusion.",
+    "A latrine, waste pile, or dead animal is within 30 m (100 ft) of a well, spring, or stream.",
+    "Water rises into a latrine or waste pit, or waste floats in floodwater.",
+    "Menstrual cloths stay damp, dirty, or shared without washing.",
+    "Diapers or baby waste sit near food, bedding, or drinking water.",
+    "Flies swarm on food, toilets, or animal waste, or people keep getting diarrhea."
+   ],
+   "sources": [
+    "WHO, Guidelines on Sanitation and Health (2018)",
+    "WHO, Sanitation and hygiene in emergencies (current guidance)",
+    "IFRC, Emergency Sanitation and Hygiene Promotion (current editions)",
+    "CDC, Sanitation and Handwashing in Emergencies (current)",
+    "USDA APHIS, Animal Carcass Disposal guidance (current)"
+   ],
+   "chunk_count": 9
+  }
+ ],
+ "chunks": [
+  {
+   "manual_id": "02-water-sanitation/01-water-disinfection",
+   "manual_title": "Drinking Water Disinfection",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- Water has a fuel, chemical, or rotten-egg smell; a sheen; dead fish; or comes from floodwater or a\n  harmful algal bloom.\n\n- A boil-water notice is active for your area.\n\n- Water stays cloudy after settling and cloth filtering.\n\n- Anyone gets diarrhea, vomiting, or fever soon after drinking untreated\n  water.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Pick the cleanest source.** Bottled or protected municipal water is best. Avoid floodwater,\n   runoff near animal waste, and water near industry or fuel spills. Let sediment settle, then\n   filter through a clean cloth.\n\n2. **Boil — the most reliable small-scale method.** Bring water to a rolling boil for **1 minute**.\n   Boil for **3 minutes above 6,500 ft (2,000 m)**. Cool covered. Do not add ice made from untreated\n   water.",
+   "keywords": [
+    "water",
+    "boil",
+    "danger",
+    "near",
+    "signs",
+    "cloth",
+    "drinking",
+    "floodwater",
+    "fuel",
+    "untreated"
+   ],
+   "id": "02-water-sanitation-01-water-disinfection-c01",
+   "chars": 996
+  },
+  {
+   "manual_id": "02-water-sanitation/01-water-disinfection",
+   "manual_title": "Drinking Water Disinfection",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now",
+   "text": "3. **Chlorine bleach, only if you cannot boil.** Use plain unscented household bleach (6% or 8.25%\n   sodium hypochlorite). No fragrance, color, or added cleaners. Use fresh bleach.\n\n| Water | 6% bleach | 8.25% bleach |\n|---|---|---|\n| 1 quart / 1 L | 2 drops | 2 drops |\n| 1 gallon | 8 drops | 6 drops |\n| 2 gallons | 16 drops (1/4 tsp) | 12 drops (1/8 tsp) |\n| 4 gallons | 1/3 tsp | 1/4 tsp |\n| 8 gallons | 2/3 tsp | 1/2 tsp |\n\nStir and wait **30 minutes** before use. **Double the dose** for cloudy,\ncolored, or very cold water.\n\n4. **Filters:** use a filter the maker rates for bacteria and protozoa. Most hollow-fiber filters do\n   not stop viruses. For virus risk, boil or use a purifier that is rated for viruses. Follow\n   backflush and freeze instructions; a frozen hollow-fiber filter can crack.\n\n5. **SODIS (sun):** use clear PET bottles, fill with filtered water, shake to add air, and lay them\n   on their side in full sun for at least **6 hours**. If the sky is mostly cloudy, use **2\n   consecutive days**.",
+   "keywords": [
+    "drops",
+    "bleach",
+    "water",
+    "gallons",
+    "boil",
+    "cloudy",
+    "filter",
+    "filters",
+    "hollow-fiber",
+    "viruses"
+   ],
+   "id": "02-water-sanitation-01-water-disinfection-c02",
+   "chars": 1021
+  },
+  {
+   "manual_id": "02-water-sanitation/01-water-disinfection",
+   "manual_title": "Drinking Water Disinfection",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now + 2 more",
+   "text": "6. **WAPI (water pasteurization indicator):** a tube of soy wax that melts near 70 C. It shows that\n   water got hot enough to pasteurize. It does not make chemically polluted water safe.\n\n7. Store treated water in clean, food-grade, sealed containers in a cool,\n   dark place.\n\n## Do not\n\n- Do not judge water by look or smell. Many pathogens are invisible.\n\n- Do not use scented, colored, \"splashless,\" or expired bleach. Never mix bleach with other\n  chemicals.\n\n- Do not rely on chlorine for **Cryptosporidium**; it survives normal bleach doses. Boil, or use a\n  filter rated for cysts.\n\n- Do not use boiling, bleach, or SODIS on water with fuel, pesticides, or other chemical\n  contamination. These methods do not remove chemicals.\n\n- Do not use a DIY sand-and-charcoal filter as your only treatment.\n\n## Lesser-known\n\n- **Turbidity blocks treatment.** Cloth-filter first; chlorine and UV\n  work poorly in cloudy water.\n\n- **Freezing does not disinfect.** Ice must be made from safe water.",
+   "keywords": [
+    "water",
+    "bleach",
+    "chemicals",
+    "chlorine",
+    "filter",
+    "safe",
+    "treatment",
+    "blocks",
+    "boil",
+    "boiling"
+   ],
+   "id": "02-water-sanitation-01-water-disinfection-c03",
+   "chars": 994
+  },
+  {
+   "manual_id": "02-water-sanitation/01-water-disinfection",
+   "manual_title": "Drinking Water Disinfection",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Warm, sunny days work faster** for SODIS. Put bottles on a reflective\n  surface, not in shade.\n\n- **Boiled water tastes flat.** Pour it between clean cups to add air.\n\n- **Use a clean dipper.** Do not dip a cup into the storage container.\n\n- **Cryptosporidium and Giardia** are common in surface water. Boiling\n  handles both.\n\n## Limits\n\nIf officials suspect chemical or radiological contamination, follow\ntheir notice and use bottled or delivered water. No household method\nmakes all chemicals safe.\n\n## See also\n\n- [Hard-Condition Water — Desert, High Mountain, Frozen Ground, and Flood Water](../10-water-at-home/10-hard-condition-water.md)\n  — Water at Home and on the Land\n\n- [Water Storage and Emergency Supply](../02-water-sanitation/02-water-storage-supply.md) — Water\n  and Sanitation\n\n- [Water Testing and Troubleshooting](../10-water-at-home/06-water-testing-troubleshooting.md) —\n  Water at Home and on the Land",
+   "keywords": [
+    "water",
+    "clean",
+    "home",
+    "land",
+    "storage",
+    "surface",
+    "water-at-home",
+    "boiled",
+    "boiling",
+    "bottled"
+   ],
+   "id": "02-water-sanitation-01-water-disinfection-c04",
+   "chars": 928
+  },
+  {
+   "manual_id": "02-water-sanitation/01-water-disinfection",
+   "manual_title": "Drinking Water Disinfection",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "See also",
+   "text": "- [Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies](../02-water-sanitation/05-sanitation-gaps.md)\n  — Water and Sanitation",
+   "keywords": [
+    "sanitation",
+    "water",
+    "animals",
+    "baby",
+    "care",
+    "dead",
+    "disinfection",
+    "drinking",
+    "flies",
+    "gaps"
+   ],
+   "id": "02-water-sanitation-01-water-disinfection-c05",
+   "chars": 158
+  },
+  {
+   "manual_id": "02-water-sanitation/02-water-storage-supply",
+   "manual_title": "Water Storage and Emergency Supply",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- Tap pressure drops, or the water is cloudy or smells odd.\n\n- Local officials issue a boil-water or do-not-drink notice.\n\n- Stored water has algae, a strange smell, or was kept near fuel or\n  pesticides.\n\n- You have less than 1 gallon (3.8 L) per person per day.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Store enough.** Minimum: **1 gallon (3.8 L) per person per day** for 3 days. A 2-week supply is\n   better. Add water for pets, heat, pregnancy, illness, and children.\n\n2. **Use good containers.** Sealed commercial bottled water is best. Otherwise use food-grade\n   plastic or metal containers with tight lids. Do not use old milk jugs or chemical containers.",
+   "keywords": [
+    "water",
+    "containers",
+    "danger",
+    "signs",
+    "supply",
+    "gallon",
+    "near",
+    "person",
+    "actions",
+    "algae"
+   ],
+   "id": "02-water-sanitation-02-water-storage-supply-c01",
+   "chars": 874
+  },
+  {
+   "manual_id": "02-water-sanitation/02-water-storage-supply",
+   "manual_title": "Water Storage and Emergency Supply",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now",
+   "text": "3. **Clean containers.** Wash with soap and water, rinse well, then sanitize with a dilute unscented\n   chlorine solution per CDC/EPA guidance. Let them air-dry before filling.\n\n4. **Fill and label.** Fill with water you know is safe. Label with the date. Leave a little space\n   if the container will freeze.\n\n5. **Store smart.** Keep water cool, dark, and away from gasoline, pesticides, paint, and cleaners.\n   Rotate home-bottled water about every 6 months, or sooner if it looks or smells odd.\n\n6. **Collect rain safely.** Use clean gutters or a clean tarp after the first rain washes the roof.\n   Never drink untreated roof water: filter and disinfect it. Check local rules.\n\n7. **Use surface water with care.** Choose flowing, clear water away from animal waste and industry.\n   Settle, cloth-filter, then boil or treat it.\n\n8. **Plan distribution.** Give each person a marked bottle or cup and refill it on a schedule. Do\n   not dip cups into the shared container.",
+   "keywords": [
+    "water",
+    "clean",
+    "away",
+    "container",
+    "fill",
+    "label",
+    "rain",
+    "roof",
+    "air-dry",
+    "animal"
+   ],
+   "id": "02-water-sanitation-02-water-storage-supply-c02",
+   "chars": 972
+  },
+  {
+   "manual_id": "02-water-sanitation/02-water-storage-supply",
+   "manual_title": "Water Storage and Emergency Supply",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do not + Lesser-known",
+   "text": "## Do not\n\n- Do not store water in containers that held fuel, oil, or chemicals.\n\n- Do not drink untreated rainwater, stream water, or floodwater.\n\n- Do not assume clear tap water is safe during a boil-water notice.\n\n- Do not use pool water for drinking; it has chemicals and pathogens.\n\n- Do not place water storage where containers can freeze, burst, or fall onto people during an\n  earthquake.\n\n## Lesser-known\n\n- **Frozen bottles add cold storage.** Leave space for ice expansion.\n\n- **Hot water heater and ice maker** hold water, but use them only if the public supply is safe.\n  Turn off power or gas before draining a heater.\n\n- **Opaque containers** reduce algae growth in stored water.\n\n- **Ice from an automatic ice maker** is not safe during a boil-water notice unless the maker is\n  cleaned and remade with safe water.\n\n- **Extra needs:** roughly 1-2 L more per person per day helps cover cooking, cleaning, and pets\n  beyond the 1-gallon drinking-and-hygiene baseline.",
+   "keywords": [
+    "water",
+    "safe",
+    "containers",
+    "maker",
+    "storage",
+    "boil-water",
+    "chemicals",
+    "heater",
+    "lesser-known",
+    "notice"
+   ],
+   "id": "02-water-sanitation-02-water-storage-supply-c03",
+   "chars": 981
+  },
+  {
+   "manual_id": "02-water-sanitation/02-water-storage-supply",
+   "manual_title": "Water Storage and Emergency Supply",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Graywater** (used wash water) can flush toilets if local rules allow it. Never store graywater\n  near drinking water.\n\n## Limits\n\nIf a boil-water notice or other official warning says do not drink or\nuse tap water, follow it exactly. For infants, use commercial formula with safe water and\nfollow label directions. Do not dilute formula.\n\n## See also\n\n- [Drinking Water Disinfection](../02-water-sanitation/01-water-disinfection.md) — Water and\n  Sanitation\n\n- [Hard-Condition Water — Desert, High Mountain, Frozen Ground, and Flood Water](../10-water-at-home/10-hard-condition-water.md)\n  — Water at Home and on the Land\n\n- [Water Testing and Troubleshooting](../10-water-at-home/06-water-testing-troubleshooting.md) —\n  Water at Home and on the Land\n\n- [Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies](../02-water-sanitation/05-sanitation-gaps.md)\n  — Water and Sanitation",
+   "keywords": [
+    "water",
+    "sanitation",
+    "drinking",
+    "follow",
+    "formula",
+    "graywater",
+    "home",
+    "land",
+    "water-at-home",
+    "water-sanitation"
+   ],
+   "id": "02-water-sanitation-02-water-storage-supply-c04",
+   "chars": 915
+  },
+  {
+   "manual_id": "02-water-sanitation/03-sanitation-hygiene",
+   "manual_title": "Sanitation, Hygiene, and Waste",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- Blood in stool, persistent vomiting, high fever, or signs of dehydration.\n\n- No handwashing station near toilets, food, or kitchens.\n\n- A latrine or animal waste is close to a well, stream, or kitchen.\n\n- Floodwater is near living or cooking areas.\n\n- Confusion, very little urine, sunken eyes, or unable to drink: severe dehydration. Get urgent\n  care.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Build a handwashing station.** Soap, clean water, and a catchment. A \"tippy tap\" is a jug with\n   a small hole and a hanging soap on a string. Wash for 20 seconds before cooking, eating, feeding\n   a baby, and after the toilet, diapers, animals, trash, or body fluids.",
+   "keywords": [
+    "signs",
+    "danger",
+    "near",
+    "cooking",
+    "dehydration",
+    "handwashing",
+    "soap",
+    "station",
+    "waste",
+    "actions"
+   ],
+   "id": "02-water-sanitation-03-sanitation-hygiene-c01",
+   "chars": 876
+  },
+  {
+   "manual_id": "02-water-sanitation/03-sanitation-hygiene",
+   "manual_title": "Sanitation, Hygiene, and Waste",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now",
+   "text": "2. **If soap is missing,** use an alcohol-based rub (at least 60%) when hands are not visibly dirty.\n   Wood ash can scrub off grease in a pinch, but soap is better and ash can irritate skin. Keep ash\n   away from food and eyes.\n\n3. **Site a latrine right.** Downhill and at least **30 m (100 ft)** from wells, springs, and\n   streams. Away from cooking and sleeping areas. Not in flood-prone or low-lying ground.\n\n4. **Use and maintain it.** Keep a lid, footrests, and a place for toilet paper or rinse water.\n   Cover waste with soil or ash after each use. Wash hands after. Keep flies out.\n\n5. **Protect water sources.** No defecation, urination, bathing, washing, or animal watering within\n   the protection zone. Use a clean container and do not dip cups into stored water.\n\n6. **Sort waste.** Separate sharps and medical waste in a sealed, labeled container. Compost\n   organics, bury food scraps, or dispose by local rules. Never burn plastic, foam, painted wood, or\n   batteries.",
+   "keywords": [
+    "waste",
+    "water",
+    "away",
+    "container",
+    "food",
+    "hands",
+    "least",
+    "soap",
+    "wood",
+    "alcohol-based"
+   ],
+   "id": "02-water-sanitation-03-sanitation-hygiene-c02",
+   "chars": 987
+  },
+  {
+   "manual_id": "02-water-sanitation/03-sanitation-hygiene",
+   "manual_title": "Sanitation, Hygiene, and Waste",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now + 2 more",
+   "text": "7. **Clean body and clothes.** Wash with soap and water; air-dry clothes in the sun. Keep sleeping\n   areas dry and clean.\n\n8. **Menstrual hygiene.** Provide clean cloths, pads, or cups, a private place to change, clean\n   water, and soap. Wash reusable cloths well, boil them when possible, and dry in direct sun. Wrap\n   waste and dispose per local rules.\n\n## Do not\n\n- Do not defecate near water, in dry streambeds, or upstream of a water\n  source.\n\n- Do not use raw human or animal manure on vegetables.\n\n- Do not burn trash indoors; it causes toxic fumes and carbon monoxide.\n\n- Do not mix bleach with ammonia, vinegar, or other cleaners.\n\n- Do not let animals into kitchens or onto food preparation surfaces.\n\n- Do not handle dead bodies without gloves or protective cover.\n\n## Lesser-known\n\n- **Flies and hands are the main fecal-to-mouth routes.** Cover waste and\n  wash hands to break both.\n\n- **Ash or sawdust** over latrine waste cuts odor and flies. Wood ash is not a safe drinking-water\n  treatment.",
+   "keywords": [
+    "clean",
+    "waste",
+    "water",
+    "wash",
+    "clothes",
+    "cloths",
+    "cover",
+    "flies",
+    "hands",
+    "hygiene"
+   ],
+   "id": "02-water-sanitation-03-sanitation-hygiene-c03",
+   "chars": 1012
+  },
+  {
+   "manual_id": "02-water-sanitation/03-sanitation-hygiene",
+   "manual_title": "Sanitation, Hygiene, and Waste",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Norovirus resists alcohol rubs.** Soap and water, plus washing laundry and surfaces, works\n  better.\n\n- **Dead bodies** after disasters rarely cause epidemics by themselves, but blood and feces can\n  carry disease. Use gloves and wash hands.\n\n- **Dedicated cups and bowls** for sick people, kept away from shared\n  water, reduce spread.\n\n- **A simple dish rack** lifts clean dishes off the ground and helps them\n  dry.\n\n## Limits\n\nCholera, typhoid, hepatitis, and other outbreaks need rapid action: clean\nwater, safe sanitation, vaccines if already available, and quick\nrehydration. Assume no outside health team is coming. Use this guide to\nreduce risk now.\n\n## See also\n\n- [Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies](../02-water-sanitation/05-sanitation-gaps.md)\n  — Water and Sanitation\n\n- [Home Infection Control and Isolation](../09-long-term-health/08-home-infection-control.md) —\n  Long-Term Health and Care",
+   "keywords": [
+    "sanitation",
+    "water",
+    "care",
+    "clean",
+    "dead",
+    "health",
+    "reduce",
+    "waste",
+    "action",
+    "alcohol"
+   ],
+   "id": "02-water-sanitation-03-sanitation-hygiene-c04",
+   "chars": 960
+  },
+  {
+   "manual_id": "02-water-sanitation/03-sanitation-hygiene",
+   "manual_title": "Sanitation, Hygiene, and Waste",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "See also",
+   "text": "- [Diarrhea, Cholera, and Outbreak Control](../02-water-sanitation/04-disease-outbreak.md) — Water\n  and Sanitation\n\n- [Disaster Shelters and Mass Care](../19-disaster-response/07-disaster-shelters-mass-care.md) —\n  Disaster Response",
+   "keywords": [
+    "disaster",
+    "sanitation",
+    "care",
+    "cholera",
+    "control",
+    "diarrhea",
+    "disaster-response",
+    "disaster-shelters-mass-care",
+    "disease-outbreak",
+    "hygiene"
+   ],
+   "id": "02-water-sanitation-03-sanitation-hygiene-c05",
+   "chars": 233
+  },
+  {
+   "manual_id": "02-water-sanitation/04-disease-outbreak",
+   "manual_title": "Diarrhea, Cholera, and Outbreak Control",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- Profuse, watery \"rice-water\" stools or repeated vomiting. Think **cholera**. This can kill in\n  hours.\n\n- Bloody diarrhea or high fever.\n\n- Confusion, very little urine, sunken eyes, no tears, slow skin pinch, or unable to drink: severe\n  dehydration. Get urgent IV care.\n\n- A cluster of similar illness in one camp or street: report it.\n\n- Fever with rash and cough; yellow eyes with dark urine; fever with severe belly pain or bleeding:\n  get medical care.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Give ORS first.** Mix **1 liter of safe water + 6 level teaspoons of sugar + 1/2 level teaspoon\n   of salt**. Stir well. Give small sips often. Make a fresh batch daily and keep it covered.\n\n2. **Keep feeding.** Continue breastfeeding and normal food. For children, health workers may add\n   zinc for 10-14 days. Ask them.",
+   "keywords": [
+    "danger",
+    "fever",
+    "signs",
+    "care",
+    "cholera",
+    "diarrhea",
+    "eyes",
+    "level",
+    "severe",
+    "urine"
+   ],
+   "id": "02-water-sanitation-04-disease-outbreak-c01",
+   "chars": 1035
+  },
+  {
+   "manual_id": "02-water-sanitation/04-disease-outbreak",
+   "manual_title": "Diarrhea, Cholera, and Outbreak Control",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now",
+   "text": "3. **Isolate the sick person** from the food and water area. Give them their own cup and latrine, or\n   a separate container. Wash hands after contact.\n\n4. **Get urgent care** for severe dehydration, cholera signs, blood in stool, or a sick baby. ORS\n   saves lives, but severe cases also need IV fluids.\n\n5. **Record clusters and act at once.** Write down every case of diarrhea, fever, or death with date\n   and household. Treat water, isolate sick people, and use strict hygiene when several cases\n   appear. Cholera needs rapid action.\n\n6. **Treat water and food.** Boil or treat all drinking water. Cook food fully, peel fruit, and wash\n   hands before eating.\n\n7. **Clean safely.** Wash surfaces with soap and water. For norovirus or body fluids, use a\n   chlorine-based disinfectant where available, wear gloves, and wash laundry in hot water.\n\n8. **Control mosquitoes.** Empty or cover standing water, cover storage tanks, use screens or bed\n   nets, and use repellent. Dengue mosquitoes bite in daytime.",
+   "keywords": [
+    "water",
+    "wash",
+    "cholera",
+    "food",
+    "sick",
+    "treat",
+    "cases",
+    "control",
+    "cover",
+    "diarrhea"
+   ],
+   "id": "02-water-sanitation-04-disease-outbreak-c02",
+   "chars": 1012
+  },
+  {
+   "manual_id": "02-water-sanitation/04-disease-outbreak",
+   "manual_title": "Diarrhea, Cholera, and Outbreak Control",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do not + Lesser-known",
+   "text": "## Do not\n\n- Do not give ORS to someone who is unconscious or cannot swallow.\n\n- Do not add extra salt or sugar \"to make it stronger.\" That can be dangerous, especially for\n  children.\n\n- Do not give plain water only, or only sugary soda, for diarrhea.\n\n- Do not give anti-diarrhea medicine to a child or to anyone with bloody diarrhea unless a clinician\n  says to.\n\n- Do not share cups, spoons, or bottles with a sick person.\n\n- Do not use leftover antibiotics or self-medicate.\n\n## Lesser-known\n\n- **Cholera follows bad water.** Stop new cases by breaking the\n  water-and-hand route first.\n\n- **Homemade ORS is a bridge.** Severe dehydration needs IV fluids and\n  trained staff.\n\n- **A simple recipe comparison:** low-sugar, correct salt. Too much sugar worsens diarrhea; too much\n  salt can harm.\n\n- **Dengue warning signs:** severe belly pain, persistent vomiting, bleeding gums, sleepiness, cold\n  clammy skin. Treat them as a danger sign and give fluids only if the person is alert.",
+   "keywords": [
+    "diarrhea",
+    "salt",
+    "cholera",
+    "fluids",
+    "lesser-known",
+    "much",
+    "person",
+    "severe",
+    "sugar",
+    "water"
+   ],
+   "id": "02-water-sanitation-04-disease-outbreak-c03",
+   "chars": 988
+  },
+  {
+   "manual_id": "02-water-sanitation/04-disease-outbreak",
+   "manual_title": "Diarrhea, Cholera, and Outbreak Control",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Floodwater risk:** leptospirosis and other infections spread through wading. Avoid touching\n  floodwater, wear waterproof boots, and wash after any contact.\n\n- **Measles spreads fast** among unvaccinated people. Isolate suspected cases and contact health\n  services for vaccination and vitamin A guidance.\n\n## Limits\n\nOutbreaks require public health testing and treatment. This guide covers\nfirst steps only. Do not wait for a diagnosis if someone has cholera-like\nsymptoms.\n\n## See also\n\n- [Child Health, Common Illness, and Warning Signs](../22-family-mind/01-child-health-illness.md) —\n  Family and Mind\n\n- [Home Infection Control and Isolation](../09-long-term-health/08-home-infection-control.md) —\n  Long-Term Health and Care\n\n- [Sanitation, Hygiene, and Waste](../02-water-sanitation/03-sanitation-hygiene.md) — Water and\n  Sanitation\n\n- [Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies](../02-water-sanitation/05-sanitation-gaps.md)\n  — Water and Sanitation",
+   "keywords": [
+    "health",
+    "sanitation",
+    "care",
+    "contact",
+    "control",
+    "floodwater",
+    "waste",
+    "water",
+    "water-sanitation",
+    "among"
+   ],
+   "id": "02-water-sanitation-04-disease-outbreak-c04",
+   "chars": 1005
+  },
+  {
+   "manual_id": "02-water-sanitation/05-sanitation-gaps",
+   "manual_title": "Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Danger signs + If no help is coming",
+   "text": "## Danger signs\n\n- Blood in stool, persistent vomiting, high fever, or signs of dehydration such as very little\n  urine, sunken eyes, or confusion.\n\n- A latrine, waste pile, or dead animal is within 30 m (100 ft) of a well,\n  spring, or stream.\n\n- Water rises into a latrine or waste pit, or waste floats in floodwater.\n\n- Menstrual cloths stay damp, dirty, or shared without washing.\n\n- Diapers or baby waste sit near food, bedding, or drinking water.\n\n- Flies swarm on food, toilets, or animal waste, or people keep getting\n  diarrhea.\n\n- A dead animal is in a garden, pond, or waterway, or several animals die\n  at once.\n\n- A wound turns red, hot, or swollen after handling waste or a dead\n  animal.\n\n## If no help is coming\n\nAssume no sanitation service, water crew, or outside expert is on the way,\nand there is no way to call anyone. These gaps cause disease fast. Small,\nsteady steps fix them: keep waste out of water and food, keep hands clean,\nand make a private, dignified place for people to care for themselves.",
+   "keywords": [
+    "waste",
+    "animal",
+    "dead",
+    "water",
+    "food",
+    "signs",
+    "animals",
+    "baby",
+    "care",
+    "coming"
+   ],
+   "id": "02-water-sanitation-05-sanitation-gaps-c01",
+   "chars": 1023
+  },
+  {
+   "manual_id": "02-water-sanitation/05-sanitation-gaps",
+   "manual_title": "Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now",
+   "text": "## Do this now\n\n1. **Prepare supplies and privacy first.** Set out clean cloth pads, pads, or cups; a private place\n   with a curtain or door; a light; water and soap; and a covered bin. People who menstruate need 2\n   to 3 changes a day or more, with more changes on heavy days. Wash hands before and after each\n   change.\n\n2. **Wash reusable cloths well.** Rinse in cold water first. Scrub with soap, rinse, and wring. Dry\n   fully in direct sun when possible, and bring them in only when completely dry. Boil cloths when\n   you can, then dry them again. Keep at least two sets so one can dry while the other is used.\n   Never store cloths damp or folded.\n\n3. **Wrap and dispose of soiled items.** Wrap pads and cloths in paper or old cloth and put them in\n   a covered bin or waste pit. Bury worn-out cloths, or follow local rules. Do not put pads, cloths,\n   or diapers into a small latrine pit; they fill it and stop it working.",
+   "keywords": [
+    "cloths",
+    "pads",
+    "changes",
+    "cloth",
+    "covered",
+    "rinse",
+    "soap",
+    "wash",
+    "waste",
+    "water"
+   ],
+   "id": "02-water-sanitation-05-sanitation-gaps-c02",
+   "chars": 933
+  },
+  {
+   "manual_id": "02-water-sanitation/05-sanitation-gaps",
+   "manual_title": "Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now",
+   "text": "4. **Keep baby waste separate.** Shake solid stool into a toilet or latrine, never into the yard,\n   garden, or water. Rinse cloth diapers away from drinking-water containers. Wash them with soap,\n   rinse, and dry fully in sun. Wrap disposable diapers, seal them in a bag, and put them in a\n   covered waste pit or bury them away from water. Do not burn plastic diapers indoors.\n\n5. **Move latrines above floods.** If floods are likely, raise the latrine floor on an earth mound\n   well above the highest flood level you know. Use a tight lid and weight it down. If water rises\n   into the pit, stop using it. Set up a lidded bucket toilet in a raised, private spot. Empty it\n   into a fresh pit or latrine sited away from water. Never empty raw waste into floodwater.",
+   "keywords": [
+    "waste",
+    "water",
+    "away",
+    "diapers",
+    "latrine",
+    "above",
+    "baby",
+    "empty",
+    "floods",
+    "latrines"
+   ],
+   "id": "02-water-sanitation-05-sanitation-gaps-c03",
+   "chars": 769
+  },
+  {
+   "manual_id": "02-water-sanitation/05-sanitation-gaps",
+   "manual_title": "Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now",
+   "text": "6. **Build for a high water table.** When groundwater is close to the surface, use a raised mound, a\n   sealed tank, or a lined latrine that sits above the known flood line. Keep the lid shut. Site\n   every latrine downhill and at least **30 m (100 ft)** from wells, springs, and streams. If the\n   ground is saturated, use a container toilet and dig a fresh shallow trench away from water.\n\n7. **Handle dead animals safely.** Wear gloves, boots, and eye cover. Keep children, dogs, and flies\n   away. Do not eat an animal that died of an unknown cause. Bury it at least **1 m (3 ft)** deep,\n   away from wells, streams, ponds, gardens, and high groundwater. Cover it with soil and mark the\n   spot. For a large carcass, cover it with soil or a tarp. Get local equipment and skilled help\n   only if neighbors or a trained person are already nearby; otherwise keep people and animals away\n   and do not use the meat. After handling, wash hands, tools, boots, and clothes with soap and\n   water.",
+   "keywords": [
+    "away",
+    "animals",
+    "cover",
+    "water",
+    "boots",
+    "dead",
+    "flies",
+    "groundwater",
+    "high",
+    "latrine"
+   ],
+   "id": "02-water-sanitation-05-sanitation-gaps-c04",
+   "chars": 993
+  },
+  {
+   "manual_id": "02-water-sanitation/05-sanitation-gaps",
+   "manual_title": "Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now",
+   "text": "8. **Use lime and ash with care.** Cover waste or a buried carcass with soil first. Quicklime is\n   caustic: wear gloves and eye protection, never add water to it, and keep it away from children.\n   Wood ash covers odor and flies, but it is not a drinking-water treatment.\n\n9. **Control flies at the source.** Flies breed in warm, moist waste. Cover latrines. Keep lids on\n   bins. Bury food scraps and manure. Fix leaking taps and drains. Clean up spills. Keep animals out\n   of the kitchen. Use window screens, food nets, fly swatters, sticky strips, or simple bottle\n   traps with bait set well away from food.\n\n10. **Clean surfaces after contact.** Wash hands with soap and water after toileting, changing\n    diapers or pads, touching animals or waste, and before cooking or eating. Wash buckets, potties,\n    and tools with soap and clean water, then dry them. Keep latrine floors and handwashing points\n    clean.",
+   "keywords": [
+    "clean",
+    "flies",
+    "waste",
+    "animals",
+    "food",
+    "water",
+    "away",
+    "care",
+    "cover",
+    "latrines"
+   ],
+   "id": "02-water-sanitation-05-sanitation-gaps-c05",
+   "chars": 920
+  },
+  {
+   "manual_id": "02-water-sanitation/05-sanitation-gaps",
+   "manual_title": "Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do this now + Do not",
+   "text": "11. **Keep waste out of food and drink.** Make a shallow, covered waste pit downhill from wells and\n    streams. Never add waste to compost or spread it on vegetables. Keep a dedicated bucket for\n    waste. Never use it for drinking water or food.\n\n12. **Use pest control safely.** Prefer traps, screens, covers, and cleanup. If you use an\n    insecticide or poison, follow its label exactly. Keep it away from food, water, dishes,\n    children, and animals. Store it in a locked or high place. Never mix products.\n\n13. **Review after every rain.** Check latrines, waste pits, mounds, and lids. Fix cracks and low\n    spots. Restock soap, cloths, bags, and bin covers before the next season.\n\n## Do not\n\n- Do not put dead animals, raw manure, or diaper waste in a garden,\n  compost pile, pond, or stream.\n\n- Do not let floodwater carry waste into the house, well, or water containers. Avoid wading in\n  waste-laden floodwater. If you must cross, cover cuts, wear boots, and wash well after.",
+   "keywords": [
+    "waste",
+    "animals",
+    "food",
+    "never",
+    "water",
+    "compost",
+    "covers",
+    "dead",
+    "floodwater",
+    "latrines"
+   ],
+   "id": "02-water-sanitation-05-sanitation-gaps-c06",
+   "chars": 990
+  },
+  {
+   "manual_id": "02-water-sanitation/05-sanitation-gaps",
+   "manual_title": "Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not burn plastic diapers, pads, or trash indoors or in a closed space. Do not burn a carcass\n  near dry grass, trees, or buildings.\n\n- Do not touch quicklime with bare hands or add water to it.\n\n- Do not use the same bucket for drinking water and waste.\n\n- Do not spray insecticide over food, hands, faces, or drinking water.\n  Do not mix chemicals.\n\n- Do not share unwashed cloths or pads, and do not store them damp.\n\n- Do not flush pads, cloths, or diapers into a small latrine pit; they\n  fill it and stop it working.\n\n## Lesser-known\n\n- **Sun-drying is a strong step.** Sunlight and full drying reduce germs on washed cloths. Hang them\n  in direct sun when possible, and bring them in only when bone dry.\n\n- **Make a \"period kit\" that travels.** Pack clean cloths or pads, soap, clean underwear, wrapped\n  snacks, and a dark wet bag. Give one to each person who needs it.\n\n- **A raised bucket toilet is a bridge, not a forever fix.** Use a seat and lid, keep a separate\n  waste bucket, empty into a pit away from water, and wash your hands.",
+   "keywords": [
+    "cloths",
+    "pads",
+    "water",
+    "bucket",
+    "hands",
+    "waste",
+    "burn",
+    "clean",
+    "diapers",
+    "drinking"
+   ],
+   "id": "02-water-sanitation-05-sanitation-gaps-c07",
+   "chars": 1050
+  },
+  {
+   "manual_id": "02-water-sanitation/05-sanitation-gaps",
+   "manual_title": "Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Lesser-known + Limits",
+   "text": "- **Flies travel far.** One uncovered waste pile can feed flies across a whole area. Covering waste\n  stops breeding at the source.\n\n- **Mark buried animals on paper.** Record the spot so no one digs there later, especially near\n  wells or gardens.\n\n- **Add a seat and grab rail.** A stable seat and handhold make the toilet usable for pregnant\n  people, older adults, and people with disabilities.\n\n- **Use gloves for cloth washing if you have them.** Wash hands after handling soiled cloths, even\n  when they look clean.\n\n## Limits\n\nThis guide does not cover sewer systems, septic tanks, or large animal disposal. Those need trained\noperators and machinery. Do not dig where buried gas, power, or water lines may run; get local\nknowledge before digging. For sudden deaths of several animals, ask a livestock officer or\nveterinarian only if one is already nearby; otherwise bury the carcass away from water, keep\npeople and animals away, and do not eat the meat.",
+   "keywords": [
+    "animals",
+    "flies",
+    "people",
+    "waste",
+    "away",
+    "buried",
+    "limits",
+    "seat",
+    "water",
+    "across"
+   ],
+   "id": "02-water-sanitation-05-sanitation-gaps-c08",
+   "chars": 963
+  },
+  {
+   "manual_id": "02-water-sanitation/05-sanitation-gaps",
+   "manual_title": "Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies",
+   "category": "02-water-sanitation",
+   "category_name": "Water and Sanitation",
+   "section": "Limits + See also",
+   "text": "Assume no outside help is coming. Make the small safe fixes now, and keep waste away from water,\nfood, and hands.\n\n## See also\n\n- [Sanitation, Hygiene, and Waste](../02-water-sanitation/03-sanitation-hygiene.md) — Water and\n  Sanitation\n\n- [Clean Slaughter, Butchering, and Wool Fiber](../21-animal-health-feed/08-slaughter-butchering-wool.md)\n  — Animal Health and Feed\n\n- [Wells, Springs, and Hand Pumps](../10-water-at-home/01-wells-springs-handpumps.md) — Water at\n  Home and on the Land\n\n- [Diarrhea, Cholera, and Outbreak Control](../02-water-sanitation/04-disease-outbreak.md) — Water\n  and Sanitation",
+   "keywords": [
+    "sanitation",
+    "water",
+    "waste",
+    "water-sanitation",
+    "animal",
+    "animal-health-feed",
+    "animals",
+    "assume",
+    "away",
+    "baby"
+   ],
+   "id": "02-water-sanitation-05-sanitation-gaps-c09",
+   "chars": 608
+  }
+ ]
+}

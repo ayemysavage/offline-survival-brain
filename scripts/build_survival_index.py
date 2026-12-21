@@ -29,6 +29,9 @@ ROOT = Path(__file__).resolve().parent.parent
 KNOWLEDGE_BASE = ROOT / "knowledge-base"
 WEB_APP_DIR = ROOT / "web-app"
 OUTPUT_PATH = WEB_APP_DIR / "data" / "survival-index.json"
+DATA_DIR = WEB_APP_DIR / "data"
+MANIFEST_PATH = DATA_DIR / "index-manifest.json"
+CATEGORY_DATA_DIR = DATA_DIR / "categories"
 ZIP_PATH = ROOT / "web-app-offline.zip"
 TARGET_CHUNK_CHARS = 1000
 MAX_CHUNK_CHARS = 1050
@@ -54,6 +57,12 @@ CATEGORY_NAMES = {
     "16-learning-culture": "Learning and Culture",
     "17-community-safety": "Community Rules and Safety",
     "18-textiles-clothing": "Textiles and Clothing",
+    "19-disaster-response": "Disaster Response",
+    "20-transport-cold-chain": "Transport and Cold Chain",
+    "21-animal-health-feed": "Animal Health and Feed",
+    "22-family-mind": "Family and Mind",
+    "23-governance-finance": "Governance and Finance",
+    "24-reference-tools": "Reference Tools",
 }
 
 STOPWORDS = {
@@ -129,6 +138,35 @@ def category_name_for(folder_name, folder_path):
         except OSError:
             pass
     return CATEGORY_NAMES.get(folder_name, folder_name.replace("-", " ").replace("_", " ").title())
+
+
+def category_description_for(folder_path):
+    """Read the first plain paragraph under the category README heading."""
+    readme = folder_path / "README.md"
+    if not readme.exists():
+        return ""
+    try:
+        lines = readme.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return ""
+    paragraph = []
+    started = False
+    for line in lines:
+        stripped = line.strip()
+        if not started:
+            if stripped.startswith("# "):
+                started = True
+            continue
+        if not stripped:
+            if paragraph:
+                break
+            continue
+        if stripped.startswith(("#", "|", "```")):
+            if paragraph:
+                break
+            continue
+        paragraph.append(stripped)
+    return clean_inline(" ".join(paragraph))[:320]
 
 
 def extract_title(meta, body, path):
@@ -543,6 +581,7 @@ def build_index():
             "id": category.replace("/", "-"),
             "folder": category,
             "name": category_name,
+            "description": category_description_for(category_dir) if category_dir.is_dir() else "",
             "guide_count": 0,
             "chunk_count": 0,
         })
@@ -573,6 +612,50 @@ def build_index():
         "chunks": all_chunks,
     }
     return index, len(files), skipped_index, guide_warnings
+
+
+def write_split_index(index):
+    """Write a small manifest and one JSON file per category for low-memory mode."""
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    CATEGORY_DATA_DIR.mkdir(parents=True, exist_ok=True)
+    for old in CATEGORY_DATA_DIR.glob("*.json"):
+        old.unlink()
+
+    manifest_categories = []
+    for category in index["categories"]:
+        file_rel = f"categories/{category['id']}.json"
+        category_with_file = dict(category, file=file_rel)
+        category["file"] = file_rel
+        manifest_categories.append(category_with_file)
+        manuals = [m for m in index["manuals"] if m["category"] == category["folder"]]
+        chunks = [c for c in index["chunks"] if c["category"] == category["folder"]]
+        payload = {
+            "category": category_with_file,
+            "updated": index["updated"],
+            "manual_count": len(manuals),
+            "chunk_count": len(chunks),
+            "manuals": manuals,
+            "chunks": chunks,
+        }
+        target = DATA_DIR / file_rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with target.open("w", encoding="utf-8") as fh:
+            json.dump(payload, fh, ensure_ascii=False, indent=1)
+            fh.write("\n")
+
+    manifest = {
+        "title": index["title"],
+        "version": index["version"],
+        "updated": index["updated"],
+        "manual_count": index["manual_count"],
+        "chunk_count": index["chunk_count"],
+        "categories": manifest_categories,
+    }
+    with MANIFEST_PATH.open("w", encoding="utf-8") as fh:
+        json.dump(manifest, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
+    total_bytes = MANIFEST_PATH.stat().st_size + sum(p.stat().st_size for p in CATEGORY_DATA_DIR.glob("*.json"))
+    return len(manifest_categories), total_bytes
 
 
 def build_zip():
@@ -609,10 +692,16 @@ def main(argv=None):
     with OUTPUT_PATH.open("w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
+    split_count, split_bytes = write_split_index(index)
+    # Write the full index again after splitting so its categories include file paths.
+    with OUTPUT_PATH.open("w", encoding="utf-8") as fh:
+        json.dump(index, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
     print(f"Scanned {scanned} Markdown/text files in knowledge-base/ (skipped {skipped_index} index README files).")
     print(f"Manuals: {index['manual_count']} across {len(index['categories'])} categories")
     print(f"Chunks: {index['chunk_count']} (avg {index['avg_chunk_chars']} chars, max {index['max_observed_chunk_chars']} chars; target ~{TARGET_CHUNK_CHARS})")
     print(f"Wrote {OUTPUT_PATH.relative_to(ROOT)} ({OUTPUT_PATH.stat().st_size} bytes)")
+    print(f"Wrote {MANIFEST_PATH.relative_to(ROOT)} and {split_count} category files ({split_bytes} bytes total) for low-memory mode")
     if guide_warnings:
         print(f"\n{len(guide_warnings)} guide warning(s):")
         for issue in guide_warnings:

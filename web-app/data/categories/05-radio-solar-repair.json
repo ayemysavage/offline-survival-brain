@@ -1,0 +1,504 @@
+{
+ "category": {
+  "id": "05-radio-solar-repair",
+  "folder": "05-radio-solar-repair",
+  "name": "Radio, Solar, and Repair",
+  "description": "Stay connected and powered when the grid fails. These are modern 2026 field notes mixed with public-domain radio and photovoltaic manuals.",
+  "guide_count": 4,
+  "chunk_count": 18,
+  "file": "categories/05-radio-solar-repair.json"
+ },
+ "updated": "2026-12-21",
+ "manual_count": 4,
+ "chunk_count": 18,
+ "manuals": [
+  {
+   "id": "05-radio-solar-repair/01-radio-mesh-comms",
+   "title": "Radio, Phone, and Mesh Communications",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/05-radio-solar-repair/01-radio-mesh-comms.md",
+   "warnings": [
+    "A life-threatening emergency: stop configuring the radio and act now with what you have.",
+    "You are about to transmit on a frequency you are not licensed or authorized to use.",
+    "You plan to share medical, location, or safety details on a default mesh channel.",
+    "Interference, jamming, or a transmitter that gets hot or smells like burning."
+   ],
+   "sources": [
+    "CISA NIFOG 2.02 (Jan 2025) and AUXFOG 1.1 (2016)",
+    "Meshtastic documentation (2026)",
+    "TAC RADIOS, ATP 6-02.72 / MCRP 3-40.3A (2013)",
+    "FCC amateur radio and emergency communications rules"
+   ],
+   "chunk_count": 5
+  },
+  {
+   "id": "05-radio-solar-repair/02-satellite-offline-apps",
+   "title": "Satellite SOS and Offline Apps",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/05-radio-solar-repair/02-satellite-offline-apps.md",
+   "warnings": [
+    "You are in danger and have no cellular or Wi-Fi service. Do not rely on outside rescue; move to safety and use local signals.",
+    "Satellite SOS is unavailable on your device, region, or plan.",
+    "Heavy tree cover, canyon, or indoor location blocks the sky.",
+    "Battery under 20% and no charger.",
+    "You are about to rely on an offline map or file you never tested."
+   ],
+   "sources": [
+    "Apple Support, Emergency SOS via satellite",
+    "Google Pixel Support, Satellite SOS",
+    "Organic Maps, OsmAnd, Kiwix documentation",
+    "FEMA Ready.gov, Emergency Alerts"
+   ],
+   "chunk_count": 5
+  },
+  {
+   "id": "05-radio-solar-repair/03-solar-batteries",
+   "title": "Solar Power, Batteries, and Generators",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/05-radio-solar-repair/03-solar-batteries.md",
+   "warnings": [
+    "A lithium battery is swollen, hot, smoking, or making noise.",
+    "Generator running indoors, in a garage, or near a window or vent.",
+    "Carbon monoxide symptoms: headache, dizziness, confusion, nausea.",
+    "Solar panel wiring loose, sparks, or a burning smell.",
+    "Lead-acid battery hissing or leaking; hydrogen gas near a flame."
+   ],
+   "sources": [
+    "Sandia SAND87-7023, Stand-Alone Photovoltaic Systems (1995)",
+    "NREL PV operations guidance (concepts only)",
+    "Battery University BU-410, charging at low temperatures",
+    "CDC and FEMA generator and CO safety"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "05-radio-solar-repair/04-electronics-repair",
+   "title": "Basic Electronics and Gear Repair",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "updated": "2026-12-16",
+   "confidence": "medium",
+   "path": "knowledge-base/05-radio-solar-repair/04-electronics-repair.md",
+   "warnings": [
+    "A swollen, hot, or smoking battery. Evacuate and keep everyone away.",
+    "Water inside a device that is plugged in or turned on.",
+    "Microwave, CRT television, mains power supply, or EV battery: stop. These hold deadly voltage even when unplugged.",
+    "Soldering iron or hot glue near fuel, tents, or children.",
+    "Data you cannot lose on a device that is failing."
+   ],
+   "sources": [
+    "iFixit repair guides (link only; CC BY-NC-SA)",
+    "U.S. Navy NEETS electronics fundamentals (public domain)",
+    "Manufacturer safety notices for batteries and chargers"
+   ],
+   "chunk_count": 4
+  }
+ ],
+ "chunks": [
+  {
+   "manual_id": "05-radio-solar-repair/01-radio-mesh-comms",
+   "manual_title": "Radio, Phone, and Mesh Communications",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- A life-threatening emergency: stop configuring the radio and act now\n  with what you have.\n\n- You are about to transmit on a frequency you are not licensed or\n  authorized to use.\n\n- You plan to share medical, location, or safety details on a default\n  mesh channel.\n\n- Interference, jamming, or a transmitter that gets hot or smells like\n  burning.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Make a simple plan.** Name a primary and backup channel, check-in times, and a meeting point.\n   Write it on paper for everyone.\n\n2. **Use text first when a network is working.** Text messages use less network than calls and often\n   get through when voice fails. Keep phones in power-saving mode.\n\n3. **Keep a battery radio.** AM/FM and a NOAA weather radio give official alerts when cellular and\n   internet fail.",
+   "keywords": [
+    "radio",
+    "danger",
+    "signs",
+    "channel",
+    "mesh",
+    "network",
+    "plan",
+    "text",
+    "actions",
+    "alerts"
+   ],
+   "id": "05-radio-solar-repair-01-radio-mesh-comms-c01",
+   "chars": 1019
+  },
+  {
+   "manual_id": "05-radio-solar-repair/01-radio-mesh-comms",
+   "manual_title": "Radio, Phone, and Mesh Communications",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now",
+   "text": "4. **Follow radio procedure.** Say who you are, who you are calling, and keep it brief. Use \"Over\"\n   when you finish a turn and \"Out\" when the exchange is done. Use the ITU phonetic alphabet (Alpha,\n   Bravo, Charlie) for callsigns.\n\n5. **Use the right channels.** In the U.S., FRS is low-power and unlicensed; GMRS needs a license;\n   amateur radio needs an amateur license. Never test on aviation emergency 121.5 MHz, marine\n   Channel 16, or public-safety frequencies.\n\n6. **Meshtastic / LoRa:** set the correct **Region** for your country. The default **LongFast**\n   channel with key `AQ==` is public and published. Anyone nearby can read it. Create a private\n   primary channel with a random key for private messages.\n\n7. **Set realistic mesh expectations.** Default hop limit is 3. Delivered messages are not\n   guaranteed; there is no general store-and-forward unless your network runs a Store & Forward\n   server. Typical range is about 1-10 km; terrain, buildings, and antenna height change it a lot.",
+   "keywords": [
+    "channel",
+    "radio",
+    "amateur",
+    "default",
+    "license",
+    "mesh",
+    "messages",
+    "needs",
+    "private",
+    "alpha"
+   ],
+   "id": "05-radio-solar-repair-01-radio-mesh-comms-c02",
+   "chars": 1011
+  },
+  {
+   "manual_id": "05-radio-solar-repair/01-radio-mesh-comms",
+   "manual_title": "Radio, Phone, and Mesh Communications",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now + 2 more",
+   "text": "8. **Briar:** works directly over Bluetooth or Wi-Fi when internet is down, and over Tor when\n   online. Both people need Briar. Direct range is short. Briar entered maintenance mode in July\n   2026, so check the project status before depending on it.\n\n9. **Test before a crisis.** Run a weekly check-in, practice relaying, and keep spare batteries and\n   a simple antenna.\n\n## Do not\n\n- Do not jam, transmit on emergency-only frequencies for fun, or boost\n  power illegally.\n\n- Do not assume mesh messages are private on a default channel.\n\n- Do not send long messages or images over LoRa; its data rate is tiny.\n\n- Do not rely on Bluetooth mesh apps as a guaranteed rescue link. They need the same app, close\n  range, and working batteries.\n\n- Do not let radios delay first aid or safety.\n\n## Lesser-known\n\n- **Height beats power.** A node on a hill or upper floor reaches much farther than a higher-power\n  node at ground level.",
+   "keywords": [
+    "briar",
+    "mesh",
+    "batteries",
+    "bluetooth",
+    "messages",
+    "node",
+    "power",
+    "range",
+    "antenna",
+    "apps"
+   ],
+   "id": "05-radio-solar-repair-01-radio-mesh-comms-c03",
+   "chars": 931
+  },
+  {
+   "manual_id": "05-radio-solar-repair/01-radio-mesh-comms",
+   "manual_title": "Radio, Phone, and Mesh Communications",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Lesser-known + 2 more",
+   "text": "- **NIFOG frequencies** are for authorized public-safety users, not general chat. Know your local\n  plan if you are a responder.\n\n- **Default mesh settings are public by design.** Encryption keys must\n  be changed for private use.\n\n- **Phone SMS often works longer than mobile data.** A short text can\n  reach family when apps fail.\n\n- **Write a radio card:** names, channels, check-in times, and meeting points. Tape it inside the\n  shelter.\n\n## Limits\n\nThis guide does not replace a license course or a radio manual. Assume no\noutside service or expert is on the way. Use your radio plan to reach\npeople nearby and start first aid or safety steps yourself.\n\n## See also\n\n- [Satellite SOS and Offline Apps](../05-radio-solar-repair/02-satellite-offline-apps.md) — Radio,\n  Solar, and Repair\n\n- [Neighborhood Emergency Plans](../17-community-safety/01-neighborhood-emergency-plan.md) —\n  Community Rules and Safety",
+   "keywords": [
+    "radio",
+    "apps",
+    "mesh",
+    "phone",
+    "plan",
+    "reach",
+    "safety",
+    "assume",
+    "authorized",
+    "card"
+   ],
+   "id": "05-radio-solar-repair-01-radio-mesh-comms-c04",
+   "chars": 914
+  },
+  {
+   "manual_id": "05-radio-solar-repair/01-radio-mesh-comms",
+   "manual_title": "Radio, Phone, and Mesh Communications",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "See also",
+   "text": "- [Household Plan Template — One Page for Surviving and Thriving](../00-thriving-roadmap/02-household-plan-template.md)\n  — Start Here: Thrive After Collapse\n\n- [Solar Power, Batteries, and Generators](../05-radio-solar-repair/03-solar-batteries.md) — Radio,\n  Solar, and Repair",
+   "keywords": [
+    "radio",
+    "solar",
+    "batteries",
+    "collapse",
+    "communications",
+    "generators",
+    "household",
+    "household-plan-template",
+    "mesh",
+    "page"
+   ],
+   "id": "05-radio-solar-repair-01-radio-mesh-comms-c05",
+   "chars": 278
+  },
+  {
+   "manual_id": "05-radio-solar-repair/02-satellite-offline-apps",
+   "manual_title": "Satellite SOS and Offline Apps",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- You are in danger and have no cellular or Wi-Fi service. Do not rely on outside rescue; move to\n  safety and use local signals.\n\n- Satellite SOS is unavailable on your device, region, or plan.\n\n- Heavy tree cover, canyon, or indoor location blocks the sky.\n\n- Battery under 20% and no charger.\n\n- You are about to rely on an offline map or file you never tested.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Before the crisis, download maps.** Organic Maps or OsmAnd can store whole regions for offline\n   use. Download your state or country now. Keep a paper map as backup.\n\n2. **Test airplane mode.** Turn on airplane mode and check that the map, GPS location, and saved\n   guides open. GPS works without cellular, but the map must be stored on the phone.",
+   "keywords": [
+    "danger",
+    "offline",
+    "signs",
+    "airplane",
+    "cellular",
+    "download",
+    "location",
+    "maps",
+    "mode",
+    "outside"
+   ],
+   "id": "05-radio-solar-repair-02-satellite-offline-apps-c01",
+   "chars": 966
+  },
+  {
+   "manual_id": "05-radio-solar-repair/02-satellite-offline-apps",
+   "manual_title": "Satellite SOS and Offline Apps",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now",
+   "text": "3. **Learn your satellite SOS.** iPhone 14 and later support Emergency SOS via satellite in some\n   regions. Pixel 9 and later support Satellite SOS in supported regions. Availability depends on\n   model, country, carrier, and software. Use the phone's demo mode if offered.\n\n4. **Do not depend on satellite SOS.** Outside help may never come and no call may get through. If\n   your phone can try it, use it only as a last-resort signal: go outdoors with a clear sky view,\n   open the SOS screen, follow the prompts, keep still, and keep the phone on. Do not wait for a\n   reply; keep working on shelter, water, and local signals.\n\n5. **Save an offline library.** Use Kiwix to store Wikipedia, WikiMed, or other ZIM files on the\n   phone or SD card. Add this repo, your saved notes, and important PDFs.\n\n6. **Protect your accounts offline.** Save two-factor backup codes on paper or an encrypted offline\n   USB drive. SMS codes fail without cellular service.",
+   "keywords": [
+    "satellite",
+    "offline",
+    "phone",
+    "codes",
+    "later",
+    "regions",
+    "save",
+    "support",
+    "accounts",
+    "apps"
+   ],
+   "id": "05-radio-solar-repair-02-satellite-offline-apps-c02",
+   "chars": 958
+  },
+  {
+   "manual_id": "05-radio-solar-repair/02-satellite-offline-apps",
+   "manual_title": "Satellite SOS and Offline Apps",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now + 2 more",
+   "text": "7. **Keep printed essentials:** emergency contacts, medicines list, allergies, insurance, copies of\n   ID, and a meeting plan. Put paper in a waterproof bag.\n\n8. **Save battery.** Lower brightness, close apps, use airplane mode when not needed, and keep a\n   charged power bank.\n\n## Do not\n\n- Do not test satellite SOS by sending a false emergency. Use demo mode.\n\n- Do not assume a satellite call works through trees, buildings, or\n  thick cloud.\n\n- Do not use satellite SOS for routine calls or chats.\n\n- Do not rely only on cloud maps, cloud notes, or online password\n  managers.\n\n- Do not post your location or evacuation plan publicly.\n\n## Lesser-known\n\n- **Satellite SOS services are changing fast.** Check support pages each year for new countries,\n  carriers, and features.\n\n- **Dedicated satellite messengers and PLBs** have longer track records in remote areas. A phone is\n  not a full replacement.\n\n- **Google Maps offline areas have limits and can expire.** Organic Maps and OsmAnd are built for\n  full offline navigation.",
+   "keywords": [
+    "satellite",
+    "cloud",
+    "maps",
+    "offline",
+    "apps",
+    "areas",
+    "emergency",
+    "full",
+    "mode",
+    "plan"
+   ],
+   "id": "05-radio-solar-repair-02-satellite-offline-apps-c03",
+   "chars": 1034
+  },
+  {
+   "manual_id": "05-radio-solar-repair/02-satellite-offline-apps",
+   "manual_title": "Satellite SOS and Offline Apps",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Kiwix files are large.** Choose the compact Wikipedia or medical ZIM files that fit your\n  storage.\n\n- **A phone's GPS can mislead indoors.** Step outside and check your\n  position against landmarks.\n\n- **Alerts are only a warning.** Keep a radio and rely on local signs and neighbors too. Do not wait\n  for an alert to act.\n\n## Limits\n\nSatellite SOS is not a guarantee, and no outside help may be coming. If\nno signal is available, use a radio, a personal locator beacon if you\nhave one, or physical signals. Build shelter, find water, and signal\nlocally while you wait.\n\n## See also\n\n- [Radio, Phone, and Mesh Communications](../05-radio-solar-repair/01-radio-mesh-comms.md) — Radio,\n  Solar, and Repair\n\n- [Neighborhood Emergency Plans](../17-community-safety/01-neighborhood-emergency-plan.md) —\n  Community Rules and Safety\n\n- [Community Library and Knowledge Backup](../16-learning-culture/03-community-library-knowledge-backup.md)\n  — Learning and Culture",
+   "keywords": [
+    "radio",
+    "community",
+    "files",
+    "outside",
+    "satellite",
+    "signal",
+    "wait",
+    "against",
+    "alert",
+    "alerts"
+   ],
+   "id": "05-radio-solar-repair-02-satellite-offline-apps-c04",
+   "chars": 966
+  },
+  {
+   "manual_id": "05-radio-solar-repair/02-satellite-offline-apps",
+   "manual_title": "Satellite SOS and Offline Apps",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "See also",
+   "text": "- [Basic Electronics and Gear Repair](../05-radio-solar-repair/04-electronics-repair.md) — Radio,\n  Solar, and Repair",
+   "keywords": [
+    "repair",
+    "apps",
+    "basic",
+    "electronics",
+    "electronics-repair",
+    "gear",
+    "offline",
+    "radio",
+    "radio-solar-repair",
+    "satellite"
+   ],
+   "id": "05-radio-solar-repair-02-satellite-offline-apps-c05",
+   "chars": 117
+  },
+  {
+   "manual_id": "05-radio-solar-repair/03-solar-batteries",
+   "manual_title": "Solar Power, Batteries, and Generators",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- A lithium battery is swollen, hot, smoking, or making noise.\n\n- Generator running indoors, in a garage, or near a window or vent.\n\n- Carbon monoxide symptoms: headache, dizziness, confusion, nausea.\n\n- Solar panel wiring loose, sparks, or a burning smell.\n\n- Lead-acid battery hissing or leaking; hydrogen gas near a flame.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Make an energy budget.** List each device's watts times hours per day. A phone is about 15 Wh\n   per charge; an LED light might use 5 W for 5 hours. Add about 30% for losses.\n\n2. **Size roughly.** Daily watt-hours divided by 3-5 good sun hours, then divided by 0.7, gives an\n   approximate panel wattage. Use this only for planning.",
+   "keywords": [
+    "danger",
+    "hours",
+    "near",
+    "signs",
+    "battery",
+    "divided",
+    "panel",
+    "solar",
+    "actions",
+    "approximate"
+   ],
+   "id": "05-radio-solar-repair-03-solar-batteries-c01",
+   "chars": 910
+  },
+  {
+   "manual_id": "05-radio-solar-repair/03-solar-batteries",
+   "manual_title": "Solar Power, Batteries, and Generators",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now",
+   "text": "3. **Battery capacity.** LiFePO4 (LFP) can use about 80% of its rated capacity; lead-acid about 50%.\n   Match the battery to your daily needs and inverter idle draw.\n\n4. **Cold charging rule.** Do not charge LiFePO4 below **0 C (32 F)** unless the maker rates it for\n   cold charging; some require 5 C (41 F). Discharge limits vary, often -10 C to -20 C. Check the\n   datasheet. Warm the battery to the rated range before charging.\n\n5. **Use charge controllers and fuses.** A solar panel needs a charge controller (MPPT is better in\n   low light and cold). Fuse wiring at the battery. Cover panels with an opaque cloth before\n   connecting wires.\n\n6. **Small systems:** a 60-100 W folding panel with USB-C PD or a small power station charges\n   phones, radios, lights, and a tablet. A larger system needs proper planning.\n\n7. **Generators:** run outdoors only, at least **20 ft (6 m)** from windows, doors, and vents. Never\n   backfeed a home outlet. Use a transfer switch installed by an electrician and a CO alarm.",
+   "keywords": [
+    "battery",
+    "charge",
+    "charging",
+    "cold",
+    "needs",
+    "capacity",
+    "generators",
+    "lifepo4",
+    "panel",
+    "power"
+   ],
+   "id": "05-radio-solar-repair-03-solar-batteries-c02",
+   "chars": 1016
+  },
+  {
+   "manual_id": "05-radio-solar-repair/03-solar-batteries",
+   "manual_title": "Solar Power, Batteries, and Generators",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now + 2 more",
+   "text": "8. **Battery fire:** stop charging, unplug if safe, and evacuate. Keep everyone away. Do not touch a\n   swollen or burning battery. Isolate it from flammable material only if you can do so safely.\n\n## Do not\n\n- Do not charge LiFePO4 below 0 C (32 F) unless the maker allows it.\n\n- Do not connect a panel directly to a battery without a controller.\n\n- Do not short battery terminals or reverse polarity.\n\n- Do not use an indoor generator, charcoal grill, or camp stove.\n\n- Do not use a car battery in a sealed room; it can release hydrogen.\n\n- Do not open mains wiring, inverters, or high-voltage equipment.\n\n## Lesser-known\n\n- **Cold cuts battery capacity** for a while. Keep power banks in a\n  jacket pocket inside.\n\n- **Panels like cold, clear sun.** Heat reduces output; partial shade\n  can cut it sharply.\n\n- **Inverters draw power even when idle.** Turn them off when not in\n  use.\n\n- **USB-C PD devices negotiate voltage.** Use a good cable rated for\n  the power you need.",
+   "keywords": [
+    "battery",
+    "power",
+    "cold",
+    "inverters",
+    "allows",
+    "away",
+    "banks",
+    "batteries",
+    "below",
+    "burning"
+   ],
+   "id": "05-radio-solar-repair-03-solar-batteries-c03",
+   "chars": 978
+  },
+  {
+   "manual_id": "05-radio-solar-repair/03-solar-batteries",
+   "manual_title": "Solar Power, Batteries, and Generators",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Fuses protect wires, not just devices.** Use the correct fuse and\n  wire gauge.\n\n- **Phone battery care:** keep between 20% and 80% when practical, and\n  avoid charging in hot cars.\n\n## Limits\n\nMains electrical work, generator hookups, and large solar arrays need a\nqualified electrician. Assume no outside help is coming. Use only safe,\nsmall systems and follow the maker's manual.\n\n## See also\n\n- [Basic Electronics and Gear Repair](../05-radio-solar-repair/04-electronics-repair.md) — Radio,\n  Solar, and Repair\n\n- [Lighting — Lamps, Candles, and Batteries](../11-energy-heat/06-lighting-candles-lamps.md) —\n  Energy, Fuel, and Heat\n\n- [Micro-Hydro and Small Wind Power](../11-energy-heat/04-microhydro-small-wind.md) — Energy, Fuel,\n  and Heat\n\n- [Radio, Phone, and Mesh Communications](../05-radio-solar-repair/01-radio-mesh-comms.md) — Radio,\n  Solar, and Repair",
+   "keywords": [
+    "solar",
+    "radio",
+    "repair",
+    "batteries",
+    "energy",
+    "energy-heat",
+    "fuel",
+    "heat",
+    "phone",
+    "power"
+   ],
+   "id": "05-radio-solar-repair-03-solar-batteries-c04",
+   "chars": 872
+  },
+  {
+   "manual_id": "05-radio-solar-repair/04-electronics-repair",
+   "manual_title": "Basic Electronics and Gear Repair",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- A swollen, hot, or smoking battery. Evacuate and keep everyone away.\n\n- Water inside a device that is plugged in or turned on.\n\n- Microwave, CRT television, mains power supply, or EV battery: stop. These hold deadly voltage even\n  when unplugged.\n\n- Soldering iron or hot glue near fuel, tents, or children.\n\n- Data you cannot lose on a device that is failing.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Back up first if possible.** Copy photos and files off before risky repair. If a phone is\n   failing, remove the SD card if it has one.\n\n2. **Find the simple fault.** Try a known-good cable and charger. Clean the charging port gently\n   with a wooden toothpick or soft brush. Check for bent pins, lint, or corrosion. Force a restart.",
+   "keywords": [
+    "danger",
+    "signs",
+    "battery",
+    "device",
+    "failing",
+    "near",
+    "repair",
+    "supply",
+    "actions",
+    "assume"
+   ],
+   "id": "05-radio-solar-repair-04-electronics-repair-c01",
+   "chars": 948
+  },
+  {
+   "manual_id": "05-radio-solar-repair/04-electronics-repair",
+   "manual_title": "Basic Electronics and Gear Repair",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now",
+   "text": "3. **Use the right tools.** Precision screwdrivers, plastic spudger, tweezers, multimeter, soldering\n   iron, lead-free solder, flux, heat shrink, electrical tape, 90%+ isopropyl alcohol, soft brush,\n   and eye protection.\n\n4. **Map the screws.** Draw the device outline on paper and tape screws in place as you remove them.\n   Take photos at each step.\n\n5. **Multimeter basics:** use continuity with the power off. Use voltage with power on, on the\n   correct DC or AC range. Never probe a voltage source with the meter set to current; it can blow\n   the fuse or arc.\n\n6. **Water damage:** turn it off and do not charge or turn it on. If trained, remove the battery and\n   disassemble. Clean corrosion with isopropyl alcohol and a soft brush. Let it dry fully. A repair\n   shop is the best choice.\n\n7. **Cable repair:** cut out the damaged part. Strip matching wire gauge. Solder and cover each\n   joint with heat-shrink tubing. Add a strain relief. Replace mains cables; do not tape them.",
+   "keywords": [
+    "repair",
+    "tape",
+    "alcohol",
+    "brush",
+    "isopropyl",
+    "multimeter",
+    "power",
+    "remove",
+    "screws",
+    "soft"
+   ],
+   "id": "05-radio-solar-repair-04-electronics-repair-c02",
+   "chars": 990
+  },
+  {
+   "manual_id": "05-radio-solar-repair/04-electronics-repair",
+   "manual_title": "Basic Electronics and Gear Repair",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Do this now + 2 more",
+   "text": "8. **Fuses:** replace only with the same rating and type. If it blows again, find the cause. Never\n   use foil or a higher-rated fuse.\n\n9. **Port repair:** clean only; do not bend pins with metal tools. A loose or broken port needs a\n   proper reflow or replacement.\n\n## Do not\n\n- Do not open microwaves, CRT TVs, mains power supplies, or EV high\n  voltage systems.\n\n- Do not power on a wet device or charge a wet port.\n\n- Do not puncture, bend, or squeeze a lithium pouch battery.\n\n- Do not bypass a fuse, use acid flux on electronics, or repair a mains\n  cord with tape.\n\n- Do not use a metal tool inside a charging port.\n\n## Lesser-known\n\n- **Cables fail at the strain relief first.** A short wrap of heat shrink or tape can extend a\n  cable's life.\n\n- **Corroded battery contacts** can be cleaned with a pencil eraser or\n  isopropyl alcohol.\n\n- **Wireless charging** can confirm a phone works when the USB port does\n  not.\n\n- **Flux residue can corrode boards.** Clean it off with isopropyl\n  alcohol after soldering.",
+   "keywords": [
+    "port",
+    "repair",
+    "alcohol",
+    "battery",
+    "bend",
+    "charging",
+    "clean",
+    "electronics",
+    "flux",
+    "fuse"
+   ],
+   "id": "05-radio-solar-repair-04-electronics-repair-c03",
+   "chars": 1021
+  },
+  {
+   "manual_id": "05-radio-solar-repair/04-electronics-repair",
+   "manual_title": "Basic Electronics and Gear Repair",
+   "category": "05-radio-solar-repair",
+   "category_name": "Radio, Solar, and Repair",
+   "section": "Lesser-known + 2 more",
+   "text": "- **ESD:** touch a grounded metal object before handling circuit boards.\n\n- **Right to repair:** many devices have official guides and parts from iFixit and makers. Check\n  before you pry.\n\n- **Check the fuse first** on any dead 12 V device or power lead.\n\n## Limits\n\nThis guide covers simple faults only. Screen and battery replacement\nneed device-specific guides. High-voltage devices, water-damaged\nlaptops with soldered storage, and medical or life-safety equipment need\ntrained service.\n\n## See also\n\n- [Solar Power, Batteries, and Generators](../05-radio-solar-repair/03-solar-batteries.md) — Radio,\n  Solar, and Repair\n\n- [Lighting — Lamps, Candles, and Batteries](../11-energy-heat/06-lighting-candles-lamps.md) —\n  Energy, Fuel, and Heat\n\n- [Tool Kit, Sharpening, and Tool Care](../06-tools-crafting/01-tool-kit-care.md) — Tools and\n  Crafting\n\n- [Satellite SOS and Offline Apps](../05-radio-solar-repair/02-satellite-offline-apps.md) — Radio,\n  Solar, and Repair",
+   "keywords": [
+    "repair",
+    "solar",
+    "batteries",
+    "check",
+    "devices",
+    "guides",
+    "power",
+    "radio",
+    "radio-solar-repair",
+    "tool"
+   ],
+   "id": "05-radio-solar-repair-04-electronics-repair-c04",
+   "chars": 972
+  }
+ ]
+}

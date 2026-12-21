@@ -3,7 +3,8 @@
 Healthy animals turn feed and forage into milk, meat, eggs, fiber, and
 draft power. These guides cover everyday livestock health, a basic
 veterinary kit, feed and fodder through the year, breeding and birth,
-working animals, fish ponds, and working and guardian dogs. They assume
+working animals, fish ponds, working and guardian dogs, poultry care, and
+clean slaughter, butchering, and wool fiber. They assume
 no outside services or experts are on the way. Treat drug doses, notifiable
 diseases, and local animal rules as limits that need a trained person when
 one is already with you.
@@ -16,6 +17,8 @@ one is already with you.
 | `04-draft-working-animals.md` | Harness, training, loads, rest, water, hoof care, working animal welfare |
 | `05-fish-ponds-aquaculture.md` | Pond site and water, stocking, feeding, oxygen, harvest, fish food safety |
 | `06-working-dogs-livestock-guardians.md` | Working dog care, training, livestock guardian dogs, health, bite safety |
+| `07-poultry-care-parasites.md` | Chicken, duck, and goose housing, brooding, feed, eggs, lice, mites, worms, coccidiosis, biosecurity |
+| `08-slaughter-butchering-wool.md` | Calm handling, clean slaughter and butchering, meat cooling and cooking, sheep shearing, wool washing |
 
 **Core rules to remember**
 

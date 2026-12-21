@@ -2,8 +2,9 @@
 
 Long-term water skills for households and small farms. These guides cover
 finding and protecting a source, catching rain, storing and moving water,
-reusing wash water safely, irrigating food crops, and testing what you
-drink. They summarize WHO, EPA, USDA, FAO, and U.S. Army guidance.
+reusing wash water safely, irrigating food crops, testing what you
+drink, and finding water in deserts, mountains, frozen ground, and floods.
+They summarize WHO, EPA, USDA, FAO, and U.S. Army guidance.
 
 | File | Use for |
 |---|---|
@@ -16,6 +17,7 @@ drink. They summarize WHO, EPA, USDA, FAO, and U.S. Army guidance.
 | `07-community-water-systems.md` | Shared source protection, tanks, gravity pipes, hand-pump care, water committees, testing, fair rules |
 | `08-small-dams-ponds-reservoirs.md` | Low earth ponds, check dams, spillways, seepage, fencing, livestock water, sediment, downstream safety |
 | `09-desalination-coastal-water.md` | Solar stills, safe simple distillation, reverse-osmosis care, brine disposal, rain catch on coasts |
+| `10-hard-condition-water.md` | Desert, high mountain, frozen ground, and muddy flood water: finding, melting, settling, and treating |
 
 **Core numbers**
 

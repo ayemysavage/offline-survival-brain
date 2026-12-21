@@ -3,7 +3,8 @@
 Small-scale ways to make essential goods from local materials: soap and
 cleaners, salt and vinegar, lime and mortar, clay and bricks, ironwork,
 leather, candles, wooden tools and furniture, glass repair, glues, paints,
-and paper. Every guide puts burns, dust, fumes, and toxic chemicals first.
+paper, and simple field tools. Every guide puts burns, dust, fumes, and
+toxic chemicals first.
 Sources include WHO, CDC, OSHA, NIOSH, FAO, USDA Forest Products
 Laboratory, Practical Action, and recognized trade safety groups.
 
@@ -21,6 +22,7 @@ Laboratory, Practical Action, and recognized trade safety groups.
 | `10-adhesives-glues.md` | Hide and casein glue, flour paste, resin, clamping, safe storage |
 | `11-paints-pigments-varnishes-tar.md` | Limewash, milk paint, earth pigments, linseed oil, pine tar, lead paint safety |
 | `12-papermaking.md` | Rag and plant fiber paper, molds, pressing, sizing, simple ink and writing tools |
+| `13-field-tool-making.md` | Needles, awls, fish hooks, balance scale, rain gauge, and sun clock from wire, bone, wood, and scrap |
 
 **Rules for every workshop**
 

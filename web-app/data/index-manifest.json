@@ -1,0 +1,234 @@
+{
+ "title": "Offline Survival Brain — Survival Manual Index",
+ "version": 1,
+ "updated": "2026-12-21",
+ "manual_count": 173,
+ "chunk_count": 1142,
+ "categories": [
+  {
+   "id": "00-thriving-roadmap",
+   "folder": "00-thriving-roadmap",
+   "name": "Start Here: Thrive After Collapse",
+   "description": "The map for the whole library. If you do not know where to begin, read the roadmap first. It lists what to do in the first 72 hours, the first 30 days, the first year, and over the long term, and it points to the guide category that covers each need. The library now has 173 guides in 25 categories and assumes no outsid",
+   "guide_count": 3,
+   "chunk_count": 33,
+   "file": "categories/00-thriving-roadmap.json"
+  },
+  {
+   "id": "01-medical-tccc",
+   "folder": "01-medical-tccc",
+   "name": "Medical and Trauma",
+   "description": "Quick, warnings-first guides based on the 2026 TCCC Guidelines, ATP 4-02.11 (March 2026), and the AHA 2025 guidelines. This is first aid for laypeople. It does not replace a doctor or hands-on training. Every guide assumes no outside help is coming, so start the steps with what you have.",
+   "guide_count": 4,
+   "chunk_count": 19,
+   "file": "categories/01-medical-tccc.json"
+  },
+  {
+   "id": "02-water-sanitation",
+   "folder": "02-water-sanitation",
+   "name": "Water and Sanitation",
+   "description": "Water first, then hygiene, then sanitation. These files summarize EPA, CDC, WHO, and U.S. Army public-domain guidance, including ATP 4-25.12 (August 2025) and TC 4-02.3.",
+   "guide_count": 5,
+   "chunk_count": 27,
+   "file": "categories/02-water-sanitation.json"
+  },
+  {
+   "id": "03-shelter-fire-cold",
+   "folder": "03-shelter-fire-cold",
+   "name": "Shelter, Fire, Cold, and Urban Disaster",
+   "description": "Guides for protection from weather and smoke, fire safety, cold and heat injury, and utility disasters. Sources include TC 21-3 (September 2025), FM 21-76 (1992, historical), FEMA Are You Ready? (2020), and CDC.",
+   "guide_count": 4,
+   "chunk_count": 18,
+   "file": "categories/03-shelter-fire-cold.json"
+  },
+  {
+   "id": "04-food-foraging",
+   "folder": "04-food-foraging",
+   "name": "Food and Foraging",
+   "description": "Food safety, emergency food supply, wild food, preservation, and small food skills. Sources include USDA FSIS, FoodSafety.gov, CDC, WHO, FAO, TC 21-3 (2025), and FM 21-76 (1992, historical).",
+   "guide_count": 7,
+   "chunk_count": 45,
+   "file": "categories/04-food-foraging.json"
+  },
+  {
+   "id": "05-radio-solar-repair",
+   "folder": "05-radio-solar-repair",
+   "name": "Radio, Solar, and Repair",
+   "description": "Stay connected and powered when the grid fails. These are modern 2026 field notes mixed with public-domain radio and photovoltaic manuals.",
+   "guide_count": 4,
+   "chunk_count": 18,
+   "file": "categories/05-radio-solar-repair.json"
+  },
+  {
+   "id": "06-tools-crafting",
+   "folder": "06-tools-crafting",
+   "name": "Tools and Crafting",
+   "description": "Manual skills that turn raw materials into working gear: tool care, knots, lashings, repairs, and lesser-known field crafts. Sources include FM 21-76 (1992), FM 21-76-1 (1999), TC 21-3 (September 2025), and traditional public-domain craft knowledge.",
+   "guide_count": 4,
+   "chunk_count": 18,
+   "file": "categories/06-tools-crafting.json"
+  },
+  {
+   "id": "07-people-community",
+   "folder": "07-people-community",
+   "name": "People and Community",
+   "description": "Survival is social. These guides cover stress and psychological first aid, group decisions, conflict, scams, mutual aid, reunification, and people with extra needs. They summarize WHO, VA/NCTSN, FEMA, CDC, and FTC guidance, plus disaster-behavior research.",
+   "guide_count": 4,
+   "chunk_count": 22,
+   "file": "categories/07-people-community.json"
+  },
+  {
+   "id": "08-grow-food",
+   "folder": "08-grow-food",
+   "name": "Growing Food",
+   "description": "Food security after a collapse comes from healthy soil, saved seed, staple crops, and small animals that fit your land and labor. These guides cover practical, low-cost ways to grow calories and nutrition, build soil, start small livestock, keep bees, and plant food that lasts for years.",
+   "guide_count": 11,
+   "chunk_count": 73,
+   "file": "categories/08-grow-food.json"
+  },
+  {
+   "id": "09-long-term-health",
+   "folder": "09-long-term-health",
+   "name": "Long-Term Health and Care",
+   "description": "Ongoing health care when pharmacies, clinics, and hospitals are far away or closed. These guides help people live well with chronic conditions, care for older adults and people with disabilities, keep teeth, eyes, ears, and skin healthy, handle birth and newborn danger signs, read medicine labels, mix oral rehydration ",
+   "guide_count": 9,
+   "chunk_count": 56,
+   "file": "categories/09-long-term-health.json"
+  },
+  {
+   "id": "10-water-at-home",
+   "folder": "10-water-at-home",
+   "name": "Water at Home and on the Land",
+   "description": "Long-term water skills for households and small farms. These guides cover finding and protecting a source, catching rain, storing and moving water, reusing wash water safely, irrigating food crops, testing what you drink, and finding water in deserts, mountains, frozen ground, and floods. They summarize WHO, EPA, USDA,",
+   "guide_count": 10,
+   "chunk_count": 63,
+   "file": "categories/10-water-at-home.json"
+  },
+  {
+   "id": "11-energy-heat",
+   "folder": "11-energy-heat",
+   "name": "Energy, Fuel, and Heat",
+   "description": "Long-term heat, cooking fuel, lighting, and small power for homes and homesteads. These guides complement the solar electric and battery basics in 05-radio-solar-repair with fuel, firewood, passive design, and site-based power. Sources include U.S. DOE, EPA Burn Wise, FEMA, CDC, NFPA, FAO, and Practical Action.",
+   "guide_count": 8,
+   "chunk_count": 46,
+   "file": "categories/11-energy-heat.json"
+  },
+  {
+   "id": "12-building-repair",
+   "folder": "12-building-repair",
+   "name": "Building and Repair",
+   "description": "Guides for keeping a home dry, warm, safe, and repairable with low-tech methods. They cover weatherizing, leaks and mold, earth and stone building, wood and bamboo, improved stoves and chimneys, homestead drainage, and safe salvage. Local building codes, permits, and qualified tradespeople still decide what is legal an",
+   "guide_count": 7,
+   "chunk_count": 49,
+   "file": "categories/12-building-repair.json"
+  },
+  {
+   "id": "13-workshop-making",
+   "folder": "13-workshop-making",
+   "name": "Workshop and Making",
+   "description": "Small-scale ways to make essential goods from local materials: soap and cleaners, salt and vinegar, lime and mortar, clay and bricks, ironwork, leather, candles, wooden tools and furniture, glass repair, glues, paints, paper, and simple field tools. Every guide puts burns, dust, fumes, and toxic chemicals first. Source",
+   "guide_count": 13,
+   "chunk_count": 82,
+   "file": "categories/13-workshop-making.json"
+  },
+  {
+   "id": "14-weather-navigation",
+   "folder": "14-weather-navigation",
+   "name": "Weather, Navigation, and Travel",
+   "description": "Read the sky, move early when water or fire comes, and find your way when GPS, forecasts, and phones fail. These guides summarize NOAA, FEMA, CDC, EPA, USGS, and U.S. Army survival guidance, plus current avalanche and wildfire safety advice.",
+   "guide_count": 8,
+   "chunk_count": 43,
+   "file": "categories/14-weather-navigation.json"
+  },
+  {
+   "id": "15-trade-livelihood",
+   "folder": "15-trade-livelihood",
+   "name": "Trade and Livelihood",
+   "description": "Fair markets, honest records, safe storage, and small trades let a community recover and thrive after a collapse. These guides cover barter and prices, bookkeeping, credit and local scrip, warehouses and pests, cottage trades, and honest measuring. They summarize IFRC, FAO, Oxfam, ILO, IFC, World Bank, NIST, and Practi",
+   "guide_count": 6,
+   "chunk_count": 38,
+   "file": "categories/15-trade-livelihood.json"
+  },
+  {
+   "id": "16-learning-culture",
+   "folder": "16-learning-culture",
+   "name": "Learning and Culture",
+   "description": "Survival is not only food and shelter. People thrive when children keep learning, adults pass on skills, knowledge is saved and copied, and the community still has music, stories, play, faith, sport, craft clubs, and holidays. These guides use low-cost methods that work with few books, little power, and no internet. Th",
+   "guide_count": 10,
+   "chunk_count": 60,
+   "file": "categories/16-learning-culture.json"
+  },
+  {
+   "id": "17-community-safety",
+   "folder": "17-community-safety",
+   "name": "Community Rules and Safety",
+   "description": "Groups survive by trust, fair rules, and safety without weapons. These guides cover neighborhood emergency plans, nonviolent safety, open meetings and records, safeguarding, mediation and restitution, inclusion, limits on leaders, and dignified care for the dead and grieving. They summarize FEMA, WHO, UNICEF, ICRC, UNH",
+   "guide_count": 8,
+   "chunk_count": 48,
+   "file": "categories/17-community-safety.json"
+  },
+  {
+   "id": "18-textiles-clothing",
+   "folder": "18-textiles-clothing",
+   "name": "Textiles and Clothing",
+   "description": "Clothing, bedding, and cloth do more than keep people covered. They hold warm air, block wind and sun, and protect against insects and injury. This category covers the full fiber-to-fabric chain: fiber and spinning, natural dyes, hand-sewn clothes and shoes, laundry and pests, bedding, and basketry, netting, and weavin",
+   "guide_count": 6,
+   "chunk_count": 36,
+   "file": "categories/18-textiles-clothing.json"
+  },
+  {
+   "id": "19-disaster-response",
+   "folder": "19-disaster-response",
+   "name": "Disaster Response",
+   "description": "What to do when a specific disaster hits and no fire crew, rescue team, aid convoy, or emergency service is coming. These guides cover natural hazards, hazardous materials, community firefighting, search and rescue, pandemics, temporary shelters, and printable hazard sheets. They assume no outside help and focus on wha",
+   "guide_count": 8,
+   "chunk_count": 60,
+   "file": "categories/19-disaster-response.json"
+  },
+  {
+   "id": "20-transport-cold-chain",
+   "folder": "20-transport-cold-chain",
+   "name": "Transport and Cold Chain",
+   "description": "Moving people, loads, and supplies without a working fuel station or repair shop. These guides cover bicycles and hand carts, pack animals, small boats, roads and bridges, cold storage, courier routes, and fuel and oil safety. The aim is simple: keep goods and food moving with local materials, local labor, and careful ",
+   "guide_count": 7,
+   "chunk_count": 48,
+   "file": "categories/20-transport-cold-chain.json"
+  },
+  {
+   "id": "21-animal-health-feed",
+   "folder": "21-animal-health-feed",
+   "name": "Animal Health and Feed",
+   "description": "Healthy animals turn feed and forage into milk, meat, eggs, fiber, and draft power. These guides cover everyday livestock health, a basic veterinary kit, feed and fodder through the year, breeding and birth, working animals, fish ponds, working and guardian dogs, poultry care, and clean slaughter, butchering, and wool ",
+   "guide_count": 8,
+   "chunk_count": 69,
+   "file": "categories/21-animal-health-feed.json"
+  },
+  {
+   "id": "22-family-mind",
+   "folder": "22-family-mind",
+   "name": "Family and Mind",
+   "description": "Health and care for the parts of life that decide whether a household lasts: sick children, reproductive health, pregnancy loss, long-term mental health, addiction, comfort at the end of life, dementia care, communication boards, and help for children through trauma and grief. These guides assume no outside help is com",
+   "guide_count": 8,
+   "chunk_count": 57,
+   "file": "categories/22-family-mind.json"
+  },
+  {
+   "id": "23-governance-finance",
+   "folder": "23-governance-finance",
+   "name": "Governance and Finance",
+   "description": "Thriving communities need fair records, honest money, shared ownership, and protection from fraud. These guides cover land and inheritance records, community treasuries, cooperatives and shared tools, household savings and claims when banks fail, vital records and public health administration, working with outside agen",
+   "guide_count": 7,
+   "chunk_count": 49,
+   "file": "categories/23-governance-finance.json"
+  },
+  {
+   "id": "24-reference-tools",
+   "folder": "24-reference-tools",
+   "name": "Reference Tools",
+   "description": "Lookup pages that work across the whole library. They help you read the other guides with care: plain words for hard terms, safety tables for things that look alike, a map of what the library covers and lacks, and cut-out cards for the first minutes of an emergency. These pages assume no outside help is coming and no w",
+   "guide_count": 4,
+   "chunk_count": 65,
+   "file": "categories/24-reference-tools.json"
+  }
+ ]
+}

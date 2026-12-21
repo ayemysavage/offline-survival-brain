@@ -10,6 +10,7 @@ CDC, WHO, and U.S. Army public-domain guidance, including ATP 4-25.12
 | `02-water-storage-supply.md` | Amounts, containers, rotation, rain and surface water |
 | `03-sanitation-hygiene.md` | Handwashing, latrines, waste, menstrual hygiene, dead bodies |
 | `04-disease-outbreak.md` | Diarrhea, ORS, cholera, norovirus, vector control |
+| `05-sanitation-gaps.md` | Menstrual care, baby waste, latrines in floods and high water, dead animals, fly control |
 
 **Core numbers**
 

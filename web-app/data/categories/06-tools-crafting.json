@@ -1,0 +1,506 @@
+{
+ "category": {
+  "id": "06-tools-crafting",
+  "folder": "06-tools-crafting",
+  "name": "Tools and Crafting",
+  "description": "Manual skills that turn raw materials into working gear: tool care, knots, lashings, repairs, and lesser-known field crafts. Sources include FM 21-76 (1992), FM 21-76-1 (1999), TC 21-3 (September 2025), and traditional public-domain craft knowledge.",
+  "guide_count": 4,
+  "chunk_count": 18,
+  "file": "categories/06-tools-crafting.json"
+ },
+ "updated": "2026-12-21",
+ "manual_count": 4,
+ "chunk_count": 18,
+ "manuals": [
+  {
+   "id": "06-tools-crafting/01-tool-kit-care",
+   "title": "Tool Kit, Sharpening, and Tool Care",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/06-tools-crafting/01-tool-kit-care.md",
+   "warnings": [
+    "A cracked axe handle, loose head, or mushroomed hammer face.",
+    "A blade with a burr, chip, or loose lock.",
+    "Rust or deep pitting on a cutting edge or moving joint.",
+    "Sparks near fuel, dry grass, or tents.",
+    "A power tool or grinder without eye protection."
+   ],
+   "sources": [
+    "TC 21-3, Survival (Sep 2025)",
+    "FM 21-76, Survival Manual (1992, historical)",
+    "FM 21-76-1, Survival, Evasion, and Recovery (1999)",
+    "FEMA Ready.gov, Build a Kit"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "06-tools-crafting/02-knots-lashings-cordage",
+   "title": "Knots, Lashings, and Cordage",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/06-tools-crafting/02-knots-lashings-cordage.md",
+   "warnings": [
+    "A knot or lashing is for a person's weight, climbing, or rescue.",
+    "Rope is cut, frayed, stiff, or has a melted or glazed spot.",
+    "Fingers or loose clothing are near a line under tension.",
+    "You are using poison ivy, poison oak, or stinging plants for cordage.",
+    "A tarp line crosses a trail, tent door, or fire lane."
+   ],
+   "sources": [
+    "FM 21-76, Survival Manual (1992, historical)",
+    "FM 21-76-1, Survival, Evasion, and Recovery (1999)",
+    "TC 21-3, Survival (Sep 2025)",
+    "U.S. Army field cordage and lashing instruction"
+   ],
+   "chunk_count": 5
+  },
+  {
+   "id": "06-tools-crafting/03-sewing-leather-repairs",
+   "title": "Sewing, Leather, and Field Repairs",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/06-tools-crafting/03-sewing-leather-repairs.md",
+   "warnings": [
+    "A glued repair on climbing gear, a rope, or a harness.",
+    "Adhesive fumes in an unventilated tent or room.",
+    "A needle near an eye, or a broken needle in fabric.",
+    "Fire from a lighter used to seal synthetic rope near a tent or fuel.",
+    "A repair that fails while carrying a heavy load."
+   ],
+   "sources": [
+    "FM 21-76, Survival Manual (1992, historical)",
+    "FM 21-76-1, Survival, Evasion, and Recovery (1999)",
+    "TC 21-3, Survival (Sep 2025)",
+    "Manufacturer instructions for adhesives and fabrics"
+   ],
+   "chunk_count": 4
+  },
+  {
+   "id": "06-tools-crafting/04-field-crafts-stoves",
+   "title": "Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "updated": "2026-12-16",
+   "confidence": "medium",
+   "path": "knowledge-base/06-tools-crafting/04-field-crafts-stoves.md",
+   "warnings": [
+    "Any stove or fire inside a tent, house, or unvented shelter.",
+    "Galvanized metal, painted cans, or coated metal in a hot stove or chimney.",
+    "Wet or river rocks in a fire ring; they can explode.",
+    "Food held warm but below 60 C (140 F) for hours.",
+    "Melting pine resin near a flame, or on hot skin."
+   ],
+   "sources": [
+    "TC 21-3, Survival (Sep 2025)",
+    "FM 21-76, Survival Manual (1992, historical)",
+    "FM 21-76-1, Survival, Evasion, and Recovery (1999)",
+    "Solar Cookers International and WAPI technical notes"
+   ],
+   "chunk_count": 5
+  }
+ ],
+ "chunks": [
+  {
+   "manual_id": "06-tools-crafting/01-tool-kit-care",
+   "manual_title": "Tool Kit, Sharpening, and Tool Care",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- A cracked axe handle, loose head, or mushroomed hammer face.\n\n- A blade with a burr, chip, or loose lock.\n\n- Rust or deep pitting on a cutting edge or moving joint.\n\n- Sparks near fuel, dry grass, or tents.\n\n- A power tool or grinder without eye protection.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Build a compact kit.** A sturdy knife, folding saw, hatchet if you are trained, multi-tool,\n   screwdrivers, pliers, locking pliers, adjustable wrench, hex keys, hammer, pry bar, wire cutters,\n   duct tape, paracord, super glue, zip ties, sewing kit, sharpening stone, file, oil, rags, work\n   gloves, and safety glasses.\n\n2. **Test tools before you need them.** Use them on a camping trip or in the yard. Mark your name on\n   them. Drop low-quality tools that fail.",
+   "keywords": [
+    "danger",
+    "signs",
+    "tool",
+    "hammer",
+    "loose",
+    "near",
+    "pliers",
+    "sharpening",
+    "tools",
+    "actions"
+   ],
+   "id": "06-tools-crafting-01-tool-kit-care-c01",
+   "chars": 978
+  },
+  {
+   "manual_id": "06-tools-crafting/01-tool-kit-care",
+   "manual_title": "Tool Kit, Sharpening, and Tool Care",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do this now",
+   "text": "3. **Sharpen little and often.** Use a whetstone with water or oil as the stone requires. Match the\n   blade angle. Push the edge along the stone, raise a burr on one side, then remove it on the\n   other. Finish on leather or cardboard.\n\n4. **Sharpen an axe with a file and stone.** Secure the head. Follow the maker's bevel angle and\n   file both sides evenly. Do not use a dry power grinder; heat ruins the temper.\n\n5. **Stop rust.** Dry every tool after use. Wipe metal with a light coat of oil or wax. Remove rust\n   with fine steel wool and oil. Store in a dry place, not in a damp leather sheath.\n\n6. **Check handles.** Look for cracks, loose wedges, and splinters. Sand rough wood lightly and oil\n   with boiled linseed oil. Replace a cracked handle before use.\n\n7. **Use the right tool.** A pry bar for prying, a screwdriver for screws, a wedge for splitting.\n   Never hit two hardened steel faces together; use wood, brass, or plastic.",
+   "keywords": [
+    "tool",
+    "stone",
+    "angle",
+    "file",
+    "leather",
+    "remove",
+    "rust",
+    "sharpen",
+    "steel",
+    "wood"
+   ],
+   "id": "06-tools-crafting-01-tool-kit-care-c02",
+   "chars": 944
+  },
+  {
+   "manual_id": "06-tools-crafting/01-tool-kit-care",
+   "manual_title": "Tool Kit, Sharpening, and Tool Care",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do this now + 2 more",
+   "text": "8. **Carry safely.** Keep blades sheathed. Store tools in a roll or cloth bag, not loose with food\n   or water.\n\n## Do not\n\n- Do not use a knife as a pry bar, screwdriver, or hammer.\n\n- Do not chop into dirt, rock, or steel wedges. Use wood or plastic\n  wedges on a stable stump.\n\n- Do not strike a hatchet with a hammer, or baton a knife unless the\n  maker says it is safe.\n\n- Do not store tools wet, or leave batteries inside devices for months.\n\n- Do not sharpen toward your hand. Cut and file away from your body.\n\n## Lesser-known\n\n- **Clean a clogged file** with a file card or brass brush. Chalk helps\n  stop pinning.\n\n- **Leather sheaths hold moisture.** Use a plastic edge guard for long\n  storage.\n\n- **Round turn first.** Wrap a wrench or rope around a pipe for more\n  leverage without slipping.\n\n- **Striking hardened steel with hardened steel** can chip and send\n  fragments into your eyes.\n\n- **A wooden splitting wedge** is cheap, repairable, and safe. Replace\n  mushroomed heads.",
+   "keywords": [
+    "file",
+    "steel",
+    "hammer",
+    "hardened",
+    "knife",
+    "plastic",
+    "safe",
+    "store",
+    "tool",
+    "tools"
+   ],
+   "id": "06-tools-crafting-01-tool-kit-care-c03",
+   "chars": 994
+  },
+  {
+   "manual_id": "06-tools-crafting/01-tool-kit-care",
+   "manual_title": "Tool Kit, Sharpening, and Tool Care",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Tool roll check:** include a few hose clamps, safety wire, and self-fusing silicone tape. They\n  fix hoses, handles, and leaks.\n\n## Limits\n\nThis guide does not cover chainsaws, power tools, welding, or structural\nwork. Read the maker's manual and get training for those.\n\n## See also\n\n- [Blacksmithing and Basic Metalwork](../13-workshop-making/05-blacksmithing-metalwork.md) —\n  Workshop and Making\n\n- [Woodworking with Hand Tools](../13-workshop-making/08-woodworking-hand-tools.md) — Workshop and\n  Making\n\n- [Sewing, Leather, and Field Repairs](../06-tools-crafting/03-sewing-leather-repairs.md) — Tools\n  and Crafting\n\n- [Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth](../06-tools-crafting/04-field-crafts-stoves.md)\n  — Tools and Crafting",
+   "keywords": [
+    "tools",
+    "tool",
+    "crafting",
+    "field",
+    "lesser-known",
+    "making",
+    "tools-crafting",
+    "workshop",
+    "workshop-making",
+    "basic"
+   ],
+   "id": "06-tools-crafting-01-tool-kit-care-c04",
+   "chars": 769
+  },
+  {
+   "manual_id": "06-tools-crafting/02-knots-lashings-cordage",
+   "manual_title": "Knots, Lashings, and Cordage",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- A knot or lashing is for a person's weight, climbing, or rescue.\n\n- Rope is cut, frayed, stiff, or has a melted or glazed spot.\n\n- Fingers or loose clothing are near a line under tension.\n\n- You are using poison ivy, poison oak, or stinging plants for cordage.\n\n- A tarp line crosses a trail, tent door, or fire lane.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Learn these knots first.**\n\n- **Bowline:** fixed loop that unties easily. Add a stopper knot on\n     the tail.\n\n- **Figure-eight on a bight:** fixed loop that unties after a load.\n\n- **Clove hitch:** start and finish for lashings. It can slip if the load changes, so add half\n     hitches.\n\n- **Two half hitches:** tie off to a post, ring, or tree.\n\n- **Taut-line hitch:** adjustable guyline for tarps and tents.\n\n- **Sheet bend:** join two ropes of different sizes.",
+   "keywords": [
+    "danger",
+    "signs",
+    "cordage",
+    "fixed",
+    "half",
+    "hitch",
+    "hitches",
+    "knot",
+    "knots",
+    "lashings"
+   ],
+   "id": "06-tools-crafting-02-knots-lashings-cordage-c01",
+   "chars": 1038
+  },
+  {
+   "manual_id": "06-tools-crafting/02-knots-lashings-cordage",
+   "manual_title": "Knots, Lashings, and Cordage",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do this now",
+   "text": "- **Trucker's hitch:** gives a mechanical advantage to tighten a\n     ridge line or load.\n\n- **Prusik:** friction hitch for a backup or ascent. It needs cord\n     thinner than the main rope.\n\n- **Square (reef) knot:** tie a bundle or bandage, never join\n     load-bearing ropes.\n\n2. **Lash poles correctly.** Square lashing holds crossed poles at right angles; diagonal lashing\n   braces an X-frame; shear lashing makes an A-frame; tripod lashing joins three poles. Start and\n   finish with a clove hitch, wrap 4-6 tight turns, frap between the poles, then test.\n\n3. **Use 550 paracord for gear.** It is strong for its size but knots can cut its strength by a\n   third or more. It is not climbing rope.\n\n4. **Make natural cordage.** Use inner bark from downed basswood or willow, dead nettle stems (wear\n   gloves), or dogbane. Dry and separate fibers. Twist them into a two-ply, reverse-wrapped cord.\n   Test it with a light load before trusting it.",
+   "keywords": [
+    "lashing",
+    "poles",
+    "hitch",
+    "cord",
+    "cordage",
+    "knots",
+    "load",
+    "rope",
+    "square",
+    "test"
+   ],
+   "id": "06-tools-crafting-02-knots-lashings-cordage-c02",
+   "chars": 950
+  },
+  {
+   "manual_id": "06-tools-crafting/02-knots-lashings-cordage",
+   "manual_title": "Knots, Lashings, and Cordage",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do this now + 2 more",
+   "text": "5. **Inspect every line.** Feel for soft or stiff spots, cuts, and chafing. Retire damaged rope from\n   any load-bearing use.\n\n6. **Tighten and check.** Tarps and shelters loosen in wind. Retie the taut-line hitch and check\n   lashings after the first hour and each day.\n\n## Do not\n\n- Do not use paracord, natural cordage, or improvised rope for climbing or rescue. Use certified\n  gear and training.\n\n- Do not join two ropes with a square knot. Use a sheet bend, double\n  sheet bend, or a proper bend.\n\n- Do not use poison ivy or poison oak vines. They cause a severe rash.\n\n- Do not saw rope over a branch without protection; use webbing or a\n  smooth anchor to reduce chafe.\n\n- Do not stand under a heavy load tied with an untested knot.\n\n## Lesser-known\n\n- **Trucker's hitch** gives a big tightening advantage for ridgelines and\n  roof tarps.\n\n- **Whip or melt synthetic rope ends** to stop fraying. Use a low flame outdoors and do not breathe\n  the smoke.\n\n- **A thimble or smooth ring** reduces wear at an eye loop.",
+   "keywords": [
+    "rope",
+    "bend",
+    "check",
+    "cordage",
+    "hitch",
+    "knot",
+    "lashings",
+    "poison",
+    "sheet",
+    "smooth"
+   ],
+   "id": "06-tools-crafting-02-knots-lashings-cordage-c03",
+   "chars": 1021
+  },
+  {
+   "manual_id": "06-tools-crafting/02-knots-lashings-cordage",
+   "manual_title": "Knots, Lashings, and Cordage",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Round turn plus two half hitches** is easier to untie than a tight\n  simple wrap around a tree.\n\n- **A stopper knot** keeps a bowline tail from pulling back through.\n\n- **Friction hitches** grip one way and slide the other. Test yours under light load before relying\n  on it.\n\n- **Mark rope length and purpose** with tape so you do not use a rescue-rated rope for a\n  clothesline.\n\n## Limits\n\nKnots hold only if tied, dressed, set, and inspected. For climbing,\nrescue, or anything above a person's head, use certified equipment and\nhands-on training.\n\n## See also\n\n- [Sewing, Leather, and Field Repairs](../06-tools-crafting/03-sewing-leather-repairs.md) — Tools\n  and Crafting\n\n- [Basketry, Netting, and Weaving](../18-textiles-clothing/06-basketry-netting-weaving.md) —\n  Textiles and Clothing\n\n- [Field Tool Making — Needles, Hooks, Scales, Rain Gauge, and Sun Clock](../13-workshop-making/13-field-tool-making.md)\n  — Workshop and Making",
+   "keywords": [
+    "field",
+    "hitches",
+    "knots",
+    "making",
+    "rope",
+    "above",
+    "anything",
+    "around",
+    "back",
+    "basketry"
+   ],
+   "id": "06-tools-crafting-02-knots-lashings-cordage-c04",
+   "chars": 945
+  },
+  {
+   "manual_id": "06-tools-crafting/02-knots-lashings-cordage",
+   "manual_title": "Knots, Lashings, and Cordage",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "See also",
+   "text": "- [Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth](../06-tools-crafting/04-field-crafts-stoves.md)\n  — Tools and Crafting",
+   "keywords": [
+    "charcloth",
+    "cordage",
+    "crafting",
+    "crafts",
+    "field",
+    "field-crafts-stoves",
+    "haybox",
+    "knots",
+    "lashings",
+    "lesser-known"
+   ],
+   "id": "06-tools-crafting-02-knots-lashings-cordage-c05",
+   "chars": 141
+  },
+  {
+   "manual_id": "06-tools-crafting/03-sewing-leather-repairs",
+   "manual_title": "Sewing, Leather, and Field Repairs",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- A glued repair on climbing gear, a rope, or a harness.\n\n- Adhesive fumes in an unventilated tent or room.\n\n- A needle near an eye, or a broken needle in fabric.\n\n- Fire from a lighter used to seal synthetic rope near a tent or fuel.\n\n- A repair that fails while carrying a heavy load.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Pack a repair kit.** Heavy needles, nylon thread, waxed dental floss, an awl, small scissors,\n   thimble, seam ripper, buttons, safety pins, canvas and nylon patches, adhesive patches, zipper\n   pulls, leather lace, beeswax, duct tape, and a small tube of flexible glue.\n\n2. **Pick the right stitch.**\n\n- Running stitch: quick seams and hems.\n\n- Backstitch: strong seams that take a load.\n\n- Whip stitch: edges, hems, and joining two pieces.\n\n- Saddle stitch: leather with two needles and waxed thread.",
+   "keywords": [
+    "stitch",
+    "danger",
+    "leather",
+    "near",
+    "repair",
+    "signs",
+    "adhesive",
+    "heavy",
+    "hems",
+    "load"
+   ],
+   "id": "06-tools-crafting-03-sewing-leather-repairs-c01",
+   "chars": 1041
+  },
+  {
+   "manual_id": "06-tools-crafting/03-sewing-leather-repairs",
+   "manual_title": "Sewing, Leather, and Field Repairs",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do this now",
+   "text": "3. **Patch fabric.** Clean and dry the area. Glue or stitch a patch with a backstitch around the\n   edge. In high-stress spots, patch both sides.\n\n4. **Fix tarps and pads.** Clean with alcohol, then apply the maker's adhesive patch. For a tent\n   pole, slip a metal tube or split tube over the break and tape or lash it.\n\n5. **Repair shoes and boots.** Clean and dry them. Use flexible shoe adhesive for a lifting sole.\n   Replace laces and insoles. For a split seam, stitch with an awl and waxed thread.\n\n6. **Fix zippers.** Clean the teeth with a toothbrush. If the pull is gone, use a safety pin, wire\n   ring, or cord. If the slider is spread, replace it or see a repair shop.\n\n7. **Use glue correctly.** Cyanoacrylate (super glue) is for small, non-load-bearing repairs.\n   Two-part epoxy is for hard plastic and metal: rough the surface, mix equal parts, clamp, and\n   wait. Silicone seals leaks but needs full cure time. Ventilate.",
+   "keywords": [
+    "clean",
+    "patch",
+    "glue",
+    "adhesive",
+    "metal",
+    "repair",
+    "repairs",
+    "replace",
+    "split",
+    "stitch"
+   ],
+   "id": "06-tools-crafting-03-sewing-leather-repairs-c02",
+   "chars": 938
+  },
+  {
+   "manual_id": "06-tools-crafting/03-sewing-leather-repairs",
+   "manual_title": "Sewing, Leather, and Field Repairs",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do this now + 2 more",
+   "text": "8. **Whip or melt synthetic rope ends** outdoors, carefully, to stop fraying. For natural rope, whip\n   with thread.\n\n## Do not\n\n- Do not glue climbing ropes, harnesses, or load-bearing straps.\n\n- Do not use super glue on a wound; medical skin glue is different.\n\n- Do not breathe adhesive or solvent fumes in a closed shelter.\n\n- Do not use heat near synthetic tent fabric; it melts fast.\n\n- Do not pull stitches so tight that the fabric puckers and leaks.\n\n## Lesser-known\n\n- **Waxed dental floss** is strong thread for buttons, packs, and seams.\n\n- **Waxed thread** pulls through leather more easily and holds stitches.\n\n- **Saddle stitch** uses two needles and one thread; if one stitch\n  breaks, the other still holds.\n\n- **Clean with alcohol first** for any adhesive patch.\n\n- **A plastic straw** makes a good field needle holder and keeps a\n  repair kit dry.\n\n- **Leather:** clean with a damp cloth, dry away from heat, and use a little conditioner. Too much\n  oil makes it weak and sticky.",
+   "keywords": [
+    "thread",
+    "glue",
+    "leather",
+    "adhesive",
+    "clean",
+    "fabric",
+    "field",
+    "heat",
+    "holds",
+    "rope"
+   ],
+   "id": "06-tools-crafting-03-sewing-leather-repairs-c03",
+   "chars": 997
+  },
+  {
+   "manual_id": "06-tools-crafting/03-sewing-leather-repairs",
+   "manual_title": "Sewing, Leather, and Field Repairs",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Safety pins** can replace zipper pulls, buttons, and knee cuffs.\n\n## Limits\n\nRepairs are temporary unless done properly. For shoes, tents, packs, and\nwinter gear that must hold weight or keep you dry, test the repair\nbefore field use or use a professional repair service.\n\n## See also\n\n- [Hand-Sewn Clothing and Footwear](../18-textiles-clothing/03-hand-sewn-clothing-footwear.md) —\n  Textiles and Clothing\n\n- [Adhesives and Glues](../13-workshop-making/10-adhesives-glues.md) — Workshop and Making\n\n- [Knots, Lashings, and Cordage](../06-tools-crafting/02-knots-lashings-cordage.md) — Tools and\n  Crafting\n\n- [Tool Kit, Sharpening, and Tool Care](../06-tools-crafting/01-tool-kit-care.md) — Tools and\n  Crafting",
+   "keywords": [
+    "clothing",
+    "crafting",
+    "field",
+    "repair",
+    "repairs",
+    "tool",
+    "tools",
+    "tools-crafting",
+    "adhesives",
+    "adhesives-glues"
+   ],
+   "id": "06-tools-crafting-03-sewing-leather-repairs-c04",
+   "chars": 716
+  },
+  {
+   "manual_id": "06-tools-crafting/04-field-crafts-stoves",
+   "manual_title": "Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- Any stove or fire inside a tent, house, or unvented shelter.\n\n- Galvanized metal, painted cans, or coated metal in a hot stove or\n  chimney.\n\n- Wet or river rocks in a fire ring; they can explode.\n\n- Food held warm but below 60 C (140 F) for hours.\n\n- Melting pine resin near a flame, or on hot skin.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Rocket stove (outdoors only).** Build an L-shaped feed and chimney from brick or stone. Feed\n   dry pencil-thin sticks into the bottom. Insulate around the chimney for better combustion. Put\n   the pot on top. Use only dry wood. It burns hot and clean but still makes CO.",
+   "keywords": [
+    "chimney",
+    "danger",
+    "signs",
+    "stove",
+    "below",
+    "feed",
+    "fire",
+    "metal",
+    "near",
+    "actions"
+   ],
+   "id": "06-tools-crafting-04-field-crafts-stoves-c01",
+   "chars": 826
+  },
+  {
+   "manual_id": "06-tools-crafting/04-field-crafts-stoves",
+   "manual_title": "Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do this now",
+   "text": "2. **Haybox (thermal cooker).** Boil rice, beans, or stew for 5-10 minutes. Put the lidded pot in a\n   box or bag packed with blankets, straw, or foam. Leave it closed for the cooking time. The food\n   must stay above 60 C (140 F). If it drops below that for more than 2 hours, discard it. Reheat\n   fully before eating.\n\n3. **WAPI (water pasteurization indicator).** A clear tube with soy wax and a metal weight floats in\n   the pot. The wax melts near 70 C, and the weight makes the wax fall to the bottom. That shows the\n   water reached pasteurization heat. It does not make turbid or chemical water safe; filter first.\n\n4. **Charcloth.** Put 100% cotton squares in a sealed tin with a small hole. Heat gently over a\n   small outdoor fire until smoke stops. Let it cool plugged. It should be black, not gray. Catch a\n   spark on it with flint and steel or a ferro rod.",
+   "keywords": [
+    "water",
+    "charcloth",
+    "haybox",
+    "heat",
+    "pasteurization",
+    "small",
+    "wapi",
+    "weight",
+    "above",
+    "beans"
+   ],
+   "id": "06-tools-crafting-04-field-crafts-stoves-c02",
+   "chars": 872
+  },
+  {
+   "manual_id": "06-tools-crafting/04-field-crafts-stoves",
+   "manual_title": "Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do this now + Do not",
+   "text": "5. **Pine pitch glue.** Collect pine resin from dead wood. Melt it slowly outdoors with a heat-safe\n   stick. Add charcoal powder and dry plant fiber. Use it hot to set stone points on shafts or seal\n   cord wrapping. Keep away from skin and flames.\n\n6. **Fatwood.** Splinters from resin-rich dead pine stumps light with one match, even in damp\n   weather. Keep a small bundle in a dry kit.\n\n7. **Bow drill.** A dry spindle and hearth, a bearing block, and a bowed string make an ember from\n   friction. It takes practice. Empty the ember into charcloth or fine tinder and blow gently.\n\n8. **Natural cordage.** Twist inner bark or dead nettle fibers into a strong two-ply cord. Wear\n   gloves. Test with a light load first.\n\n## Do not\n\n- Do not use galvanized or painted metal in a hot stove or pot support.\n\n- Do not use a haybox for canning, or leave food in the danger zone.\n\n- Do not use a WAPI as proof that chemically polluted water is safe.\n\n- Do not harvest live trees for fatwood or bark. Use dead wood.",
+   "keywords": [
+    "dead",
+    "pine",
+    "bark",
+    "charcloth",
+    "cord",
+    "ember",
+    "fatwood",
+    "haybox",
+    "light",
+    "pitch"
+   ],
+   "id": "06-tools-crafting-04-field-crafts-stoves-c03",
+   "chars": 1012
+  },
+  {
+   "manual_id": "06-tools-crafting/04-field-crafts-stoves",
+   "manual_title": "Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "Do not + 3 more",
+   "text": "- Do not use DIY charcoal or sand filters as drinking-water treatment.\n\n## Lesser-known\n\n- **Haybox rule:** boil, insulate, and keep above 60 C. A thermometer\n  removes the guesswork.\n\n- **WAPI is reusable.** Flip the wax and use it again.\n\n- **Charcloth needs a small vent.** The gases must escape, but no flame\n  should enter.\n\n- **Pitch glue is brittle alone.** Charcoal and fiber make it stronger\n  and less sticky.\n\n- **Rocket stoves save fuel.** Small twigs burn efficiently. Keep the\n  fuel dry and the feed clear.\n\n## Limits\n\nOpen flames and stoves kill through CO and fire. Use them outdoors\nonly. Craft skills need practice before an emergency. Test stoves and\ncooking gear on a normal day first.\n\n## See also\n\n- [Fire Safety and Fire Making](../03-shelter-fire-cold/02-fire-safety.md) — Shelter, Fire, Cold,\n  and Urban Disaster\n\n- [Charcoal, Briquettes, and Cooking Fuel](../11-energy-heat/02-charcoal-briquettes-cooking.md) —\n  Energy, Fuel, and Heat",
+   "keywords": [
+    "fire",
+    "fuel",
+    "stoves",
+    "charcoal",
+    "charcloth",
+    "cooking",
+    "haybox",
+    "lesser-known",
+    "pitch",
+    "small"
+   ],
+   "id": "06-tools-crafting-04-field-crafts-stoves-c04",
+   "chars": 963
+  },
+  {
+   "manual_id": "06-tools-crafting/04-field-crafts-stoves",
+   "manual_title": "Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth",
+   "category": "06-tools-crafting",
+   "category_name": "Tools and Crafting",
+   "section": "See also",
+   "text": "- [Knots, Lashings, and Cordage](../06-tools-crafting/02-knots-lashings-cordage.md) — Tools and\n  Crafting\n\n- [Sewing, Leather, and Field Repairs](../06-tools-crafting/03-sewing-leather-repairs.md) — Tools\n  and Crafting",
+   "keywords": [
+    "crafting",
+    "field",
+    "tools",
+    "tools-crafting",
+    "charcloth",
+    "cordage",
+    "crafts",
+    "haybox",
+    "knots",
+    "knots-lashings-cordage"
+   ],
+   "id": "06-tools-crafting-04-field-crafts-stoves-c05",
+   "chars": 220
+  }
+ ]
+}

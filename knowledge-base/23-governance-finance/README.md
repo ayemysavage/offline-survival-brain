@@ -4,8 +4,9 @@ Thriving communities need fair records, honest money, shared ownership,
 and protection from fraud. These guides cover land and inheritance
 records, community treasuries, cooperatives and shared tools, household
 savings and claims when banks fail, vital records and public health
-administration, and working with outside agencies without depending on
-them. They assume no outside office, bank, court, or expert is coming.
+administration, working with outside agencies without depending on them,
+and fill-in forms for fair records. They assume no outside office, bank,
+court, or expert is coming.
 
 | File | Use for |
 |---|---|
@@ -15,6 +16,7 @@ them. They assume no outside office, bank, court, or expert is coming.
 | `04-money-savings-banking-claims.md` | Emergency cash, spread savings, household money record, claim file, disaster proof, savings group safety |
 | `05-vital-records-public-health-admin.md` | Community register of births, deaths, and unions, private health data, outbreak tracking, correction rules |
 | `06-outside-agencies-independence.md` | Local base first, written agreements, fair recipient lists, two supply paths, training over dependence, exit plan |
+| `07-community-forms-templates.md` | Fill-in forms for meeting minutes, mediation, elections, household lists, wills, and shared-tool agreements |
 
 **Core rules to remember**
 

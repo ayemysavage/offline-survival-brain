@@ -3,10 +3,11 @@
 Ongoing health care when pharmacies, clinics, and hospitals are far away
 or closed. These guides help people live well with chronic conditions,
 care for older adults and people with disabilities, keep teeth, eyes,
-ears, and skin healthy, handle birth and newborn danger signs, and stop
-infection at home. They give no prescription doses and no instructions
-for surgery, extractions, or complicated births. Skilled care is always
-better when you can reach it.
+ears, and skin healthy, handle birth and newborn danger signs, read
+medicine labels, mix oral rehydration drink, ease pain without drugs, and
+stop infection at home. They give no prescription doses and no
+instructions for surgery, extractions, or complicated births. Skilled
+care is always better when you can reach it.
 
 | File | Use for |
 |---|---|
@@ -18,6 +19,7 @@ better when you can reach it.
 | `06-splints-casts-rehab.md` | Sprain care, safe splinting and slings, cast checks, crutches, gentle rehab |
 | `07-herbal-home-remedies-safety.md` | Proven basics first, drug interactions, risky herbs, wild plant rules, when not to use herbs |
 | `08-home-infection-control.md` | Handwashing, sick room, masks, cleaning, laundry, waste, isolation rules |
+| `09-medicine-label-rehydration-pain.md` | Reading labels, active ingredients, ORS, dehydration, infection vs allergy, leftover medicines, pain care without drugs |
 
 **Core rules to remember**
 

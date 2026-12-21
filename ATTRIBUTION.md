@@ -83,9 +83,9 @@ and general disaster-behavior research. Modern safety notes are original.
 
 ## Expanded library sources (added 2026-12-21)
 
-The guides added on 2026-12-21 (first 81 guides, then 48 more for 157 guides in
-24 categories) summarize public guidance from the organizations below. Each
-guide lists its own sources in frontmatter. Unless a source is a U.S.
+The guides added on 2026-12-21 (81 guides, then 48 more, then 16 more for 173
+guides in 25 categories) summarize public guidance from the organizations
+below. Each guide lists its own sources in frontmatter. Unless a source is a U.S.
 government work, public domain, or openly licensed, it is cited, summarized,
 and linked only. No third-party PDFs or long excerpts were added to this
 repository.
@@ -111,6 +111,7 @@ repository.
 | Governance and finance | FAO VGGT (2012) and land tenure studies; UN-Habitat and Global Land Tool Network; PEFA; International Budget Partnership; OECD; IFRC; International Cooperative Alliance (1995, 2015); ILO Recommendation 193 (2002); USDA Rural Development; FEMA Ready.gov financial preparedness; FDIC; World Bank Global Findex; WHO CRVS and IHR (2005); UNICEF; Sphere (2018); UNHCR Emergency Handbook | Land records, community treasury, cooperatives, money and claims, vital records, outside agencies |
 | Expanded food, growing, water, workshop, and learning guides | FAO (mycotoxins, integrated pest management, conservation agriculture, greenhouse crops, small earth dams, aquaculture, small-scale paper); USDA NIFA and FSIS; National Center for Home Food Preservation; Practical Action; CDC; WHO small water supplies (2024) and drinking-water guidelines (4th ed., 2022); EPA; Bureau of Reclamation; IRC; UC IPM; Cornell and Penn State extension; SARE; NRCS; Corning Museum of Glass; U.S. DOE; Forest Products Laboratory; AIC; ICCROM; UN-Habitat; Library of Congress; UNESCO; IFLA; OECD | Milling and baking, preservation, crop pests, rotation and cover crops, season extension, community water, dams, desalination, glass, glues, paints, papermaking, printing, media literacy |
 | Roadmap tools | FEMA Are You Ready? P-2064 (2020); U.S. Army TC 21-3 (2025); IFRC resilience guidance; WHO mental health in emergencies and PFA; FAO food security reports | Household plan template, printable practice checklists, learning path |
+| Reference tools and third expansion | WHO and UNICEF (diarrhea, ORS, dementia, child trauma); CDC; EPA; FDA; FAO; FEMA; NOAA National Weather Service; USGS; USDA APHIS and FSIS; IFRC; IASC; National Child Traumatic Stress Network; U.S. National Institute on Aging; American Speech-Language-Hearing Association; Merck Veterinary Manual; WOAH; AVMA; OSHA; Practical Action; Sphere Handbook (2018); TCCC Guidelines 2026-05-01; AHA 2025 CPR and ECC Guidelines; university extension poultry, sheep, and wool guides | Glossary, lookalike tables, coverage map, pocket cards, sanitation gaps, hard-condition water, medicine labels and rehydration, dementia communication boards, child trauma, poultry, slaughter and wool, oils and insects, field tools, community forms, faith and sports clubs, regional hazard sheets |
 
 Status notes:
 

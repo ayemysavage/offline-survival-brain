@@ -1,0 +1,593 @@
+{
+ "category": {
+  "id": "07-people-community",
+  "folder": "07-people-community",
+  "name": "People and Community",
+  "description": "Survival is social. These guides cover stress and psychological first aid, group decisions, conflict, scams, mutual aid, reunification, and people with extra needs. They summarize WHO, VA/NCTSN, FEMA, CDC, and FTC guidance, plus disaster-behavior research.",
+  "guide_count": 4,
+  "chunk_count": 22,
+  "file": "categories/07-people-community.json"
+ },
+ "updated": "2026-12-21",
+ "manual_count": 4,
+ "chunk_count": 22,
+ "manuals": [
+  {
+   "id": "07-people-community/01-survival-psychology-pfa",
+   "title": "Survival Psychology and Psychological First Aid",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/07-people-community/01-survival-psychology-pfa.md",
+   "warnings": [
+    "Immediate danger: assault, abuse, self-harm, or a medical emergency. Move to safety and stay with the person.",
+    "Someone talks about wanting to die, feeling trapped, or being a burden. Take it seriously. Ask directly: \"Are you thinking about suicide?\"",
+    "Confusion, hallucinations, inability to care for a child, or not eating or drinking for a long time.",
+    "A person is not improving after a month, or cannot work, sleep, or care for themselves."
+   ],
+   "sources": [
+    "WHO, Psychological First Aid: Guide for Field Workers (2011)",
+    "VA / National Child Traumatic Stress Network, PFA field guide",
+    "FEMA Ready.gov, Coping with Disaster",
+    "CDC, Mental Health and Stress guidance"
+   ],
+   "chunk_count": 5
+  },
+  {
+   "id": "07-people-community/02-group-roles-decisions",
+   "title": "Group Roles, Decisions, and Fair Rationing",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "updated": "2026-12-16",
+   "confidence": "medium",
+   "path": "knowledge-base/07-people-community/02-group-roles-decisions.md",
+   "warnings": [
+    "No one is responsible for water, medical care, or sanitation.",
+    "One person is exhausted, making every decision, or hiding supplies.",
+    "A group is split by rumors, favors, or threats.",
+    "Children, older adults, or people with disabilities are left out.",
+    "Someone is stealing, harassing, or abusing others."
+   ],
+   "sources": [
+    "FEMA Ready.gov and Community Emergency Response Team principles",
+    "WHO, Psychological First Aid (2011)",
+    "Disaster Research Center findings on cooperative behavior",
+    "FEMA National Incident Management System concepts"
+   ],
+   "chunk_count": 5
+  },
+  {
+   "id": "07-people-community/03-conflict-deescalation-scams",
+   "title": "De-escalation, Mediation, and Scam Defense",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "updated": "2026-12-21",
+   "confidence": "high",
+   "path": "knowledge-base/07-people-community/03-conflict-deescalation-scams.md",
+   "warnings": [
+    "A weapon, a direct threat, or physical violence. Move away, get to safety, and alert people nearby.",
+    "Domestic violence or child abuse. Do not mediate violence as a \"disagreement.\" Help the person get to safety and stay with trusted neighbors.",
+    "Someone is confused, hallucinating, very hot, or injured. Aggression may be a medical problem.",
+    "A caller demands gift cards, crypto, wire transfers, or a one-time code. Hang up.",
+    "A stranger asks for a child's name, photo, or school, or offers to \"take them to their parents.\" Verify with the child's known caregiver or the group's check-in desk."
+   ],
+   "sources": [
+    "WHO, Psychological First Aid (2011)",
+    "FEMA Ready.gov, fraud and disaster scams",
+    "U.S. Federal Trade Commission, consumer scam guidance",
+    "National Domestic Violence Hotline safety guidance"
+   ],
+   "chunk_count": 6
+  },
+  {
+   "id": "07-people-community/04-mutual-aid-reunification-vulnerable",
+   "title": "Mutual Aid, Reunification, and People with Extra Needs",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "updated": "2026-12-16",
+   "confidence": "high",
+   "path": "knowledge-base/07-people-community/04-mutual-aid-reunification-vulnerable.md",
+   "warnings": [
+    "A missing child or a child separated from a caregiver. Start a local search and alert the whole neighborhood at once; do not wait.",
+    "Someone who needs oxygen, dialysis, insulin, or another time-critical medical service cannot get it.",
+    "A person with dementia is missing or wandering.",
+    "A caregiver is exhausted, sick, or unable to continue care.",
+    "Someone is controlling another person's money, documents, or movement."
+   ],
+   "sources": [
+    "FEMA Ready.gov, children, older adults, and disability preparedness",
+    "American Red Cross, Safe and Well reunification",
+    "WHO, Psychological First Aid (2011)",
+    "CDC, emergency care for people with disabilities"
+   ],
+   "chunk_count": 6
+  }
+ ],
+ "chunks": [
+  {
+   "manual_id": "07-people-community/01-survival-psychology-pfa",
+   "manual_title": "Survival Psychology and Psychological First Aid",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- Immediate danger: assault, abuse, self-harm, or a medical emergency. Move to safety and stay with\n  the person.\n\n- Someone talks about wanting to die, feeling trapped, or being a burden. Take it seriously. Ask\n  directly: \"Are you thinking about suicide?\"\n\n- Confusion, hallucinations, inability to care for a child, or not eating or drinking for a long\n  time.\n\n- A person is not improving after a month, or cannot work, sleep, or care\n  for themselves.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Make people safe first.** Move them from danger. Stay with a suicidal person, do not leave them\n   alone, and ask others nearby to help watch. If you can do so safely, remove firearms, medicines,\n   or other means.",
+   "keywords": [
+    "danger",
+    "person",
+    "signs",
+    "care",
+    "help",
+    "move",
+    "people",
+    "stay",
+    "abuse",
+    "actions"
+   ],
+   "id": "07-people-community-01-survival-psychology-pfa-c01",
+   "chars": 923
+  },
+  {
+   "manual_id": "07-people-community/01-survival-psychology-pfa",
+   "manual_title": "Survival Psychology and Psychological First Aid",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now",
+   "text": "2. **Use PFA: look, listen, link.** Look for safety, medical, and basic needs. Listen with respect\n   and without pressure. Link people to family, neighbors, and honest information.\n\n3. **Calm and ground.** Speak slowly. Give simple facts. Try grounding: name 5 things you can see, 4\n   you can touch, 3 you can hear, 2 you can smell, and 1 you can taste. Breathe out slowly and\n   longer.\n\n4. **Cover basic needs.** Water, food, warmth, rest, a toilet, a safe place, a charger, glasses,\n   hearing aids, and medicine.\n\n5. **Connect people.** Keep families and neighbors together. Pair someone who is alone with a buddy.\n   A familiar routine helps.\n\n6. **Help with one step at a time.** Make a short list. Handle the next hour, then the day. Help\n   with forms, records, or childcare.\n\n7. **Children:** give simple, honest answers. Keep routines. Limit scary news. Offer closeness,\n   play, and chores. Do not force them to talk.",
+   "keywords": [
+    "basic",
+    "help",
+    "honest",
+    "link",
+    "listen",
+    "look",
+    "needs",
+    "neighbors",
+    "people",
+    "simple"
+   ],
+   "id": "07-people-community-01-survival-psychology-pfa-c02",
+   "chars": 930
+  },
+  {
+   "manual_id": "07-people-community/01-survival-psychology-pfa",
+   "manual_title": "Survival Psychology and Psychological First Aid",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now + 2 more",
+   "text": "8. **Limit overload.** News and social media can increase fear. Set times to check official updates\n   and turn off the rest.\n\n9. **Care for helpers.** Rotate rest, food, and breaks. Guilt and anger are common; listen without\n   blame.\n\n## Do not\n\n- Do not say \"at least,\" \"calm down,\" \"be strong,\" or \"it could be worse.\" Do not promise what you\n  cannot control.\n\n- Do not force a person to tell the full story or do a \"debrief.\" Most people do not need it and it\n  can hurt.\n\n- Do not diagnose mental illness or tell people to start or stop\n  medicine. A clinician must decide.\n\n- Do not share someone's story or location without consent.\n\n- Do not promise secrecy if someone is in danger. Tell them you will stay with them and ask trusted\n  people nearby to help keep them safe.\n\n## Lesser-known\n\n- **Acute stress is common and often fades.** A fast heartbeat, numbness, anger, headaches, and poor\n  sleep happen to many healthy people after danger.\n\n- **Asking about suicide does not plant the idea.** It opens the door\n  and lets you help.",
+   "keywords": [
+    "people",
+    "tell",
+    "anger",
+    "common",
+    "danger",
+    "help",
+    "promise",
+    "rest",
+    "story",
+    "acute"
+   ],
+   "id": "07-people-community-01-survival-psychology-pfa-c03",
+   "chars": 1045
+  },
+  {
+   "manual_id": "07-people-community/01-survival-psychology-pfa",
+   "manual_title": "Survival Psychology and Psychological First Aid",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Panic is rare; cooperation is common.** Clear, calm information\n  reduces fear.\n\n- **Guilt is common among survivors.** Let them speak without blame. \"You did what you could with\n  what you had.\"\n\n- **Continuity matters.** The same glasses, hearing aids, medication, and bedtime routine can calm a\n  person more than a long talk.\n\n- **Food, sleep, and water** are mental health care too.\n\n## Limits\n\nPsychological first aid is not therapy. Assume no outside counselor or\ncrisis line is on the way. If there is danger, severe distress, or no\nimprovement, keep the person safe, involve trusted people nearby, and use\nthe Long-Term Mental Health guide. Support is a sign of strength, not\nweakness.\n\n## See also\n\n- [Long-Term Mental Health, Trauma, and Suicide Safety](../22-family-mind/04-long-term-mental-health.md)\n  — Family and Mind\n\n- [Child Trauma and Grief — What Helps at Each Age](../22-family-mind/08-child-trauma-by-age.md) —\n  Family and Mind",
+   "keywords": [
+    "health",
+    "mental",
+    "calm",
+    "common",
+    "family",
+    "family-mind",
+    "long-term",
+    "mind",
+    "person",
+    "psychological"
+   ],
+   "id": "07-people-community-01-survival-psychology-pfa-c04",
+   "chars": 955
+  },
+  {
+   "manual_id": "07-people-community/01-survival-psychology-pfa",
+   "manual_title": "Survival Psychology and Psychological First Aid",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "See also",
+   "text": "- [Mutual Aid, Reunification, and People with Extra Needs](../07-people-community/04-mutual-aid-reunification-vulnerable.md)\n  — People and Community\n\n- [De-escalation, Mediation, and Scam Defense](../07-people-community/03-conflict-deescalation-scams.md)\n  — People and Community",
+   "keywords": [
+    "people",
+    "community",
+    "people-community",
+    "conflict-deescalation-scams",
+    "de-escalation",
+    "defense",
+    "extra",
+    "mediation",
+    "mutual",
+    "mutual-aid-reunification-vulnerable"
+   ],
+   "id": "07-people-community-01-survival-psychology-pfa-c05",
+   "chars": 280
+  },
+  {
+   "manual_id": "07-people-community/02-group-roles-decisions",
+   "manual_title": "Group Roles, Decisions, and Fair Rationing",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- No one is responsible for water, medical care, or sanitation.\n\n- One person is exhausted, making every decision, or hiding supplies.\n\n- A group is split by rumors, favors, or threats.\n\n- Children, older adults, or people with disabilities are left out.\n\n- Someone is stealing, harassing, or abusing others.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Hold a 10-minute huddle.** Ask: What happened? What do we need? What do we have? What are the\n   top three priorities today?\n\n2. **Choose roles by skill, not status.** Coordinator, medical, water and food, shelter and fire\n   safety, communications, logistics and inventory, sanitation, care for children and vulnerable\n   people, and records. Rotate rest and double up on key roles.",
+   "keywords": [
+    "danger",
+    "people",
+    "roles",
+    "signs",
+    "care",
+    "children",
+    "group",
+    "medical",
+    "sanitation",
+    "water"
+   ],
+   "id": "07-people-community-02-group-roles-decisions-c01",
+   "chars": 944
+  },
+  {
+   "manual_id": "07-people-community/02-group-roles-decisions",
+   "manual_title": "Group Roles, Decisions, and Fair Rationing",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now",
+   "text": "3. **Set a short schedule.** Morning briefing, evening check-in, quiet hours, and a night watch if\n   needed. Write it where everyone can see.\n\n4. **Make decisions clearly.**\n\n- Safety decisions: the trained person on the spot may act, then\n     report.\n\n- Resource decisions: hear everyone, list options, let the coordinator decide if time is short,\n     and write down why.\n\n- Seek consensus where possible; if not, let the majority choose between two workable options\n     while protecting basic rights.\n\n5. **Track supplies openly.** Count water, food, medicine, fuel, and batteries. Post the numbers.\n   Use written rations with clear, fair rules. Give extra to people who are sick, pregnant, or doing\n   hard labor.\n\n6. **Include everyone.** Ask each person what they can do and what they need. Provide interpreters,\n   step-free access, quiet spaces, and childcare. Respect culture, privacy, and religion.\n\n7. **Write a handover note.** Record the date, decisions, needs, and who is responsible. It helps if\n   leadership changes.",
+   "keywords": [
+    "decisions",
+    "everyone",
+    "write",
+    "fair",
+    "options",
+    "person",
+    "quiet",
+    "short",
+    "access",
+    "basic"
+   ],
+   "id": "07-people-community-02-group-roles-decisions-c02",
+   "chars": 1037
+  },
+  {
+   "manual_id": "07-people-community/02-group-roles-decisions",
+   "manual_title": "Group Roles, Decisions, and Fair Rationing",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now + 2 more",
+   "text": "8. **Set basic rules against violence, harassment, and theft.** Enforce them fairly. Protect\n   children and vulnerable people. Use mediation before blame.\n\n## Do not\n\n- Do not use force, humiliation, or threats to lead.\n\n- Do not create armed patrols. Untrained, armed groups raise the risk of accidents and violence. Use\n  calm, unarmed watch and de-escalation.\n\n- Do not make decisions for a person with a disability without asking them. Support their own\n  choices.\n\n- Do not hide supplies or keep a \"leader's share.\"\n\n- Do not ignore rumors. Check them against official sources and share\n  the facts.\n\n## Lesser-known\n\n- **Research shows most disaster survivors help each other.** Plan for\n  cooperation, not panic.\n\n- **Rumors of widespread looting are often exaggerated.** Local crime usually drops after disaster,\n  though scams and some crimes increase.\n\n- **A daily huddle** prevents most misunderstandings and double work.\n\n- **Rationing should be transparent.** People accept limits more when rules are clear and applied\n  equally.",
+   "keywords": [
+    "against",
+    "armed",
+    "decisions",
+    "disaster",
+    "people",
+    "rationing",
+    "rules",
+    "rumors",
+    "share",
+    "violence"
+   ],
+   "id": "07-people-community-02-group-roles-decisions-c03",
+   "chars": 1043
+  },
+  {
+   "manual_id": "07-people-community/02-group-roles-decisions",
+   "manual_title": "Group Roles, Decisions, and Fair Rationing",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Plan in three time frames:** first 24 hours (life safety), 3 days (stabilize), 2 weeks\n  (recover).\n\n- **Assign a buddy** for people at risk of isolation.\n\n- **Document choices when resources are scarce.** Record the facts, the decision, and how it was\n  reviewed. Uncomfortable triage decisions must not be made in secret.\n\n## Limits\n\nThis guide is for small groups, shelters, and neighborhoods, not a\nreplacement for trained emergency command. Assume no local authorities\nor first responders are coming. Use the group's own safety and\nsafeguarding rules, keep written records, and protect people from harm.\n\n## See also\n\n- [Fair Rules, Meetings, and Records](../17-community-safety/03-fair-rules-meetings-records.md) —\n  Community Rules and Safety\n\n- [Inclusion, Newcomers, and Differences](../17-community-safety/06-inclusion-newcomers-differences.md)\n  — Community Rules and Safety\n\n- [De-escalation, Mediation, and Scam Defense](../07-people-community/03-conflict-deescalation-scams.md)\n  — People and Community",
+   "keywords": [
+    "rules",
+    "safety",
+    "community",
+    "people",
+    "community-safety",
+    "decisions",
+    "fair",
+    "records",
+    "assign",
+    "assume"
+   ],
+   "id": "07-people-community-02-group-roles-decisions-c04",
+   "chars": 1020
+  },
+  {
+   "manual_id": "07-people-community/02-group-roles-decisions",
+   "manual_title": "Group Roles, Decisions, and Fair Rationing",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "See also",
+   "text": "- [Mutual Aid, Reunification, and People with Extra Needs](../07-people-community/04-mutual-aid-reunification-vulnerable.md)\n  — People and Community",
+   "keywords": [
+    "people",
+    "community",
+    "decisions",
+    "extra",
+    "fair",
+    "group",
+    "mutual",
+    "mutual-aid-reunification-vulnerable",
+    "needs",
+    "people-community"
+   ],
+   "id": "07-people-community-02-group-roles-decisions-c05",
+   "chars": 149
+  },
+  {
+   "manual_id": "07-people-community/03-conflict-deescalation-scams",
+   "manual_title": "De-escalation, Mediation, and Scam Defense",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- A weapon, a direct threat, or physical violence. Move away, get to safety, and alert people\n  nearby.\n\n- Domestic violence or child abuse. Do not mediate violence as a \"disagreement.\" Help the person get\n  to safety and stay with trusted neighbors.\n\n- Someone is confused, hallucinating, very hot, or injured. Aggression\n  may be a medical problem.\n\n- A caller demands gift cards, crypto, wire transfers, or a one-time\n  code. Hang up.\n\n- A stranger asks for a child's name, photo, or school, or offers to \"take them to their parents.\"\n  Verify with the child's known caregiver or the group's check-in desk.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n### De-escalation steps\n\n1. **Check your safety first.** Keep an exit path. Shout for other people nearby if there is a\n   weapon or a threat. Do not try to physically take a weapon.",
+   "keywords": [
+    "danger",
+    "people",
+    "safety",
+    "signs",
+    "violence",
+    "weapon",
+    "child's",
+    "de-escalation",
+    "help",
+    "nearby"
+   ],
+   "id": "07-people-community-03-conflict-deescalation-scams-c01",
+   "chars": 1039
+  },
+  {
+   "manual_id": "07-people-community/03-conflict-deescalation-scams",
+   "manual_title": "De-escalation, Mediation, and Scam Defense",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now",
+   "text": "2. **Lower the heat.** Use a calm, quiet voice. Say your name. Keep your hands open and visible.\n   Give the person space.\n\n3. **Listen first.** \"I hear that you are angry about the water.\" Do not argue about who is right or\n   humiliate the person.\n\n4. **Set a clear boundary and offer choices.** \"I cannot let you take the shared water. You can have\n   your ration now, or we can walk to the coordinator together.\"\n\n5. **Give a face-saving exit.** A time-out, a drink, a seat, or a walk\n   can end a standoff.\n\n6. **Treat it as a medical problem** if confusion, head injury, heat, low blood sugar, or carbon\n   monoxide may be involved. Do not argue with delusions. Reduce noise, move the person from danger,\n   and use the medical guides.\n\n### Mediation and negotiation\n\n- Mediation is voluntary. Both people agree to rules: no insults, no interrupting, no violence. Each\n  tells their side. You paraphrase. Find shared interests. Brainstorm options. Write an agreement\n  and review it later.",
+   "keywords": [
+    "mediation",
+    "person",
+    "argue",
+    "heat",
+    "medical",
+    "shared",
+    "walk",
+    "water",
+    "agree",
+    "agreement"
+   ],
+   "id": "07-people-community-03-conflict-deescalation-scams-c02",
+   "chars": 995
+  },
+  {
+   "manual_id": "07-people-community/03-conflict-deescalation-scams",
+   "manual_title": "De-escalation, Mediation, and Scam Defense",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now",
+   "text": "- Negotiation: separate the person from the problem. Focus on needs, not positions. Offer fair\n  options. Avoid lying or pressure. Treat rationing rules the same for everyone.\n\n- Do not force a victim to face an abuser. Safety planning first.\n\n### Scam defense\n\n1. **Verify through a source you find yourself.** Check a story with a trusted neighbor, the group's\n   records, or the official notice board. Do not use a number or link from the message.\n\n2. **Never share one-time codes, passwords, or PINs.** No real agency or bank asks for them. With no\n   outside services, treat any request for codes or savings as a theft attempt.\n\n3. **Never pay by gift card, crypto, or urgent wire transfer.** Real disaster aid and government\n   services do not ask for upfront fees by gift card.\n\n4. **Beware voice cloning and fake relatives.** If someone claiming to be a relative sends a message\n   in trouble and asks for money, check in person or through neighbors who know the person.",
+   "keywords": [
+    "person",
+    "asks",
+    "card",
+    "check",
+    "codes",
+    "defense",
+    "gift",
+    "message",
+    "never",
+    "real"
+   ],
+   "id": "07-people-community-03-conflict-deescalation-scams-c03",
+   "chars": 978
+  },
+  {
+   "manual_id": "07-people-community/03-conflict-deescalation-scams",
+   "manual_title": "De-escalation, Mediation, and Scam Defense",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now + Do not",
+   "text": "5. **Check charities and collectors.** Ask who collects money, who keeps the records, and how aid is\n   shared. Use one public list, not a private link.\n\n6. **Contractor fraud:** get a written quote, proof of skill, and never pay the full price upfront\n   in cash. Ask trusted neighbors to check the work.\n\n7. **Warn neighbors and write it down.** Record what happened, keep any papers, and warn neighbors\n   so the scam stops. With no police or fraud agency to call, the community must protect itself\n   through open records and verification.\n\n## Do not\n\n- Do not try to take a weapon, physically restrain someone, or mediate\n  violence as a \"disagreement.\"\n\n- Do not force a victim to face an abuser. Safety planning comes first.\n\n- Do not share one-time codes, passwords, PINs, or money with urgent strangers. Do not use a number\n  or link from the message.\n\n- Do not spread accusations or rumors without checking facts with people who saw the situation\n  directly.",
+   "keywords": [
+    "neighbors",
+    "check",
+    "fraud",
+    "link",
+    "money",
+    "records",
+    "scam",
+    "warn",
+    "abuser",
+    "accusations"
+   ],
+   "id": "07-people-community-03-conflict-deescalation-scams-c04",
+   "chars": 968
+  },
+  {
+   "manual_id": "07-people-community/03-conflict-deescalation-scams",
+   "manual_title": "De-escalation, Mediation, and Scam Defense",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not wait for police, a fraud agency, or a crisis line. Assume no outside help is coming and use\n  trusted neighbors and written records.\n\n## Lesser-known\n\n- **Secrecy and urgency are the two biggest scam signals.**\n\n- **Domestic violence risk rises in stress and displacement.** Do not share a victim's location.\n  Plan a safe route and stay with trusted neighbors.\n\n- **Human trafficking risk rises after disasters.** Be alert to strangers controlling someone's\n  documents, money, or movement.\n\n- **In shelters, use one verified check-in desk.** Do not let anyone pick up a child without\n  verified identity.\n\n- **Fake evacuation orders and fake official alerts** spread online. Check official emergency\n  alerts, local radio, and people who saw the situation directly.\n\n- **Write down the facts and warn neighbors.** A shared record of scam attempts helps the group spot\n  patterns and protect vulnerable people.",
+   "keywords": [
+    "neighbors",
+    "scam",
+    "alerts",
+    "fake",
+    "lesser-known",
+    "official",
+    "people",
+    "rises",
+    "risk",
+    "trusted"
+   ],
+   "id": "07-people-community-03-conflict-deescalation-scams-c05",
+   "chars": 920
+  },
+  {
+   "manual_id": "07-people-community/03-conflict-deescalation-scams",
+   "manual_title": "De-escalation, Mediation, and Scam Defense",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Limits + See also",
+   "text": "## Limits\n\nThis guide does not replace trained crisis negotiators or medical care.\nAssume no outside service is on the way. In immediate danger, move to\nsafety, alert people nearby, and use the community safety guides.\n\n## See also\n\n- [Mediation, Justice, and Restitution](../17-community-safety/05-mediation-justice-restitution.md)\n  — Community Rules and Safety\n\n- [Community Safety Without Weapons](../17-community-safety/02-community-safety-without-weapons.md)\n  — Community Rules and Safety\n\n- [Mutual Aid, Reunification, and People with Extra Needs](../07-people-community/04-mutual-aid-reunification-vulnerable.md)\n  — People and Community\n\n- [Group Roles, Decisions, and Fair Rationing](../07-people-community/02-group-roles-decisions.md) —\n  People and Community",
+   "keywords": [
+    "community",
+    "safety",
+    "people",
+    "community-safety",
+    "limits",
+    "mediation",
+    "people-community",
+    "rules",
+    "alert",
+    "assume"
+   ],
+   "id": "07-people-community-03-conflict-deescalation-scams-c06",
+   "chars": 771
+  },
+  {
+   "manual_id": "07-people-community/04-mutual-aid-reunification-vulnerable",
+   "manual_title": "Mutual Aid, Reunification, and People with Extra Needs",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- A missing child or a child separated from a caregiver. Start a local search and alert the whole\n  neighborhood at once; do not wait.\n\n- Someone who needs oxygen, dialysis, insulin, or another time-critical medical service cannot get\n  it.\n\n- A person with dementia is missing or wandering.\n\n- A caregiver is exhausted, sick, or unable to continue care.\n\n- Someone is controlling another person's money, documents, or movement.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Plan reunification before you need it.** Pick a meeting point inside and outside the\n   neighborhood, a trusted contact outside the area, and a check-in time. Give each child a card\n   with names, the meeting point, and a recent photo in their bag. Teach children not to go with\n   strangers without a verified caregiver or a known helper.",
+   "keywords": [
+    "caregiver",
+    "child",
+    "danger",
+    "outside",
+    "signs",
+    "another",
+    "meeting",
+    "missing",
+    "needs",
+    "neighborhood"
+   ],
+   "id": "07-people-community-04-mutual-aid-reunification-vulnerable-c01",
+   "chars": 1020
+  },
+  {
+   "manual_id": "07-people-community/04-mutual-aid-reunification-vulnerable",
+   "manual_title": "Mutual Aid, Reunification, and People with Extra Needs",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now",
+   "text": "2. **Mark yourself safe and check known places.** Put your name on the community safe list. Check\n   shelters, schools, neighbors, and friends. For a missing child, alert the whole group immediately\n   and record where the child was last seen.\n\n3. **Use a missing-person fact sheet.** Name, age, photo, description, clothing, last seen place and\n   time, medical needs, and medicines. Do not post a child's full name and address publicly; share\n   privately with trusted search teams and neighbors.\n\n4. **Build a vulnerable-person list.** Include children, older adults, people with disabilities,\n   pregnant or new parents, people with chronic illness, and anyone who needs help with mobility,\n   hearing, vision, speech, or thinking. Note medicines, devices, caregivers, animals, and language\n   needs. Keep it private.",
+   "keywords": [
+    "needs",
+    "name",
+    "people",
+    "check",
+    "child",
+    "last",
+    "list",
+    "medicines",
+    "neighbors",
+    "safe"
+   ],
+   "id": "07-people-community-04-mutual-aid-reunification-vulnerable-c02",
+   "chars": 821
+  },
+  {
+   "manual_id": "07-people-community/04-mutual-aid-reunification-vulnerable",
+   "manual_title": "Mutual Aid, Reunification, and People with Extra Needs",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now",
+   "text": "5. **Keep medicines going.** Bring a medicine list, doses, and prescriber if you have them. Plan\n   refills and backups with the chronic illness guide. Do not share prescription pills. Keep insulin\n   from freezing and follow its label. Plan cold storage and power for medical devices.\n\n6. **Make shelters accessible.** Step-free entry, seating, charging for devices, quiet space, plain\n   language, interpreters, large print, and service animals. Ask each person what they need.\n\n7. **Mutual aid works best with a needs-and-offers board.** One whiteboard or paper list: needs,\n   offers, names, and contact. Pair helpers in twos. Use a buddy system for housebound people and\n   for deliveries. Verify a helper through a neighbor or group when you can.\n\n8. **Give cash or flexible aid** when possible. It preserves dignity and lets people buy what they\n   actually need. Ask before donating goods; unrequested donations clog shelters.",
+   "keywords": [
+    "people",
+    "devices",
+    "list",
+    "mutual",
+    "needs",
+    "plan",
+    "shelters",
+    "accessible",
+    "actually",
+    "animals"
+   ],
+   "id": "07-people-community-04-mutual-aid-reunification-vulnerable-c03",
+   "chars": 934
+  },
+  {
+   "manual_id": "07-people-community/04-mutual-aid-reunification-vulnerable",
+   "manual_title": "Mutual Aid, Reunification, and People with Extra Needs",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Do this now + 2 more",
+   "text": "9. **Protect children and vulnerable adults.** Set up a supervised child-friendly space. Use one\n   check-in desk. Never let a non-guardian pick up a child without verification and documentation.\n\n## Do not\n\n- Do not give someone else's medicine or change their doses.\n\n- Do not turn away service animals or separate a person from their mobility device, glasses, hearing\n  aids, or communication board.\n\n- Do not assume a person with a disability cannot contribute or decide.\n  Ask directly.\n\n- Do not publish names, addresses, or children's photos publicly.\n\n- Do not serve unlabeled food with common allergens, or perishable food\n  that was not kept cold.\n\n- Do not promise help you cannot deliver.\n\n## Lesser-known\n\n- **An out-of-area contact** can relay messages when local lines fail. Make sure children know the\n  name and meeting point by heart.\n\n- **One safe list works.** Write names of people found safe in one public place, and update it as\n  searches end.",
+   "keywords": [
+    "cannot",
+    "children",
+    "food",
+    "names",
+    "people",
+    "person",
+    "safe",
+    "addresses",
+    "adults",
+    "aids"
+   ],
+   "id": "07-people-community-04-mutual-aid-reunification-vulnerable-c04",
+   "chars": 967
+  },
+  {
+   "manual_id": "07-people-community/04-mutual-aid-reunification-vulnerable",
+   "manual_title": "Mutual Aid, Reunification, and People with Extra Needs",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Search in pairs and mark checked places.** Use a simple map and note where you looked so no area\n  is missed or searched twice.\n\n- **Dementia and autism:** a quiet, familiar person and a calm routine help. Look for medical ID\n  bracelets.\n\n- **Power-dependent devices:** keep a written list of neighbors with medical devices and a backup\n  power plan.\n\n- **Older adults** may hide hunger, pain, or confusion. Check food, fluids, medicine, and\n  temperature often.\n\n- **Pets:** many shelters do not accept pets. Plan animal care early. Service animals are not pets\n  and must be allowed.\n\n## Limits\n\nThis guide does not replace trained social services, medical care, or\nlaw enforcement. Assume no outside agency is coming. In immediate danger,\nmove to safety and alert neighbors. Use the community safety, family and\nmind, and disaster response guides.\n\n## See also\n\n- [Neighborhood Emergency Plans](../17-community-safety/01-neighborhood-emergency-plan.md) —\n  Community Rules and Safety",
+   "keywords": [
+    "medical",
+    "pets",
+    "safety",
+    "care",
+    "community",
+    "devices",
+    "neighbors",
+    "plan",
+    "accept",
+    "adults"
+   ],
+   "id": "07-people-community-04-mutual-aid-reunification-vulnerable-c05",
+   "chars": 991
+  },
+  {
+   "manual_id": "07-people-community/04-mutual-aid-reunification-vulnerable",
+   "manual_title": "Mutual Aid, Reunification, and People with Extra Needs",
+   "category": "07-people-community",
+   "category_name": "People and Community",
+   "section": "See also",
+   "text": "- [Household Plan Template — One Page for Surviving and Thriving](../00-thriving-roadmap/02-household-plan-template.md)\n  — Start Here: Thrive After Collapse\n\n- [De-escalation, Mediation, and Scam Defense](../07-people-community/03-conflict-deescalation-scams.md)\n  — People and Community\n\n- [Survival Psychology and Psychological First Aid](../07-people-community/01-survival-psychology-pfa.md)\n  — People and Community",
+   "keywords": [
+    "people",
+    "community",
+    "people-community",
+    "collapse",
+    "conflict-deescalation-scams",
+    "de-escalation",
+    "defense",
+    "extra",
+    "household",
+    "household-plan-template"
+   ],
+   "id": "07-people-community-04-mutual-aid-reunification-vulnerable-c06",
+   "chars": 420
+  }
+ ]
+}

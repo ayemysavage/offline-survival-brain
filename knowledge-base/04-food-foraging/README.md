@@ -1,8 +1,8 @@
 # 04 — Food and Foraging
 
-Food safety, emergency food supply, wild food, and preservation. Sources
-include USDA FSIS, FoodSafety.gov, CDC, WHO, TC 21-3 (2025), and FM 21-76
-(1992, historical).
+Food safety, emergency food supply, wild food, preservation, and small
+food skills. Sources include USDA FSIS, FoodSafety.gov, CDC, WHO, FAO,
+TC 21-3 (2025), and FM 21-76 (1992, historical).
 
 | File | Use for |
 |---|---|
@@ -12,6 +12,7 @@ include USDA FSIS, FoodSafety.gov, CDC, WHO, TC 21-3 (2025), and FM 21-76
 | `04-preservation-nutrition-diets.md` | Drying, canning, nutrition, special diets |
 | `05-milling-baking-staple-cooking.md` | Hand milling, grain cleaning, flour storage, flatbread, raised bread, beans and grains, fuel-saving cooking |
 | `06-dairy-meat-fish-preservation.md` | Milk pasteurizing, yogurt, simple cheese, salting, drying, smoking meat and fish, canning limits |
+| `07-oils-sweeteners-trapping-insects.md` | Pressing and storing oil, honey and fruit syrup safety, trapping rules, safe edible insects |
 
 **Never guess with wild food.** A photo or an app answer is not a safe
 identification. Many deadly plants and mushrooms look ordinary, taste

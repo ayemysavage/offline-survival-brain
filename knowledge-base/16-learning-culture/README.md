@@ -2,7 +2,8 @@
 
 Survival is not only food and shelter. People thrive when children keep
 learning, adults pass on skills, knowledge is saved and copied, and the
-community still has music, stories, and play. These guides use low-cost
+community still has music, stories, play, faith, sport, craft clubs, and
+holidays. These guides use low-cost
 methods that work with few books, little power, and no internet. They
 also cover simple printing and bookbinding, plus checking rumors and
 false claims before they spread.
@@ -18,6 +19,7 @@ false claims before they spread.
 | `07-local-history-writing-arts.md` | Oral history, local records, writing, and community art |
 | `08-printing-bookbinding-copying.md` | Hand copying, stencils, woodblocks, carbon copies, simple bookbinding, copy logs |
 | `09-media-literacy-rumor-control.md` | Checking sources, rumor logs, notice boards, corrections, protecting people from false claims |
+| `10-faith-sports-craft-clubs.md` | Faith and ritual with dignity, safe sport, craft clubs and guilds, holidays, grief, and inclusion |
 
 **Core ideas**
 

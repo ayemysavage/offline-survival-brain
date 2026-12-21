@@ -2,7 +2,7 @@
 
 Offline Survival Brain is a pure offline **Progressive Web App (PWA)** for
 phones and laptops. It has zero backend: no server code, no accounts, no API
-keys, and no install. It currently includes **157 original field guides in 24
+keys, and no install. It currently includes **173 original field guides in 25
 categories**, source and copyright notes, and simple scripts so you can add
 more guides.
 
@@ -16,10 +16,13 @@ sanitation, shelter and fire, food and foraging, radio and power, tools and
 crafting, and people and community. It goes further: growing food, long-term
 health and care, home water systems, energy and heat, building and repair,
 workshop skills, weather and travel, trade, learning and culture, community
-rules and safety, and textiles. The newest guides add disaster response,
-transport and cold storage, animal health and feed, family and mental health
-care, and governance and finance. It mixes current official guidance with
-practical, lesser-known field skills.
+rules and safety, textiles, disaster response, transport and cold storage,
+animal health and feed, family and mental health care, governance and finance,
+and a reference section. The newest guides add field tools, poultry care,
+slaughter and wool, oils and edible insects, sanitation gaps, hard-condition
+water, child trauma, dementia communication boards, and regional hazard
+sheets, plus a glossary, lookalike tables, coverage map, and pocket cards.
+It mixes current official guidance with practical, lesser-known field skills.
 
 > **Safety warning.** This is an educational backup tool, not a doctor,
 > dispatcher, rescue team, or licensed professional. It assumes no outside
@@ -32,10 +35,13 @@ practical, lesser-known field skills.
 
 | Path | What it is |
 |---|---|
-| [`web-app/`](web-app/) | Complete standalone PWA: instant offline search and manual reader. No AI. |
+| [`web-app/`](web-app/) | Complete standalone PWA: instant offline search, manual reader, low-memory mode, language packs. No AI. |
 | [`web-app-offline.zip`](web-app-offline.zip) | Ready-to-share archive of `web-app/` for local offline use |
-| [`knowledge-base/`](knowledge-base/) | Currently 157 original field guides + category indexes, updated 2026-12-21 |
-| [`scripts/`](scripts/) | Guide maker, index/zip builder, source manifest, and safe source fetcher |
+| [`offline-survival-brain.html`](offline-survival-brain.html) | Single-file copy: the app, 173 guides, and styles in one HTML file. Double-click to open. |
+| [`print-master.html`](print-master.html) | Numbered paper edition of all 173 guides with contents and a print button |
+| [`offline-survival-share-pack.zip`](offline-survival-share-pack.zip) | One archive to copy to another person: single file, print master, PWA, launchers, START-HERE, license, credits |
+| [`knowledge-base/`](knowledge-base/) | Currently 173 original field guides + category indexes, updated 2026-12-21 |
+| [`scripts/`](scripts/) | Guide maker, check and link tools, index/zip builder, single-file, print master, share pack, language pack, source tools |
 | [`ATTRIBUTION.md`](ATTRIBUTION.md) | Sources, licenses, and what is not copied |
 | [`LICENSE`](LICENSE) | MIT license for this repository's original work |
 
@@ -52,65 +58,58 @@ first. It has three files:
 - `03-practice-checklists.md`: printable checklists for Today, First Week,
   First Month, First Year, and every season, with guide names and search words.
 
-## The 24 knowledge base categories
+## The 25 knowledge base categories
 
 | Folder | Guides |
 |---|---|
 | [`00-thriving-roadmap`](knowledge-base/00-thriving-roadmap/README.md) | Start-here roadmap, household plan template, printable practice checklists, learning path |
 | [`01-medical-tccc`](knowledge-base/01-medical-tccc/README.md) | Bleeding/trauma, airway/CPR, burns/heat/cold, wounds/bites |
-| [`02-water-sanitation`](knowledge-base/02-water-sanitation/README.md) | Disinfection, storage, sanitation/hygiene, outbreak control |
+| [`02-water-sanitation`](knowledge-base/02-water-sanitation/README.md) | Disinfection, storage, sanitation/hygiene, outbreak control, sanitation gaps in floods and high water tables |
 | [`03-shelter-fire-cold`](knowledge-base/03-shelter-fire-cold/README.md) | Shelter, fire, CO/cold/heat, urban utilities |
-| [`04-food-foraging`](knowledge-base/04-food-foraging/README.md) | Food safety/supply, foraging safety, wild food, preservation/diets, milling/baking/staple cooking, dairy/meat/fish preservation |
+| [`04-food-foraging`](knowledge-base/04-food-foraging/README.md) | Food safety/supply, foraging safety, wild food, preservation/diets, milling/baking/staple cooking, dairy/meat/fish preservation, oils, sweeteners, trapping insects |
 | [`05-radio-solar-repair`](knowledge-base/05-radio-solar-repair/README.md) | Radio/mesh, satellite/offline apps, solar/batteries, repair |
 | [`06-tools-crafting`](knowledge-base/06-tools-crafting/README.md) | Tool kit/care, knots/cordage, sewing/leather, field crafts |
 | [`07-people-community`](knowledge-base/07-people-community/README.md) | Psychology/PFA, group decisions, conflict/scams, mutual aid/vulnerable people |
 | [`08-grow-food`](knowledge-base/08-grow-food/README.md) | Garden planning, soil/compost, seeds, staples, chickens/rabbits, goats/milk, bees, fruit/nuts/fish, plant pests/diseases, crop rotation/cover crops/weeds, greenhouses/cold frames/season extension |
-| [`09-long-term-health`](knowledge-base/09-long-term-health/README.md) | Chronic illness/medicines, dental, eye/ear/skin, birth/newborn, elder/disability care, splints/rehab, herbs, home infection control |
-| [`10-water-at-home`](knowledge-base/10-water-at-home/README.md) | Wells/springs/hand pumps, rainwater, plumbing/gravity systems, greywater, irrigation, water testing, community water systems, small dams/ponds/reservoirs, desalination/coastal water |
+| [`09-long-term-health`](knowledge-base/09-long-term-health/README.md) | Chronic illness/medicines, dental, eye/ear/skin, birth/newborn, elder/disability care, splints/rehab, herbs, home infection control, medicine labels, rehydration, pain care |
+| [`10-water-at-home`](knowledge-base/10-water-at-home/README.md) | Wells/springs/hand pumps, rainwater, plumbing/gravity systems, greywater, irrigation, water testing, community water systems, small dams/ponds/reservoirs, desalination/coastal water, hard-condition water |
 | [`11-energy-heat`](knowledge-base/11-energy-heat/README.md) | Firewood/woodlots, charcoal/briquettes, biogas/compost heat, micro-hydro/wind, passive heating/cooling, lighting, solar heat, fuel storage |
 | [`12-building-repair`](knowledge-base/12-building-repair/README.md) | Weatherizing/insulation, roof/windows/mold, earth/masonry, wood/bamboo, stoves/chimneys, site/drainage, safe salvage |
-| [`13-workshop-making`](knowledge-base/13-workshop-making/README.md) | Soap, salt/vinegar/ferments, lime/mortar/cement, clay/bricks/kilns, blacksmithing, leather, candles/waxes, hand-tool woodworking, glassmaking/window glass, adhesives/glues, paints/pigments/varnishes/tar, papermaking |
+| [`13-workshop-making`](knowledge-base/13-workshop-making/README.md) | Soap, salt/vinegar/ferments, lime/mortar/cement, clay/bricks/kilns, blacksmithing, leather, candles/waxes, hand-tool woodworking, glassmaking/window glass, adhesives/glues, paints/pigments/varnishes/tar, papermaking, field tool making |
 | [`14-weather-navigation`](knowledge-base/14-weather-navigation/README.md) | Weather signs, floods, wildfire/smoke, winter storms, heat/drought/dust, map/compass, lost/signaling, foot travel/river crossing |
 | [`15-trade-livelihood`](knowledge-base/15-trade-livelihood/README.md) | Barter/markets/value, bookkeeping/inventory, agreements/credit/scrip, storage/pests, cottage trades, measuring/quality |
-| [`16-learning-culture`](knowledge-base/16-learning-culture/README.md) | Teaching reading/writing, math/science, library/backups, apprenticeships, early childhood, music/games/stories, local history/arts, printing/bookbinding/copying, civics/media literacy/rumor control |
+| [`16-learning-culture`](knowledge-base/16-learning-culture/README.md) | Teaching reading/writing, math/science, library/backups, apprenticeships, early childhood, music/games/stories, local history/arts, printing/bookbinding/copying, civics/media literacy/rumor control, faith/sports/craft clubs |
 | [`17-community-safety`](knowledge-base/17-community-safety/README.md) | Neighborhood plans, safety without weapons, fair rules/records, safeguarding, mediation/restitution, inclusion, leadership limits, death/grief/burial |
 | [`18-textiles-clothing`](knowledge-base/18-textiles-clothing/README.md) | Fibers/spinning, natural dyes, hand-sewn clothes/shoes, laundry/pests, bedding/quilts/mats, basketry/netting/weaving |
-| [`19-disaster-response`](knowledge-base/19-disaster-response/README.md) | Earthquakes/tsunamis/landslides, hurricanes/tornadoes/windstorms, chemical/radiation/hazmat, community firefighting, search and rescue teams, pandemic community response, shelters/mass care |
+| [`19-disaster-response`](knowledge-base/19-disaster-response/README.md) | Earthquakes/tsunamis/landslides, hurricanes/tornadoes/windstorms, chemical/radiation/hazmat, community firefighting, search and rescue teams, pandemic community response, shelters/mass care, regional hazard sheets |
 | [`20-transport-cold-chain`](knowledge-base/20-transport-cold-chain/README.md) | Bicycles/carts repair, pack animals/harness/sledges, boats/rafts/ferries, roads/bridges/fords, root cellars/cold storage, couriers/post/supply routes, transport fuels/lubricants |
-| [`21-animal-health-feed`](knowledge-base/21-animal-health-feed/README.md) | Livestock health/vet kit, feed/fodder/silage, breeding/birth/young stock, draft/working animals, fish ponds/aquaculture, working dogs/livestock guardians |
-| [`22-family-mind`](knowledge-base/22-family-mind/README.md) | Child health/illness, reproductive health/contraception/STIs, pregnancy loss/miscarriage, long-term mental health/trauma/suicide safety, addiction/substance use, palliative/end-of-life care |
-| [`23-governance-finance`](knowledge-base/23-governance-finance/README.md) | Land/property/inheritance records, community treasury/public money, cooperatives/shared tools, money/savings/banking/claims, vital records/public health admin, outside agencies without dependence |
+| [`21-animal-health-feed`](knowledge-base/21-animal-health-feed/README.md) | Livestock health/vet kit, feed/fodder/silage, breeding/birth/young stock, draft/working animals, fish ponds/aquaculture, working dogs/livestock guardians, poultry care/parasites, slaughter/butchering/wool |
+| [`22-family-mind`](knowledge-base/22-family-mind/README.md) | Child health/illness, reproductive health/contraception/STIs, pregnancy loss/miscarriage, long-term mental health/trauma/suicide safety, addiction/substance use, palliative/end-of-life care, dementia communication boards, child trauma by age |
+| [`23-governance-finance`](knowledge-base/23-governance-finance/README.md) | Land/property/inheritance records, community treasury/public money, cooperatives/shared tools, money/savings/banking/claims, vital records/public health admin, outside agencies without dependence, community forms/templates |
+| [`24-reference-tools`](knowledge-base/24-reference-tools/README.md) | Plain-language glossary, lookalike safety tables, coverage map and gaps, pocket cards |
 
 Each guide starts with danger signs, then an **If no help is coming** section,
-numbered actions, mistakes to avoid, lesser-known tips, and limits. Every
-guide assumes no outside services, rescue, or phone calls are coming. Every
-file has source citations and a confidence tag in its frontmatter.
+numbered actions, mistakes to avoid, lesser-known tips, limits, and a
+**See also** list of related guides. Every guide assumes no outside services,
+rescue, or phone calls are coming. Every file has source citations and a
+confidence tag in its frontmatter.
 
 ## What the PWA does
 
-- Instant keyword search across all 157 guides using the pre-built
-  `web-app/data/survival-index.json`. Matching uses whole words, so "eat"
-  does not match "heat" or "leather".
-- Plain-language question search: built-in synonym groups and urgent-phrase
-  rules lead questions such as "broken arm", "deep cut", "electric shock",
-  "passed out", "baby not breathing", "earthquake", "child fever", or
-  "land records" to the right guide. Exact words and phrases get the most
-  weight.
-- Quick-question buttons fill the search box with a common question and show
-  matching manual sections. They use the same local search as typing.
-- A **Start here** checklist with four stages: Today, First Week, First Month,
-  and First Year. Tick boxes as you practice. A task button fills the search
-  box with the guide topic. Progress is saved in this browser only, never on a
-  server. A **Print checklist** button makes a clean paper field sheet, and a
-  **Print guide** button in the manual reader prints one guide cleanly.
-- A category menu for all 24 categories and a full offline manual reader with
-  Danger signs / warnings and source metadata. Tap any result or manual card to
-  open it.
-- Search, quick questions, the Start here checklist, and manual reading work
-  in any modern browser with no network. There is no AI, no model download,
-  no Web Worker, no external runtime, and no data sent anywhere.
-- The service worker caches the app shell, icons, and survival index for
-  offline use. On update, old caches are removed.
+- **First 5 minutes card:** five pinned steps (bleeding, airway/CPR, fire or fumes, safe water, check people). Tap a step to open its guide. A pocket-cards button opens the printable cards.
+- **Offline search across all 173 guides** using `web-app/data/survival-index.json`. Matching uses whole words, so "eat" does not match "heat" or "leather". Typo-tolerant search catches small spelling errors; built-in synonym groups and urgent-phrase rules lead plain questions such as "broken arm", "passed out", "baby not breathing", or "land records" to the right guide.
+- **Filters and no-match help:** filter by category, confidence level, or guide section (Danger signs, Do not, Limits, and more). When nothing matches, the app suggests nearest topics and offers one-tap **Clear filters** and **Browse all guides**.
+- **Emergency helper and quick questions:** a fixed question tree (no AI) asks what is happening and opens the right guide. 29 quick-question buttons in life-threat, daily-needs, and thrive groups fill the search box using the same local search.
+- **Start here checklist** with four stages: Today, First Week, First Month, and First Year. Ticks, bookmarks, practiced dates, notes, and display settings stay in this browser only, never on a server. **Print checklist** makes a clean paper sheet; every task has a **Find guide** button.
+- **Browse all:** list all guides A-Z, browse the 25 categories, and open **My shelf** to see bookmarks, practiced dates, and notes. Search, quick questions, and manual reading work in any modern browser with no network.
+- **Manual reader:** danger warnings, source metadata, a section table of contents, bookmark and practiced buttons, per-guide notes (they reopen with the guide), See also links to related guides, tables, task boxes, and printable forms.
+- **Display & data:** small, normal, large, and extra-large text; dark, light, and high-contrast themes; narrow text column; **low-memory mode**; language pack menu; and JSON **export/import** to back up ticks, bookmarks, notes, and settings.
+- **Low-memory mode for old phones:** loads a small manifest and one category file at a time from `web-app/data/categories/`. Turn it off to search all 173 guides at once. The single-file copy does not use low-memory mode.
+- **Language packs:** the app can load a translated library with the same shell. English is the only pack shipped; see [`web-app/lang/README.md`](web-app/lang/README.md) and `scripts/build_language_pack.py`. Safety text needs fluent human review.
+- **Offline check:** shows whether the network is online, the service worker is active, the app shell, full index, and all 25 category files are cached, plus the app version, guide count, and storage used. Use it before an Airplane Mode test.
+- **Printing:** print a pocket card, one guide, a category index list, the full field index, blank fill-in forms, or the full book with numbered guides and a table of contents. Separate files `print-master.html` and `offline-survival-brain.html` give a paper book and a one-file app.
+- **Single-file copy:** `offline-survival-brain.html` contains the app, full index, styles, and icons, so it works offline by double-click with no server or service worker.
+- **Offline saving:** the service worker pre-caches the app shell, full index, manifest, all 25 category files, and installed language packs. JSON data uses network-first so new guides appear on the next online open; app files are cache-first. On update, old caches are removed. There is no AI, no model download, no Web Worker, no external runtime, and no data sent anywhere.
 
 ## Run or install the PWA
 
@@ -143,9 +142,27 @@ file has source citations and a confidence tag in its frontmatter.
 4. Do not open `index.html` via `file://`: browsers block Service Worker
    offline caching and local data/storage requests there. Python 3 is the only
    requirement for the launchers.
-5. After the first online open, test in Airplane Mode: search, quick questions,
-   the Start here checklist, the category menu, and the manual reader should
-   all work. Nothing is uploaded and no AI model is downloaded.
+5. After the first online open, open **Offline check** and wait until it says
+   ready. Then test in Airplane Mode: search, quick questions, the helper, the
+   Start here checklist, the category menu, low-memory mode (one category),
+   and the manual reader should all work. Nothing is uploaded and no AI model
+   is downloaded.
+
+### Single-file copy, print master, and share pack
+
+- **Single-file copy:** open [`offline-survival-brain.html`](offline-survival-brain.html)
+  in any modern browser. It contains the app, full index, styles, and icons, so
+  it works offline from a USB drive, SD card, or email attachment with no
+  server. Low-memory mode is off in this copy because the whole index is inside
+  the file.
+- **Print master:** open [`print-master.html`](print-master.html), press
+  **Print this book**, and turn on page numbers in your browser print box. It
+  has all 173 guides with guide numbers and a table of contents.
+- **Share pack:** copy [`offline-survival-share-pack.zip`](offline-survival-share-pack.zip)
+  to another person. It holds the single file, print master, `web-app/` and
+  launchers, `START-HERE.txt`, `LICENSE`, and `ATTRIBUTION.md`. Inside the app,
+  you can also print pocket cards, a category index, blank forms, the full
+  book, or one guide.
 
 ## Add or extend the knowledge base
 
@@ -162,7 +179,7 @@ python3 scripts/new_guide.py
 ```
 
 It lists the existing categories and asks for a title, category (choose a
-number or type a new folder name such as `24-transport`), file name, and
+number or type a new folder name such as `25-transport`), file name, and
 sources. It creates a new guide with the right frontmatter and sections. For a
 new category, it also creates the category folder and its `README.md`.
 
@@ -239,50 +256,89 @@ real sources.
 ### Add a new category
 
 Use a numbered folder name so it sorts after the existing categories, for
-example `knowledge-base/24-transport/`. Add a `README.md` whose first line is
-the display name, for example `# 24 — Transport and Logistics`. The PWA reads that
+example `knowledge-base/25-transport/`. Add a `README.md` whose first line is
+the display name, for example `# 25 — Transport and Logistics`. The PWA reads that
 heading for the category menu and filter. The quick guide maker does this for
 you when you type a new folder name.
 
-### Rebuild the index and zip
+### Check guides, rebuild the index, and refresh generated files
 
-After adding or editing any guide, run one command from the repository root:
+All scripts use only Python 3 standard library modules (no `pip` or `npm`).
+After adding or editing guides, run these from the repository root:
 
 ```bash
-python3 scripts/build_survival_index.py
+python3 scripts/check_library.py          # checks sections, unsafe wording, links, length
+python3 scripts/add_cross_links.py        # adds or refreshes ## See also links
+python3 scripts/readability_pass.py       # wraps long prose lines and splits long paragraphs
+python3 scripts/build_survival_index.py   # full index, manifest, 25 category files, zip
+python3 scripts/build_single_file.py      # offline-survival-brain.html
+python3 scripts/build_print_master.py     # print-master.html
+python3 scripts/build_share_pack.py       # offline-survival-share-pack.zip
 ```
 
-This uses only Python 3 standard library modules (no `pip` or `npm`). It:
-
-- scans all guides in `knowledge-base/` (except `README.md` files and
-  `knowledge-base/raw/`),
-- extracts titles, categories, warnings, sources, and search keywords,
-- rewrites `web-app/data/survival-index.json`, and
-- refreshes `web-app-offline.zip` so the shareable archive has the new index.
-
-The command prints guide warnings if a file is missing frontmatter fields, has
-a category that does not match its folder, or has no Danger signs. Fix those
-warnings and run it again. Use `--no-zip` if you want to rebuild only the
-index: `python3 scripts/build_survival_index.py --no-zip`.
+- `check_library.py` checks danger-sign and section rules, banned outside-help
+  and AI wording, broken See also links, long lines, and long paragraphs. It
+  supports `--guide PATH`, `--no-warnings`, and `--errors-only`.
+- `add_cross_links.py` adds up to four related-guide links to every guide and
+  is safe to run again. `readability_pass.py` wraps prose lines at about 100
+  characters and splits paragraphs over four sentences. It skips tables,
+  frontmatter, and fenced code blocks so forms and data stay exact.
+- `build_survival_index.py` scans all guides (except `README.md` files and
+  `knowledge-base/raw/`), extracts titles, categories, warnings, sources, and
+  search keywords, and writes:
+  - `web-app/data/survival-index.json` (full index used for normal search),
+  - `web-app/data/index-manifest.json` and `web-app/data/categories/*.json`
+    (used by low-memory mode), and
+  - `web-app-offline.zip` (archive of the web app). Use `--no-zip` to skip the
+    archive.
+- `build_single_file.py`, `build_print_master.py`, and `build_share_pack.py`
+  rebuild the one-file app, the numbered paper book, and the share archive.
+  Rebuild them after any guide, index, or app change.
 
 ### Test and publish your change
 
-1. Open the live PWA or run the local launcher from `web-app/`.
-2. Search for a phrase from your new guide and open the manual card.
-3. Publish the updated files (`web-app/data/survival-index.json`,
-   `web-app-offline.zip`, and the changed guide files). When the PWA is online,
-   its service worker fetches `data/survival-index.json` from the network first,
-   so the new guide appears on the next online open without reinstalling the
+1. Run `python3 scripts/check_library.py` and fix errors. Use `--guide PATH` to
+   check one guide.
+2. Open the live PWA or run the local launcher from `web-app/`. Search for a
+   phrase from the new guide, try a small typo, use filters, open the guide, and
+   run **Offline check**.
+3. Run the builders above so the index, split category files,
+   `web-app-offline.zip`, single file, print master, and share pack all match
+   the guides.
+4. Publish the updated files (guides, generated data, archives, and app files).
+   When the PWA is online, its service worker fetches JSON data from the network
+   first, so new guides appear on the next online open without reinstalling the
    app. Offline, it uses the last cached copy.
-4. If you change app files (`index.html`, `app.js`, `styles.css`, or `sw.js`),
-   bump `VERSION` in `web-app/sw.js` so installed PWAs replace their cached app
-   shell.
+5. If you change app files (`index.html`, `app.js`, `styles.css`,
+   `manifest.json`, or `sw.js`), bump `VERSION` in `web-app/sw.js` and
+   `APP_VERSION` in `web-app/app.js` (and the static version text in
+   `web-app/index.html`) so installed PWAs replace their cached app shell and
+   category files.
 
 ### Optional: add plain-language search words
 
 Exact words in a new guide are searchable immediately. If a new topic uses
-words people may not type, add a related word group to `QUERY_TERM_GROUPS` near
-the top of `web-app/app.js`, then bump `VERSION` in `web-app/sw.js`.
+words people may not type, add a related word group to `QUERY_TERM_GROUPS` and
+matching phrase rules to `QUERY_PHRASE_GROUPS` near the top of `web-app/app.js`,
+then bump the app version and rebuild.
+
+### Optional: add a translated language pack
+
+The app has a language menu under **Display & data**. No translated guides ship
+by default. Safety, medical, and technical text must be reviewed by a fluent
+human before release; do not ship machine translation without review. Put
+translated guides in `knowledge-base-<code>/` with the same folder layout and
+translated category README headings, then run:
+
+```bash
+python3 scripts/build_language_pack.py --code es --name "Español" --source knowledge-base-es
+```
+
+The script writes `web-app/lang/<code>/survival-index.json` and updates
+`web-app/lang/index.json`. See [`web-app/lang/README.md`](web-app/lang/README.md)
+for details and limits. Language packs use the full index, not low-memory mode.
+Bump the app version and rebuild after adding a pack so the service worker
+caches it.
 
 ## Tools for updating sources
 
@@ -310,11 +366,23 @@ python3 scripts/fetch_public_manuals.py --verify
 ## What is current (dated 2026-12-21)
 
 The original 28 guides were written or reviewed on **2026-12-16**. On
-**2026-12-21** the library grew in two steps: first 81 new guides (109 guides
-in 19 categories), then 48 more for **157 guides in 24 categories**. The
-guides carry `updated: 2026-12-21`. Every guide now has an
-`## If no help is coming` section and avoids wording that tells the reader to
-call emergency services or wait for outside help.
+**2026-12-21** the library grew in three steps: first 81 new guides (109
+guides in 19 categories), then 48 more (157 guides in 24 categories), then
+16 more for **173 guides in 25 categories** and 1142 search chunks. The guides
+carry `updated: 2026-12-21`. Every guide has an `## If no help is coming`
+section right after its danger signs, and avoids wording that tells the reader
+to call emergency services or wait for outside help.
+
+### New in the third 2026-12-21 expansion: reference and field tools
+
+- **New reference category (24 Reference Tools, 4 guides):** a plain-language glossary for field terms; lookalike safety tables for plants, mushrooms, snakes, stings, and chemicals; a coverage map with honest gaps; and pocket cards for the first 5 minutes and key emergencies.
+- **New field guides (12):** sanitation gaps (menstrual hygiene, baby waste, flies, flooded latrines, dead animals); hard-condition water (desert, snow and ice, muddy floodwater, high altitude); medicine labels, rehydration, and pain care without a pharmacy; dementia communication boards; child trauma and grief by age; poultry care and parasites; clean slaughter, butchering, and wool; oils, sweeteners, and trapping insects; field tool making (fish hooks, needles, scales, rain gauge, sundial); community forms and fill-in templates; faith, sports, and craft clubs; and regional hazard sheets.
+- **Cross-links:** every one of the 173 guides now ends with a `## See also` list (692 links) to related guides.
+- **Readability and checks:** long prose lines and paragraphs were wrapped and split, and `scripts/check_library.py` checks section rules, banned outside-help and AI wording, links, and length warnings. `scripts/add_cross_links.py` and `scripts/readability_pass.py` are included.
+- **Safety review:** the new guides were reviewed for unsafe wording and checked against core guides for numbers (bleach doses, boiling times, ORS, CPR, hypothermia, wound care, and food safety). Fixes added safer wording for carcass disposal, anaphylaxis positioning, syrup storage, poultry stunning, rain-gauge height, rabies and anaphylaxis glossary entries, and the pocket-card bleach line.
+- **App changes:** a fixed **Emergency helper** question tree (no AI); **First 5 minutes** pinned card; **29 quick questions** in groups; typo-tolerant search plus category, confidence, and section filters; nearest-topic suggestions and one-tap clear filters when nothing matches; **Browse all** with A-Z, By category (25), and My shelf (bookmarks, practiced dates, notes); per-guide notes that reopen with the guide; table of contents and See also guide links; **Display & data** with text sizes, light and high-contrast themes, narrow column, **low-memory mode** (loads one category at a time from split category files), language pack menu, and JSON **export/import** for ticks, bookmarks, notes, and settings; an **Offline check** that tests the app shell, full index, and all 25 category files; print support for pocket cards, a category index, blank forms, the full book, and one guide.
+- **New copies and data:** `offline-survival-brain.html` single-file app (173 guides), `print-master.html` numbered book, `offline-survival-share-pack.zip`, split `web-app/data/index-manifest.json` and `web-app/data/categories/*.json`, and a language pack registry with `scripts/build_language_pack.py` (English only shipped; human review required before adding translations).
+- **Service worker:** the cache is now `offline-survival-v15`. It pre-caches the app shell, full index, manifest, all 25 category files, and any installed language packs.
 
 ### New in the second 2026-12-21 expansion: survive, then thrive
 
@@ -359,7 +427,7 @@ call emergency services or wait for outside help.
   cover core survival and thrive topics. A **Start here** checklist for Today,
   First Week, First Month, and First Year saves ticks in the browser only and
   can print as a clean field sheet. The AI model, chat, worker, and vendored AI
-  runtime are gone. The service worker cache is now `offline-survival-v11`.
+  runtime are gone. The service worker cache was `offline-survival-v11` at that step.
 
 ### New in the first 2026-12-21 expansion
 
@@ -464,13 +532,21 @@ See [`ATTRIBUTION.md`](ATTRIBUTION.md) for the full source table and
 - This repo is for offline education and backup use, and it assumes no outside
   help is coming. Local knowledge and local laws still matter.
 - No search index is perfect. If a topic is not covered, the app shows no
-  matches instead of guessing. Use the guides as a backup, not a substitute for
-  local knowledge and practice.
+  matches and suggests nearest topics instead of guessing. Use the guides as a
+  backup, not a substitute for local knowledge and practice.
 - Download permitted PDFs and references on a normal connection before an
   outage. Keep the repo, guides, maps, and offline references updated a few
   times a year.
 - Search runs fully in the browser. Keep the app installed or saved for offline
   use, and test Airplane Mode after the first online open.
-- The Start here checklist ticks are stored in this browser only. They are not
-  uploaded. Clearing browser data removes them, so print the checklist if you
+- Checklist ticks, bookmarks, practiced dates, notes, and display settings are
+  stored in this browser only. They are not uploaded. Use **Display & data ->
+  Export data** to save a backup before you clear browser data or change
+  phones. Clearing browser data removes them, so print the checklist if you
   want a paper copy.
+- Low-memory mode loads one category at a time and needs the category files
+  cached for offline use. **Offline check** shows 25 of 25 category files when
+  ready. The single-file copy does not use low-memory mode.
+- No translated language pack ships by default. Add translations only after a
+  fluent speaker reviews every safety, medical, and technical fact; see
+  [`web-app/lang/README.md`](web-app/lang/README.md).

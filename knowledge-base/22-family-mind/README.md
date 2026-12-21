@@ -2,9 +2,11 @@
 
 Health and care for the parts of life that decide whether a household
 lasts: sick children, reproductive health, pregnancy loss, long-term
-mental health, addiction, and comfort at the end of life. These guides
-assume no outside help is coming and no way to call anyone. They give no
-prescription doses and no instructions for surgery or unsafe abortion.
+mental health, addiction, comfort at the end of life, dementia care,
+communication boards, and help for children through trauma and grief.
+These guides assume no outside help is coming and no way to call anyone.
+They give no prescription doses and no instructions for surgery or
+unsafe abortion.
 
 | File | Use for |
 |---|---|
@@ -14,6 +16,8 @@ prescription doses and no instructions for surgery or unsafe abortion.
 | `04-long-term-mental-health.md` | Trauma reactions, depression, anxiety, sleep, routines, suicide safety and support |
 | `05-addiction-substance-use.md` | Alcohol and drug problems, dangerous withdrawal, overdose first aid, recovery and community support |
 | `06-palliative-end-of-life-care.md` | Home comfort care, pain and mouth care, breathing changes, family support, grief and burial |
+| `07-dementia-communication-boards.md` | Calm routines, home safety, wandering and search plan, swallowing, caregiver limits, low-tech picture and word boards |
+| `08-child-trauma-by-age.md` | What children understand at each age, trauma and grief reactions, talking about death, routines, play, disability needs, when to worry |
 
 **Core rules to remember**
 
