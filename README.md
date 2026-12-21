@@ -6,10 +6,9 @@ keys, and no install. It currently includes **109 original field guides in 19
 categories**, source and copyright notes, and simple scripts so you can add
 more guides.
 
-Keyword search and the manual reader work immediately and offline. An optional
-small in-browser AI model runs on the CPU with Transformers.js and SmolLM2
-(ONNX Runtime WebAssembly) after a one-time download. Everything runs in the
-browser.
+Keyword search and the manual reader work immediately and offline. The app
+uses no AI, no model downloads, no accounts, and no network calls. Everything
+runs in the browser.
 
 **Built for the real world, not the apocalypse fantasy.** The library starts
 with a step-by-step roadmap, then covers trauma medicine, water and
@@ -21,9 +20,9 @@ rules and safety, and textiles. It mixes current official guidance with
 practical, lesser-known field skills.
 
 > **Safety warning.** This is an educational backup tool, not a doctor,
-> dispatcher, rescue team, or licensed professional. In an emergency, call
-> your local emergency number as soon as you can. Field guides contain
-> simplified summaries. Always follow official warnings for your area.
+> dispatcher, rescue team, or licensed professional. It assumes no outside
+> help is coming and no way to call for help. Field guides contain simplified
+> summaries. Use local knowledge and official warnings where you have them.
 > Never eat a wild plant or mushroom unless an expert confirms the
 > identification. Never guess doses, measurements, or treatments.
 
@@ -31,7 +30,7 @@ practical, lesser-known field skills.
 
 | Path | What it is |
 |---|---|
-| [`web-app/`](web-app/) | Complete standalone PWA: instant search, manual reader, and optional CPU-only Transformers.js + SmolLM2 AI |
+| [`web-app/`](web-app/) | Complete standalone PWA: instant offline search and manual reader. No AI. |
 | [`web-app-offline.zip`](web-app-offline.zip) | Ready-to-share archive of `web-app/` for local offline use |
 | [`knowledge-base/`](knowledge-base/) | Currently 109 original field guides + category indexes, updated 2026-12-21 |
 | [`scripts/`](scripts/) | Guide maker, index/zip builder, source manifest, and safe source fetcher |
@@ -75,72 +74,22 @@ confidence tag in its frontmatter.
 
 ## What the PWA does
 
-### Works without AI
-
-- Instant keyword search across all guides using the pre-built
+- Instant keyword search across all 109 guides using the pre-built
   `web-app/data/survival-index.json`. Matching uses whole words, so "eat"
   does not match "heat" or "leather".
+- Plain-language question search: built-in synonym groups and urgent-phrase
+  rules lead questions such as "broken arm", "deep cut", "electric shock",
+  "passed out", or "baby not breathing" to the right guide. Exact words and
+  phrases get the most weight.
+- Eight quick-question buttons fill the search box with a common question and
+  show matching manual sections. They use the same local search as typing.
 - A category menu and a full offline manual reader with Danger signs /
   warnings and source metadata. Tap any result or manual card to open it.
-- Search and reading work in any modern browser, even before the AI model is
-  downloaded or if the model fails to load. A clear non-blocking banner
-  explains the fallback, and chat answers show direct excerpts from the top
-  matching guides instead of only listing links.
-- Before the one-time model download, chat questions show direct manual
-  excerpts from the top matching guides. After it, chat writes short answers
-  from those excerpts on the CPU and keeps the model cached for offline use.
-
-### Optional CPU-only in-browser AI (Transformers.js + SmolLM2)
-
-- **Engine:** Transformers.js (`@huggingface/transformers` 4.3.2) bundled
-  locally with the ONNX Runtime Web 1.31 CPU/WebAssembly build and vendored in
-  `web-app/vendor/transformers/`. There is no CDN dependency; the runtime is
-  pre-cached by the service worker.
-- **Model:** `SmolLM2-360M-Instruct-ONNX` with `q4f16` weights (file
-  `onnx/model_q4f16.onnx`, about 272 MB). Download once while online by tapping
-  **Download AI model**. A live progress bar shows the one-time download
-  saving to browser storage (`osb-transformers-cache`). After that, the cached
-  model loads from storage for offline answers.
-- **Older-device tuning:** runs in a background Web Worker so the page stays
-  responsive, uses WebAssembly SIMD on one thread (`numThreads: 1`, no
-  cross-origin isolation needed), retrieves only the top two manual excerpts,
-  trims them to the most relevant lines, asks for 2-3 copied lines, and limits
-  output to 96 new tokens. Tap **Stop** to cancel an answer and free the worker;
-  tap **Load saved AI model** or ask a question to load it again.
-- **Generation settings:** `temperature: 0.1`, `top_p: 0.85`, and
-  `repetition_penalty: 1.15`.
-- `runSurvivalAgent(userQuery)` scores manual chunks, cleans and trims only
-  those excerpts (tables become plain text lines), sends them and the user's
-  question to the local model, and asks it to copy 2-3 exact lines with
-  `WARNING:` lines first and exact numbers, amounts, and units. If the excerpts
-  do not cover the question, it must reply
-  `INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS`.
-- **Answer safety:** each answer streams into chat with **Sources Consulted**
-  links and a collapsible **Exact manual excerpts used (check these)** section.
-  Small CPU models can miss or mix up details, so always check the exact excerpt
-  or open the cited manual. Answers that reach the 96-token limit are trimmed to
-  the last complete line. An answer that repeats itself, cannot be completed, or
-  uses a number or unit not found in the retrieved excerpts is replaced with the
-  exact manual excerpts (shown open).
-- Plain-language questions find the right guides through a small built-in
-  synonym list (for example hungry/eat/food, bleed/blood/wound, drink/water).
-- **Speed and memory:** CPU answers are slower than a desktop-class machine,
-  often 30-120 seconds or more on an older phone. The model and runtime can use
-  several hundred MB of memory. Keep the page open while it writes, and close
-  other tabs if the phone reloads the page. Direct manual excerpts always remain
-  available without the model.
-- **Low-Battery / Search-Only Mode:** turn it on to disable AI inference
-  completely, stop any running worker, and conserve battery. Keyword search
-  stays instant, and chat questions show keyword matches and manual excerpts
-  instead of calling the model.
-
-Tested in desktop Chromium using the vendored Transformers.js CPU bundle and
-SmolLM2 360M `q4f16` model, including the one-time download, cached reload,
-streaming answers, answer guards, stop button, and search-only mode. The checks
-confirmed that all shell files and model files are present in browser storage
-for offline use. A physical iPhone and a full Airplane Mode reload were not
-available in the build environment; real iPhone speed, memory limits, and iOS
-storage behavior may vary by model and iOS version.
+- Search, quick questions, and manual reading work in any modern browser with
+  no network. There is no AI, no model download, no Web Worker, no external
+  runtime, and no data sent anywhere.
+- The service worker caches the app shell, icons, and survival index for
+  offline use. On update, old caches are removed.
 
 ## Run or install the PWA
 
@@ -154,9 +103,8 @@ storage behavior may vary by model and iOS version.
   are relative, so it works at a domain root or a project subpath.
 - On a phone, open the Pages URL in Chrome or Safari and choose **Add to Home
   Screen / Install app** for the standalone PWA. Open it once online so the
-  service worker caches the app shell, index, and the Transformers.js CPU
-  runtime. Download the model from the page if you want offline AI: tap
-  **Download AI model** once while online.
+  service worker caches the app shell, icons, and survival index for offline
+  use.
 
 ### Run it from `web-app-offline.zip` (local, no GitHub Pages)
 
@@ -174,14 +122,13 @@ storage behavior may vary by model and iOS version.
 4. Do not open `index.html` via `file://`: browsers block Service Worker
    offline caching and local data/storage requests there. Python 3 is the only
    requirement for the launchers.
-5. For offline AI, turn off Search only, tap **Download AI model**
-   while online, and wait for the progress bar to finish. Model weights stay in
-   the browser; nothing is uploaded. Connect once online before going to
-   Airplane Mode so the app shell and CPU runtime are cached.
+5. After the first online open, test in Airplane Mode: search, quick questions,
+   the category menu, and the manual reader should all work. Nothing is uploaded
+   and no AI model is downloaded.
 
 ## Add or extend the knowledge base
 
-The PWA builds its search and AI excerpts from Markdown/text files in
+The PWA builds its search index from Markdown/text files in
 `knowledge-base/`. You do not need to edit the web app to add a guide, a whole
 new category, or a new source.
 
@@ -296,16 +243,14 @@ index: `python3 scripts/build_survival_index.py --no-zip`.
 
 1. Open the live PWA or run the local launcher from `web-app/`.
 2. Search for a phrase from your new guide and open the manual card.
-3. Ask the AI a question about the new guide (the model needs its one-time
-   download first).
-4. Publish the updated files (`web-app/data/survival-index.json`,
+3. Publish the updated files (`web-app/data/survival-index.json`,
    `web-app-offline.zip`, and the changed guide files). When the PWA is online,
    its service worker fetches `data/survival-index.json` from the network first,
    so the new guide appears on the next online open without reinstalling the
    app. Offline, it uses the last cached copy.
-5. If you change app files (`index.html`, `app.js`, `styles.css`, `ai-worker.js`,
-   or the vendor runtime), bump `VERSION` in `web-app/sw.js` so installed PWAs
-   replace their cached app shell.
+4. If you change app files (`index.html`, `app.js`, `styles.css`, or `sw.js`),
+   bump `VERSION` in `web-app/sw.js` so installed PWAs replace their cached app
+   shell.
 
 ### Optional: add plain-language search words
 
@@ -386,8 +331,9 @@ library was expanded on **2026-12-21** with 81 new guides, for **109 guides in
   topics. There are 8 quick questions at the top. Search now gives the most
   weight to exact words and common urgent phrases (such as broken arm, deep
   cut, electric shock, passed out, and baby not breathing). Related words are
-  only a small tie-breaker or a fallback. The service worker cache is now
-  `offline-survival-v9`.
+  only a small tie-breaker or a fallback. The AI model, chat, worker, and
+  vendored AI runtime were removed. The app is now pure offline search and
+  manual reading. The service worker cache is now `offline-survival-v10`.
 
 ### Original core updates (2026-12-16)
 
@@ -447,20 +393,13 @@ See [`ATTRIBUTION.md`](ATTRIBUTION.md) for the full source table and
 
 ## Limits and honest notes
 
-- This repo is for offline education and backup use. Local emergency
-  numbers and local laws override anything here.
-- No model is perfect. The assistant is instructed to say
-  `INSUFFICIENT DATA IN SURVIVAL DATABASE — DO NOT GUESS` when a number, dose,
-  identification, or fact is not supported by the supplied excerpts. Test your
-  setup before you rely on it.
-- Download actual model files and permitted PDFs on a normal connection
-  before an outage. Keep the repo, guides, maps, and offline references
-  updated a few times a year.
-- The web app's AI is optional. Browser storage limits and CPU speed vary by
-  device and browser; keyword search and manual reading always work without
-  the AI model. The first model download needs an internet connection. Test
-  Airplane Mode after downloading. CPU inference is slow and can be stopped by
-  iOS if memory runs low; direct manual excerpts still work. The model is a
-  small helper and can miss details, so always read the cited manual.
-  SmolLM2 model weights are Apache 2.0; Transformers.js is Apache 2.0 and ONNX
-  Runtime Web is MIT (licenses included in `web-app/vendor/transformers/`).
+- This repo is for offline education and backup use, and it assumes no outside
+  help is coming. Local knowledge and local laws still matter.
+- No search index is perfect. If a topic is not covered, the app shows no
+  matches instead of guessing. Use the guides as a backup, not a substitute for
+  local knowledge and practice.
+- Download permitted PDFs and references on a normal connection before an
+  outage. Keep the repo, guides, maps, and offline references updated a few
+  times a year.
+- Search runs fully in the browser. Keep the app installed or saved for offline
+  use, and test Airplane Mode after the first online open.

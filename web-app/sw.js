@@ -1,20 +1,15 @@
 /* Offline Survival Brain — service worker
- * Pre-caches the app shell, survival index, and the CPU-only Transformers.js
- * runtime so search and AI run without a network. Model weights are cached in
- * browser storage by Transformers.js ("osb-transformers-cache").
+ * Pre-caches the app shell and survival index so search and manual reading
+ * work without a network. There is no AI runtime or model cache.
  */
-const VERSION = "offline-survival-v9";
+const VERSION = "offline-survival-v10";
 const SHELL_CACHE = VERSION + "-shell";
 const PRECACHE_REQUIRED = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
-  "./ai-worker.js",
-  "./data/survival-index.json",
-  "./vendor/transformers/transformers.cpu.min.js",
-  "./vendor/transformers/ort-wasm-simd-threaded.mjs",
-  "./vendor/transformers/ort-wasm-simd-threaded.wasm"
+  "./data/survival-index.json"
 ];
 const PRECACHE_OPTIONAL = [
   "./manifest.json",
@@ -30,8 +25,6 @@ self.addEventListener("install", (event) => {
       try {
         const response = await fetch(new Request(url, { cache: "reload" }));
         if (!response || !response.ok) throw new Error(`HTTP ${response ? response.status : "error"}`);
-        // Buffer before caching so large binary files (the WASM runtime) are
-        // saved reliably even if the network stream cannot be cloned.
         const body = await response.arrayBuffer();
         await cache.put(url, new Response(body, { status: 200, headers: response.headers }));
       } catch (error) {
@@ -52,6 +45,8 @@ self.addEventListener("activate", (event) => {
     const oldCaches = keys.filter((key) => key.startsWith("offline-survival-") && key !== SHELL_CACHE);
     const isUpdate = oldCaches.length > 0;
     await Promise.all(oldCaches.map((key) => caches.delete(key)));
+    // Remove the old AI model cache if an earlier version saved one.
+    await caches.delete("osb-transformers-cache").catch(() => {});
     await self.clients.claim();
     if (isUpdate) {
       // An older app version was cached. Reload open tabs once so they run
@@ -115,7 +110,7 @@ self.addEventListener("fetch", (event) => {
     }
   }
 
-  // Same-origin app assets, worker, runtime, and survival index.
+  // Same-origin app assets and survival index.
   if (url.origin === self.location.origin) {
     const indexUrl = new URL("./data/survival-index.json", self.location.href).href;
     const indexParsed = new URL(indexUrl);
@@ -144,7 +139,7 @@ self.addEventListener("fetch", (event) => {
       return;
     }
 
-    // Cache-first with runtime fill for the app shell, worker, and runtime files.
+    // Cache-first with runtime fill for the app shell files.
     event.respondWith((async () => {
       const cached = await caches.match(request);
       if (cached) return cached;
@@ -159,10 +154,5 @@ self.addEventListener("fetch", (event) => {
         });
       }
     })());
-    return;
   }
-
-  // Cross-origin model files from Hugging Face are cached by Transformers.js
-  // in the "osb-transformers-cache" Cache API store. Let those requests pass
-  // through unchanged so the first download can be saved offline.
 });

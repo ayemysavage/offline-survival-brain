@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Offline Survival Brain: search survival manuals and ask survival questions offline.">
+  <meta name="description" content="Offline Survival Brain: search survival manuals offline. No AI, no accounts, no network.">
   <title>Offline Survival Brain</title>
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
@@ -17,9 +17,9 @@
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#chat-input">Skip to ask a question</a>
+  <a class="skip-link" href="#search-input">Skip to search</a>
   <noscript>
-    <p class="noscript">JavaScript is needed to search the manuals and use the AI.</p>
+    <p class="noscript">JavaScript is needed to search the manuals.</p>
   </noscript>
 
   <div class="app-shell">
@@ -38,62 +38,15 @@
     </div>
 
     <main class="main-grid">
-      <section class="panel ai-panel" id="ai-panel" aria-labelledby="ai-heading">
-        <div class="panel-head">
-          <h2 id="ai-heading">Ask the survival guide</h2>
-        </div>
-
-        <div class="model-controls">
-          <div class="model-actions">
-            <button type="button" id="cache-model-btn" class="btn btn-primary">Download AI model</button>
-          </div>
-          <p id="model-info" class="model-info">Checking the AI model…</p>
-          <div id="progress-wrap" class="progress-wrap" hidden>
-            <div class="progress-head">
-              <span id="progress-label">Downloading AI model…</span>
-              <strong id="progress-percent">0%</strong>
-            </div>
-            <progress id="model-progress" max="100" value="0" aria-label="AI model download progress">0%</progress>
-            <p id="progress-detail" class="progress-detail"></p>
-          </div>
-          <p id="model-cache-note" class="model-cache-note">The AI is optional. Download it once while online, then it works offline. Search works without it.</p>
-        </div>
-
-        <div class="quick-prompts-wrap">
-          <p class="quick-label" id="quick-label">Quick questions</p>
-          <div id="quick-prompts" class="quick-prompts" role="group" aria-labelledby="quick-label">
-            <button type="button" class="quick-btn" data-prompt="How do I stop severe bleeding?">Stop severe bleeding</button>
-            <button type="button" class="quick-btn" data-prompt="How do I disinfect drinking water?">Clean drinking water</button>
-            <button type="button" class="quick-btn" data-prompt="How do I do CPR on an adult?">Adult CPR</button>
-            <button type="button" class="quick-btn" data-prompt="How do I plan a survival garden for food and calories?">Grow food</button>
-            <button type="button" class="quick-btn" data-prompt="What should I do for a toothache or dental pain?">Toothache</button>
-            <button type="button" class="quick-btn" data-prompt="What should I do for a snakebite?">Snakebite</button>
-            <button type="button" class="quick-btn" data-prompt="Generator fumes in the house — carbon monoxide danger?">Generator fumes</button>
-            <button type="button" class="quick-btn" data-prompt="How do I stay warm in wet cold conditions?">Wet cold</button>
-          </div>
-        </div>
-
-        <div id="chat-log" class="chat-log" role="log" aria-live="polite" aria-label="Survival AI chat messages">
-          <div class="msg msg-assistant">
-            <div class="msg-head">Offline Survival Brain</div>
-            <div class="msg-body">Ask a question, or tap a quick question. For a life-threatening emergency, call your local emergency number now. Search the manuals below at any time — search works without the AI. To use the AI, download the model once while online. The AI writes a short answer from the manuals.</div>
-          </div>
-        </div>
-
-        <form id="chat-form" class="chat-form" autocomplete="off">
-          <label class="sr-only" for="chat-input">Ask a survival question</label>
-          <textarea id="chat-input" rows="2" placeholder="Ask a survival question…" enterkeyhint="send" aria-describedby="chat-hint"></textarea>
-          <button type="submit" id="chat-send-btn" class="btn btn-primary send-btn">Ask</button>
-        </form>
-        <p id="chat-hint" class="chat-hint">The AI answers only from the manuals. If the manuals do not cover your question, it says so instead of guessing.</p>
-      </section>
-
       <section class="panel search-panel" id="search-panel" aria-labelledby="search-heading">
         <div class="panel-head">
           <div>
-            <h2 id="search-heading">Search manuals</h2>
+            <p class="eyebrow">Offline field library</p>
+            <h2 id="search-heading">Find help in the manuals</h2>
           </div>
         </div>
+
+        <p class="search-intro">Search the field guides by word or question. Everything works offline. No AI, no accounts, no network. Assume no outside help is coming: use what you have and what you can make.</p>
 
         <div class="search-box">
           <span class="search-icon" aria-hidden="true">
@@ -111,6 +64,20 @@
           </select>
         </div>
 
+        <div class="quick-prompts-wrap">
+          <p class="quick-label" id="quick-label">Quick questions</p>
+          <div id="quick-prompts" class="quick-prompts" role="group" aria-labelledby="quick-label">
+            <button type="button" class="quick-btn" data-prompt="How do I stop severe bleeding?">Stop severe bleeding</button>
+            <button type="button" class="quick-btn" data-prompt="How do I disinfect drinking water?">Clean drinking water</button>
+            <button type="button" class="quick-btn" data-prompt="How do I do CPR on an adult?">Adult CPR</button>
+            <button type="button" class="quick-btn" data-prompt="How do I plan a survival garden for food and calories?">Grow food</button>
+            <button type="button" class="quick-btn" data-prompt="What should I do for a toothache or dental pain?">Toothache</button>
+            <button type="button" class="quick-btn" data-prompt="What should I do for a snakebite?">Snakebite</button>
+            <button type="button" class="quick-btn" data-prompt="Generator fumes in the house — carbon monoxide danger?">Generator fumes</button>
+            <button type="button" class="quick-btn" data-prompt="How do I stay warm in wet cold conditions?">Wet cold</button>
+          </div>
+        </div>
+
         <div id="search-meta" class="search-meta" role="status" aria-live="polite">Loading manuals…</div>
         <div id="search-results" class="results" aria-live="polite"></div>
         <div id="search-empty" class="empty-state" hidden></div>
@@ -118,19 +85,8 @@
       </section>
     </main>
 
-    <section class="mode-strip" aria-label="Search only mode">
-      <label class="switch-label" for="search-only-toggle">
-        <input type="checkbox" id="search-only-toggle" role="switch" aria-describedby="mode-hint">
-        <span class="switch-copy">
-          <strong>Search only (no AI)</strong>
-          <span id="mode-hint">Turns off the AI to save battery.</span>
-        </span>
-      </label>
-      <p id="battery-hint" class="battery-hint" hidden></p>
-    </section>
-
     <footer class="app-footer">
-      <p>Educational backup only. In an emergency, call your local emergency number first.</p>
+      <p>Educational backup only. Assume no outside help is coming. Check important facts before you rely on them.</p>
       <p id="footer-storage"></p>
     </footer>
   </div>

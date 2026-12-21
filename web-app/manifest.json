@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Offline Survival Brain",
   "short_name": "Survival Brain",
-  "description": "Instant offline survival manual search with an optional CPU-only Transformers.js + SmolLM2 AI model. Zero backend, no accounts, no API keys.",
+  "description": "Instant offline survival manual search. No AI, no accounts, no network.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
