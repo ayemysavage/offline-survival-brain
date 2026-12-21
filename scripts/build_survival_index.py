@@ -35,6 +35,7 @@ MAX_CHUNK_CHARS = 1050
 MANUAL_SUFFIXES = {".md", ".txt"}
 
 CATEGORY_NAMES = {
+    "00-thriving-roadmap": "Start Here: Thrive After Collapse",
     "01-medical-tccc": "Medical and Trauma",
     "02-water-sanitation": "Water and Sanitation",
     "03-shelter-fire-cold": "Shelter, Fire, Cold, and Urban Disaster",
@@ -42,6 +43,17 @@ CATEGORY_NAMES = {
     "05-radio-solar-repair": "Radio, Solar, and Repair",
     "06-tools-crafting": "Tools and Crafting",
     "07-people-community": "People and Community",
+    "08-grow-food": "Growing Food",
+    "09-long-term-health": "Long-Term Health and Care",
+    "10-water-at-home": "Water at Home and on the Land",
+    "11-energy-heat": "Energy, Fuel, and Heat",
+    "12-building-repair": "Building and Repair",
+    "13-workshop-making": "Workshop and Making",
+    "14-weather-navigation": "Weather, Navigation, and Travel",
+    "15-trade-livelihood": "Trade and Livelihood",
+    "16-learning-culture": "Learning and Culture",
+    "17-community-safety": "Community Rules and Safety",
+    "18-textiles-clothing": "Textiles and Clothing",
 }
 
 STOPWORDS = {
@@ -160,16 +172,35 @@ def extract_warnings(meta, body):
         if collecting:
             section_lines.append(line)
 
+    # Join wrapped list items. A bullet or numbered item can span several
+    # indented lines in Markdown; keep the whole warning together.
+    items = []
+    current = None
     for line in section_lines:
         stripped = line.strip()
-        if re.match(r"^[-*]\s+.+$", stripped):
-            cleaned = clean_inline(re.sub(r"^[-*]\s+", "", stripped))
-            if cleaned and len(cleaned) >= 8:
-                warnings.append(cleaned)
-        elif re.match(r"^\d+[.)]\s+.+$", stripped):
-            cleaned = clean_inline(re.sub(r"^\d+[.)]\s+", "", stripped))
-            if cleaned and len(cleaned) >= 8:
-                warnings.append(cleaned)
+        if not stripped:
+            if current is not None:
+                items.append(current)
+                current = None
+            continue
+        item_match = re.match(r"^(?:[-*]|\d+[.)])\s+(.+)$", stripped)
+        if item_match:
+            if current is not None:
+                items.append(current)
+            current = item_match.group(1).strip()
+        elif current is not None and line[:1].isspace():
+            current = f"{current} {stripped}"
+        else:
+            if current is not None:
+                items.append(current)
+                current = None
+    if current is not None:
+        items.append(current)
+
+    for item in items:
+        cleaned = clean_inline(item)
+        if cleaned and len(cleaned) >= 8:
+            warnings.append(cleaned)
         if len(warnings) >= 6:
             break
 

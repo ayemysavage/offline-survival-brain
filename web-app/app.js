@@ -36,7 +36,10 @@ const SEARCH_STOPWORDS = new Set([
   "theirs", "them", "then", "there", "these", "they", "this", "those", "through", "to", "too",
   "under", "until", "up", "very", "was", "we", "were", "what", "when", "where", "which",
   "while", "who", "whom", "why", "will", "with", "without", "would", "you", "your", "yours",
-  "about", "after", "again", "all", "because", "should", "must", "might", "may", "get", "gets"
+  "about", "after", "again", "all", "because", "must", "might", "may", "get", "gets",
+  "treat", "treats", "treating", "treated", "use", "used", "using", "make", "makes", "making",
+  "take", "takes", "taking", "give", "gives", "giving", "keep", "keeps", "keeping", "find", "finds",
+  "getting", "got", "stay"
 ]);
 
 // Plain-language synonyms for search and retrieval. Each group links everyday
@@ -59,7 +62,42 @@ const QUERY_TERM_GROUPS = [
   ["signal", "signaling", "signalling", "sos", "radio", "communication", "communications", "help", "emergency", "evacuate", "evacuation"],
   ["baby", "babies", "infant", "infants", "child", "children", "kid", "kids", "breastfeeding", "formula", "pregnancy", "pregnant"],
   ["lost", "afraid", "scared", "stress", "panic", "anxiety", "fear", "grief", "shock", "calm"],
-  ["outside", "outdoors", "outdoor", "wilderness", "wild", "woods", "forest", "camping", "camp", "exposure", "weather"]
+  ["outside", "outdoors", "outdoor", "wilderness", "wild", "woods", "forest", "camping", "camp", "exposure", "weather"],
+  ["grow", "growing", "garden", "gardens", "gardening", "farmer", "farm", "farming", "crop", "crops", "seed", "seeds", "seedling", "seedlings", "soil", "compost", "composting", "mulch", "harvest", "harvesting", "chicken", "chickens", "hen", "hens", "rabbit", "rabbits", "goat", "goats", "milk", "milking", "bee", "bees", "beekeeping", "honey", "orchard", "fruit", "fruits", "nut", "nuts", "potato", "potatoes", "corn", "maize", "bean", "beans", "legume", "legumes", "grain", "grains", "wheat", "rice", "livestock", "irrigation", "fertilizer", "fertility", "perennial", "perennials", "staple", "staples"],
+  ["health", "medicine", "medicines", "medication", "medications", "pharmacy", "prescription", "prescriptions", "chronic", "diabetes", "diabetic", "insulin", "asthma", "inhaler", "dental", "dentist", "tooth", "teeth", "toothache", "gum", "gums", "eye", "eyes", "vision", "ear", "ears", "hearing", "skin", "rash", "scabies", "newborn", "newborns", "childbirth", "midwife", "birth", "disability", "disabilities", "disabled", "elder", "elders", "elderly", "caregiver", "caregivers", "caregiving", "dementia", "wheelchair", "crutch", "crutches", "splint", "splints", "herbal", "herb", "herbs", "remedy", "remedies", "isolation", "quarantine", "mask", "masks"],
+  ["well", "wells", "spring", "springs", "groundwater", "rainwater", "gutter", "gutters", "downspout", "downspouts", "catchment", "cistern", "cisterns", "tank", "tanks", "plumbing", "pipe", "pipes", "gravity", "greywater", "graywater", "irrigation", "drip", "sprinkler", "sprinklers", "turbidity", "chlorine", "chlorination", "contamination", "pump", "pumps", "handpump", "handpumps", "faucet", "faucets"],
+  ["energy", "firewood", "woodlot", "woodlots", "wood", "charcoal", "briquette", "briquettes", "biogas", "digester", "microhydro", "hydro", "turbine", "turbines", "windmill", "windmills", "heater", "heaters", "furnace", "passive", "thermal", "lamp", "lamps", "lantern", "lanterns", "lighting", "light", "lights", "fuel", "fuels", "propane", "kerosene", "gasoline", "diesel", "chimney", "chimneys", "fireplace", "coppice"],
+  ["building", "buildings", "build", "builder", "house", "houses", "home", "homes", "roof", "roofs", "roofing", "leak", "leaks", "window", "windows", "mold", "mould", "earthbag", "cob", "adobe", "masonry", "bamboo", "timber", "framing", "drainage", "drain", "drains", "salvage", "lumber", "weatherize", "weatherizing", "caulk", "draft", "drafts", "rocket", "foundation", "foundations", "plaster", "swale", "swales", "pallet", "pallets", "demolition", "asbestos"],
+  ["workshop", "craft", "crafts", "crafting", "vinegar", "salt", "ferment", "fermented", "fermentation", "pickle", "pickles", "pickling", "lime", "mortar", "cement", "concrete", "clay", "pottery", "brick", "bricks", "kiln", "kilns", "blacksmith", "blacksmithing", "forge", "anvil", "metal", "metalwork", "leather", "tanning", "hide", "hides", "candle", "candles", "wax", "waxes", "woodworking", "carve", "carving", "chisel", "joinery", "furniture", "lye", "soapmaking"],
+  ["flood", "floods", "floodwater", "flash", "wildfire", "wildfires", "storm", "storms", "blizzard", "blizzards", "hurricane", "hurricanes", "typhoon", "typhoons", "tornado", "tornadoes", "lightning", "thunder", "thunderstorm", "avalanche", "avalanches", "drought", "dust", "compass", "map", "maps", "navigation", "navigate", "bearing", "bearings", "declination", "pace", "terrain", "trail", "trails", "hike", "hiking", "backpack", "backpacking", "river", "rivers", "crossing", "ford", "stream", "streams", "barometer", "forecast", "forecasts", "cloud", "clouds"],
+  ["trade", "trading", "barter", "bartering", "market", "markets", "money", "price", "prices", "pricing", "sell", "selling", "buy", "buying", "business", "inventory", "warehouse", "warehouses", "store", "storing", "pest", "pests", "rats", "mice", "rodent", "rodents", "weigh", "weighing", "scale", "scales", "measure", "measuring", "measurement", "measurements", "credit", "debt", "debts", "loan", "loans", "contract", "contracts", "record", "records", "bookkeeping", "ledger", "receipt", "receipts", "livelihood", "income", "profit", "costs", "cost", "savings", "scrip", "currency"],
+  ["school", "schools", "teach", "teaching", "teacher", "teachers", "learn", "learning", "learner", "learners", "read", "reading", "write", "writing", "math", "mathematics", "library", "libraries", "book", "books", "literacy", "apprentice", "apprenticeship", "apprenticeships", "student", "students", "lesson", "lessons", "music", "song", "songs", "singing", "sing", "story", "stories", "storytelling", "play", "art", "arts", "history", "oral", "theatre", "theater", "dance", "dancing", "paint", "painting", "drawing", "festival", "festivals", "celebrate", "celebration", "culture", "cultural"],
+  ["community", "communities", "neighbor", "neighbors", "neighbour", "neighbours", "neighborhood", "neighbourhood", "rules", "meeting", "meetings", "leader", "leaders", "leadership", "corruption", "abuse", "exploitation", "safeguarding", "safety", "crime", "theft", "steal", "stealing", "police", "mediation", "mediate", "dispute", "disputes", "justice", "restitution", "newcomer", "newcomers", "refugee", "refugees", "inclusion", "inclusive", "burial", "bury", "funeral", "funerals", "death", "dead", "dying", "mourning", "mourn", "cemetery", "grave", "graves", "constitution", "bylaws", "committee", "committees", "vote", "voting", "consent", "volunteer", "volunteers"],
+  ["sew", "sewing", "sewn", "stitch", "stitches", "stitching", "fabric", "fabrics", "textile", "textiles", "wool", "woolen", "sheep", "shearing", "shear", "spin", "spinning", "spindle", "spindles", "yarn", "fiber", "fibers", "fibre", "fibres", "flax", "cotton", "hemp", "nettle", "dye", "dyes", "dyeing", "mordant", "mordants", "laundry", "bedding", "quilt", "quilts", "mattress", "mattresses", "basket", "baskets", "basketry", "net", "nets", "netting", "weave", "weaving", "loom", "knit", "knitting", "crochet", "felt", "felting", "fleece", "carding", "thread", "needle", "needles", "mend", "mending", "patch", "patches"],
+  ["thrive", "thriving", "collapse", "collapsed", "society", "societies", "survive", "survival", "prepared", "preparedness", "prepping", "prepper", "roadmap", "self-sufficient", "homestead", "homesteading", "resilience", "resilient", "sustainable", "sustainability", "priority", "priorities", "checklist", "checklists", "beginner", "beginners", "foundations"]
+];
+
+// Emergency and everyday phrases that should point at the right guide even
+// when the manuals use different words. These terms get a strong weight, but
+// never replace the exact words the user typed.
+const QUERY_PHRASE_GROUPS = [
+  { pattern: /\b(passed out|pass out|fainted|fainting|unconscious|unresponsive|blacked out)\b/, terms: ["unconscious", "unresponsive", "fainting", "recovery", "breathing", "cpr", "airway", "rescue"] },
+  { pattern: /\b(broken|break|broke|fractured|snapped|injured)\s+(arm|arms|leg|legs|wrist|ankle|bone|bones|rib|ribs|hip|shoulder|limb|limbs|finger|fingers|toe|toes)\b/, terms: ["splint", "splints", "sling", "slings", "fracture", "fractures", "broken", "bone", "bones", "swelling", "numbness", "cast", "forearm", "injury"] },
+  { pattern: /\b(concussion|head injury|head trauma|hit (on|in) the head|blow to the head)\b/, terms: ["concussion", "head", "injury", "splints", "splint", "sling", "confusion", "vomiting", "neck", "back"] },
+  { pattern: /\b(deep cut|knife cut|cut hand|hand cut|cut myself|cut my (hand|finger|arm|leg|foot)|deep wound|stab wound|glass cut)\b/, terms: ["bleeding", "wound", "wounds", "pressure", "tourniquet", "dressing", "bandage", "laceration", "trauma", "heavy"] },
+  { pattern: /\b(cut|cuts|cutting|sliced|slashed)\b.{0,25}\b(hand|hands|finger|fingers|arm|arms|leg|legs|foot|feet|head|face|deep|knife|glass)\b/, terms: ["bleeding", "wound", "wounds", "pressure", "tourniquet", "dressing", "bandage", "laceration", "trauma"] },
+  { pattern: /\b(heavy bleeding|bleeding heavily|severe bleeding|bleeding a lot|bleeding won't stop|won't stop bleeding)\b/, terms: ["bleeding", "bleed", "wound", "pressure", "tourniquet", "dressing", "trauma"] },
+  { pattern: /\b(allergic reaction|anaphylaxis|anaphylactic|severe allergy|swollen throat|throat swelling|throat closing)\b/, terms: ["anaphylaxis", "allergic", "epinephrine", "hives", "swelling", "breathing", "airway", "wounds"] },
+  { pattern: /\b(electric shock|electrocuted|electrocution|electrical shock)\b/, terms: ["burns", "burn", "electrical", "electrocution", "shock", "unconscious", "breathing", "cpr"] },
+  { pattern: /\b(electric|electrical|electrocution)\b.{0,15}\b(burn|burns|shock|injury)\b/, terms: ["burns", "burn", "electrical", "electrocution", "shock", "unconscious", "breathing", "cpr"] },
+  { pattern: /\b(stroke|face droop|arm weakness|trouble speaking|slurred speech)\b/, terms: ["stroke", "droop", "weakness", "speaking", "sudden", "face", "arm", "brain"] },
+  { pattern: /\b(baby|infant|newborn|child|kid)\b.{0,25}\b(not breathing|stopped breathing|choking|choke|lifeless|blue lips|turning blue)\b/, terms: ["cpr", "choking", "infant", "baby", "breathing", "airway", "rescue"] },
+  { pattern: /\b(latrine|outhouse|pit toilet|human waste|feces|poop)\b/, terms: ["sanitation", "latrine", "toilet", "waste", "hygiene", "soap", "disposal"] },
+  { pattern: /\b(generator fumes|fumes from (a |the )?generator|carbon monoxide|charcoal indoors|generator indoors|generator inside|generator in the house)\b/, terms: ["carbon", "monoxide", "co", "detector", "ventilation", "generator", "fumes", "poisoning"] },
+  { pattern: /\b(build|make|start|light|kindle)\b.{0,20}\b(fire|campfire|stove)\b/, terms: ["fire", "campfire", "tinder", "kindling", "ignite", "flame", "firewood", "safety", "making", "stove"] },
+  { pattern: /\b(build|building|construct|make)\b.{0,20}\b(house|home|cabin|hut|shelter|dwelling)\b/, terms: ["natural", "earthbag", "earth", "stone", "masonry", "cob", "adobe", "timber", "bamboo", "roof", "foundation", "drainage", "building", "home", "house", "shelter"] },
+  { pattern: /\b(fix|repair|patch|leaky|leaking|leak|replace)\b.{0,20}\b(roof|roofs|shingle|shingles|flashing|gutter|gutters)\b|\b(roof|roofs)\b.{0,20}\b(leak|leaks|leaky|leaking|repair|fix|patch)\b/, terms: ["roof", "leaks", "leak", "leaky", "mold", "mould", "flashing", "shingles", "gutter", "gutters", "ceiling", "attic", "window"] },
+  { pattern: /\b(store|storing|storage|keep|keeping|preserve)\b.{0,25}\b(food|meat|grain|vegetables|harvest|leftovers)\b/, terms: ["storage", "preserve", "preservation", "canning", "cellar", "root", "fridge", "spoil", "drying", "dry", "food"] }
 ];
 
 const state = {
@@ -67,6 +105,8 @@ const state = {
   manualById: new Map(),
   chunksByManual: new Map(),
   searchChunks: [],
+  keyDocFreq: new Map(),
+  chunkCount: 0,
   query: "",
   activeCategory: "all",
   searchOnly: false,
@@ -104,7 +144,7 @@ function cacheElements() {
   els.searchInput = byId("search-input");
   els.searchClear = byId("search-clear");
   els.searchSpeed = byId("search-speed");
-  els.categoryPills = byId("category-pills");
+  els.categorySelect = byId("category-select");
   els.searchMeta = byId("search-meta");
   els.searchResults = byId("search-results");
   els.searchEmpty = byId("search-empty");
@@ -208,6 +248,9 @@ function tokenize(text) {
 
 function stemToken(token) {
   let word = token;
+  // Avoid false matches: "woods" is a forest, "armed" is not an arm, and
+  // "passed" is not a pass through a mountain.
+  if (word === "woods" || word === "armed" || word === "passed") return word;
   if (word.length > 4 && word.endsWith("ies")) {
     word = `${word.slice(0, -3)}y`;
   } else if (word.length > 3 && word.endsWith("s") && !/(ss|us|is)$/.test(word)) {
@@ -259,28 +302,38 @@ function keysOverlap(a, b) {
 
 function buildQueryInfo(query) {
   const tokens = tokenize(query);
-  const seen = new Map();
-  tokens.forEach((token) => {
-    if (!seen.has(token)) seen.set(token, { term: token, weight: 1, original: true });
+  const normalized = normalizeText(query);
+  const seenSignatures = new Set();
+  const terms = [];
+  const addTerm = (term, kind) => {
+    // Singular and plural forms in a synonym group share the same key shape.
+    // Add each shape once so a word like "eye" is not counted again as "eyes".
+    const signature = Array.from(tokenKeys(term)).sort().join("|");
+    if (!signature || seenSignatures.has(signature)) return;
+    seenSignatures.add(signature);
+    terms.push({ term, kind });
+  };
+  tokens.forEach((token) => addTerm(token, "exact"));
+  QUERY_PHRASE_GROUPS.forEach((rule) => {
+    if (!rule.pattern.test(normalized)) return;
+    rule.terms.forEach((term) => addTerm(term, "intent"));
   });
   tokens.forEach((token) => {
     const keys = tokenKeys(token);
     QUERY_TERM_GROUPS.forEach((group) => {
       if (!group.some((term) => keysOverlap(tokenKeys(term), keys))) return;
-      group.forEach((term) => {
-        if (!seen.has(term)) seen.set(term, { term, weight: 0.45, original: false });
-      });
+      group.forEach((term) => addTerm(term, "related"));
     });
   });
-  const terms = Array.from(seen.values());
-  const phrase = normalizeText(query);
-  const phraseRegex = tokens.length > 1 && phrase.includes(" ")
-    ? new RegExp(`\\b${escapeRegExp(phrase)}\\b`, "i")
+  // Match content words in order with up to two words between them, so a
+  // phrase still counts inside a full question such as "how do I ...".
+  const phraseRegex = tokens.length > 1
+    ? new RegExp(`\\b${tokens.map(escapeRegExp).join("\\s+(?:[a-z0-9]+\\s+){0,2}")}\\b`, "i")
     : null;
   return {
     tokens,
     terms,
-    expansionTerms: terms.filter((entry) => !entry.original).map((entry) => entry.term),
+    expansionTerms: terms.filter((entry) => entry.kind !== "exact").map((entry) => entry.term),
     phraseRegex
   };
 }
@@ -774,11 +827,27 @@ async function loadIndex() {
       };
     });
 
+    // Count how many sections use each word. Rare words are stronger search
+    // signals than common words such as "stop", "make", or "build".
+    state.keyDocFreq = new Map();
+    state.chunkCount = state.searchChunks.length;
+    state.searchChunks.forEach((chunk) => {
+      const keys = new Set([
+        ...chunk._titleKeys,
+        ...chunk._sectionKeys,
+        ...chunk._keywordKeys,
+        ...chunk._textKeyCounts.keys()
+      ]);
+      keys.forEach((key) => {
+        state.keyDocFreq.set(key, (state.keyDocFreq.get(key) || 0) + 1);
+      });
+    });
+
     const manualCount = data.manual_count || data.manuals.length;
     els.searchInput.placeholder = `Search ${manualCount} manuals: bleeding, bleach drops, snakebite…`;
     els.footerStorage.textContent = `${manualCount} manuals · ${data.categories.length} categories`;
     els.indexError.hidden = true;
-    renderCategoryPills();
+    renderCategoryFilter();
     runSearch();
   } catch (error) {
     showIndexError(error);
@@ -793,83 +862,135 @@ function showIndexError() {
   els.searchMeta.textContent = "Manuals unavailable.";
 }
 
-function renderCategoryPills() {
-  if (!state.index) return;
-  els.categoryPills.innerHTML = "";
-  const makePill = (id, label) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "pill-btn";
-    button.dataset.category = id;
-    button.textContent = label;
-    button.setAttribute("aria-pressed", String(state.activeCategory === id));
-    els.categoryPills.appendChild(button);
+function renderCategoryFilter() {
+  if (!state.index || !els.categorySelect) return;
+  els.categorySelect.innerHTML = "";
+  const addOption = (id, label) => {
+    const option = document.createElement("option");
+    option.value = id;
+    option.textContent = label;
+    els.categorySelect.appendChild(option);
   };
-  makePill("all", `All (${state.index.manual_count || state.index.manuals.length})`);
+  addOption("all", `All manuals (${state.index.manual_count || state.index.manuals.length})`);
   state.index.categories.forEach((category) => {
-    makePill(category.id, `${category.name} (${category.guide_count})`);
+    addOption(category.id, `${category.name} (${category.guide_count})`);
   });
+  const hasActive = state.activeCategory === "all"
+    || state.index.categories.some((category) => category.id === state.activeCategory);
+  if (!hasActive) state.activeCategory = "all";
+  els.categorySelect.value = state.activeCategory;
+}
+
+function termRarity(keys) {
+  // Rarer words get a larger weight. If any form of the word is rare, use that.
+  let docFreq = state.chunkCount || 1;
+  for (const key of keys) {
+    const value = state.keyDocFreq.get(key);
+    if (typeof value === "number" && value < docFreq) docFreq = value;
+  }
+  return Math.log(1 + (state.chunkCount || 1) / (1 + docFreq));
 }
 
 function scoreChunk(chunk, queryInfo) {
   if (!queryInfo.terms.length) return { score: 0, originalHits: 0 };
-  let score = 0;
+  let exactScore = 0;
+  let intentScore = 0;
+  let relatedScore = 0;
   let originalHits = 0;
   let matchedOriginals = 0;
+  let matchedIntents = 0;
 
   for (const entry of queryInfo.terms) {
     const keys = tokenKeys(entry.term);
+    let textHits = 0;
+    for (const key of keys) textHits += chunk._textKeyCounts.get(key) || 0;
+
     let hit = 0;
     if (keysOverlap(keys, chunk._titleKeys)) hit += 6;
     if (keysOverlap(keys, chunk._sectionKeys)) hit += 3;
     if (keysOverlap(keys, chunk._keywordKeys)) hit += 2;
-
-    let textHits = 0;
-    for (const key of keys) textHits += chunk._textKeyCounts.get(key) || 0;
     if (textHits > 0) hit += Math.min(textHits, 6);
     if (!hit) continue;
+    const value = hit * termRarity(keys);
 
-    score += hit * entry.weight;
-    if (entry.original) {
+    if (entry.kind === "exact") {
+      exactScore += value;
       originalHits += 1;
       matchedOriginals += 1;
+    } else if (entry.kind === "intent") {
+      // Strong terms from a known urgent phrase. Capped so one repeated word
+      // cannot swamp the exact words the user typed.
+      intentScore += Math.min(value, 24);
+      matchedIntents += 1;
+    } else {
+      // Broad synonyms only refine the order of stronger matches.
+      relatedScore += Math.min(value, 22) * 0.35;
     }
   }
 
-  score += matchedOriginals * matchedOriginals * 2;
-  if (queryInfo.tokens.length && matchedOriginals === queryInfo.tokens.length) score += 8;
-  if (queryInfo.phraseRegex) {
-    if (queryInfo.phraseRegex.test(chunk._titleLower)) score += 8;
-    if (queryInfo.phraseRegex.test(chunk._sectionLower)) score += 4;
-    if (queryInfo.phraseRegex.test(chunk._textLower)) score += 3;
+  if (matchedOriginals) {
+    exactScore += matchedOriginals * matchedOriginals * 2;
+    if (queryInfo.tokens.length && matchedOriginals === queryInfo.tokens.length) exactScore += 8;
   }
-  return { score, originalHits };
+  if (matchedIntents) intentScore += matchedIntents * 1.5;
+
+  let phraseBonus = 0;
+  if (queryInfo.phraseRegex) {
+    if (queryInfo.phraseRegex.test(chunk._titleLower)) phraseBonus += 8;
+    if (queryInfo.phraseRegex.test(chunk._sectionLower)) phraseBonus += 4;
+    if (queryInfo.phraseRegex.test(chunk._textLower)) phraseBonus += 6;
+  }
+
+  const core = exactScore + intentScore;
+  // A section that only matches broad synonyms falls below sections with exact
+  // words or a known urgent phrase, but still answers pure synonym questions
+  // such as "hungry" when no section uses that word.
+  const score = core > 0
+    ? core + Math.min(relatedScore * 0.3, core * 0.5) + phraseBonus
+    : relatedScore * 0.5;
+  return { score, originalHits, coreHit: core > 0 };
+}
+
+function byRankValue(a, b) {
+  return (b.value - a.value) || (a.chunk._order - b.chunk._order);
 }
 
 function retrieveChunks(query, limit) {
   const max = typeof limit === "number" ? limit : 3;
   const queryInfo = buildQueryInfo(query);
   if (!queryInfo.tokens.length || !state.searchChunks.length) return [];
+
   const hits = [];
+  const coreHits = [];
   for (const chunk of state.searchChunks) {
     const result = scoreChunk(chunk, queryInfo);
-    if (result.score > 0) hits.push({ chunk, score: result.score, originalHits: result.originalHits });
+    if (result.score > 0) {
+      const hit = { chunk, value: result.score };
+      hits.push(hit);
+      if (result.coreHit) coreHits.push(hit);
+    }
   }
   if (!hits.length) return [];
 
-  // Exact-word hits keep a small edge, but strong synonym matches can still
-  // enter the top results. This keeps natural questions such as "what can I
-  // do for warmth" from being limited to chunks that contain the noun "warmth".
-  const expansionFactor = 0.85;
-  hits.forEach((hit) => {
-    hit.rankScore = hit.originalHits > 0 ? hit.score : hit.score * expansionFactor;
-  });
-  hits.sort((a, b) => {
-    return (b.rankScore - a.rankScore) || (b.originalHits - a.originalHits) || (a.chunk._order - b.chunk._order);
-  });
-  const topScore = hits[0].rankScore;
-  const selected = hits.filter((hit) => hit.rankScore >= topScore * 0.22).slice(0, max);
-  return selected.map((hit) => ({ ...hit.chunk, _score: Math.round(hit.rankScore * 10) / 10 }));
+  // Prefer sections with exact words or a known urgent phrase. Broad
+  // synonyms are used when nothing stronger exists, and still fill more
+  // sections from the top guide for the AI.
+  const candidates = coreHits.length ? coreHits : hits;
+  candidates.sort(byRankValue);
+  hits.sort(byRankValue);
+  const topScore = candidates[0].value;
+  const close = candidates.filter((hit) => hit.value >= topScore * 0.22);
+  const topManual = close[0].chunk.manual_id;
+  const pool = close.slice(0, Math.max(1, max - 2));
+  const seen = new Set(pool.map((hit) => hit.chunk.id));
+  for (const hit of hits) {
+    if (pool.length >= max) break;
+    if (hit.chunk.manual_id !== topManual || seen.has(hit.chunk.id)) continue;
+    if (hit.value < topScore * 0.08) break;
+    pool.push(hit);
+    seen.add(hit.chunk.id);
+  }
+  return pool.slice(0, max).map((hit) => ({ ...hit.chunk, _score: Math.round(hit.value * 10) / 10 }));
 }
 
 function pickTopPair(chunks) {
@@ -882,10 +1003,21 @@ function pickTopPair(chunks) {
 }
 
 function retrieveAgentChunks(query) {
-  const hits = retrieveChunks(query, 3);
+  const hits = retrieveChunks(query, 8);
   if (hits.length <= 2) return hits;
   // Two excerpts keep the CPU prompt short and answers faster on older devices.
-  return pickTopPair(hits);
+  // Prefer a second section from the top manual before an unrelated manual.
+  const top = hits[0];
+  const sameManual = hits.slice(1).filter((chunk) => chunk.manual_id === top.manual_id);
+  const actionChunk = sameManual.find((chunk) => /^do this now$/i.test(String(chunk.section || "").trim()))
+    || sameManual.find((chunk) => /\bdo this now\b/i.test(String(chunk.section || "")))
+    || sameManual[0];
+  // Put action steps first for a "what should I do" question when the top
+  // section was background or limits.
+  if (actionChunk && !/\bdo this now\b/i.test(String(top.section || ""))) {
+    return [actionChunk, top];
+  }
+  return [top, actionChunk || hits[1]];
 }
 
 function termPattern(tokens) {
@@ -998,12 +1130,24 @@ function runSearch() {
   let scored = [];
 
   if (query && tokens.length) {
+    const hits = [];
+    const coreHits = [];
     for (const chunk of state.searchChunks) {
       if (state.activeCategory !== "all" && chunk.category !== state.activeCategory) continue;
       const result = scoreChunk(chunk, queryInfo);
-      if (result.score > 0) scored.push({ chunk, score: result.score });
+      if (result.score > 0) {
+        const hit = { chunk, value: result.score };
+        hits.push(hit);
+        if (result.coreHit) coreHits.push(hit);
+      }
     }
-    scored.sort((a, b) => (b.score - a.score) || (a.chunk._order - b.chunk._order));
+    const candidates = coreHits.length ? coreHits : hits;
+    if (candidates.length) {
+      // Keep close matches only, so a weak match does not fill the list.
+      candidates.sort(byRankValue);
+      const topScore = candidates[0].value;
+      scored = candidates.filter((item) => item.value >= topScore * 0.22);
+    }
   }
   els.searchResults.innerHTML = "";
   els.indexError.hidden = true;
@@ -1015,7 +1159,7 @@ function runSearch() {
 
   if (!tokens.length) {
     els.searchEmpty.hidden = false;
-    els.searchEmpty.textContent = "Type a word to search the manuals, such as bleeding, bleach, fire, snakebite, or CPR.";
+    els.searchEmpty.textContent = "Type a word to search the manuals, such as bleeding, bleach, fire, seeds, toothache, or CPR.";
     els.searchMeta.textContent = "No searchable words in the question.";
     return;
   }
@@ -1033,7 +1177,7 @@ function runSearch() {
 
   if (!total) {
     els.searchEmpty.hidden = false;
-    els.searchEmpty.textContent = `No manual sections matched “${query}”. Try fewer or simpler words, for example “bleeding”, “bleach”, “water”, “fire”, or “CPR”.`;
+    els.searchEmpty.textContent = `No manual sections matched “${query}”. Try fewer or simpler words, for example “bleeding”, “bleach”, “water”, “seeds”, “toothache”, or “CPR”.`;
     return;
   }
 
@@ -1914,13 +2058,8 @@ function bindEvents() {
     runSearch();
   });
 
-  els.categoryPills.addEventListener("click", (event) => {
-    const button = event.target.closest("button[data-category]");
-    if (!button) return;
-    state.activeCategory = button.dataset.category;
-    els.categoryPills.querySelectorAll(".pill-btn").forEach((pill) => {
-      pill.setAttribute("aria-pressed", String(pill === button));
-    });
+  els.categorySelect.addEventListener("change", () => {
+    state.activeCategory = els.categorySelect.value;
     runSearch();
   });
 

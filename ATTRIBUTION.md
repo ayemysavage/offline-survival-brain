@@ -81,6 +81,41 @@ Traditional craft and people skills are summarized from FM 21-76, FM 21-76-1
 Child Traumatic Stress Network PFA materials, the FTC consumer scam pages,
 and general disaster-behavior research. Modern safety notes are original.
 
+## Expanded library sources (added 2026-12-21)
+
+The 81 guides added on 2026-12-21 summarize public guidance from the
+organizations below. Each guide lists its own sources in frontmatter. Unless
+a source is a U.S. government work, public domain, or openly licensed, it is
+cited, summarized, and linked only. No third-party PDFs or long excerpts were
+added to this repository.
+
+| Area | Representative sources | Use here |
+|---|---|---|
+| Start-here roadmap | FEMA Are You Ready? P-2064 (2020); U.S. Army TC 21-3 (2025); IFRC resilience guidance; WHO mental health in emergencies; FAO food security reports | Priorities, checklists, foundations of thriving, learning path |
+| Growing food | FAO Save and Grow (2011) and staple crop reports; USDA National Organic Program; USDA FSIS; Cornell, Georgia, Idaho, and North Dakota State extension services; CGIAR cassava safety notes | Garden planning, soil and compost, seeds, staples, poultry, rabbits, goats, bees, perennials |
+| Long-term health and care | WHO maternal and newborn recommendations (2025), PEN (2020), Early Essential Newborn Care, mhGAP, and PFA; UNFPA clean delivery kits (2024); MSF Essential Obstetric and Newborn Care (2025); CDC; FDA; NCCIH; SAMHSA; American Diabetes Association Standards of Care (2025); American Academy of Ophthalmology | Chronic illness, medicines, dental, eye/ear/skin, birth and newborn danger signs, elder and disability care, splints, herbal safety, home isolation |
+| Home water | WHO Drinking-water Quality Guidelines (4th ed., 2022); EPA household wells and rainwater harvesting (2013); USDA NRCS; FAO; Texas A&M AgriLife Extension; U.S. Army ATP 4-25.12; TC 4-02.3 | Wells and springs, hand pumps, rainwater, plumbing, greywater, irrigation, testing |
+| Energy, fuel, and heat | U.S. DOE Energy Saver, small wind, and anaerobic digestion guidance; EPA Burn Wise; NFPA 211; CDC CO guidance; FEMA; FAO; Practical Action; U.S. Composting Council; NREL; TC 21-3 | Firewood, charcoal, biogas, micro-hydro, small wind, passive heating and cooling, lighting, solar heat, fuel safety |
+| Building and repair | FEMA; U.S. DOE; EPA mold, lead, and asbestos guidance; USDA Forest Service; FAO; IFRC shelter publications; NFPA; Portland Cement Association; university extension | Weatherizing, leaks and mold, earth and masonry, wood and bamboo, stoves and chimneys, drainage, salvage |
+| Workshop and making | WHO hand hygiene; CDC bleach guidance (2026); OSHA; NIOSH; NFPA 51B; FAO hides and skins papers; ABANA forge safety; U.S. CPSC and American Cleaning Institute lye safety; USDA Forest Products Laboratory; Practical Action; extension guides | Soap, salt and vinegar, lime and cement, clay and kilns, blacksmithing, leather, candles, hand-tool woodworking |
+| Weather, navigation, and travel | NOAA/NWS; FEMA; USGS; CDC; EPA AirNow; U.S. Army FM 21-76 (1992) and TC 21-3 (2025); American Red Cross; National Interagency Fire Center and NWCG | Weather signs, floods, wildfire and smoke, winter storms, heat and dust, map and compass, signaling, river crossing |
+| Trade and livelihood | IFRC cash and voucher assistance; Oxfam savings groups; FAO rural finance; World Bank and IFC; NIST; ILO; Practical Action; USDA; FEMA | Barter, prices, bookkeeping, inventory, agreements, credit and scrip, storage and pests, cottage trades, measuring |
+| Learning and culture | UNESCO; UNICEF; IFLA; Library of Congress; Institute of Museum and Library Services; Internet Archive and Kiwix documentation (concept only); FEMA; American Academy of Pediatrics; NAEYC; oral-history guidance | Reading, math and science, library and backups, apprenticeships, early childhood, music and stories, local history and arts |
+| Community rules and safety | FEMA Ready.gov; WHO INSPIRE (2016), mhGAP Humanitarian Intervention Guide (2015), violence prevention and safe burial guidance; UNICEF child safeguarding and PSEA; IFRC Code of Conduct and PSEA; ICRC Forensic Unit; UNHCR; U.S. DOJ/OVC; National Sexual Violence Resource Center; CDC safe burial; SAMHSA; National Domestic Violence Hotline; restorative-justice handbooks | Neighborhood plans, nonviolent safety, fair rules and records, safeguarding, mediation and restitution, inclusion, leadership limits, death and burial |
+| Textiles and clothing | FAO; USDA and university extension; U.S. Army FM 21-76 and TC 21-3; International Wool Textile Organisation; Textile Exchange; WHO; CDC; Practical Action; public-domain needlework and basketry manuals | Fibers and spinning, natural dyes, hand-sewn clothing and shoes, laundry and pests, bedding, basketry and netting |
+
+Status notes:
+
+- U.S. Government works (FEMA, EPA, CDC, USDA, NOAA, NIST, OSHA, NIOSH) are
+  public domain or reusable under their stated terms; credit is given.
+- WHO, FAO, UNICEF, UNHCR, IFRC, Oxfam, World Bank, ILO, NREL, NFPA, and
+  other organizations retain their rights. Their materials are cited and
+  summarized only, not copied.
+- Trade association, university extension, and nonprofit materials keep their
+  own terms and are cited as references only.
+- Local laws, building codes, water rights, and health rules override any
+  summary in this library.
+
 ## License summary
 
 - Repository PWA code and original guides: MIT (see `LICENSE`).

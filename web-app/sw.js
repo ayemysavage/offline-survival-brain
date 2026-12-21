@@ -3,7 +3,7 @@
  * runtime so search and AI run without a network. Model weights are cached in
  * browser storage by Transformers.js ("osb-transformers-cache").
  */
-const VERSION = "offline-survival-v7";
+const VERSION = "offline-survival-v9";
 const SHELL_CACHE = VERSION + "-shell";
 const PRECACHE_REQUIRED = [
   "./",

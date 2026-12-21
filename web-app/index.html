@@ -65,6 +65,8 @@
             <button type="button" class="quick-btn" data-prompt="How do I stop severe bleeding?">Stop severe bleeding</button>
             <button type="button" class="quick-btn" data-prompt="How do I disinfect drinking water?">Clean drinking water</button>
             <button type="button" class="quick-btn" data-prompt="How do I do CPR on an adult?">Adult CPR</button>
+            <button type="button" class="quick-btn" data-prompt="How do I plan a survival garden for food and calories?">Grow food</button>
+            <button type="button" class="quick-btn" data-prompt="What should I do for a toothache or dental pain?">Toothache</button>
             <button type="button" class="quick-btn" data-prompt="What should I do for a snakebite?">Snakebite</button>
             <button type="button" class="quick-btn" data-prompt="Generator fumes in the house — carbon monoxide danger?">Generator fumes</button>
             <button type="button" class="quick-btn" data-prompt="How do I stay warm in wet cold conditions?">Wet cold</button>
@@ -103,8 +105,10 @@
         </div>
 
         <div class="filter-row">
-          <span class="filter-label" id="filter-label">Category</span>
-          <div id="category-pills" class="pills" role="group" aria-labelledby="filter-label"></div>
+          <label class="filter-label" for="category-select">Category</label>
+          <select id="category-select" class="category-select">
+            <option value="all">All manuals</option>
+          </select>
         </div>
 
         <div id="search-meta" class="search-meta" role="status" aria-live="polite">Loading manuals…</div>

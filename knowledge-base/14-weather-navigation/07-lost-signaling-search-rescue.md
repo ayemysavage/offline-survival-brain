@@ -1,0 +1,87 @@
+---
+title: "Lost, Signaling, and Search and Rescue"
+category: 14-weather-navigation
+updated: 2026-12-21
+confidence: high
+sources:
+  - "FEMA Ready.gov, Search and Rescue and Signaling"
+  - "U.S. Army FM 21-76, Survival Manual (1992, historical)"
+  - "U.S. Army TC 21-3, Survival (Sep 2025)"
+  - "National Association for Search and Rescue (NASAR), Public Safety Concepts"
+---
+
+# Lost, Signaling, and Search and Rescue
+
+## Danger signs
+
+- Night falling soon, or a storm closing in while you have no shelter.
+- Someone in the group is injured, very cold, very hot, or out of water.
+- You are near fast water, a cliff, a steep drop, or deep snow.
+- You keep seeing the same landmark, or the trail has vanished.
+- Your phone is almost dead, or there is no signal.
+- A search aircraft or vehicle passes without seeing you.
+
+## Do this now
+
+1. **Stop. Stop, think, observe, and plan.** Sit down, drink water, and
+   count the group. Do not keep walking in a panic. Decide whether you
+   are safer staying put or moving.
+2. **Stay put if you have a safe place.** Make yourself easy to find.
+   Choose a clearing or open spot that rescuers can see from the air
+   and from a trail. Keep the group together.
+3. **Call for help.** Use a phone to call the local emergency number if
+   you have signal. Send a short text with your location, number of
+   people, and problem. Save battery: turn on airplane mode if there is
+   no signal, lower screen brightness, and use the phone only at set times.
+4. **Signal with sound and light.** Three whistle blasts, three shouts,
+   or three flashes in a row are a distress signal. Pause, then repeat.
+   A whistle carries farther than a voice and uses less energy.
+5. **Signal with sight.** Use a signal mirror, bright cloth, or flashlight
+   to flash toward aircraft or rescuers. Hang bright items where they can
+   be seen. Build ground-to-air symbols if you have open ground: a large
+   V means need help, an X means need medical help, and an arrow shows
+   which way you are going.
+6. **Use fire carefully.** A small smoky fire in daylight and a bright
+   fire at night can attract attention, but only where fires are allowed
+   and safe. Keep it away from dry grass and trees. Never leave it
+   unattended. Do not start a signal fire if it could become a wildfire.
+7. **Make shelter and find water.** Insulate yourself from the ground,
+   block wind, and collect safe water. Treat water before drinking. Do
+   not travel at night or in bad weather unless staying put is deadly.
+8. **If you must move, mark your route.** Leave a note with date, time,
+   names, and direction. Make arrows or stone markers. Follow a safe
+   ridge, trail, or stream valley, and stay out of water and off cliffs.
+   Stop and signal as soon as you hear or see searchers.
+
+## Do not
+
+- Do not wander off in the dark or during a storm.
+- Do not split up unless someone is hurt and you need to get help, and
+  then keep at least two people together if you can.
+- Do not shout constantly. It wastes your voice and energy. Use a whistle.
+- Do not build a large fire in dry forest, brush, or high wind.
+- Do not leave your shelter or clearing without a clear, marked reason.
+- Do not drink untreated stream water just because it looks clean.
+
+## Lesser-known
+
+- **Three of anything is a distress signal.** Three blasts, three flashes,
+  or three calls in a row. Rescuers also use three to answer you.
+- **A mirror flash can be seen for miles.** Any shiny surface works:
+  a mirror, phone screen, metal cup, or foil. Flash across the search
+  area, not just at the aircraft.
+- **Ground symbols should be big.** Letters should be at least 10 ft
+  (3 m) tall with good contrast against the ground.
+- **Stay near a clearing once you hear searchers.** Moving toward every
+  sound can send you past them in dense woods.
+- **Vehicle search patterns often follow roads and trails.** Being near a
+  trail or open edge makes you easier to spot.
+- **Once rescuers find you, follow their instructions.** They may ask you
+  to stay put while they reach you.
+
+## Limits
+
+This guide does not replace trained search-and-rescue teams or wilderness
+first aid. Call local emergency services as soon as you can. In wildfire,
+flood, or extreme weather, follow official evacuation orders. Signaling
+works best when you are visible, calm, and in one place.

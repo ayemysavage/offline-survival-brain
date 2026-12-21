@@ -98,7 +98,7 @@ def resolve_category(value: str | None, title_value: str | None) -> tuple[str, s
         print("Categories:")
         for index, folder in enumerate(folders, 1):
             print(f"  {index}. {folder.name} ({read_category_title(folder)})")
-        print("  Or type a new folder name, for example: 08-weather")
+        print("  Or type a new folder name, for example: 19-transport")
         resolved = ask("Category number or folder name: ")
     if resolved.isdigit() and 1 <= int(resolved) <= len(folders):
         resolved = folders[int(resolved) - 1].name
@@ -165,7 +165,7 @@ sources:
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description="Create a new knowledge-base guide from the standard template.")
-    parser.add_argument("--category", help="category folder name, or a new folder name like 08-weather")
+    parser.add_argument("--category", help="category folder name, or a new folder name like 19-transport")
     parser.add_argument("--category-title", help="display name for a new category")
     parser.add_argument("--title", help="guide title, for example \"Water Filters\"")
     parser.add_argument("--slug", help="file name without .md (default: next number + title)")

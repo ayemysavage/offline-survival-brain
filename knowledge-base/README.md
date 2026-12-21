@@ -1,10 +1,13 @@
 # Knowledge Base
 
-This folder is a concise offline field library for the Offline Survival Brain
-PWA. Every guide is original writing. Facts come from public-domain,
-open-license, or clearly permitted official sources, plus current 2026
-updates. The repository does not copy link-only, noncommercial, or
-all-rights-reserved documents.
+This folder is a 109-guide offline field library for the Offline Survival Brain
+PWA, in 19 categories. Every guide is original writing. Facts come from
+public-domain, open-license, or clearly permitted official sources, plus
+current 2025-2026 updates. The repository does not copy link-only,
+noncommercial, or all-rights-reserved documents.
+
+Start with `00-thriving-roadmap/` if you want the big picture. The other
+categories are grouped so you can go deep on one topic at a time.
 
 > **Safety first.** These guides are for education and backup use. They do
 > not replace training, a dispatcher, a doctor, or local emergency services.
@@ -14,6 +17,7 @@ all-rights-reserved documents.
 
 | Folder | Covers |
 |---|---|
+| `00-thriving-roadmap/` | Start-here priorities, checklists, 12 foundations, one-year learning path |
 | `01-medical-tccc/` | Bleeding, airway, CPR, burns, environmental injury, wounds, austere care |
 | `02-water-sanitation/` | Disinfection, storage, sanitation, hygiene, outbreak control |
 | `03-shelter-fire-cold/` | Shelter, fire, cold/heat, carbon monoxide, urban utilities |
@@ -21,6 +25,17 @@ all-rights-reserved documents.
 | `05-radio-solar-repair/` | Radio and mesh, satellite/offline tools, solar and batteries, repair |
 | `06-tools-crafting/` | Tool kits, sharpening, knots, cordage, sewing, field crafts |
 | `07-people-community/` | Survival psychology, PFA, group decisions, conflict, mutual aid |
+| `08-grow-food/` | Garden planning, soil and compost, seeds, staple crops, chickens/rabbits, goats/milk, bees, fruit/nuts/fish |
+| `09-long-term-health/` | Chronic illness and medicines, dental, eye/ear/skin, birth/newborn, elder/disability care, splints/rehab, herbs, home infection control |
+| `10-water-at-home/` | Wells/springs/hand pumps, rainwater, plumbing/gravity systems, greywater, irrigation, water testing |
+| `11-energy-heat/` | Firewood, charcoal/briquettes, biogas, micro-hydro/wind, passive heating/cooling, lighting, solar heat, fuel safety |
+| `12-building-repair/` | Weatherizing, roof/windows/mold, earth/masonry, wood/bamboo, stoves/chimneys, site/drainage, safe salvage |
+| `13-workshop-making/` | Soap, salt/vinegar/ferments, lime/mortar, clay/pottery/kilns, blacksmithing, leather, candles, hand-tool woodworking |
+| `14-weather-navigation/` | Weather signs, floods, wildfire/smoke, winter storms, heat/drought, map/compass, lost/signaling, foot travel/river crossing |
+| `15-trade-livelihood/` | Barter/markets, bookkeeping/inventory, agreements/credit/scrip, storage/pests, cottage trades, measuring/quality |
+| `16-learning-culture/` | Reading/writing, math/science, library/backups, apprenticeships, early childhood, music/games/stories, history/arts |
+| `17-community-safety/` | Neighborhood plans, safety without weapons, fair rules/records, safeguarding, mediation, inclusion, leadership limits, death/grief/burial |
+| `18-textiles-clothing/` | Fibers/spinning, natural dyes, hand-sewn clothes/shoes, laundry/pests, bedding/quilts/mats, basketry/netting/weaving |
 
 Each folder has a `README.md` index and short topic files. Each topic file has
 YAML-style frontmatter with `title`, `category`, `updated`, `sources`, and
@@ -58,9 +73,9 @@ python3 scripts/new_guide.py
 ```
 
 It asks for a title, category, file name, and sources. Type a category number
-or a new folder name such as `08-weather`. It creates the Markdown guide with
-the correct frontmatter and template sections. For a new category, it also
-creates the folder and its `README.md`.
+or a new folder name such as `19-transport`. It creates the Markdown guide
+with the correct frontmatter and template sections. For a new category, it
+also creates the folder and its `README.md`.
 
 ### Manual steps
 
@@ -72,9 +87,9 @@ creates the folder and its `README.md`.
 3. Keep `## Danger signs` near the top with short bullet warnings. The PWA uses
    those bullets for the warning box and sends them first to the AI.
 4. Put checked facts, exact numbers, and units in the standard sections.
-5. For a new category, use a numbered folder such as `08-weather/` and add a
+5. For a new category, use a numbered folder such as `19-transport/` and add a
    `README.md` whose first line is the display name, for example
-   `# 08 — Weather and Floods`.
+   `# 19 — Transport and Logistics`.
 6. Update the category `README.md` table if you want the new guide listed
    there. The PWA does not require this table; it builds its own list from the
    guide files.
@@ -90,7 +105,8 @@ The guide is still indexed, but fix the warning before you rely on it.
 ## Source rules
 
 - Facts are checked against official or primary sources dated 2025-2026
-  where possible.
+  where possible, plus established public-domain references for timeless
+  skills.
 - Older public-domain manuals (for example FM 21-76 from 1992) are used for
   timeless skills such as knots, shelter, and fire. Modern safety guidance
   replaces old medical or rescue advice when they conflict.
@@ -103,7 +119,9 @@ The guide is still indexed, but fix the warning before you rely on it.
 
 ## Date and confidence tags
 
-- `updated: 2026-12-16` means the guide was written or reviewed on that date.
+- `updated: 2026-12-16` or `updated: 2026-12-21` means the guide was written
+  or reviewed on that date. The 2026-12-21 batch added categories 08 to 18
+  plus the start-here roadmap.
 - `confidence: high` means the core facts match multiple current official
   sources. `confidence: medium` means sources are older or vary by region.
 - Rules change. Radio frequencies, phone satellite features, battery specs,
