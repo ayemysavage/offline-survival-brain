@@ -24,6 +24,10 @@ sources:
   extension cord.
 - A generator, charcoal grill, or camp stove used indoors or in a garage.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Start with safety.** Install working smoke and carbon monoxide alarms on

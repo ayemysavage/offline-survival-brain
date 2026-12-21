@@ -27,6 +27,10 @@ sources:
   leaks, broken glass, or nails sticking out.
 - Flood-soaked, sewage-contaminated, or smoke-damaged materials.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Get permission and plan the job.** Salvage only from buildings you own
@@ -108,6 +112,7 @@ sources:
 ## Limits
 
 Asbestos and lead abatement, structural grading, and disposal of hazardous
-debris are jobs for licensed professionals and local authorities. This guide
-does not cover demolition of public buildings, bridges, or industrial sites.
-When materials are unknown, test them or leave them alone.
+debris need trained specialists and official rules. Assume no specialist
+is coming: do not disturb unknown materials, and keep people away from
+unsafe debris. This guide does not cover demolition of public buildings,
+bridges, or industrial sites. When materials are unknown, leave them alone.

@@ -26,12 +26,16 @@ sources:
   and sanitation.
 - Wildfire smoke or fire danger rising during a drought.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
-1. **Treat heat stroke first.** Call emergency services. Move the person
-   to shade and cool them fast: cold water immersion is best if it is
-   safe, or put ice packs on the neck, armpits, and groin and fan the
-   skin with cool water. Do not wait for the person to feel better.
+1. **Treat heat stroke first.** Move the person to shade and cool them
+   fast: cold water immersion is best if it is safe, or put ice packs on
+   the neck, armpits, and groin and fan the skin with cool water. Do not
+   wait for outside help or for the person to feel better.
 2. **Prevent heat illness.** Drink water often, rest in shade during the
    hottest hours, and wear loose, light clothing. Work in the cool
    morning and evening. Use a buddy system and check on older adults,
@@ -71,8 +75,9 @@ sources:
 
 ## Lesser-known
 
-- **Heat stroke is a race against time.** Cool the person while waiting
-  for help. Every minute of high body temperature increases the danger.
+- **Heat stroke is a race against time.** Cool the person at once, without
+  waiting for help. Every minute of high body temperature increases the
+  danger.
 - **Some medicines and health conditions raise heat risk.** People with
   heart, kidney, or mental health conditions and those taking some
   prescription drugs need extra care. Ask a clinician or pharmacist.
@@ -87,7 +92,9 @@ sources:
 
 ## Limits
 
-Heat stroke, severe dehydration, and breathing problems from dust need
-medical care as soon as possible. This guide does not cover livestock
-drought plans, water rights, or large-scale farm decisions. Follow local
-heat warnings, burn bans, water restrictions, and emergency orders.
+Heat stroke, severe dehydration, and breathing problems from dust are
+life-threatening. Assume no outside help is coming. Cool the person,
+rehydrate only if alert, and move away from dust and heat at once. This
+guide does not cover livestock drought plans, water rights, or
+large-scale farm decisions. Follow local heat warnings, burn bans, water
+restrictions, and emergency orders.

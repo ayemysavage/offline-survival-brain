@@ -20,6 +20,10 @@ sources:
 - Fire from a lighter used to seal synthetic rope near a tent or fuel.
 - A repair that fails while carrying a heavy load.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Pack a repair kit.** Heavy needles, nylon thread, waxed dental floss,

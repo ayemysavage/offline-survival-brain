@@ -21,6 +21,10 @@ sources:
 - A battery bank fizzing, hot, or sparking; a controller in alarm.
 - Burn marks, humming, or shocks in wiring or an inverter.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Start with water rights and permits.** In most places, stream water is regulated. Check with your local water agency before you measure, dam, or divert anything. Leave a minimum flow for fish and downstream users.
@@ -35,7 +39,7 @@ sources:
 
 ## Do not
 
-- Do not build a dam, diversion, or stream crossing without permits and engineering help.
+- Do not build a dam, diversion, or stream crossing unless the design is safe, agreed with neighbors, and legally allowed.
 - Do not take all the stream flow. Fish, wildlife, and neighbors depend on it.
 - Do not climb a tower or work on a turbine in wind or ice without training and proper gear.
 - Do not connect a turbine straight to a battery, house wiring, or the grid.
@@ -55,4 +59,4 @@ sources:
 
 ## Limits
 
-Micro-hydro and wind systems involve water law, structural towers, rotating machinery, and battery banks. Get an engineer, electrician, and local authority involved before you build. This guide does not cover utility interconnection or high-voltage work.
+Micro-hydro and wind systems involve water law, structural towers, rotating machinery, and battery banks. Assume no engineer, electrician, or inspector is coming. Use only small, proven designs that you can build and maintain safely. This guide does not cover utility interconnection or high-voltage work.

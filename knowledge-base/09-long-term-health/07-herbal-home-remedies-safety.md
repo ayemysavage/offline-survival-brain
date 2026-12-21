@@ -29,20 +29,23 @@ sources:
 - A baby, pregnant or breastfeeding person, older adult, or someone
   with kidney or liver disease feels unwell after a remedy.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Use proven basics first.** Rest, safe fluids, and comfort care
    handle many mild illnesses. For diarrhea, use ORS: 1 L safe water,
    6 level teaspoons sugar, and 1/2 level teaspoon salt. For cough in a
    child older than 1 year, honey can soothe the throat.
-2. **Get care for red flags.** Herbs do not cure serious infection,
-   heart attack, stroke, severe dehydration, or birth emergencies.
-   Delay can kill. Go for help early.
+2. **Treat red flags as emergencies.** Herbs do not cure serious
+   infection, heart attack, stroke, severe dehydration, or birth
+   emergencies. Delay can kill. Start the medical guide steps at once.
 3. **List everything you take.** Include all medicines, herbs, teas,
-   oils, and vitamins. Show the list to a pharmacist or clinician. Ask
-   about interactions with blood thinners, heart, seizure, diabetes,
-   HIV, transplant, and birth control medicines. Grapefruit and St
-   John's wort are common examples.
+   oils, and vitamins. Keep the list with you. Check interactions with
+   blood thinners, heart, seizure, diabetes, HIV, transplant, and birth
+   control medicines. Grapefruit and St John's wort are common examples.
 4. **Avoid known risky products.** Examples include ephedra (heart
    danger), comfrey and coltsfoot (liver damage), kava (liver), and
    large amounts of licorice (high blood pressure and low potassium).
@@ -87,8 +90,8 @@ sources:
   slimming or "liver" products are linked to liver injury.
 - **Allergies can start at any age.** A plant that was safe before can
   cause a severe reaction later.
-- **Activated charcoal is not a routine home cure.** Call poison control
-  or emergency services for swallowing a poison.
+- **Activated charcoal is not a routine home cure.** It is not a
+  substitute for removing the poison or getting the person to safety.
 - **Safe water matters for rinses.** Use distilled, boiled and cooled,
   or properly treated water for nasal rinses and eye washes.
 
@@ -96,6 +99,7 @@ sources:
 
 This guide does not recommend any herb as a treatment and gives no
 herb doses. It cannot cover every toxic plant or drug interaction. Local
-rules and the person's own clinician come first. If you suspect
-poisoning or an allergic reaction, call emergency services or poison
-control at once.
+rules and the person's own clinician plan matter. Assume no poison
+control line or ambulance is coming. If you suspect poisoning or an
+allergic reaction, remove the source, watch breathing, and start the
+steps above at once.

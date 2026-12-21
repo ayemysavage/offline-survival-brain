@@ -23,6 +23,10 @@ sources:
 - Fever with rash and cough; yellow eyes with dark urine; fever with
   severe belly pain or bleeding: get medical care.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Give ORS first.** Mix **1 liter of safe water + 6 level teaspoons of
@@ -36,9 +40,10 @@ sources:
 4. **Get urgent care** for severe dehydration, cholera signs, blood in
    stool, or a sick baby. ORS saves lives, but severe cases also need IV
    fluids.
-5. **Report clusters.** Tell the local clinic or health authority about
-   several cases of diarrhea, clusters of fever, or deaths. Cholera needs
-   rapid public health action.
+5. **Record clusters and act at once.** Write down every case of
+   diarrhea, fever, or death with date and household. Treat water, isolate
+   sick people, and use strict hygiene when several cases appear. Cholera
+   needs rapid action.
 6. **Treat water and food.** Boil or treat all drinking water. Cook food
    fully, peel fruit, and wash hands before eating.
 7. **Clean safely.** Wash surfaces with soap and water. For norovirus or
@@ -68,7 +73,8 @@ sources:
 - **A simple recipe comparison:** low-sugar, correct salt. Too much
   sugar worsens diarrhea; too much salt can harm.
 - **Dengue warning signs:** severe belly pain, persistent vomiting,
-  bleeding gums, sleepiness, cold clammy skin. Get care.
+  bleeding gums, sleepiness, cold clammy skin. Treat them as a danger
+  sign and give fluids only if the person is alert.
 - **Floodwater risk:** leptospirosis and other infections spread through
   wading. Avoid touching floodwater, wear waterproof boots, and wash
   after any contact.

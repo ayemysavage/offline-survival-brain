@@ -21,6 +21,10 @@ sources:
 - A food or water container made with toxic paint, pesticide, or unknown finish.
 - A net or rope loop that can trap a child, animal, or swimmer.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Pick the right material.** Willow rods are flexible and strong for baskets. Reed, cattail leaves, split bamboo, and rattan work too. For nets, use strong cotton, linen, or nettle cord. For weaving, use low-stretch yarn or string for the warp.

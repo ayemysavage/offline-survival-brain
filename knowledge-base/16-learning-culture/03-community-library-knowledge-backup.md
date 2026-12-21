@@ -30,6 +30,10 @@ sources:
 - Someone is pressured to lend a valuable item without a record, or
   private information is shared without consent. Protect it.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Start with what people have.** Ask households for books, manuals,

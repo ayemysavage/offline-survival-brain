@@ -21,6 +21,10 @@ sources:
 - Your phone is almost dead, or there is no signal.
 - A search aircraft or vehicle passes without seeing you.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Stop. Stop, think, observe, and plan.** Sit down, drink water, and
@@ -29,18 +33,19 @@ sources:
 2. **Stay put if you have a safe place.** Make yourself easy to find.
    Choose a clearing or open spot that rescuers can see from the air
    and from a trail. Keep the group together.
-3. **Call for help.** Use a phone to call the local emergency number if
-   you have signal. Send a short text with your location, number of
-   people, and problem. Save battery: turn on airplane mode if there is
-   no signal, lower screen brightness, and use the phone only at set times.
+3. **Make yourself known to people nearby.** Assume no rescue team is on
+   the way and no call will reach anyone. Use a whistle, radio, signal
+   mirror, or smoke to show where you are. Save battery: turn on airplane
+   mode if there is no signal, lower screen brightness, and use an
+   offline map only at set times.
 4. **Signal with sound and light.** Three whistle blasts, three shouts,
    or three flashes in a row are a distress signal. Pause, then repeat.
    A whistle carries farther than a voice and uses less energy.
 5. **Signal with sight.** Use a signal mirror, bright cloth, or flashlight
-   to flash toward aircraft or rescuers. Hang bright items where they can
-   be seen. Build ground-to-air symbols if you have open ground: a large
-   V means need help, an X means need medical help, and an arrow shows
-   which way you are going.
+   to flash toward any aircraft or people you see. Hang bright items where
+   they can be seen. Build ground-to-air symbols if you have open ground:
+   a large V means need help, an X means need medical help, and an arrow
+   shows which way you are going.
 6. **Use fire carefully.** A small smoky fire in daylight and a bright
    fire at night can attract attention, but only where fires are allowed
    and safe. Keep it away from dry grass and trees. Never leave it
@@ -56,8 +61,8 @@ sources:
 ## Do not
 
 - Do not wander off in the dark or during a storm.
-- Do not split up unless someone is hurt and you need to get help, and
-  then keep at least two people together if you can.
+- Do not split up unless someone is hurt and needs care, and then keep at
+  least two people together if you can.
 - Do not shout constantly. It wastes your voice and energy. Use a whistle.
 - Do not build a large fire in dry forest, brush, or high wind.
 - Do not leave your shelter or clearing without a clear, marked reason.
@@ -66,22 +71,23 @@ sources:
 ## Lesser-known
 
 - **Three of anything is a distress signal.** Three blasts, three flashes,
-  or three calls in a row. Rescuers also use three to answer you.
+  or three shouts in a row. Other people also use three to answer you.
 - **A mirror flash can be seen for miles.** Any shiny surface works:
   a mirror, phone screen, metal cup, or foil. Flash across the search
   area, not just at the aircraft.
 - **Ground symbols should be big.** Letters should be at least 10 ft
   (3 m) tall with good contrast against the ground.
-- **Stay near a clearing once you hear searchers.** Moving toward every
-  sound can send you past them in dense woods.
-- **Vehicle search patterns often follow roads and trails.** Being near a
+- **Stay near a clearing once you hear voices or engines.** Moving toward
+  every sound can send you past people in dense woods.
+- **People and vehicles often follow roads and trails.** Being near a
   trail or open edge makes you easier to spot.
-- **Once rescuers find you, follow their instructions.** They may ask you
+- **Once someone finds you, follow their instructions.** They may ask you
   to stay put while they reach you.
 
 ## Limits
 
-This guide does not replace trained search-and-rescue teams or wilderness
-first aid. Call local emergency services as soon as you can. In wildfire,
-flood, or extreme weather, follow official evacuation orders. Signaling
+This guide does not replace trained search-and-rescue skills or wilderness
+first aid. Assume no rescue team is coming and no call can reach anyone.
+Make shelter, stay visible, and signal with sound, light, or smoke. In
+wildfire, flood, or extreme weather, leave early on your own. Signaling
 works best when you are visible, calm, and in one place.

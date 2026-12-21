@@ -2,7 +2,8 @@
 
 Quick, warnings-first guides based on the 2026 TCCC Guidelines, ATP 4-02.11
 (March 2026), and the AHA 2025 guidelines. This is first aid for laypeople.
-It does not replace a dispatcher, a doctor, or hands-on training.
+It does not replace a doctor or hands-on training. Every guide assumes no
+outside help is coming, so start the steps with what you have.
 
 | File | Use for |
 |---|---|

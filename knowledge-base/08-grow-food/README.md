@@ -15,6 +15,9 @@ small livestock, keep bees, and plant food that lasts for years.
 | `06-goats-dairy-small-ruminants.md` | Goats, fencing, forage, clean milking, pasteurization, and kidding |
 | `07-bees-pollination-honey.md` | Bee basics, siting hives, Varroa control, pollination, honey, and infant safety |
 | `08-fruit-nuts-perennials-fish.md` | Fruit and nut trees, berries, easy perennials, and small fish ponds |
+| `09-plant-pests-diseases.md` | Scouting, hand removal, barriers, beneficial insects, safe soap and neem use, disease sanitation, stored harvest pests |
+| `10-crop-rotation-cover-crops-weeds.md` | Rotation by plant family, nitrogen-fixing cover crops, mulch, stale seedbed, hand weeding, cover crop seed |
+| `11-greenhouse-cold-frames-season-extension.md` | Siting, cold frames, hoop houses, salvaged glazing, venting, frost protection, snow and wind safety |
 
 **Start here**
 
@@ -33,4 +36,5 @@ small livestock, keep bees, and plant food that lasts for years.
 
 Fresh produce needs safe handling too. Use clean water, wash hands, keep
 raw meat away from vegetables, and follow tested recipes for canning,
-drying, and fermenting. For emergencies, call your local emergency number.
+drying, and fermenting. Assume no outside help is coming and keep a reserve
+of saved seed, stored food, and clean water.

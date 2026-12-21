@@ -21,6 +21,10 @@ sources:
 - A child or pet with access to matches, lighters, or candles.
 - Using a fuel lamp in a small closed room, or near oxygen or aerosol cans.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Use battery LED lights first.** Headlamps, solar lanterns, and flashlights are far safer than any flame. One good headlamp per person and a small room light cover most needs.
@@ -29,7 +33,7 @@ sources:
 4. **Make a light plan.** Put a flashlight or lantern where everyone can find it in the dark, including one near each exit and one in the emergency kit. Test lights once a month.
 5. **Use candles only as a last resort.** Put them in a sturdy, non-tip holder on a stable, heat-safe surface. Keep at least 1 ft (30 cm) clear on every side, away from drafts, children, and pets.
 6. **Trim the wick.** Cut candle wicks to about 1/4 in (6 mm) before lighting. Remove drafts and debris. A tall flame makes soot and burns faster.
-7. **Put out flames correctly.** Use a snuffer or blow gently. Do not use water on wax or oil fires. Smother a small fire with a metal lid or baking soda, and call the fire service if it spreads.
+7. **Put out flames correctly.** Use a snuffer or blow gently. Do not use water on wax or oil fires. Smother a small fire with a metal lid or baking soda, and get everyone out if it spreads.
 8. **Respect oil and kerosene lamps.** Use only the fuel the lamp is made for, such as clear lamp oil or kerosene rated for indoor lamps. Trim the wick, keep the chimney clean, and never fill a lamp while it is lit or still hot.
 9. **Ventilate and check alarms.** Fuel-burning lamps make soot and carbon monoxide. Use them only in ventilated rooms, and keep working smoke and carbon monoxide alarms.
 
@@ -55,4 +59,4 @@ sources:
 
 ## Limits
 
-Electric lights and batteries need safe charging and disposal. Fuel lamps and candles carry fire and carbon monoxide risks and need working alarms. This guide does not cover electrical repairs or large battery banks. Call the fire service for any fire that is not small and fully controlled.
+Electric lights and batteries need safe charging and disposal. Fuel lamps and candles carry fire and carbon monoxide risks and need working alarms. This guide does not cover electrical repairs or large battery banks. Get everyone out for any fire that is not small and fully controlled.

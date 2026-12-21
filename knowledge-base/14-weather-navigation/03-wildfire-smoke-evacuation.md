@@ -22,6 +22,10 @@ sources:
 - Trouble breathing, chest pain, wheezing, or severe coughing.
 - Flames near a propane tank, fuel store, or wooden fence.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Make a go bag and a plan.** Include water, snacks, medicines, phone

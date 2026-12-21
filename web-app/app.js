@@ -34,7 +34,7 @@ const QUERY_TERM_GROUPS = [
   ["breathe", "breathing", "breath", "airway", "choking", "cpr", "rescue", "respiration"],
   ["snake", "snakebite", "snakes", "bite", "bites", "bitten", "spider", "scorpion", "rabies", "animal", "animals"],
   ["power", "electricity", "electric", "solar", "battery", "batteries", "charger", "charge", "charging", "grid", "blackout"],
-  ["toilet", "latrine", "pee", "poop", "urine", "feces", "sanitation", "hygiene", "soap", "wash", "washing", "handwashing", "disposal"],
+  ["toilet", "latrine", "pee", "poop", "urine", "feces", "sanitation", "hygiene", "soap", "wash", "washing", "handwashing", "disposal", "sewage", "sewer", "blackwater"],
   ["signal", "signaling", "signalling", "sos", "radio", "communication", "communications", "help", "emergency", "evacuate", "evacuation"],
   ["baby", "babies", "infant", "infants", "child", "children", "kid", "kids", "breastfeeding", "formula", "pregnancy", "pregnant"],
   ["lost", "afraid", "scared", "stress", "panic", "anxiety", "fear", "grief", "shock", "calm"],
@@ -50,7 +50,55 @@ const QUERY_TERM_GROUPS = [
   ["school", "schools", "teach", "teaching", "teacher", "teachers", "learn", "learning", "learner", "learners", "read", "reading", "write", "writing", "math", "mathematics", "library", "libraries", "book", "books", "literacy", "apprentice", "apprenticeship", "apprenticeships", "student", "students", "lesson", "lessons", "music", "song", "songs", "singing", "sing", "story", "stories", "storytelling", "play", "art", "arts", "history", "oral", "theatre", "theater", "dance", "dancing", "paint", "painting", "drawing", "festival", "festivals", "celebrate", "celebration", "culture", "cultural"],
   ["community", "communities", "neighbor", "neighbors", "neighbour", "neighbours", "neighborhood", "neighbourhood", "rules", "meeting", "meetings", "leader", "leaders", "leadership", "corruption", "abuse", "exploitation", "safeguarding", "safety", "crime", "theft", "steal", "stealing", "police", "mediation", "mediate", "dispute", "disputes", "justice", "restitution", "newcomer", "newcomers", "refugee", "refugees", "inclusion", "inclusive", "burial", "bury", "funeral", "funerals", "death", "dead", "dying", "mourning", "mourn", "cemetery", "grave", "graves", "constitution", "bylaws", "committee", "committees", "vote", "voting", "consent", "volunteer", "volunteers"],
   ["sew", "sewing", "sewn", "stitch", "stitches", "stitching", "fabric", "fabrics", "textile", "textiles", "wool", "woolen", "sheep", "shearing", "shear", "spin", "spinning", "spindle", "spindles", "yarn", "fiber", "fibers", "fibre", "fibres", "flax", "cotton", "hemp", "nettle", "dye", "dyes", "dyeing", "mordant", "mordants", "laundry", "bedding", "quilt", "quilts", "mattress", "mattresses", "basket", "baskets", "basketry", "net", "nets", "netting", "weave", "weaving", "loom", "knit", "knitting", "crochet", "felt", "felting", "fleece", "carding", "thread", "needle", "needles", "mend", "mending", "patch", "patches"],
-  ["thrive", "thriving", "collapse", "collapsed", "society", "societies", "survive", "survival", "prepared", "preparedness", "prepping", "prepper", "roadmap", "self-sufficient", "homestead", "homesteading", "resilience", "resilient", "sustainable", "sustainability", "priority", "priorities", "checklist", "checklists", "beginner", "beginners", "foundations"]
+  ["thrive", "thriving", "collapse", "collapsed", "society", "societies", "survive", "survival", "prepared", "preparedness", "prepping", "prepper", "roadmap", "self-sufficient", "homestead", "homesteading", "resilience", "resilient", "sustainable", "sustainability", "priority", "priorities", "checklist", "checklists", "beginner", "beginners", "foundations"],
+  // Expansion terms: disaster, transport, animals, family, governance, materials, water, food, plants.
+  ["earthquake", "earthquakes", "tsunami", "tsunamis", "landslide", "landslides", "mudslide", "tremor", "tremors", "seismic", "aftershock", "aftershocks", "drop", "cover", "hold", "slope"],
+  ["hurricane", "hurricanes", "typhoon", "typhoons", "cyclone", "cyclones", "tornado", "tornadoes", "windstorm", "windstorms", "gale", "storm", "storms", "evacuate", "evacuation", "basement", "wind"],
+  ["chemical", "chemicals", "spill", "leak", "hazmat", "hazardous", "radiation", "radioactive", "nuclear", "fallout", "shelter", "seal", "ventilation", "decontamination", "evacuation"],
+  ["firefighting", "firefighter", "firefighters", "brigade", "wildfire", "brush", "hose", "extinguisher", "bucket", "firebreak", "fireline", "hydrant"],
+  ["rescue", "sar", "missing", "search", "rubble", "collapse", "collapsed", "trapped", "grid", "marking", "extraction", "litter", "carry"],
+  ["pandemic", "epidemic", "outbreak", "quarantine", "isolation", "isolate", "mask", "masks", "ventilation", "contact", "tracing", "sick", "beds", "mass"],
+  ["bicycle", "bicycles", "bike", "bikes", "cart", "carts", "wheelbarrow", "wheel", "wheels", "tire", "tyre", "tires", "tyres", "tube", "puncture", "spoke", "spokes", "chain", "brake", "brakes", "axle", "bearing", "bearings"],
+  ["pack", "mule", "mules", "donkey", "donkeys", "horse", "horses", "saddle", "saddlebag", "harness", "pannier", "sledge", "sled", "sledges"],
+  ["boat", "boats", "raft", "rafts", "ferry", "ferries", "canoe", "dugout", "coracle", "buoyancy", "paddle", "pole", "outboard", "lifejacket", "crossing"],
+  ["road", "roads", "bridge", "bridges", "culvert", "culverts", "ford", "fords", "track", "tracks", "gravel", "drainage", "rut", "ruts", "pothole", "potholes", "washout"],
+  ["cellar", "cellars", "icebox", "icehouse", "evaporative", "cooler", "coolers", "zeer", "refrigerator", "refrigeration", "ferment", "temperature", "thermometer"],
+  ["courier", "couriers", "post", "mail", "letter", "letters", "package", "packages", "waybill", "route", "routes", "handoff", "message", "messages", "runner", "runners"],
+  ["fuel", "fuels", "diesel", "petrol", "gasoline", "kerosene", "lubricant", "lubricants", "oil", "oils", "grease", "biodiesel", "woodgas", "siphon", "jerrycan", "jerrycans"],
+  ["livestock", "veterinary", "vet", "cattle", "cow", "cows", "goat", "goats", "sheep", "pig", "pigs", "poultry", "chicken", "chickens", "rabbit", "rabbits", "disease", "diseases", "vaccine", "vaccines", "zoonosis", "zoonoses"],
+  ["veterinary", "vet", "kit", "medicine", "medicines", "dose", "doses", "wound", "wounds", "isolation", "isolate", "manure", "cull", "culling"],
+  ["feed", "feeds", "fodder", "silage", "hay", "straw", "forage", "grain", "grains", "ration", "rations", "mineral", "minerals", "mold", "mould", "mycotoxin"],
+  ["breeding", "breed", "breeds", "mating", "gestation", "pregnancy", "birth", "births", "kidding", "lambing", "farrowing", "calving", "colostrum", "young", "stock", "weaning"],
+  ["draft", "working", "ox", "oxen", "plow", "plough", "wagon", "training", "hoof", "hooves", "welfare"],
+  ["fish", "fishes", "pond", "ponds", "aquaculture", "tilapia", "carp", "catfish", "stocking", "fingerlings", "oxygen", "aeration", "harvest", "fishing"],
+  ["dog", "dogs", "puppy", "puppies", "guardian", "guard", "sheepdog", "training", "rabies", "companion"],
+  ["child", "children", "kid", "kids", "infant", "infants", "baby", "babies", "fever", "diarrhea", "diarrhoea", "vomiting", "cough", "pneumonia", "malaria", "malnutrition", "oral", "rehydration", "ors", "zinc", "immunization", "vaccination", "growth"],
+  ["contraception", "contraceptive", "family", "planning", "birth", "control", "condom", "condoms", "pill", "pills", "implant", "iud", "sti", "stis", "std", "stds", "sexually", "transmitted", "reproductive", "menstrual", "period", "periods", "pregnancy"],
+  ["miscarriage", "miscarriages", "pregnancy", "loss", "stillbirth", "bleeding", "cramping", "grief", "grieving", "memorial", "burial", "support"],
+  ["mental", "health", "depression", "depressed", "anxiety", "panic", "trauma", "ptsd", "suicide", "suicidal", "self", "harm", "counseling", "counselling", "sleep", "stress", "coping", "safety", "plan"],
+  ["addiction", "addicted", "alcohol", "drinking", "withdrawal", "detox", "drug", "drugs", "substance", "opioid", "opioids", "smoking", "tobacco", "relapse", "recovery"],
+  ["palliative", "hospice", "end", "life", "dying", "death", "comfort", "pain", "relief", "family", "terminal", "mouth"],
+  ["land", "property", "inheritance", "deed", "deeds", "title", "titles", "ownership", "boundary", "boundaries", "survey", "map", "record", "records", "will", "wills", "widow", "widows", "tenure"],
+  ["treasury", "fund", "funds", "budget", "fees", "tax", "taxes", "receipt", "receipts", "ledger", "audit", "audits", "fraud", "public", "money", "community", "accounting", "signers"],
+  ["cooperative", "cooperatives", "coop", "coops", "co-op", "shared", "tools", "machines", "equipment", "member", "members", "membership", "maintenance", "rules", "share"],
+  ["money", "cash", "savings", "bank", "banks", "banking", "claim", "claims", "currency", "inflation", "credit", "debt", "insurance", "barter", "scrip"],
+  ["vital", "records", "birth", "births", "death", "deaths", "marriage", "register", "registry", "certificate", "certificates", "public", "health", "vaccination", "vaccinations", "privacy", "reporting"],
+  ["outside", "agencies", "agency", "aid", "donor", "donors", "ngo", "ngos", "government", "independence", "agreement", "agreements", "distribution", "transparency", "dependency"],
+  ["glass", "glassmaking", "windows", "window", "pane", "panes", "glazing", "bottle", "bottles", "annealing", "kiln", "silica", "sand"],
+  ["glue", "glues", "adhesive", "adhesives", "hide", "bone", "casein", "resin", "paste", "clamp", "clamps", "bond", "bonding"],
+  ["paint", "paints", "pigment", "pigments", "varnish", "varnishes", "limewash", "linseed", "tar", "pitch", "wood", "finish", "finishes", "lead", "colors", "colours"],
+  ["paper", "papermaking", "rag", "rags", "fiber", "fibres", "fibers", "screen", "sizing", "press", "ink", "inks", "charcoal", "slate", "chalk", "writing"],
+  ["printing", "print", "woodblock", "type", "typeset", "bookbinding", "book", "books", "binding", "bind", "copy", "copying", "carbon", "stencil", "archive", "archives"],
+  ["media", "literacy", "civics", "rumor", "rumour", "rumors", "rumours", "misinformation", "disinformation", "propaganda", "fake", "news", "verify", "verification", "source", "sources", "notice", "bulletin"],
+  ["milling", "mill", "mills", "grind", "grinding", "flour", "bread", "baking", "bake", "flatbread", "sourdough", "dough", "oven", "cooking", "staples"],
+  ["dairy", "milk", "cheese", "yogurt", "yoghurt", "butter", "pasteurize", "pasteurization", "meat", "smoking", "smoke", "salting", "curing", "drying", "canning", "preserve", "preserving", "spoilage"],
+  ["plant", "plants", "pest", "pests", "aphid", "aphids", "blight", "mildew", "wilt", "rot", "insect", "insects", "bug", "bugs", "neem", "soap", "spray", "scouting", "resistant"],
+  ["rotation", "cover", "crops", "green", "weed", "weeds", "weeding", "mulch", "mulching", "seeds", "seedbed", "allelopathy", "legume", "legumes", "nitrogen"],
+  ["greenhouse", "greenhouses", "frame", "frames", "hoop", "polytunnel", "frost", "season", "extension", "ventilation", "shade", "hardening", "seedlings"],
+  ["community", "village", "water", "system", "systems", "committee", "shared", "well", "spring", "tank", "tanks", "distribution", "chlorination", "pump", "pumps", "spare", "parts", "fair"],
+  ["dam", "dams", "pond", "ponds", "reservoir", "reservoirs", "check", "spillway", "catchment", "earth", "seepage", "sediment", "livestock", "fish", "safety", "downstream"],
+  ["desalination", "desalinate", "seawater", "saltwater", "salt", "solar", "still", "stills", "distillation", "distill", "reverse", "osmosis", "membrane", "brine", "coastal", "coast"]
+
 ];
 
 // Emergency and everyday phrases that should point at the right guide even
@@ -68,12 +116,112 @@ const QUERY_PHRASE_GROUPS = [
   { pattern: /\b(electric|electrical|electrocution)\b.{0,15}\b(burn|burns|shock|injury)\b/, terms: ["burns", "burn", "electrical", "electrocution", "shock", "unconscious", "breathing", "cpr"] },
   { pattern: /\b(stroke|face droop|arm weakness|trouble speaking|slurred speech)\b/, terms: ["stroke", "droop", "weakness", "speaking", "sudden", "face", "arm", "brain"] },
   { pattern: /\b(baby|infant|newborn|child|kid)\b.{0,25}\b(not breathing|stopped breathing|choking|choke|lifeless|blue lips|turning blue)\b/, terms: ["cpr", "choking", "infant", "baby", "breathing", "airway", "rescue"] },
-  { pattern: /\b(latrine|outhouse|pit toilet|human waste|feces|poop)\b/, terms: ["sanitation", "latrine", "toilet", "waste", "hygiene", "soap", "disposal"] },
+  { pattern: /\b(latrine|latrines|outhouse|pit toilet|toilet|toilets|human waste|feces|poop|sewage|sewer|sewers|blackwater|handwashing)\b/, terms: ["sanitation", "latrine", "toilet", "waste", "hygiene", "soap", "disposal", "sewage", "composting"] },
   { pattern: /\b(generator fumes|fumes from (a |the )?generator|carbon monoxide|charcoal indoors|generator indoors|generator inside|generator in the house)\b/, terms: ["carbon", "monoxide", "co", "detector", "ventilation", "generator", "fumes", "poisoning"] },
   { pattern: /\b(build|make|start|light|kindle)\b.{0,20}\b(fire|campfire|stove)\b/, terms: ["fire", "campfire", "tinder", "kindling", "ignite", "flame", "firewood", "safety", "making", "stove"] },
   { pattern: /\b(build|building|construct|make)\b.{0,20}\b(house|home|cabin|hut|shelter|dwelling)\b/, terms: ["natural", "earthbag", "earth", "stone", "masonry", "cob", "adobe", "timber", "bamboo", "roof", "foundation", "drainage", "building", "home", "house", "shelter"] },
   { pattern: /\b(fix|repair|patch|leaky|leaking|leak|replace)\b.{0,20}\b(roof|roofs|shingle|shingles|flashing|gutter|gutters)\b|\b(roof|roofs)\b.{0,20}\b(leak|leaks|leaky|leaking|repair|fix|patch)\b/, terms: ["roof", "leaks", "leak", "leaky", "mold", "mould", "flashing", "shingles", "gutter", "gutters", "ceiling", "attic", "window"] },
-  { pattern: /\b(store|storing|storage|keep|keeping|preserve)\b.{0,25}\b(food|meat|grain|vegetables|harvest|leftovers)\b/, terms: ["storage", "preserve", "preservation", "canning", "cellar", "root", "fridge", "spoil", "drying", "dry", "food"] }
+  { pattern: /\b(store|storing|storage|keep|keeping|preserve)\b.{0,25}\b(food|meat|grain|vegetables|harvest|leftovers)\b/, terms: ["storage", "preserve", "preservation", "canning", "fridge", "spoil", "drying", "dry", "food"] },
+  { pattern: /\b(earthquake|earthquakes|tremor|tremors|tsunami|tsunamis|landslide|landslides|mudslide|mudslides)\b/, terms: ["earthquake", "tsunami", "landslide", "drop", "cover", "hold", "evacuation", "slope"] },
+  { pattern: /\b(hurricane|typhoon|cyclone|tornado|tornadoes|windstorm|high winds|severe storm)\b/, terms: ["hurricane", "typhoon", "tornado", "windstorm", "storm", "shelter", "evacuation"] },
+  { pattern: /\b(chemical spill|chemical leak|chemical cloud|radiation|radioactive|nuclear|fallout|hazmat|hazardous material|hazardous materials|gas leak|chlorine gas)\b/, terms: ["chemical", "radiation", "hazmat", "spill", "shelter", "ventilation", "evacuation"] },
+  { pattern: /\b(house fire|building fire|fire spreads|stop a fire|fire brigade|community firefighting|firefighting|wildfire coming)\b/, terms: ["firefighting", "brigade", "wildfire", "hose", "extinguisher", "firebreak", "community"] },
+  { pattern: /\b(search and rescue|rescue team|missing person|missing child|collapsed building|building collapse|trapped in rubble|rubble rescue)\b/, terms: ["rescue", "search", "rubble", "collapse", "grid", "marking", "team"] },
+  { pattern: /\b(pandemic|epidemic|outbreak response|community quarantine|isolate sick|mass quarantine)\b/, terms: ["pandemic", "epidemic", "outbreak", "quarantine", "isolation", "mask", "ventilation"] },
+  { pattern: /\b(root cellar|cold storage|ice house|keep food cold|evaporative cooler|zeer pot|refrigerator without power|food without fridge)\b/, terms: ["root", "cellar", "cold", "storage", "ice", "evaporative", "cooler", "temperature"] },
+  { pattern: /\b(flat tire|fix a bike|repair a bike|bicycle repair|cart repair|wheelbarrow|wheel bearing|broken spoke)\b/, terms: ["bicycle", "bike", "cart", "tire", "tube", "spoke", "brake", "axle", "bearing", "repair"] },
+  { pattern: /\b(build a raft|make a raft|raft|boat|ferry|canoe|dugout boat)\b/, terms: ["boat", "raft", "ferry", "canoe", "buoyancy", "paddle", "pole", "crossing"] },
+  { pattern: /\b(load a pack animal|pack animal|pack mule|donkey|harness|sledge|sled)\b/, terms: ["pack", "animal", "mule", "donkey", "harness", "saddle", "load", "sledge"] },
+  { pattern: /\b(fix a road|repair road|small bridge|bridge repair|ford|culvert|washed out road)\b/, terms: ["road", "bridge", "culvert", "ford", "drainage", "washout", "track"] },
+  { pattern: /\b(store fuel|fuel storage|diesel|petrol|gasoline|kerosene|lubricating oil|biodiesel)\b/, terms: ["fuel", "diesel", "petrol", "gasoline", "kerosene", "lubricant", "oil", "storage", "safety"] },
+  { pattern: /\b(sick animal|animal sick|livestock health|vet kit|animal disease|animal medicine|livestock disease)\b/, terms: ["livestock", "health", "veterinary", "vet", "kit", "disease", "isolation", "signs"] },
+  { pattern: /\b(animal feed|livestock feed|fodder|silage|hay for animals|feed animals)\b/, terms: ["feed", "fodder", "silage", "hay", "forage", "ration", "animals"] },
+  { pattern: /\b(breeding animals|animal birth|goat kidding|lambing|calving|farrowing|young stock|colostrum)\b/, terms: ["breeding", "birth", "kidding", "lambing", "calving", "colostrum", "young", "stock"] },
+  { pattern: /\b(draft animal|working animal|draft horse|ox team|plow with oxen|working ox)\b/, terms: ["draft", "working", "ox", "oxen", "horse", "harness", "plow", "training"] },
+  { pattern: /\b(fish pond|fish ponds|aquaculture|raise fish|fish farming|tilapia pond)\b/, terms: ["fish", "pond", "aquaculture", "tilapia", "stocking", "oxygen", "harvest"] },
+  { pattern: /\b(working dog|guard dog|livestock guardian|guardian dog|sheepdog)\b/, terms: ["dog", "dogs", "working", "guardian", "livestock", "training", "rabies"] },
+  { pattern: /\b(child|baby|infant|kid)\b.{0,25}\b(fever|sick|diarrhea|diarrhoea|vomiting|cough|not eating|malnutrition)\b/, terms: ["child", "children", "fever", "diarrhea", "vomiting", "cough", "oral", "rehydration", "illness", "danger"] },
+  { pattern: /\b(contraception|birth control|family planning|condom|condoms|sti|stis|std|sexually transmitted|reproductive health|menstrual|period supplies)\b/, terms: ["reproductive", "health", "contraception", "family", "planning", "sti", "condom", "menstrual", "period"] },
+  { pattern: /\b(miscarriage|pregnancy loss|lost the baby|stillbirth|bleeding in pregnancy)\b/, terms: ["miscarriage", "pregnancy", "loss", "bleeding", "grief", "support", "warning"] },
+  { pattern: /\b(depressed|depression|anxiety|panic attack|ptsd|trauma|suicide|suicidal|kill myself|self harm|mental health)\b/, terms: ["mental", "health", "depression", "trauma", "suicide", "safety", "support", "grief"] },
+  { pattern: /\b(addiction|addicted|alcohol withdrawal|withdrawal|detox|substance use|drug abuse|drinking too much)\b/, terms: ["addiction", "alcohol", "withdrawal", "substance", "recovery", "support", "safety"] },
+  { pattern: /\b(palliative|hospice|end of life|dying at home|comfort care|terminal illness)\b/, terms: ["palliative", "hospice", "end", "life", "dying", "comfort", "care", "pain", "grief"] },
+  { pattern: /\b(land record|land records|deed|title deed|property record|property records|inheritance|who owns the land|land boundary|land boundaries)\b/, terms: ["land", "property", "inheritance", "deed", "title", "ownership", "boundary", "records"] },
+  { pattern: /\b(community treasury|public money|community money|community fund|community budget|treasury|fees and budget)\b/, terms: ["treasury", "fund", "budget", "fees", "receipts", "ledger", "audit", "public", "money"] },
+  { pattern: /\b(cooperative|cooperatives|co-op|coop|shared tools|tool library|shared machine|shared equipment)\b/, terms: ["cooperative", "shared", "tools", "machines", "members", "rules", "maintenance"] },
+  { pattern: /\b(bank closed|banks fail|savings|banking|claim|claims|currency fails|money fails|hyperinflation|cash savings)\b/, terms: ["money", "cash", "savings", "bank", "banking", "claim", "records", "barter"] },
+  { pattern: /\b(vital records|birth certificate|death certificate|community register|public health records|births and deaths register)\b/, terms: ["vital", "records", "birth", "death", "register", "certificate", "privacy"] },
+  { pattern: /\b(outside agencies|aid agency|aid agencies|ngo|ngos|donor|donors|work with aid|without depending)\b/, terms: ["outside", "agencies", "aid", "donor", "agreement", "independence", "transparency"] },
+  { pattern: /\b(glass|glassmaking|window glass|window pane|cut a bottle|bottle glass|glazing)\b/, terms: ["glass", "glassmaking", "window", "pane", "glazing", "bottle", "annealing", "kiln"] },
+  { pattern: /\b(glue|glues|adhesive|adhesives|hide glue|casein glue|flour paste|make glue)\b/, terms: ["glue", "adhesive", "hide", "casein", "resin", "paste", "clamp", "bond"] },
+  { pattern: /\b(paint|paints|pigment|pigments|varnish|varnishes|limewash|linseed oil|wood tar|wood finish|whitewash)\b/, terms: ["paint", "pigment", "varnish", "limewash", "linseed", "tar", "finish", "wood"] },
+  { pattern: /\b(paper|papermaking|paper making|make paper|rag paper|handmade paper|writing ink|make ink)\b/, terms: ["paper", "papermaking", "rag", "pulp", "screen", "mold", "deckle", "sizing", "press", "ink", "writing"] },
+  { pattern: /\b(printing|printing press|woodblock printing|printing without power|print a book|bookbinding|bind a book|copying without power)\b/, terms: ["printing", "print", "press", "woodblock", "bookbinding", "binding", "copying", "books", "archives"] },
+  { pattern: /\b(rumor|rumour|rumors|rumours|fake news|misinformation|disinformation|propaganda|media literacy|verify a claim|check a source|civics)\b/, terms: ["media", "literacy", "rumor", "verify", "sources", "notice", "misinformation", "civics"] },
+  { pattern: /\b(mill grain|grinding grain|hand mill|flour|bread|bake bread|baking|flatbread|sourdough|grind corn)\b/, terms: ["milling", "mill", "grind", "flour", "grain", "bread", "baking", "flatbread", "oven"] },
+  { pattern: /\b(cheese|yogurt|yoghurt|butter|make cheese|smoke meat|smoking fish|salt meat|cure meat|dried fish|preserve meat|preserve fish|dairy without fridge)\b/, terms: ["dairy", "milk", "cheese", "yogurt", "butter", "meat", "fish", "smoking", "salting", "curing", "drying", "preservation"] },
+  { pattern: /\b(plant pests|plant disease|plant diseases|aphids|blight|powdery mildew|tomato blight|crop disease|bugs on plants|neem spray|stored grain pests)\b/, terms: ["plant", "pests", "disease", "aphids", "blight", "mildew", "scouting", "neem", "sanitation"] },
+  { pattern: /\b(crop rotation|cover crop|cover crops|green manure|weed control|weeds|weeding|stale seedbed|mulching)\b/, terms: ["rotation", "cover", "crops", "green", "manure", "weed", "weeds", "mulch", "legume", "nitrogen"] },
+  { pattern: /\b(greenhouse|greenhouses|cold frame|cold frames|hoop house|polytunnel|season extension|frost protection|start seedlings)\b/, terms: ["greenhouse", "cold", "frame", "hoop", "frost", "season", "extension", "ventilation", "seedlings"] },
+  { pattern: /\b(community water|village water|water committee|shared well|community water system|village water system)\b/, terms: ["community", "village", "water", "system", "committee", "shared", "well", "tank", "distribution", "rules"] },
+  { pattern: /\b(small dam|dams|reservoir|reservoirs|farm pond|earth pond|check dam|spillway|desalination|seawater|salt water|solar still|reverse osmosis)\b/, terms: ["dam", "pond", "reservoir", "spillway", "catchment", "desalination", "seawater", "solar", "still", "reverse", "osmosis"] },
+  { pattern: /\b(backup stove|cook without power|cook without electricity|camp stove|haybox)\b/, terms: ["stove", "stoves", "cooking", "fuel", "field", "crafts", "haybox", "safety"] },
+  { pattern: /\b(wet cold|cold and wet|freezing cold|cold weather|winter storm|winter storms)\b/, terms: ["wet", "cold", "hypothermia", "winter", "storms", "exposure", "warm", "shelter", "dry"] },
+  { pattern: /\b(household plan|family plan|household emergency plan|one page plan|plan template)\b/, terms: ["household", "plan", "template", "meeting", "roles", "supplies", "records"] },
+  { pattern: /\b(practice checklist|checklist|drills|start here|first week|first month|first year)\b/, terms: ["practice", "checklist", "drills", "today", "week", "month", "year", "roadmap"] }
+];
+
+
+const START_STORAGE_KEY = "osb.startChecklist.v1";
+const START_STAGES = [
+  {
+    id: "today",
+    title: "Today",
+    subtitle: "First hours",
+    tasks: [
+      { id: "today-1", text: "Stop severe bleeding and practice CPR compressions.", search: "severe bleeding CPR" },
+      { id: "today-2", text: "Make water safe: boil 1 minute at a rolling boil (3 minutes above 2,000 m / 6,500 ft).", search: "water disinfection" },
+      { id: "today-3", text: "Check every person in the home: children, older adults, pregnant people, and anyone with a disability.", search: "vulnerable people mutual aid" },
+      { id: "today-4", text: "Set up a safe toilet and handwashing place away from water and food.", search: "sanitation hygiene" },
+      { id: "today-5", text: "Write or update the one-page household plan.", search: "household plan template one page" }
+    ]
+  },
+  {
+    id: "week",
+    title: "First week",
+    subtitle: "Cover the basics",
+    tasks: [
+      { id: "week-1", text: "Hold a 30-minute household and neighbor meeting. Give everyone a role and a backup.", search: "neighborhood emergency plan" },
+      { id: "week-2", text: "Cook one full meal outdoors on your backup stove or fire.", search: "field crafts stoves" },
+      { id: "week-3", text: "Run a first-aid drill: bleeding, choking, CPR, and recovery position.", search: "CPR choking recovery position" },
+      { id: "week-4", text: "Treat and store one full day of water in clean, covered containers.", search: "water storage supply" },
+      { id: "week-5", text: "Write your meeting routes on a paper map and test your radio.", search: "map compass radio" }
+    ]
+  },
+  {
+    id: "month",
+    title: "First month",
+    subtitle: "Build daily systems",
+    tasks: [
+      { id: "month-1", text: "Build or improve one water source: rain catchment, protected well, or safe storage.", search: "rainwater harvesting" },
+      { id: "month-2", text: "Fix drafts, leaks, or a dangerous stove.", search: "weatherize roof leak stove" },
+      { id: "month-3", text: "Start compost and plant fast-growing food and staple seed.", search: "compost garden calories" },
+      { id: "month-4", text: "Set up a cold box, evaporative cooler, or root storage plan.", search: "root cellar cold storage" },
+      { id: "month-5", text: "Learn one skill from a neighbor and teach one skill back.", search: "apprenticeships skill teaching" }
+    ]
+  },
+  {
+    id: "year",
+    title: "First year",
+    subtitle: "Thrive and teach",
+    tasks: [
+      { id: "year-1", text: "Grow and eat one staple crop you planted yourself, and save its seed.", search: "staple crops saving seed" },
+      { id: "year-2", text: "Check animal health, feed, and water with a local keeper.", search: "livestock health vet kit" },
+      { id: "year-3", text: "Practice your disaster plan for the hazard where you live.", search: "earthquake hurricane chemical disaster" },
+      { id: "year-4", text: "Write land, property, and inheritance records or community rules.", search: "land property inheritance records" },
+      { id: "year-5", text: "Start or join a library, seed bank, or tool cooperative. Teach someone to read or do a task.", search: "community library cooperatives shared tools" }
+    ]
+  }
 ];
 
 const state = {
@@ -85,6 +233,7 @@ const state = {
   chunkCount: 0,
   query: "",
   activeCategory: "all",
+  checklist: {},
   lastFocused: null
 };
 
@@ -98,6 +247,11 @@ function cacheElements() {
   els.banner = byId("banner");
   els.bannerText = byId("banner-text");
   els.bannerClose = byId("banner-close");
+  els.startPanel = byId("start-panel");
+  els.startProgress = byId("start-progress");
+  els.startStages = byId("start-stages");
+  els.startPrint = byId("start-print");
+  els.startReset = byId("start-reset");
   els.searchInput = byId("search-input");
   els.searchClear = byId("search-clear");
   els.categorySelect = byId("category-select");
@@ -112,6 +266,7 @@ function cacheElements() {
   els.manualModalTitle = byId("manual-modal-title");
   els.manualModalMeta = byId("manual-modal-meta");
   els.manualModalClose = byId("manual-modal-close");
+  els.manualModalPrint = byId("manual-modal-print");
   els.manualModalWarnings = byId("manual-modal-warnings");
   els.manualModalContent = byId("manual-modal-content");
   els.srAnnounce = byId("sr-announce");
@@ -248,6 +403,93 @@ function buildQueryInfo(query) {
     expansionTerms: terms.filter((entry) => entry.kind !== "exact").map((entry) => entry.term),
     phraseRegex
   };
+}
+
+
+/* ---------- Start here checklist ---------- */
+
+function loadChecklist() {
+  try {
+    const raw = window.localStorage.getItem(START_STORAGE_KEY);
+    const saved = raw ? JSON.parse(raw) : {};
+    state.checklist = saved && typeof saved === "object" ? saved : {};
+  } catch (error) {
+    state.checklist = {};
+  }
+}
+
+function saveChecklist() {
+  try {
+    window.localStorage.setItem(START_STORAGE_KEY, JSON.stringify(state.checklist));
+  } catch (error) {
+    // Progress saving is best-effort and stays on this device only.
+  }
+}
+
+function renderStartChecklist() {
+  if (!els.startStages) return;
+  els.startStages.innerHTML = "";
+  const fragment = document.createDocumentFragment();
+  START_STAGES.forEach((stage) => {
+    const card = document.createElement("article");
+    card.className = "stage-card";
+    const heading = document.createElement("h3");
+    const title = document.createElement("span");
+    title.textContent = stage.title;
+    const count = document.createElement("span");
+    count.className = "stage-count";
+    count.dataset.stageCount = stage.id;
+    heading.append(title, count);
+    const list = document.createElement("ul");
+    list.className = "check-list";
+    stage.tasks.forEach((task) => {
+      const item = document.createElement("li");
+      item.className = "check-item";
+      const label = document.createElement("label");
+      const input = document.createElement("input");
+      input.type = "checkbox";
+      input.dataset.taskId = task.id;
+      input.checked = Boolean(state.checklist[task.id]);
+      const text = document.createElement("span");
+      text.textContent = task.text;
+      label.append(input, text);
+      const find = document.createElement("button");
+      find.type = "button";
+      find.className = "find-btn";
+      find.dataset.prompt = task.search;
+      find.textContent = "Find guide";
+      item.append(label, find);
+      list.appendChild(item);
+    });
+    card.append(heading, list);
+    fragment.appendChild(card);
+  });
+  els.startStages.appendChild(fragment);
+  updateChecklistProgress();
+}
+
+function updateChecklistProgress() {
+  let total = 0;
+  let done = 0;
+  START_STAGES.forEach((stage) => {
+    const stageDone = stage.tasks.filter((task) => state.checklist[task.id]).length;
+    total += stage.tasks.length;
+    done += stageDone;
+    const counter = els.startStages.querySelector(`[data-stage-count="${stage.id}"]`);
+    if (counter) counter.textContent = `${stageDone}/${stage.tasks.length}`;
+  });
+  if (els.startProgress) els.startProgress.textContent = `${done} of ${total} practiced`;
+}
+
+function printSheet(mode) {
+  if (mode === "start" && els.startPanel) els.startPanel.scrollIntoView({ block: "start" });
+  document.body.classList.add(`printing-${mode}`);
+  const cleanup = () => {
+    document.body.classList.remove("printing-start", "printing-guide");
+  };
+  window.addEventListener("afterprint", cleanup, { once: true });
+  window.print();
+  window.setTimeout(cleanup, 30000);
 }
 
 /* ---------- Banner ---------- */
@@ -841,6 +1083,20 @@ function cleanOldAiStorage() {
   }
 }
 
+
+function applySearch(query, shouldScroll) {
+  const text = String(query || "");
+  els.searchInput.value = text;
+  state.query = text;
+  els.searchClear.hidden = text.length === 0;
+  runSearch();
+  if (shouldScroll) {
+    const panel = byId("search-panel");
+    if (panel) panel.scrollIntoView({ block: "start" });
+    els.searchInput.focus({ preventScroll: true });
+  }
+}
+
 function bindEvents() {
   els.searchInput.addEventListener("input", () => {
     state.query = els.searchInput.value;
@@ -869,13 +1125,37 @@ function bindEvents() {
   els.quickPrompts.addEventListener("click", (event) => {
     const button = event.target.closest(".quick-btn");
     if (!button) return;
-    const query = button.dataset.prompt || button.textContent.trim();
-    els.searchInput.value = query;
-    state.query = query;
-    els.searchClear.hidden = false;
-    runSearch();
-    els.searchMeta.scrollIntoView({ block: "nearest" });
+    applySearch(button.dataset.prompt || button.textContent.trim(), true);
   });
+
+  els.startStages.addEventListener("change", (event) => {
+    const input = event.target.closest("input[data-task-id]");
+    if (!input) return;
+    if (input.checked) state.checklist[input.dataset.taskId] = true;
+    else delete state.checklist[input.dataset.taskId];
+    saveChecklist();
+    updateChecklistProgress();
+    announce(input.checked ? "Task marked as practiced." : "Task marked as not done.");
+  });
+
+  els.startPanel.addEventListener("click", (event) => {
+    const find = event.target.closest("[data-prompt]");
+    if (!find) return;
+    applySearch(find.dataset.prompt || "", true);
+  });
+
+  els.startReset.addEventListener("click", () => {
+    state.checklist = {};
+    saveChecklist();
+    els.startStages.querySelectorAll("input[data-task-id]").forEach((input) => {
+      input.checked = false;
+    });
+    updateChecklistProgress();
+    announce("Checklist ticks reset.");
+  });
+
+  els.startPrint.addEventListener("click", () => printSheet("start"));
+  els.manualModalPrint.addEventListener("click", () => printSheet("guide"));
 
   els.bannerClose.addEventListener("click", hideBanner);
   els.manualModalClose.addEventListener("click", closeManual);
@@ -894,6 +1174,8 @@ function bindEvents() {
 
 function init() {
   cacheElements();
+  loadChecklist();
+  renderStartChecklist();
   bindEvents();
   cleanOldAiStorage();
   setupServiceWorker();

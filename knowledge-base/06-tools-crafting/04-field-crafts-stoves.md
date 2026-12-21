@@ -21,6 +21,10 @@ sources:
 - Food held warm but below 60 C (140 F) for hours.
 - Melting pine resin near a flame, or on hot skin.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Rocket stove (outdoors only).** Build an L-shaped feed and chimney

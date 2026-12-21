@@ -21,6 +21,10 @@ sources:
 - Downed power lines or sparking outlets in or near water.
 - Cracks, tilting, or sagging walls after floodwater has reached a building.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Move early to high ground.** If a flood watch or warning is issued,
@@ -34,11 +38,12 @@ sources:
    can float most cars, and two feet (60 cm) can sweep away most
    vehicles. Turn around, do not drown. Do not drive around barricades.
 4. **Leave low rooms and basements.** If water is rising in a basement,
-   get out at once. Do not go back for belongings. Call emergency
-   services if someone is trapped.
+   get out at once. Do not go back for belongings. If someone is trapped,
+   alert people nearby and only attempt a safe rescue from solid ground;
+   do not enter fast or deep water.
 5. **Avoid electrical and gas hazards.** Do not touch electrical outlets,
    cords, or panels in wet areas. If you smell gas or hear hissing, leave
-   and call the gas utility or emergency services from outside.
+   the building, keep others away, and do not use switches or flames.
 6. **Do not drink floodwater.** Treat any water from a flooded source as
    contaminated with sewage, chemicals, and germs. Use bottled or safely
    treated water. Follow boil-water notices until they are lifted.
@@ -82,8 +87,9 @@ sources:
 
 ## Limits
 
-Floods are unpredictable and deadly. Follow evacuation orders. Do not
-attempt water rescue unless you are trained and equipped. Electrical,
-gas, and structural repairs need qualified professionals. This guide
-does not cover flood insurance, building inspection, or well repair
-standards, which vary by area.
+Floods are unpredictable and deadly. Leave early when water rises.
+Do not attempt water rescue unless you are trained and equipped.
+Electrical, gas, and structural repairs need trained professionals.
+Assume no outside crew is coming: stay out of damaged buildings and keep
+people away. This guide does not cover flood insurance, building
+inspection, or well repair standards, which vary by area.

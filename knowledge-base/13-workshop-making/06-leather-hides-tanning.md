@@ -22,6 +22,10 @@ sources:
 - Thick smoke from a smoldering fire in a poorly ventilated area.
 - Fuzzy mold, bad smell, or hair slipping from a stored hide.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Choose a safe project.** Use hides from healthy farm animals, hunted
@@ -58,8 +62,8 @@ sources:
 
 ## Do not
 
-- Never open or skin an animal that died suddenly or looks suspicious. Call
-  a veterinarian first.
+- Never open or skin an animal that died suddenly or looks suspicious.
+  Keep people and animals away and use the Animal Health guide.
 - Never use chrome tanning chemicals, formaldehyde, or strong lye solutions
   at home without full industrial training and equipment.
 - Never let children or pets mouth raw hides or scraps. Raw hides carry
@@ -86,5 +90,5 @@ sources:
 Raw hides can carry serious infections, and tanning chemicals can burn or
 poison. This guide gives only simple, small-scale methods. It does not
 cover commercial tanning, fur handling, or hides from unknown deaths. If
-you are unsure, get veterinary advice. Sewing and repair are in the tools
+you are unsure, do not use the hide. Sewing and repair are in the tools
 guides.

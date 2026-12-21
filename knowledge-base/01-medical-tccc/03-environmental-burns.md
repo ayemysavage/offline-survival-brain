@@ -24,11 +24,15 @@ sources:
 - **Severe hypothermia:** shivering stops, confusion, stiff muscles,
   slow pulse, or unconsciousness.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Stop the burning.** Remove the person from danger. For electrical
    injury, cut power at a safe distance; do not touch the person until
-   power is off. Call emergency services for severe cases.
+   power is off. Do not wait for outside help; start the burn steps now.
 2. **Thermal burn:** cool with cool running water for 20 minutes. Remove
    rings, watches, and tight clothes before swelling. Cover loosely with
    clean plastic wrap or a nonstick dressing. Keep the rest of the person
@@ -36,12 +40,12 @@ sources:
 3. **Chemical burn:** brush off dry powder first, then flush with lots of
    water for at least 20 minutes. Follow the product's safety data sheet.
    For eye splashes, flush with water and get eye care now.
-4. **Smoke inhalation:** move to fresh air. Sit the person up. Call
-   emergency services even if they feel better. Carbon monoxide and cyanide
-   can poison without warning.
+4. **Smoke inhalation:** move to fresh air. Sit the person up. Watch
+   closely even if they feel better, and keep them away from smoke.
+   Carbon monoxide and cyanide can poison without warning.
 5. **Heat exhaustion:** move to shade, loosen clothing, give cool water if
    fully alert, cool with wet cloths and fanning.
-6. **Heat stroke:** call emergency services. Cool fast: cold water
+6. **Heat stroke:** cool fast without waiting for outside help: cold water
    immersion is best for exertional heat stroke if safe; otherwise ice
    packs at the neck, armpits, and groin, plus water and fanning. Do not
    give fluids if confused.
@@ -70,7 +74,7 @@ sources:
 - **Hypothermia:** handle a severe case gently. Rough movement can trigger
   a dangerous heart rhythm.
 - **Cold water shock:** get the person horizontal and out of the water if
-  safe. Keep them still and call for help.
+  safe. Keep them still, warm them slowly, and watch breathing.
 - **All burns in children and older adults** have a lower threshold for
   medical review.
 - **Alternative warmers** such as hand warmers never touch bare skin; they

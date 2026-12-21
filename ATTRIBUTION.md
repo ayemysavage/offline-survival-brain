@@ -83,11 +83,12 @@ and general disaster-behavior research. Modern safety notes are original.
 
 ## Expanded library sources (added 2026-12-21)
 
-The 81 guides added on 2026-12-21 summarize public guidance from the
-organizations below. Each guide lists its own sources in frontmatter. Unless
-a source is a U.S. government work, public domain, or openly licensed, it is
-cited, summarized, and linked only. No third-party PDFs or long excerpts were
-added to this repository.
+The guides added on 2026-12-21 (first 81 guides, then 48 more for 157 guides in
+24 categories) summarize public guidance from the organizations below. Each
+guide lists its own sources in frontmatter. Unless a source is a U.S.
+government work, public domain, or openly licensed, it is cited, summarized,
+and linked only. No third-party PDFs or long excerpts were added to this
+repository.
 
 | Area | Representative sources | Use here |
 |---|---|---|
@@ -103,14 +104,23 @@ added to this repository.
 | Learning and culture | UNESCO; UNICEF; IFLA; Library of Congress; Institute of Museum and Library Services; Internet Archive and Kiwix documentation (concept only); FEMA; American Academy of Pediatrics; NAEYC; oral-history guidance | Reading, math and science, library and backups, apprenticeships, early childhood, music and stories, local history and arts |
 | Community rules and safety | FEMA Ready.gov; WHO INSPIRE (2016), mhGAP Humanitarian Intervention Guide (2015), violence prevention and safe burial guidance; UNICEF child safeguarding and PSEA; IFRC Code of Conduct and PSEA; ICRC Forensic Unit; UNHCR; U.S. DOJ/OVC; National Sexual Violence Resource Center; CDC safe burial; SAMHSA; National Domestic Violence Hotline; restorative-justice handbooks | Neighborhood plans, nonviolent safety, fair rules and records, safeguarding, mediation and restitution, inclusion, leadership limits, death and burial |
 | Textiles and clothing | FAO; USDA and university extension; U.S. Army FM 21-76 and TC 21-3; International Wool Textile Organisation; Textile Exchange; WHO; CDC; Practical Action; public-domain needlework and basketry manuals | Fibers and spinning, natural dyes, hand-sewn clothing and shoes, laundry and pests, bedding, basketry and netting |
+| Disaster response | USGS Earthquake and Landslide Hazards Programs; NOAA National Weather Service; FEMA Ready.gov and Are You Ready? P-2064 (2020); CDC chemical and radiation emergencies; IAEA GSR Part 7 (2015); NIOSH Pocket Guide to Chemical Hazards; U.S. Fire Administration CERT; NFPA 1001; USDA Forest Service; INSARAG Guidelines Vol. II (2020); Sphere Handbook (2018); WHO infection prevention, community health, and safe management of bodies; IFRC; American Red Cross | Earthquakes, tsunamis, landslides, storms, hazardous materials, community firefighting, search and rescue teams, pandemic response, shelters and mass care |
+| Transport and cold chain | Park Tool and Sheldon Brown bicycle repair references; FHWA; Practical Action; FAO; Merck Veterinary Manual; USDA Forest Service pack stock resources; U.S. Coast Guard; American Red Cross water safety; USGS bridge scour resources; USDA FSIS and Complete Guide to Home Canning (2015); Universal Postal Union; NFPA 30; U.S. DOE Alternative Fuels Data Center; EIA; NIOSH | Bicycles and carts, pack animals, boats and rafts, roads and bridges, cold storage, couriers, transport fuels |
+| Animal health and feed | WOAH Terrestrial Animal Health Code; FAO feed and aquaculture manuals; Merck Veterinary Manual; USDA APHIS; WHO One Health and rabies guidance; National Research Council Nutrient Requirements of Small Ruminants (2007); Penn State and Langston University extension; The Donkey Sanctuary; Agromisa Agrodok 15 (2004); USDA SRAC; AVMA; USDA APHIS Wildlife Services | Livestock health, feed and fodder, breeding, draft animals, fish ponds, working dogs |
+| Family and mind | WHO IMCI, child care, contraception, maternal health, mhGAP, LIVE LIFE, mental health, withdrawal management, palliative care, and alcohol reports; WHO/UNICEF diarrhea statement; CDC STI treatment guidelines (2021); NICE NG126 (2023) and NG142 (2019); ACOG Practice Bulletin 200; IFRC/WHO PFA; MSF Clinical Guidelines (2019); NIAAA; NIDA | Child health, reproductive health, miscarriage, long-term mental health, addiction, palliative care |
+| Governance and finance | FAO VGGT (2012) and land tenure studies; UN-Habitat and Global Land Tool Network; PEFA; International Budget Partnership; OECD; IFRC; International Cooperative Alliance (1995, 2015); ILO Recommendation 193 (2002); USDA Rural Development; FEMA Ready.gov financial preparedness; FDIC; World Bank Global Findex; WHO CRVS and IHR (2005); UNICEF; Sphere (2018); UNHCR Emergency Handbook | Land records, community treasury, cooperatives, money and claims, vital records, outside agencies |
+| Expanded food, growing, water, workshop, and learning guides | FAO (mycotoxins, integrated pest management, conservation agriculture, greenhouse crops, small earth dams, aquaculture, small-scale paper); USDA NIFA and FSIS; National Center for Home Food Preservation; Practical Action; CDC; WHO small water supplies (2024) and drinking-water guidelines (4th ed., 2022); EPA; Bureau of Reclamation; IRC; UC IPM; Cornell and Penn State extension; SARE; NRCS; Corning Museum of Glass; U.S. DOE; Forest Products Laboratory; AIC; ICCROM; UN-Habitat; Library of Congress; UNESCO; IFLA; OECD | Milling and baking, preservation, crop pests, rotation and cover crops, season extension, community water, dams, desalination, glass, glues, paints, papermaking, printing, media literacy |
+| Roadmap tools | FEMA Are You Ready? P-2064 (2020); U.S. Army TC 21-3 (2025); IFRC resilience guidance; WHO mental health in emergencies and PFA; FAO food security reports | Household plan template, printable practice checklists, learning path |
 
 Status notes:
 
-- U.S. Government works (FEMA, EPA, CDC, USDA, NOAA, NIST, OSHA, NIOSH) are
-  public domain or reusable under their stated terms; credit is given.
-- WHO, FAO, UNICEF, UNHCR, IFRC, Oxfam, World Bank, ILO, NREL, NFPA, and
-  other organizations retain their rights. Their materials are cited and
-  summarized only, not copied.
+- U.S. Government works (FEMA, EPA, CDC, USDA, NOAA, USGS, NIST, OSHA,
+  NIOSH) are public domain or reusable under their stated terms; credit is
+  given.
+- WHO, FAO, UNICEF, UNHCR, IFRC, Oxfam, World Bank, ILO, WOAH, OECD, IAEA,
+  Sphere, INSARAG, ICA, UN-Habitat, Library of Congress, UNESCO, Corning
+  Museum of Glass, NREL, NFPA, and other organizations retain their rights.
+  Their materials are cited and summarized only, not copied.
 - Trade association, university extension, and nonprofit materials keep their
   own terms and are cited as references only.
 - Local laws, building codes, water rights, and health rules override any

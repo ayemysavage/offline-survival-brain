@@ -23,6 +23,10 @@ sources:
 - Nails pulling out, loose bolts, or a wall that sways or leans.
 - A leaning tree or heavy limb resting on a roof or near power lines.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Pick sound wood.** Use straight, dry lumber without large knots, deep
@@ -59,10 +63,11 @@ sources:
    metal shoes. Cap cut tops with a waterproof cover. Keep bamboo ventilated,
    never wrapped in plastic. Plan to replace bamboo that is in constant sun or
    splash, and inspect it every season.
-9. **Stop pests and get help for structure.** Keep soil, mulch, and firewood
+9. **Stop pests and protect the structure.** Keep soil, mulch, and firewood
    away from wood. Fix leaks and repair damaged wood quickly. Check for
-   termites each year and use local pest controls carefully. Have an engineer
-   or experienced builder approve any load-bearing timber or bamboo design.
+   termites each year and use local pest controls carefully. Use simple,
+   proven designs and ask an experienced builder to check any load-bearing
+   timber or bamboo.
 
 ## Do not
 

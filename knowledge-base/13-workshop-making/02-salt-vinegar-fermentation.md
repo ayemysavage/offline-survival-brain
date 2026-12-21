@@ -18,8 +18,13 @@ sources:
 - Fuzzy, green, black, or pink mold on a ferment, or a foul, rotten smell.
 - Slimy, mushy, or foul-smelling vegetables. Discard them.
 - Double vision, drooping eyelids, trouble swallowing or speaking, or weak
-  muscles after eating. This may be botulism. Get emergency care.
+  muscles after eating. This may be botulism. Keep the person still,
+  watch breathing, and do not give more food.
 - Thirst, confusion, or weakness after drinking salty liquid or seawater.
+
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
 
 ## Do this now
 
@@ -84,11 +89,12 @@ sources:
 - **Salt substitutes are not salt.** Potassium chloride can harm people with
   kidney or heart disease. Keep it clearly labeled and away from children.
 - **Botulism can hide.** Low-acid, low-oxygen, low-salt conditions are the
-  danger. When in doubt, discard and get medical help for symptoms.
+  danger. When in doubt, discard it and watch closely for symptoms.
 
 ## Limits
 
 These are food-safety tasks. Use tested USDA or extension recipes for
 preserves, especially low-acid foods. This guide cannot make spoiled food
-or unknown vinegar safe. Ask a health worker about a low-salt diet or
-infant feeding. Local food rules override this guide.
+or unknown vinegar safe. For a low-salt diet or infant feeding, do not
+guess; use the child health and nutrition guides. Local food rules
+override this guide.

@@ -21,6 +21,10 @@ sources:
 - A heater within 3 ft (1 m) of bedding, curtains, or furniture, or a blocked flue.
 - A room that stays dangerously hot or cold for hours, especially with babies or older adults present.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Cut heat loss and gain first.** Insulate the ceiling and attic, seal gaps around doors, windows, and pipes, and add weatherstripping. In hot climates, insulate and ventilate the roof. This is cheaper than adding heat or a bigger fan.
@@ -55,4 +59,4 @@ sources:
 
 ## Limits
 
-This guide does not replace a heating or air-conditioning technician. Chimneys, gas appliances, and ventilation systems need proper design and maintenance. Extreme heat and cold can kill quickly. Call emergency services and use local cooling or warming centers.
+This guide does not replace a heating or air-conditioning technician. Chimneys, gas appliances, and ventilation systems need proper design and maintenance. Extreme heat and cold can kill quickly. Assume no cooling or warming center is open to you; prepare a safe room, water, and layers at home.

@@ -14,8 +14,8 @@ sources:
 
 ## Danger signs
 
-- A life-threatening emergency: stop configuring and call, text, or use
-  satellite SOS now.
+- A life-threatening emergency: stop configuring the radio and act now
+  with what you have.
 - You are about to transmit on a frequency you are not licensed or
   authorized to use.
 - You plan to share medical, location, or safety details on a default
@@ -23,11 +23,15 @@ sources:
 - Interference, jamming, or a transmitter that gets hot or smells like
   burning.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Make a simple plan.** Name a primary and backup channel, check-in
    times, and a meeting point. Write it on paper for everyone.
-2. **Use phone text first when possible.** Text messages use less
+2. **Use text first when a network is working.** Text messages use less
    network than calls and often get through when voice fails. Keep
    phones in power-saving mode.
 3. **Keep a battery radio.** AM/FM and a NOAA weather radio give official
@@ -63,7 +67,7 @@ sources:
 - Do not send long messages or images over LoRa; its data rate is tiny.
 - Do not rely on Bluetooth mesh apps as a guaranteed rescue link. They
   need the same app, close range, and working batteries.
-- Do not let radios delay your emergency call.
+- Do not let radios delay first aid or safety.
 
 ## Lesser-known
 
@@ -75,11 +79,11 @@ sources:
   be changed for private use.
 - **Phone SMS often works longer than mobile data.** A short text can
   reach family when apps fail.
-- **Write a radio card:** names, channels, check-in times, and local
-  emergency numbers. Tape it inside the shelter.
+- **Write a radio card:** names, channels, check-in times, and meeting
+  points. Tape it inside the shelter.
 
 ## Limits
 
-This guide does not replace a license course, a radio manual, or your
-local emergency communications plan. In an emergency, call emergency
-services first.
+This guide does not replace a license course or a radio manual. Assume no
+outside service or expert is on the way. Use your radio plan to reach
+people nearby and start first aid or safety steps yourself.

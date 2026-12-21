@@ -21,6 +21,10 @@ sources:
 - Bedbugs, shed skins, or rusty spots on a mattress or bedding.
 - A baby under 1 year lying on or under soft quilts, pillows, or loose blankets.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Block the cold from below.** A foam pad, straw tick, stacked wool blankets, or dry leaves and brush under a tarp all slow heat loss. Cold ground pulls body heat away fast. Insulation under you often matters more than an extra blanket on top.
@@ -54,4 +58,4 @@ sources:
 
 ## Limits
 
-Hypothermia is an emergency. Carbon monoxide poisoning can kill quickly; move to fresh air and get emergency help if you suspect it. Infant sleep safety needs local health guidance. For bedbugs or other pests, ask a pest-control professional or public health service for help.
+Hypothermia is an emergency. Carbon monoxide poisoning can kill quickly; move to fresh air and use the carbon monoxide steps at once if you suspect it. Infant sleep safety needs local health guidance. For bedbugs or other pests, use the pest steps in this library instead of waiting for outside help.

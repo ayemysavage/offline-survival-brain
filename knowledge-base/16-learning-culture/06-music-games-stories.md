@@ -29,6 +29,10 @@ sources:
   its community, or mocks another group's tradition. Pause and ask the
   right people.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Make a regular, simple gathering.** Choose a weekly or monthly
@@ -97,7 +101,8 @@ sources:
 ## Limits
 
 This guide supports joy, connection, and learning. It is not music
-therapy or trauma treatment. Get professional help for severe distress
-or crisis. Follow local rules for public events, noise, fire, and
-child protection. Respect each community's right to decide how its
-sacred and traditional stories are shared.
+therapy or trauma treatment. For severe distress or crisis, use the
+Long-Term Mental Health guide and keep the person with trusted people.
+Follow local rules for public events, noise, fire, and child protection.
+Respect each community's right to decide how its sacred and traditional
+stories are shared.

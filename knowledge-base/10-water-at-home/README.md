@@ -13,6 +13,9 @@ drink. They summarize WHO, EPA, USDA, FAO, and U.S. Army guidance.
 | `04-greywater-reuse.md` | Safe reuse of shower and laundry water, soaps, subsurface irrigation, and water-saving habits |
 | `05-small-farm-irrigation.md` | Weekly water needs, drip, ollas, mulch, scheduling, water quality, and crop protection |
 | `06-water-testing-troubleshooting.md` | Lab samples, key test results, boil-water notices, finding the source, and matching the fix |
+| `07-community-water-systems.md` | Shared source protection, tanks, gravity pipes, hand-pump care, water committees, testing, fair rules |
+| `08-small-dams-ponds-reservoirs.md` | Low earth ponds, check dams, spillways, seepage, fencing, livestock water, sediment, downstream safety |
+| `09-desalination-coastal-water.md` | Solar stills, safe simple distillation, reverse-osmosis care, brine disposal, rain catch on coasts |
 
 **Core numbers**
 
@@ -27,7 +30,8 @@ drink. They summarize WHO, EPA, USDA, FAO, and U.S. Army guidance.
 **Safety first**
 
 - Never enter a well, pit, or spring box. Gas and collapse can kill.
-- Call the local utility locator (811 in the U.S.) before digging.
+- Know where buried pipes, wires, and tanks run before digging. Assume no
+  one will mark them for you.
 - Greywater is never drinking water. Follow local rules.
-- Test drinking water at a certified lab. Clear water and good taste do
-  not prove it is safe.
+- Test drinking water with a reliable kit or lab when you can. Clear water
+  and good taste do not prove it is safe.

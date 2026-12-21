@@ -2,7 +2,7 @@
  * Pre-caches the app shell and survival index so search and manual reading
  * work without a network. There is no AI runtime or model cache.
  */
-const VERSION = "offline-survival-v10";
+const VERSION = "offline-survival-v11";
 const SHELL_CACHE = VERSION + "-shell";
 const PRECACHE_REQUIRED = [
   "./",

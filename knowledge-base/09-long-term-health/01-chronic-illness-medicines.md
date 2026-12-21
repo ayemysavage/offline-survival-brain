@@ -26,6 +26,10 @@ sources:
 - A seizure lasting more than 5 minutes, or one that does not wake the
   person.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Write a medicine list.** Include each medicine's generic and brand
@@ -56,8 +60,9 @@ sources:
    1 tablespoon sugar. Recheck in 15 minutes. Give nothing by mouth to
    an unconscious person. Check feet daily for cuts and blisters.
 8. **Plan for power needs.** Oxygen, CPAP, insulin fridges, and dialysis
-   need power. Register with local emergency services if possible. Make
-   a backup plan for batteries, fuel, or a nearby dialysis centre.
+   need power. Do not depend on outside services. Make a backup plan for
+   batteries, fuel, and a safe place for care with your household and
+   neighbors.
 
 ## Do not
 
@@ -88,6 +93,6 @@ sources:
 
 This guide does not replace a doctor or pharmacist. It gives no doses
 and no advice for changing prescriptions. Local rules and your own
-clinician's plan come first. Get expert help early for chest pain,
-stroke signs, breathing trouble, severe high or low sugar, and any
-shortage that could stop life-saving treatment.
+clinician's plan come first. Assume no outside help is on the way, and
+act at once for chest pain, stroke signs, breathing trouble, severe high
+or low sugar, and any shortage that could stop life-saving treatment.

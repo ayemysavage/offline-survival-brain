@@ -20,6 +20,10 @@ sources:
 - Bleach mixed with vinegar, ammonia, toilet cleaner, or other acids.
 - A strong chemical smell, or dizziness while mixing cleaners.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Set up a safe workspace first.** Work outdoors or in a well-ventilated

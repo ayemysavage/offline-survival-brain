@@ -21,6 +21,10 @@ sources:
 - Confusion, very little urine, sunken eyes, or unable to drink: severe
   dehydration. Get urgent care.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Build a handwashing station.** Soap, clean water, and a catchment.
@@ -77,6 +81,7 @@ sources:
 
 ## Limits
 
-Cholera, typhoid, hepatitis, and other outbreaks need health authority
-action: clean water distribution, vaccines, and rapid treatment. Use this
-guide to reduce risk until services return.
+Cholera, typhoid, hepatitis, and other outbreaks need rapid action: clean
+water, safe sanitation, vaccines if already available, and quick
+rehydration. Assume no outside health team is coming. Use this guide to
+reduce risk now.

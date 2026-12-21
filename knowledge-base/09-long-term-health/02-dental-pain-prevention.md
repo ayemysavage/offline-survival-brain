@@ -25,6 +25,10 @@ sources:
 - Bleeding after a dental injury or extraction that will not stop with
   10 minutes of firm pressure.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Prevent problems every day.** Brush twice a day for 2 minutes with
@@ -37,25 +41,27 @@ sources:
 3. **For a toothache,** rinse with warm salt water and floss gently to
    remove trapped food. Put a cold cloth on the cheek for 15 to 20
    minutes. Use pain medicine only as the package directs and only if
-   it is safe for that person. See a dentist as soon as possible, even
-   if the pain stops.
-4. **For facial swelling, act the same day.** This can be a
-   life-threatening infection that closes the airway. Go to an
-   emergency department or dentist now. Do not wait for worse pain.
+   it is safe for that person. Keep the area clean and watch for
+   swelling, even if the pain stops.
+4. **For facial swelling, act at once.** This can be a life-threatening
+   infection that closes the airway. Do not wait for worse pain or for
+   outside help. Start the steps here and get to a trained dental or
+   medical worker if one is already close.
 5. **Knocked-out adult tooth:** hold it by the crown, not the root.
    Rinse gently with milk or saline if dirty. Put it back in the socket
    if the person is awake and can hold it, or keep it in milk or saline.
-   Get to a dentist within 1 hour. Do not let it dry out.
+   Act within 1 hour. Do not let it dry out, and do not wait for
+   outside help.
 6. **Knocked-out baby tooth:** do not put it back. It can damage the
-   adult tooth below. See a dentist for a check.
+   adult tooth below. Keep the mouth clean and watch for pain or swelling.
 7. **Broken or cracked tooth:** rinse with warm water, save pieces in
    milk, and use a cold pack for swelling. Avoid very hot, cold, or
-   sugary food. See a dentist soon.
+   sugary food. Keep it clean and protect it from further injury.
 8. **Jaw injury:** if the jaw looks crooked, the person cannot bite
    normally, or the chin feels numb, support the jaw with a bandage and
-   get medical care. Use soft food. Do not force the jaw open.
+   keep the person still. Use soft food. Do not force the jaw open.
 9. **Dentures or braces:** do not bend wires or cut a denture at home.
-   Use orthodontic wax on a sharp wire and see a dental worker.
+   Use orthodontic wax on a sharp wire and keep the mouth clean.
 
 ## Do not
 
@@ -72,7 +78,7 @@ sources:
 - **Pain relief is not a cure.** A tooth that stops hurting can still
   have an infection that later spreads.
 - **Dry socket** causes severe pain 2 to 4 days after an extraction. It
-  needs a dentist, not more pain pills alone.
+  needs dental care, not more pain pills alone.
 - **Pregnancy dental care is important.** Tell the dental worker if
   the person is pregnant.
 - **Dry mouth raises decay risk.** Sip water often and avoid sugary
@@ -86,6 +92,6 @@ sources:
 
 This guide cannot teach extractions, fillings, root canals, or drainage
 of dental abscesses. Those need trained dental workers. In austere
-conditions, daily fluoride brushing, early care, and same-day help for
-facial swelling prevent most deaths and disability. Local dental rules
-and emergency services come first.
+conditions, daily fluoride brushing, early care, and fast action for
+facial swelling prevent most deaths and disability. Assume no outside
+help is coming.

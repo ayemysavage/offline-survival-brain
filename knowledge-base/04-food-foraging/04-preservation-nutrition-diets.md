@@ -17,13 +17,17 @@ sources:
 - Bulging, leaking, or spurting jar or can; cloudy liquid; strange smell.
   Do not taste. Discard.
 - After eating: double vision, drooping eyelids, trouble swallowing or
-  speaking, or weak muscles. This may be botulism. Call emergency
-  services.
+  speaking, or weak muscles. This may be botulism. Keep the person still,
+  watch breathing, and do not give more food.
 - Signs of dehydration: thirst, dark urine, dry mouth, weakness,
   confusion, no urine. Give fluids if alert.
 - A baby, older adult, or sick person stops eating or becomes weak.
 - Anyone with an allergy has hives, swelling, or trouble breathing. Use
-  epinephrine and call for help.
+  prescribed epinephrine at once and stay with the person.
+
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
 
 ## Do this now
 

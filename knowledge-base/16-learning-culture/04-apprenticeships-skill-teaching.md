@@ -27,6 +27,10 @@ sources:
 - An injury happens because safety rules were skipped. Get first aid
   and fix the process before work starts again.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Pick a real, useful skill.** Choose something the community needs,
@@ -93,5 +97,5 @@ sources:
 
 Apprenticeships do not replace school or professional licensing.
 Dangerous trades need qualified instructors, permits, and safety gear.
-Child labor laws and local work rules apply. Stop and seek help if
-there is abuse, injury, or exploitation.
+Child labor laws and local work rules apply. Stop the work and use the
+safeguarding guide if there is abuse, injury, or exploitation.

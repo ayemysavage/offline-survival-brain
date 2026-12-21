@@ -22,12 +22,17 @@ sources:
 - The same person keeps harming others while the group waits.
 - No written agreement, no review date, and no record.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Sort the case before you mediate.** Immediate danger: separate people,
-   get medical help, and call police or protection services. Serious crime:
-   refer to authorities. Minor harm, property damage, or shared-resource
-   disputes: try mediation if everyone agrees.
+   give first aid, and move the harmed person to safety. Serious violence
+   or abuse: protect the victim and use the safeguarding steps; do not
+   mediate. Minor harm, property damage, or shared-resource disputes: try
+   mediation if everyone agrees.
 2. **Prepare each person separately.** Ask each side what happened, what
    they need, and what feels unsafe. Check language, disability, and power
    balance. Explain that mediation is voluntary and either side can stop.
@@ -49,7 +54,7 @@ sources:
    or debt bondage. Ask the harmed person what would help.
 7. **Follow up.** Meet again at the agreed review date. Ask whether the
    agreement was kept and whether people feel safe. If it failed, review
-   the plan or refer the case to an appeal panel or authorities.
+   the plan or refer the case to an appeal panel of trusted neighbors.
 8. **Keep fair records.** Write a short case note with the date, parties
    (or codes), harm, agreement, and outcome. Do not post it publicly.
    Review patterns each month so rules apply equally to everyone.
@@ -57,7 +62,7 @@ sources:
 ## Do not
 
 - Do not mediate domestic violence, sexual assault, or child abuse. Use
-  a safety plan and trained services instead.
+  a safety plan and trained helpers instead.
 - Do not force a harmed person to sit with the person who hurt them.
 - Do not use public shaming, physical punishment, torture, or banishment.
 - Do not detain anyone or take property without lawful authority.
@@ -87,6 +92,7 @@ sources:
 ## Limits
 
 Community mediation cannot sentence, jail, banish, or impose physical
-punishment. Serious crimes, violence, and abuse need police, courts, and
-protection services. Trained mediators and local law should guide formal
-cases. If safety conflicts with group harmony, choose safety.
+punishment. Serious crimes, violence, and abuse need trained protection
+and legal services. Assume no outside service is coming: separate people,
+protect the harmed person, and keep written records. If safety conflicts
+with group harmony, choose safety.

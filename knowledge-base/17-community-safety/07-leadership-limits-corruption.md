@@ -23,6 +23,10 @@ sources:
 - The leader has armed followers, secret meetings, or a "special share."
 - Promises and budgets cannot be checked by anyone outside the leader.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Write limits before you need them.** Set fixed terms, for example 6 or

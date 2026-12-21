@@ -20,6 +20,10 @@ sources:
 - You are using poison ivy, poison oak, or stinging plants for cordage.
 - A tarp line crosses a trail, tent door, or fire lane.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Learn these knots first.**

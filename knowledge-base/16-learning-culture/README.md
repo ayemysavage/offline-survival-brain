@@ -1,9 +1,11 @@
 # 16 — Learning and Culture
 
 Survival is not only food and shelter. People thrive when children keep
-learning, adults pass on skills, knowledge is saved, and the community
-still has music, stories, and play. These guides use low-cost methods
-that work with few books, little power, and no internet.
+learning, adults pass on skills, knowledge is saved and copied, and the
+community still has music, stories, and play. These guides use low-cost
+methods that work with few books, little power, and no internet. They
+also cover simple printing and bookbinding, plus checking rumors and
+false claims before they spread.
 
 | File | Use for |
 |---|---|
@@ -14,6 +16,8 @@ that work with few books, little power, and no internet.
 | `05-early-childhood-play-development.md` | Babies and young children: care, play, talk, routines, and warning signs |
 | `06-music-games-stories.md` | Community singing, cooperative games, storytelling, and safe events |
 | `07-local-history-writing-arts.md` | Oral history, local records, writing, and community art |
+| `08-printing-bookbinding-copying.md` | Hand copying, stencils, woodblocks, carbon copies, simple bookbinding, copy logs |
+| `09-media-literacy-rumor-control.md` | Checking sources, rumor logs, notice boards, corrections, protecting people from false claims |
 
 **Core ideas**
 

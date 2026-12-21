@@ -25,6 +25,10 @@ sources:
 - A knocked-out adult tooth, a broken bone through the skin, or a wound
   with visible fat, muscle, or bone.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. Wash your hands or wear gloves. Stop bleeding with firm direct pressure.
@@ -33,21 +37,24 @@ sources:
 3. Cover with a clean dressing. Change it at least once a day and when wet
    or dirty. Check for infection daily.
 4. **Animal or human bite:** wash with soap and running water for 15
-   minutes. Get medical care for rabies and antibiotic decisions. Do not
-   sew a bite shut yourself.
+   minutes. Rabies and antibiotics need trained medical help. Assume no
+   outside help is coming; wash the wound, control bleeding, and do not
+   sew it shut yourself.
 5. **Snakebite:** move away from the snake. Keep the person calm and
    still. Remove rings and tight items. Splint the limb at heart level or
-   below. Get to a hospital with antivenom. Do not cut, suck, use ice, use
-   a tourniquet, or shock the wound.
+   below. Antivenom needs a hospital and trained staff. Get there if one
+   is within reach, and do not wait for rescue. Do not cut, suck, use ice,
+   use a tourniquet, or shock the wound.
 6. **Tick:** pull straight out with fine tweezers close to the skin. Clean
    the area. Watch for fever or a spreading rash for 30 days.
 7. **Knocked-out tooth:** handle it by the crown, not the root. Rinse
    gently. Put it back in the socket if the person is awake and calm, or
-   keep it in milk or saline. See a dentist within an hour.
-8. **Anaphylaxis:** use the person's prescribed epinephrine auto-injector,
-   call emergency services, and keep them lying down with legs raised if
-   breathing is okay. If breathing is hard, let them sit up. A second dose
-   may be needed after 5-15 minutes per prescription.
+   keep it in milk or saline. Act within an hour if a dentist is within
+   reach; do not wait for outside help.
+8. **Anaphylaxis:** use the person's prescribed epinephrine auto-injector
+   now. Keep them lying down with legs raised if breathing is okay. If
+   breathing is hard, let them sit up. A second dose may be needed after
+   5-15 minutes per prescription. Stay with them and watch breathing.
 
 ## Do not
 

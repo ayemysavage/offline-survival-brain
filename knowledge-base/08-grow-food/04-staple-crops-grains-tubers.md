@@ -28,6 +28,10 @@ sources:
 - Dark spur-like kernels appear in rye or other grain. This may be ergot,
   which is poisonous. Do not eat or mill that grain.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Choose staples for your climate.** Potatoes suit cool seasons; sweet

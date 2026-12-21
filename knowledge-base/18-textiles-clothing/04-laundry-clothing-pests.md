@@ -14,12 +14,16 @@ sources:
 
 ## Danger signs
 
-- Trouble breathing, lip or tongue swelling, or fainting after a bite or chemical exposure. Get emergency help.
+- Trouble breathing, lip or tongue swelling, or fainting after a bite or chemical exposure. Use prescribed epinephrine at once and stay with the person.
 - A rash that spreads quickly, pus, fever, or red streaks from a bite or sore.
 - Bugs, shed skins, or rusty blood spots on a mattress or bedding.
 - Live lice in the hair or nits glued firmly to hair shafts.
 - Damp, musty clothes or visible mold growth.
 - Eye splash, skin burn, or strong fumes after mixing cleaners.
+
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
 
 ## Do this now
 

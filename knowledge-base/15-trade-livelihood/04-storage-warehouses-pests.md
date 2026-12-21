@@ -24,6 +24,10 @@ sources:
 - Stored food is eaten and people become sick; do not use the rest
   without checking it.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Clean and repair the store first.** Remove old grain, dust, and

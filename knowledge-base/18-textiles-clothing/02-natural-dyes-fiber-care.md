@@ -21,6 +21,10 @@ sources:
 - Mold, musty smell, or damp patches on stored cloth.
 - Strong chemical smell or smoke from a dye pot left unattended on a fire.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Start with clean fiber or cloth.** Scour wool, silk, cotton, or linen in warm water with mild soap to remove oils, sizing, and dirt. Wool needs gentle handling and tepid water so it does not felt. Rinse well.

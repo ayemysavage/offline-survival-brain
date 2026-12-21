@@ -22,6 +22,10 @@ sources:
 - Rumors say "outsiders get everything" or "they are not one of us."
 - A person with a disability is spoken about, not spoken to.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **State one clear rule.** Every resident gets water, food, shelter,
@@ -31,7 +35,7 @@ sources:
 2. **Welcome newcomers.** Assign a greeter and a buddy. Give a simple
    orientation, a map, the group rules, and emergency contacts in the
    person's language. Ask what skills and tools they bring. Help them
-   report missing family and find services.
+   add missing family names to the community list and meet neighbors.
 3. **Remove barriers.** Use interpreters, plain language, large print, and
    pictures. Hold meetings in step-free places with childcare and seating.
    Offer women-only toilets, washing areas, and quiet rooms. Respect
@@ -46,8 +50,8 @@ sources:
    scapegoating is not allowed.
 6. **Protect people from harassment.** When someone is insulted or
    threatened, step in safely, stand with the target, and help them get
-   home. Report threats to police when needed. Apply the same rules to
-   everyone, including longtime residents and leaders.
+   home. Record threats and tell the group's safety leads. Apply the
+   same rules to everyone, including longtime residents and leaders.
 7. **Include people in real decisions.** Ask who is missing from the room.
    Use small group talks so quieter people can speak. Rotate roles and
    invite people from different groups to lead tasks. Do not pick one
@@ -87,7 +91,8 @@ sources:
 
 ## Limits
 
-Local law, immigration rules, and aid agency policies may apply. Work with
-human rights groups, disability organizations, interpreters, and child
-protection services. Report threats and hate crimes to police. Collect
-personal information only with consent and keep it private.
+Local law, immigration rules, and aid agency policies may apply. Assume
+no outside agency or police are coming to help. Work with interpreters,
+disability helpers, and child protection leads within the group. Record
+threats and hate crimes, protect the targets, and collect personal
+information only with consent and keep it private.

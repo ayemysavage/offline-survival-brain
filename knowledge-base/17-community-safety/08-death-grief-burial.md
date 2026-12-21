@@ -16,36 +16,45 @@ sources:
 ## Danger signs
 
 - More sudden deaths than normal, or clusters of fever, bleeding, diarrhea,
-  or cough. Alert the health authority at once.
-- A person is found unresponsive in cold or heat. Get emergency help; cold
+  or cough. Isolate sick people, use protective gear, and follow outbreak
+  control steps at once.
+- A person is found unresponsive in cold or heat. Start first aid; cold
   can make death hard to confirm.
-- The body is swollen, leaking, or cannot be kept cool. Seek urgent advice.
+- The body is swollen, leaking, or cannot be kept cool. Keep people away
+  and bury safely as soon as you can.
 - A grave is close to a well, stream, or flood path.
 - A mourner cannot eat or sleep for days, talks of suicide, or cannot care
   for children.
 - Bodies are buried without a name, date, or record.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
-1. **Get official help and confirm death.** Call emergency, health, or
-   police services when possible. A trained person should confirm death.
-   In a mass casualty event, follow the authorities. Record the name, age,
-   family contact, date, time, place, who was present, cause if known, and
-   belongings. Keep identification with the body.
+1. **Confirm death with care.** Check response, breathing, and pulse for
+   several minutes, and warm the person if cold. A trained health worker
+   should confirm death if one is close. Record the name, age, family
+   contact, date, time, place, who was present, cause if known, and
+   belongings. Keep identification with the body. Assume no outside
+   authority is coming to do this for you.
 2. **Protect yourself.** Wear gloves and wash hands with soap and water.
    Avoid bare contact with blood or body fluids, cover cuts, and clean
    surfaces. Some deaths come from infections such as tuberculosis,
    cholera, or viral hemorrhagic fever. If the cause is unknown or an
-   outbreak is active, wait for health authority advice before handling.
+   outbreak is active, use gloves, cover the body, keep people away, and
+   follow the outbreak control guide.
 3. **Store the body with dignity and safety.** Keep it cool, covered, and
    on a clean surface. Separate it from living, sleeping, food, and water
    areas. Use a leak-proof body bag or plastic sheeting if available. Follow
    local time limits. Do not let children or untrained helpers handle the
    body.
-4. **Choose a safe grave site.** Follow local law and health authority
-   rules. Keep graves away from wells, springs, streams, ditches, and
-   flood zones. Avoid places where the ground may erode. In an outbreak,
-   the health authority may direct the exact site and depth.
+4. **Choose a safe grave site.** Follow local law and written health
+   rules where you have them. Keep graves away from wells, springs,
+   streams, ditches, and flood zones. Avoid places where the ground may
+   erode. In an outbreak, choose a site away from water and living areas
+   and bury deep enough to keep animals out.
 5. **Hold a respectful goodbye.** Ask the family and faith leader what
    they want within safety limits. Allow washing, dressing, prayers, or
    viewing when safe. Give families time and privacy. If a ritual is not
@@ -56,9 +65,8 @@ sources:
    find it later. Keep one copy in the community records.
 7. **Support mourners in practical ways.** Bring food, help with children,
    chores, paperwork, and money. Sit with people and listen. Do not set a
-   deadline for grief. Ask about sleep, eating, and safety. Refer anyone
-   with thoughts of suicide or long inability to function to a health
-   worker.
+   deadline for grief. Ask about sleep, eating, and safety. Stay with
+   anyone who talks of suicide and use the Long-Term Mental Health guide.
 8. **Help children grieve.** Use simple, honest words: "died" and "dead."
    Explain that death is not their fault. Keep routines, allow play and
    questions, and limit frightening images. Hold them close and answer as
@@ -71,9 +79,10 @@ sources:
 
 - Do not handle bodies with bare hands or wash them in drinking water.
 - Do not bury anyone near a well, stream, or place that floods.
-- Do not cremate, embalm, or move bodies without legal authority unless
-  local emergency rules say you may.
-- Do not use mass graves. Only authorities should do that, with records.
+- Do not cremate, embalm, or move bodies unless local law or a clear
+  community plan allows it.
+- Do not use unmarked mass graves. Individual graves with records are
+  safer and kinder.
 - Do not bury an unidentified person in an unmarked grave.
 - Do not blame deaths on witchcraft, curses, or rumors. Use facts.
 - Do not isolate or shun the family of someone who died.
@@ -84,8 +93,9 @@ sources:
 - **Dead bodies usually do not cause epidemics.** The risk comes from
   specific infections and from unsafe handling. Still use gloves and
   follow outbreak rules.
-- **Cold can hide death.** In freezing weather, handle the person gently
-  and call for help. Do not assume death without a trained check.
+- **Cold can hide death.** In freezing weather, warm the person gently
+  and start first aid. Do not assume death until you have checked for
+  several minutes and the body is clearly not responding.
 - **Stillbirth and newborn death deserve dignity.** Offer a name, a photo
   or handprint only with the family's consent, a small memory box, and a
   marked resting place.
@@ -100,8 +110,8 @@ sources:
 
 ## Limits
 
-Local law, health authorities, police, coroners, and faith leaders set
-the rules for confirming death, storing bodies, and burial. Unusual or
-suspicious deaths need official investigation. This guide does not teach
-how to diagnose death or cause of death. In a mass fatality event, work
-under the authority's plan.
+Local law, health rules, coroners, and faith leaders set the rules for
+confirming death, storing bodies, and burial. Assume no outside
+investigator or health team is coming. Unusual or suspicious deaths
+need a written record and a careful check, not a rushed burial. This
+guide does not teach how to diagnose death or cause of death.

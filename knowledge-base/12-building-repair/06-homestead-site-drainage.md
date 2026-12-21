@@ -28,6 +28,10 @@ sources:
 - Cracks in the ground, leaning trees or poles, or dense brush and dead
   trees close to the house.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Map hazards before building or digging.** Talk to long-time neighbors and

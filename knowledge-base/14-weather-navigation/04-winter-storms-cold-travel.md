@@ -22,6 +22,10 @@ sources:
 - An avalanche crown, recent slide, cracking snow, or a "whumpf" sound.
 - Exhaust pipe buried in snow while a car engine is running.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Avoid travel during warnings.** If a winter storm warning or blizzard
@@ -91,5 +95,5 @@ sources:
 Winter travel and avalanche terrain need training and proper gear.
 This guide does not replace a winter travel or avalanche course. For
 severe hypothermia, confusion, stiff limbs, or frostbite with blisters,
-get medical help as soon as possible. Follow local road closures and
-evacuation orders.
+treat them as life-threatening and act at once. Follow local road closures
+and evacuation orders.

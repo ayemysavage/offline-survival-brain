@@ -20,7 +20,11 @@ sources:
 - Residents have no meeting point, no out-of-area contact, and no paper copies.
 - Nobody has checked who needs medicine, power for a device, or help to move.
 - Water, food, and medicine plans stop after three days.
-- The group has never tested its call tree or held a drill.
+- The group has never tested its contact tree or held a drill.
+
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
 
 ## Do this now
 
@@ -34,13 +38,14 @@ sources:
    and safety. Every role needs two trained people and a one-page checklist.
    No one leads forever.
 3. **Set meeting places.** Choose one spot near home, one outside the
-   neighborhood, and one out-of-area phone or email contact. Agree on a
-   check-in time. Give every child a card with the contact and a recent
-   photo.
-4. **Build a communication tree.** Each block captain calls or knocks on
-   the doors of five to ten households. Use phones, text, two-way radio,
-   and door knocks. Pass simple codes: OK, need help, or not home. Test
-   the tree every month and after any change.
+   neighborhood, and one trusted out-of-area contact. Agree on a check-in
+   time. Give every child a card with names, the meeting point, and a
+   recent photo.
+4. **Build a communication tree.** Each block captain knocks on the doors
+   of five to ten households. Use door knocks, written notes, and two-way
+   radio if you have it. Do not depend on phone service. Pass simple
+   codes: OK, need help, or not home. Test the tree every month and after
+   any change.
 5. **Plan for three time frames.** First 3 days: life safety and water.
    First 2 weeks: food, medicine, sanitation, and shelter. First 3 months:
    gardens, repairs, trade, and schooling. Write who does what.
@@ -53,8 +58,8 @@ sources:
    language. Keep this list private.
 8. **Agree on basic rules before trouble starts.** No violence, no
    weapons, no discrimination, no secret decisions. Write how to report
-   harm, how to share supplies, and how to contact police, fire, and
-   medical services.
+   harm, how to share supplies, and how the group will respond to fire,
+   injury, and danger without waiting for outside services.
 9. **Drill and review.** Run a 30-minute drill each season: fire escape,
    blackout, missing child, or first aid. Note what failed. Fix one thing
    each time and record the change.
@@ -66,15 +71,15 @@ sources:
 - Do not rely only on a phone app, cloud account, or one charger.
 - Do not promise shelter, medicine, or transport that you cannot provide.
 - Do not create armed patrols or give one person permanent power.
-- Do not ignore official evacuation orders, boil-water notices, or local
-  emergency plans.
+- Do not ignore official warnings, boil-water notices, or evacuation
+  orders when you hear them.
 - Do not assume shelters accept pets. Plan animal care early.
 - Do not use the plan to exclude newcomers or people who look different.
 
 ## Lesser-known
 
-- **An out-of-area contact** often gets through when local lines are busy.
-  Children should memorize the number.
+- **An out-of-area contact** can relay messages when local lines fail.
+  Children should memorize the name and meeting point.
 - **Two is one, and one is none.** Keep paper copies of contacts, maps,
   medicine lists, and the plan in a dry bag and a second location.
 - **A check-in window** works better than a fixed minute. For example,
@@ -90,7 +95,7 @@ sources:
 
 ## Limits
 
-This plan supports households and neighbors. It does not replace local
-emergency management, police, fire, or medical services. In a major
-incident, follow official instructions and work with responders. Do not
+This plan supports households and neighbors. Assume no emergency
+management, fire crew, or rescue team is coming. Work with the people
+near you, follow official instructions if you hear them, and do not
 attempt utility repairs, gas shutoffs, or rescues that need training.

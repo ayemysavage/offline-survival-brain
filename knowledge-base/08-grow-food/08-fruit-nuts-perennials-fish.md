@@ -16,27 +16,31 @@ sources:
 ## Danger signs
 
 - Trouble breathing, lip or tongue swelling, hives, or fainting after
-  eating a fruit or nut. This may be anaphylaxis. Use prescribed epinephrine
-  and call emergency services.
+  eating a fruit or nut. This may be anaphylaxis. Use prescribed
+  epinephrine at once and stay with the person.
 - A young child chokes or gags on whole nuts, tough skins, or large pieces
   of fruit. Cut food small for children under 4 years.
 - Nuts or dried fruit smell musty, show mold, or taste bitter. Discard them.
   Mold on nuts can make harmful toxins such as aflatoxin.
 - Someone eats bitter almonds or kernels from apricot, peach, cherry, or
-  plum pits. They contain cyanide compounds. Seek medical advice; do not
-  wait for symptoms.
+  plum pits. They contain cyanide compounds. Act at once; do not wait for
+  symptoms, and watch breathing.
 - A child is near an open fish pond or water tank without a barrier. A
   toddler can drown in a few centimeters of water. Fence ponds and cover
   tanks, rain barrels, and buckets.
 - Fish gasp at the surface, die in large numbers, or the pond smells rotten
   or has bright green scum. Do not eat dead fish or drink pond water.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Plan for years, not weeks.** Fruit and nut trees take years to bear.
    Choose climate-adapted varieties and check winter chill hours, summer
    heat, frost dates, and whether the tree needs a second variety for
-   pollination. Ask your local extension service or a good nursery.
+   pollination. Learn from experienced local growers or a good nursery.
 2. **Prepare the planting hole well.** Plant bare-root trees in dormant
    season. Dig a hole 2-3 times as wide as the roots but no deeper than the
    nursery's planting depth. Do not bury the graft union. Backfill with dug
@@ -113,8 +117,8 @@ sources:
 ## Limits
 
 Fruit and nut trees are climate-specific and take years. Ponds need water
-rights, permits, and careful management. Ask local extension agents about
-chill hours, pollinators, pests, invasive species, and pond rules. Test soil
-for lead and arsenic before planting food trees near old orchards or
-buildings. Never use pond water for drinking, and always supervise children
-near water.
+rights, permits, and careful management. Learn from experienced local
+growers about chill hours, pollinators, pests, invasive species, and pond
+rules. Test soil for lead and arsenic before planting food trees near old
+orchards or buildings. Never use pond water for drinking, and always
+supervise children near water.

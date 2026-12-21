@@ -22,6 +22,10 @@ sources:
 - Records exist in only one place, where fire, damp, or theft can destroy
   them.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Keep one cash book.** Use a ruled notebook with five columns: date,

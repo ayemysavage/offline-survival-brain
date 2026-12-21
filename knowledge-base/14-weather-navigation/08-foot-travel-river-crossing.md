@@ -21,6 +21,10 @@ sources:
 - Blisters, hot spots, or numb feet that are getting worse.
 - Confusion, no urine, or fainting from heat and dehydration.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Plan the route and the day.** Pick a distance your weakest person can

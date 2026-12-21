@@ -21,6 +21,10 @@ sources:
 - Oil or water flashing into steam or flame near hot metal.
 - Ringing in the ears, eye pain, or flu-like illness after forge work.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Set up outdoors only.** Pick bare ground at least 3 m (10 ft) from dry

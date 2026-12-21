@@ -28,18 +28,23 @@ sources:
 - A newborn who feels cold or hot, will not feed, is very sleepy, has
   yellow palms or soles, or has redness or pus at the cord.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Plan birth with skilled help.** A midwife, doctor, or hospital is
    far safer than birth alone. Go to antenatal visits, plan transport,
    and pack a clean kit: soap, water, cloths, sterile blade or scissors,
    ties, gloves, blankets, hats, and pads.
-2. **If birth starts far from help,** call for help and prepare a
-   clean, warm room and clean hands. Let the mother push when her body
-   tells her to. Do not pull the baby.
+2. **If birth starts with no help coming,** prepare a clean, warm
+   room, clean hands, and a clean surface. Stay calm and let the mother
+   push when her body tells her to. Do not pull the baby.
 3. **Support the head as it comes out.** If a loose cord is around the
-   neck, gently slip it over the head. If it is tight, ask a skilled
-   helper for advice.
+   neck, gently slip it over the head. If it is tight and cannot be slipped
+   over the head, clamp it in two places and cut between them with a clean
+   sterile blade, then deliver the baby at once. Never pull on the cord.
 4. **Dry the baby at once.** Wipe the face, head, and body with a clean
    dry cloth. Put the baby skin-to-skin on the mother's chest. Cover
    both with a dry blanket and hat. Keep the room warm, about 25 to
@@ -50,11 +55,12 @@ sources:
    breathe or the mother bleeds, cut at once. Keep the stump clean and
    dry. Put nothing on it.
 6. **Help the baby breathe if needed.** If the baby is not breathing
-   after drying and rubbing the back, call for skilled help. A trained
-   helper can give gentle breaths with a bag and mask. Do not hang the
-   baby by the feet.
+   after drying and rubbing the back, start gentle breathing support
+   only if you are trained with a bag and mask. Do not hang the baby by
+   the feet.
 7. **Deliver the placenta without pulling.** Wait for signs it is ready.
-   Let the mother push it out. Keep it to show a clinician.
+   Let the mother push it out. Keep it in a clean container and check it
+   for completeness.
 8. **Start breastfeeding within 1 hour.** Feed often, 8 to 12 times a
    day or more. Give only breast milk for the first 6 months, not water
    or teas.
@@ -91,5 +97,6 @@ sources:
 
 This guide covers clean birth basics and warning signs only. It cannot
 teach someone to manage a complicated birth. Skilled birth care saves
-mothers and babies. Call emergency services or a skilled midwife early.
-Local laws come first. Do not guess medicine doses.
+mothers and babies when a skilled midwife or doctor is already close.
+Assume no outside help is coming: prepare early and start the steps
+above. Do not guess medicine doses.

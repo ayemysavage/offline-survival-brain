@@ -22,6 +22,10 @@ sources:
 - Your route leads toward a cliff, deep water, or an unseen drop.
 - Phone battery is low and you have no paper map or compass.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Carry a paper map and a baseplate compass.** Add a backup compass,

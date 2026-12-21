@@ -18,24 +18,30 @@ sources:
 - A goat has a huge, tight, swollen left belly, stops eating, kicks at its
   belly, or struggles to breathe. This may be bloat, an emergency.
 - A doe strains hard for more than 1 hour with no progress, has a long
-  labor, or a kid is stuck. Get veterinary help at once.
+  labor, or a kid is stuck. Treat it as a danger sign and get an experienced
+  keeper at once.
 - A newborn kid is cold, weak, cannot stand, or will not nurse. Kids need
   colostrum and warmth within the first hours.
 - A goat is down and cannot rise, has a high fever, grinds its teeth, has
-  watery or bloody diarrhea, or stops chewing its cud. Call a vet.
+  watery or bloody diarrhea, or stops chewing its cud. Treat it as a danger
+  sign and use the Animal Health guide.
 - Raw milk causes severe diarrhea, vomiting, fever, or blood in the stool.
   Raw milk can carry Salmonella, E. coli O157:H7, Campylobacter, Listeria,
   and Brucella. Risk is highest for infants, children, older adults,
   pregnant people, and anyone with weak immunity.
 - Abortion, stillbirth, or weak newborns spread through the herd. Wear
-  gloves around birth fluids and call a veterinarian.
+  gloves around birth fluids and use the Animal Health guide.
+
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
 
 ## Do this now
 
 1. **Check land, zoning, and neighbors first.** Goats need more land and
    stronger fences than chickens. A rough planning guide is 6-10 goats per
    hectare (about 2.5-4 per acre) on good pasture, and more land in dry or
-   poor areas. Ask your local extension service for your region.
+   poor areas. Ask experienced local keepers for your region.
 2. **Keep goats in pairs or groups.** Goats are herd animals and get
    stressed alone. Two does are a good start; a single goat is not.
 3. **Build strong fencing and shelter.** Use woven wire field fence about
@@ -56,13 +62,13 @@ sources:
    pregnant people, older adults, and anyone with weak immunity, and for
    cheese and yogurt.
 7. **Trim hooves and watch health.** Trim hooves every 6-8 weeks and learn
-   from an experienced keeper or vet. Check body condition, eyelid color,
-   droppings, and appetite. Quarantine new goats for 30 days. Work with a
-   vet on parasite control; do not guess dewormer doses.
+   from an experienced keeper. Check body condition, eyelid color,
+   droppings, and appetite. Quarantine new goats for 30 days. Use the
+   Animal Health guide for parasite control; do not guess dewormer doses.
 8. **Plan breeding and kidding.** A doe is pregnant for about 150 days.
    Keep the buck separate from milking does; bucks smell strong and can be
-   aggressive. Prepare a clean, dry kidding pen. Call the vet early if
-   labor is slow or abnormal. Make sure kids get colostrum, warmth, and a
+   aggressive. Prepare a clean, dry kidding pen. Treat slow or abnormal
+   labor as a danger sign. Make sure kids get colostrum, warmth, and a
    clean, dry place.
 9. **Protect water and use manure safely.** Keep goats and manure storage
    away from wells, streams, and gardens. Compost manure before use.
@@ -95,8 +101,8 @@ sources:
 - **Nigerian Dwarf does may give about 1-2 L (1-2 qt) of milk a day** in
   good conditions. Larger dairy breeds give more but eat more and need
   more space.
-- **A pale inner eyelid may mean worms or anemia.** Ask a vet or extension
-  agent to teach you the check and run a fecal test before treating.
+- **A pale inner eyelid may mean worms or anemia.** Learn the check from
+  an experienced keeper and use the Animal Health guide before treating.
 - **Hoof care prevents lameness.** Soft, muddy ground grows hooves fast.
   Keep paths dry and trim regularly.
 - **Goat compost is rich.** Use it on fruit trees and perennial beds after
@@ -109,7 +115,7 @@ sources:
 ## Limits
 
 Goats are a serious, long-term commitment. They need land, fencing, daily
-care, hay, vet access, and a plan for kids. Local zoning, raw milk laws,
+care, hay, animal health skills, and a plan for kids. Local zoning, raw milk laws,
 and animal health rules apply. Use pasteurized milk and tested recipes for
 dairy products. In a crisis, a household without grazing land and clean
 water should not start with dairy goats; chickens or rabbits may fit better.

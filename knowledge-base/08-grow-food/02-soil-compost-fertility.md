@@ -24,6 +24,10 @@ sources:
   after fertilizer use nearby.
 - Soil is gray, sticky, smelly, or waterlogged, with no worms or roots.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Learn your soil.** Squeeze moist soil: it should hold shape loosely, not
@@ -94,5 +98,5 @@ sources:
 Soil tests and local extension advice are worth the cost. Contaminated soil
 may need professional testing and raised beds. Manure, compost, and organic
 rules vary by country and market. If water tests show nitrate or bacteria,
-stop applying manure nearby and get help from your health or agriculture
-office.
+stop applying manure nearby, switch to safe water, and treat any illness
+with the water and sanitation guides.

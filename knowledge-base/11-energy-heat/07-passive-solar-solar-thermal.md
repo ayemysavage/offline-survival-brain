@@ -21,6 +21,10 @@ sources:
 - Any solar cooking or heating setup left unwatched for long periods.
 - Frozen or burst pipes after a cold night, or water pouring from a roof collector.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Design with the sun's path.** In the northern hemisphere, equator-facing windows and collectors face south; in the southern hemisphere, they face north. Note where the sun rises, crosses the sky, and sets in winter and summer.

@@ -20,6 +20,10 @@ sources:
 - Solar panel wiring loose, sparks, or a burning smell.
 - Lead-acid battery hissing or leaking; hydrogen gas near a flame.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Make an energy budget.** List each device's watts times hours per
@@ -44,8 +48,8 @@ sources:
 7. **Generators:** run outdoors only, at least **20 ft (6 m)** from
    windows, doors, and vents. Never backfeed a home outlet. Use a
    transfer switch installed by an electrician and a CO alarm.
-8. **Battery fire:** stop charging, unplug if safe, and evacuate. Call
-   the fire service. Do not touch a swollen or burning battery. Isolate
+8. **Battery fire:** stop charging, unplug if safe, and evacuate. Keep
+   everyone away. Do not touch a swollen or burning battery. Isolate
    it from flammable material only if you can do so safely.
 
 ## Do not
@@ -75,5 +79,5 @@ sources:
 ## Limits
 
 Mains electrical work, generator hookups, and large solar arrays need a
-qualified electrician. For a home backup plan, get local help and follow
-the maker's manual.
+qualified electrician. Assume no outside help is coming. Use only safe,
+small systems and follow the maker's manual.

@@ -13,12 +13,16 @@ sources:
 
 ## Danger signs
 
-- A swollen, hot, or smoking battery. Evacuate and call the fire service.
+- A swollen, hot, or smoking battery. Evacuate and keep everyone away.
 - Water inside a device that is plugged in or turned on.
 - Microwave, CRT television, mains power supply, or EV battery: stop.
   These hold deadly voltage even when unplugged.
 - Soldering iron or hot glue near fuel, tents, or children.
 - Data you cannot lose on a device that is failing.
+
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
 
 ## Do this now
 

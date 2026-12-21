@@ -21,6 +21,10 @@ sources:
 - A leaning tree near a building, power line, or work area, or dead limbs overhead.
 - Wet wood hisses, bubbles, and makes dark, smelly smoke.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Burn dry wood only.** Split wood soon after cutting and season it to about 15-20% moisture, which usually takes 6-12 months and longer for dense hardwoods such as oak.
@@ -51,7 +55,7 @@ sources:
 - **Keep a stove thermometer** on the flue pipe and follow the maker's range. Cool flue gas makes creosote; too hot can damage the pipe.
 - **Ash has value.** Cool wood ash, with no trash or coal, can go in small amounts into compost or garden beds. It raises pH, so keep it away from acid-loving plants.
 - **A full cord is 128 cubic feet (3.6 m3)** of tightly stacked wood, usually a pile 4 ft high, 8 ft long, and 4 ft deep (1.2 x 2.4 x 1.2 m). "Face cord" and "rick" sizes vary by seller.
-- **Chimney fire action:** close the stove draft, get everyone out, and call the fire service. Do not spray water into a hot chimney.
+- **Chimney fire action:** close the stove draft if safe, get everyone out, and keep them out. Do not spray water into a hot chimney.
 
 ## Limits
 

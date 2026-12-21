@@ -16,19 +16,23 @@ sources:
 ## Danger signs
 
 - A baby or child has trouble breathing, turns blue, has a seizure, or
-  is floppy or hard to wake. Get emergency help now.
+  is floppy or hard to wake. Start helping now and use the medical guides.
 - Signs of severe dehydration: no urine for many hours, no tears, dry
-  mouth, sunken eyes, or unusual sleepiness. Get care and give ORS if
-  alert.
+  mouth, sunken eyes, or unusual sleepiness. Give ORS if alert and treat
+  it as a danger sign.
 - A child loses skills they once had, does not respond to sound or
-  faces, or cannot move one side of the body. Get a health check.
+  faces, or cannot move one side of the body. Treat it as a danger sign.
 - A baby has a fever in the first three months, or any age has a fever
-  with rash, stiff neck, or trouble breathing. Get care.
+  with rash, stiff neck, or trouble breathing. Treat it as a danger sign.
 - Bruises, burns, or injuries that do not match the story, or a child
   who is very afraid of a caregiver. Protect the child and report to
   local child protection or health services.
 - A caregiver feels unable to cope or fears they may hurt the child.
   Ask for help and take a break before things get worse.
+
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
 
 ## Do this now
 
@@ -100,5 +104,6 @@ sources:
 
 This guide gives basic care and play ideas. It is not a medical
 textbook. A child with a fever, poor feeding, breathing trouble, a
-seizure, or lost skills needs a health worker at once. Ask a clinician
-about development, disability, and feeding problems.
+seizure, or lost skills needs urgent care. Assume no outside help is
+coming. Use this guide and the child health guide for development,
+disability, and feeding problems.

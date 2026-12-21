@@ -24,6 +24,10 @@ sources:
   community money with no check.
 - A borrower takes a new loan to pay an old loan and falls deeper in debt.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Put every agreement in writing.** Use plain words and short
@@ -99,7 +103,8 @@ sources:
 
 This guide does not replace contract law, banking rules, usury limits,
 or financial advice. Local laws govern lending, interest, and any
-community currency. Ask a trusted legal advisor, cooperative, or local
-authority before issuing scrip or signing a large contract. If violence
-or debt bondage occurs, seek protection from local authorities or a
-reputable aid group and cancel the unsafe arrangement.
+community currency. Assume no outside authority or aid group will help
+you enforce a deal. Ask trusted community elders or a cooperative to
+review a large contract, and cancel any unsafe arrangement at once. If
+violence or debt bondage occurs, get the person to safety, alert
+neighbors, and use the community safety guides.

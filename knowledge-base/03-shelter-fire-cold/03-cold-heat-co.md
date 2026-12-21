@@ -24,11 +24,15 @@ sources:
 - **Heat stroke:** confusion, fainting, seizure, hot skin, very high body
   temperature, or collapse after heat exposure.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
-1. **CO alarm or suspected CO:** get everyone into fresh air. Call the
-   fire service or emergency number. Do not go back inside. Do not use
-   flames or switches if you smell gas.
+1. **CO alarm or suspected CO:** get everyone into fresh air. Leave the
+   building and do not go back inside. Do not use flames or switches if
+   you smell gas.
 2. **Prevent CO:** run generators **outdoors only, at least 20 ft (6 m)
    from houses, windows, doors, and vents**, pointed away. Never run
    generators, charcoal grills, camp stoves, or fuel heaters indoors, in a
@@ -37,7 +41,7 @@ sources:
    person, and wrap the trunk and head in blankets. Give warm sweet
    drinks only if the person is fully alert. Skin-to-skin contact under a
    blanket helps.
-4. **Severe hypothermia:** call emergency services. Handle the person
+4. **Severe hypothermia:** start warming now. Handle the person
    gently and keep them horizontal. Do not rub limbs, give alcohol, or
    put them in a hot bath. Start CPR if they are not breathing normally.
 5. **Frostbite:** move to warmth. Warm the part in **37-39 C
@@ -46,13 +50,13 @@ sources:
    and toes with dry dressings.
 6. **Heat exhaustion:** move to shade, loosen clothing, cool with wet
    cloths, and give cool water if fully alert.
-7. **Heat stroke:** call emergency services and cool fast. Cold water
+7. **Heat stroke:** cool fast without waiting for outside help. Cold water
    immersion is best for exertional heat stroke if safe. Otherwise apply
    ice packs to the neck, armpits, and groin while fanning and wetting
    the skin. Do not give fluids to a confused person.
 8. **Cold water immersion:** get the person out safely and keep them
-   horizontal. Remove wet clothing, insulate the trunk, and call for
-   help. Treat as hypothermia.
+   horizontal. Remove wet clothing, insulate the trunk, and treat as
+   hypothermia.
 
 ## Do not
 
@@ -62,7 +66,8 @@ sources:
 - Do not rub frostbite, pop blisters, or use direct heat.
 - Do not give alcohol to a cold person or immerse a severe hypothermia
   patient in hot water.
-- Do not ignore a CO alarm. Move out first, then call.
+- Do not ignore a CO alarm. Move everyone out first and stay out until the
+  building is safe.
 
 ## Lesser-known
 

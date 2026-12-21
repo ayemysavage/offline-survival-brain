@@ -21,6 +21,10 @@ sources:
 - Anyone gets diarrhea, vomiting, or fever soon after drinking untreated
   water.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Pick the cleanest source.** Bottled or protected municipal water is

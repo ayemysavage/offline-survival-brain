@@ -24,6 +24,10 @@ sources:
 - A tank bulges, leaks, rusts, or stands on a weak or leaning base.
 - Anyone drinks roof water without filtering and disinfecting it.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Estimate the harvest.** A simple rule: **1 mm of rain on 1 m² of roof

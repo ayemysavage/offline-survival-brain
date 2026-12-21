@@ -22,6 +22,10 @@ sources:
 - A rumor about looting or a "dangerous outsider" spreads with no facts.
 - Routes, doors, or shelters are dark, broken, or have blocked fire exits.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Adopt a clear rule: safety without weapons.** Community safety means
@@ -38,25 +42,29 @@ sources:
    keep outside lights working, trim shrubs near doors, and clear fire
    exits. Solar garden lights and motion lights help. Never block an exit
    for security.
-5. **Set limits for a watch.** Watch means observe and report. Do not
-   chase, stop, search, detain, or confront people. Write down the time,
-   place, what happened, and a description if you can do it safely. Call
-   police or authorities. Do not share accusations on social media.
+5. **Set limits for a watch.** Watch means observe and record, not
+   confront. Do not chase, stop, search, detain, or confront people.
+   Write down the time, place, what happened, and a description if you
+   can do it safely. Pass facts to trusted community leads and keep
+   accusations off public boards.
 6. **Calm conflicts early.** Use calm voices, space, and a private exit.
    Separate people who are arguing. Remove alcohol or weapons from tense
-   meetings. Bring in a neutral mediator. Get medical help if confusion,
-   head injury, heat, or low blood sugar may be involved.
+   meetings. Bring in a neutral mediator. Treat it as a medical problem
+   if confusion, head injury, heat, or low blood sugar may be involved.
 7. **Protect children at every gathering.** Use one check-in desk, sign-in
    sheets, name bands for small children, and a supervised play area.
    Teach children to go to the check-in desk or a known helper if lost.
    Do not post children's full names or daily routes publicly.
-8. **Respond to harm with support, not gossip.** Get medical care first.
-   Believe the person, keep them safe, ask what they want, and call the
-   police, child protection, or a local hotline. Do not force mediation
-   for violence, sexual assault, or child abuse.
-9. **Work with local authorities.** Ask police or local leaders for a
-   contact person and a simple reporting route. Record every report and
-   what was done. Review the log monthly and fix repeat problems.
+8. **Respond to harm with support, not gossip.** Give first aid first.
+   Believe the person, keep them safe, ask what they want, and bring in
+   the group's trained safeguarding helpers. Do not force mediation for
+   violence, sexual assault, or child abuse. Separate the accused from
+   vulnerable people at once.
+9. **Keep one clear reporting route.** Name two trusted contacts, at
+   least one outside the leadership, and write a simple way to report
+   harm. Record every report and what was done. Review the log monthly
+   and fix repeat problems. Assume no outside authority will arrive to
+   help.
 
 ## Do not
 
@@ -66,7 +74,8 @@ sources:
 - Do not profile people by race, religion, language, disability, or dress.
 - Do not publish names, photos, or addresses of accused or harmed people.
 - Do not tell a domestic violence survivor's location to others.
-- Do not promise protection you cannot give. Call trained responders.
+- Do not promise protection you cannot give. Stay with the person and
+  involve trained helpers nearby.
 
 ## Lesser-known
 
@@ -75,19 +84,20 @@ sources:
   cooperation and stop rumors early.
 - **Lighting and sight lines prevent crime** better than confrontation.
   Bright entrances, clear paths, and visible neighbors make streets safer.
-- **A phone without a service plan can still call emergency numbers.**
-  Keep one charged and teach children how to use it.
+- **A written safety plan works when phones fail.** Keep a card with
+  meeting points, trusted names, and simple steps for children.
 - **Escape is better than a fight.** Safety skills are leaving, locking a
-  door, calling for help, and making noise. A whistle on a key chain is
-  simple and effective.
+  door, shouting for neighbors, and making noise. A whistle on a key
+  chain is simple and effective.
 - **Keep a watch log.** Time, place, facts, and action taken. This helps
   spot repeat problems and protects volunteers from false claims.
-- **Check on isolated people often.** A daily knock or call can prevent
+- **Check on isolated people often.** A daily knock or visit can prevent
   accidents, abuse, and neglect.
 
 ## Limits
 
 This guide does not make volunteers into police. Violence, sexual
-assault, child abuse, and serious crime need trained police, medical, and
-protection services. Call emergency services when you can. Follow local
-law, and never use force except to protect life in a clear emergency.
+assault, child abuse, and serious crime need trained protection, medical,
+and legal help. Assume no outside service is coming. Protect the person,
+separate them from danger, alert trusted helpers, and never use force
+except to protect life in a clear emergency.

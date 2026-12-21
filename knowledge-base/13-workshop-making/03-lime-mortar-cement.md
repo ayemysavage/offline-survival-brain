@@ -22,6 +22,10 @@ sources:
 - Cloud of dust while mixing or sweeping.
 - New cracks, bulges, or leaning in a wall or chimney after repair.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Protect yourself first.** Wear goggles, a fitted dust mask (N95 or

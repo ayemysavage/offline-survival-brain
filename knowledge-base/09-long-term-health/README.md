@@ -31,5 +31,6 @@ better when you can reach it.
   keep it away from babies and pregnancy unless a clinician approves.
 - **Soap, water, ventilation, and gloves stop many infections.** Do not
   mix bleach with other cleaners.
-- **Local health rules and emergency services come first.** These
-  guides are education and backup, not a doctor, midwife, or dentist.
+- **Assume no outside help is coming.** These guides are education and
+  backup, not a doctor, midwife, or dentist. Start the steps now with
+  what you and your neighbors have.

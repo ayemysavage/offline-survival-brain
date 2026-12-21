@@ -24,6 +24,10 @@ sources:
 - People get sick after plumbing
   changes or a new source.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Draw your water map.** Sketch the path from source to tank, pipes,
@@ -57,7 +61,7 @@ sources:
    PTFE tape, clamps, and couplings.
 9. **Flush and disinfect after work.** Sediment and germs can enter after
    repairs. Flush lines with clean water. If contamination is likely,
-   disinfect with advice from your water authority and then test.
+   disinfect by a tested method, then test the water.
 
 ## Do not
 

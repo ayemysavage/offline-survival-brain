@@ -20,6 +20,10 @@ sources:
   stick after a quake.
 - Boil-water notice, loss of water pressure, or cloudy tap water.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Power outage:** use flashlights, not candles. Keep the fridge and
@@ -29,10 +33,11 @@ sources:
    meat, dairy, eggs, and leftovers left above 4 C (40 F) for more than
    2 hours.
 3. **Gas leak:** leave the building right away. Do not flip switches,
-   use a phone, or open the garage door from inside. Call the gas utility
-   or emergency services from outside. Do not re-enter until cleared.
+   use a phone, or open the garage door from inside. Stay outside, keep
+   others away, and do not re-enter until the building is made safe.
 4. **Downed line:** stay at least 35 ft (10 m) away. Keep others and pets
-   back. Call the utility and emergency services. Do not drive over it.
+   back. Do not touch it or drive over it. Warn neighbors and stay clear
+   until the line is made safe.
 5. **Earthquake:** drop to hands and knees, cover your head and neck
    under a sturdy table, and hold on. Stay away from windows. Outdoors,
    move away from buildings, walls, and poles. Expect aftershocks.
@@ -58,8 +63,8 @@ sources:
 
 ## Lesser-known
 
-- **Text messages often get through when voice calls fail.** Send short
-  texts instead of repeated calls.
+- **Text messages often get through when a phone network still works.**
+  Send one short text instead of repeated calls, and do not depend on it.
 - **Keep small bills and coins.** Card readers and ATMs may be offline.
 - **Traffic lights out:** treat the intersection as a four-way stop.
 - **Candles cause fires.** Use battery lanterns or flashlights.
@@ -74,5 +79,6 @@ sources:
 ## Limits
 
 Follow evacuation orders and official utility notices. This guide does
-not cover structural inspection, gas repair, or electrical work. Trained
-professionals and local authorities make those decisions.
+not cover structural inspection, gas repair, or electrical work. Those
+jobs need trained professionals. Assume no utility crew is coming; keep
+people away from unsafe buildings and lines.

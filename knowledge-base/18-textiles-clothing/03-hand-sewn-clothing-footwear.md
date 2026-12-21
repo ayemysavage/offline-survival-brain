@@ -16,10 +16,14 @@ sources:
 
 - Toes that are numb, white, tingling, or painful in cold weather.
 - A blister, cut, or sore that reddens, swells, or oozes.
-- A needle, pin, or awl stuck in the skin; clean it and get medical help.
+- A needle, pin, or awl stuck in the skin; clean it and treat a deep or dirty puncture as a danger sign.
 - Wet clothing or footwear in cold wind, with shivering or confusion.
 - Tight rings, cuffs, waistbands, or laces that cut off circulation.
 - Burns, fumes, or fire while waxing or oiling cloth indoors.
+
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
 
 ## Do this now
 
@@ -39,7 +43,7 @@ sources:
 - Do not wear wet cotton against the skin in cold conditions if wool or another warm layer is available.
 - Do not melt wax or heat linseed-oiled rags indoors. Oil-soaked rags can catch fire on their own.
 - Do not use flammable solvents near flames or heaters to clean or waterproof cloth.
-- Do not dig at an embedded needle or splinter with dirty tools; get medical help for deep punctures.
+- Do not dig at an embedded needle or splinter with dirty tools; treat deep punctures as danger signs.
 - Do not rely on one thin layer in freezing wind. Layers trap warm air better than a single heavy coat.
 
 ## Lesser-known

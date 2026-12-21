@@ -2,10 +2,10 @@
 
 Small-scale ways to make essential goods from local materials: soap and
 cleaners, salt and vinegar, lime and mortar, clay and bricks, ironwork,
-leather, candles, and wooden tools and furniture. Every guide puts burns,
-dust, fumes, and toxic chemicals first. Sources include WHO, CDC, OSHA,
-NIOSH, FAO, USDA Forest Products Laboratory, Practical Action, and
-recognized trade safety groups.
+leather, candles, wooden tools and furniture, glass repair, glues, paints,
+and paper. Every guide puts burns, dust, fumes, and toxic chemicals first.
+Sources include WHO, CDC, OSHA, NIOSH, FAO, USDA Forest Products
+Laboratory, Practical Action, and recognized trade safety groups.
 
 | File | Use for |
 |---|---|
@@ -17,6 +17,10 @@ recognized trade safety groups.
 | `06-leather-hides-tanning.md` | Safe hide handling, brain/egg tanning, smoke, vegetable tanning |
 | `07-candles-oils-waxes.md` | Rendering fat, safe wax melting, dipped and molded candles, oil lamps |
 | `08-woodworking-hand-tools.md` | Bench safety, wood choice, sawing, chiseling, simple joints, finishes |
+| `09-glassmaking-window-glass.md` | Salvaging panes, cutting straight glass, glazing, safe window repair, glass limits |
+| `10-adhesives-glues.md` | Hide and casein glue, flour paste, resin, clamping, safe storage |
+| `11-paints-pigments-varnishes-tar.md` | Limewash, milk paint, earth pigments, linseed oil, pine tar, lead paint safety |
+| `12-papermaking.md` | Rag and plant fiber paper, molds, pressing, sizing, simple ink and writing tools |
 
 **Rules for every workshop**
 

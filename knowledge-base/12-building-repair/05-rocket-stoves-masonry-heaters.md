@@ -26,6 +26,10 @@ sources:
   in its manual.
 - Hot ashes in a paper bag, plastic bucket, or on a wooden deck.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Use a listed stove and a real chimney.** Install a wood stove that carries
@@ -86,7 +90,7 @@ sources:
 - Do not use a rocket stove or masonry heater indoors without a tested design,
   proper clearances, and CO alarms.
 - Do not fight a chimney fire. Close the air controls if you can do so safely,
-  get everyone outside, and call the fire service. Never throw water down a
+  get everyone outside, and keep them out. Never throw water down a
   hot flue.
 
 ## Lesser-known

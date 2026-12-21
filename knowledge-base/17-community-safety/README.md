@@ -19,12 +19,13 @@ summarize FEMA, WHO, UNICEF, ICRC, UNHCR, and other public guidance.
 
 **Rules that protect everyone**
 
-- **Safety first.** Violence, sexual abuse, and child abuse need protection
-  services and police, not mediation or group punishment.
+- **Safety first.** Violence, sexual abuse, and child abuse need trained
+  protection and medical help, not mediation or group punishment. Assume
+  no outside service is coming and protect the harmed person at once.
 - **No weapons, no vigilantes, no public shaming, no private jails.**
 - **Open books and written minutes.** Two people control money and stores.
 - **Term limits, recall, and sunset dates** for emergency powers.
 - **Food, water, safety, and a voice for every person**, with no trade for
   sex, favors, or silence.
-- **Local law and health authority rules override this guide** for burial,
-  safeguarding reports, and serious crime.
+- **Assume no outside authority is coming.** Use these guides with your
+  neighbors, keep written records, and start safety steps now.

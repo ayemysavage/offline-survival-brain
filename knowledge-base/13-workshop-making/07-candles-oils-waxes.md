@@ -21,6 +21,10 @@ sources:
 - A lamp that leaks, tips, or is refilled while the flame is lit.
 - Headache, dizziness, or nausea in a room with many oil lamps or candles.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Choose a safe fuel and wick.** Beeswax, clean tallow, bayberry wax,
@@ -60,7 +64,7 @@ sources:
 
 - Never throw water on a wax, fat, or oil fire. Water spreads the fire.
   Turn off the heat and smother it with a metal lid, baking soda, or a fire
-  extinguisher. Get out and call for help if it grows.
+  extinguisher. Get out and keep everyone away if it grows.
 - Never add water to hot wax. It can spatter and cause steam burns.
 - Never leave melting wax or a burning candle unattended.
 - Never use lead-cored wicks or scented oils around people with asthma or

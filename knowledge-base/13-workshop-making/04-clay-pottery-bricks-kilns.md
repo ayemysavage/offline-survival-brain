@@ -21,6 +21,10 @@ sources:
 - Wet or thick pots exploding in a hot kiln.
 - A kiln close to dry grass, wood, or buildings, or left alone while hot.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Find and test clay.** Good clay feels smooth and sticky when wet and

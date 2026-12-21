@@ -21,11 +21,15 @@ sources:
 - A deep cut or puncture on your hand from shears, clippers, or a spindle.
 - Moth holes, webbing, or a damp musty smell in stored fleece or yarn.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Match the fiber to the job.** Wool is warm even when damp. Alpaca is warm and light. Mohair and cashmere come from goats, and angora from rabbits. Flax, nettle, hemp, and cotton are plant fibers. Start with a clean, local wool fleece before trying rare fibers.
 2. **Plan shearing with the owner or an experienced shearer.** Many sheep need shearing once a year in mild, dry weather. Never shear a wet animal or shear in cold wind without a dry, warm shelter ready. Use sharp, clean shears or animal clippers and gentle restraint.
-3. **Protect the animal.** Cut outward, parallel to the skin, and leave an even layer. Keep blades away from teats, vulva, face, and bony legs. Treat small cuts with clean water and an animal-safe antiseptic. Call a veterinarian for deep cuts, flystrike, or a sick animal.
+3. **Protect the animal.** Cut outward, parallel to the skin, and leave an even layer. Keep blades away from teats, vulva, face, and bony legs. Treat small cuts with clean water and an animal-safe antiseptic. Treat deep cuts, flystrike, or a sick animal as danger signs and use the Animal Health guide.
 4. **Skirt the fleece.** Spread it on a clean tarp. Pull away belly wool, leg wool, dung tags, and heavily matted parts. Keep the best blanket wool separate from short or dirty wool. Store fleece in a cloth sack or breathable bag in a cool, dry place.
 5. **Clean wool without felting it.** Use tepid water no hotter than about 30 C (85 F) and a mild wool detergent. Press the fleece gently under water, then lift it out. Do not rub, wring, or run water over it. Rinse in water of the same temperature. Change the water often.
 6. **Dry and open the fiber.** Press the wool between towels, then dry it flat on a rack with airflow. When fully dry, pull the locks apart and card them with hand cards or a fine pet brush until the fibers are loose and aligned.
@@ -54,4 +58,4 @@ sources:
 
 ## Limits
 
-Hand spinning is slow. A full garment can take many hours of work. Animal health, shearing, and livestock rules vary by region. Learn from an experienced shepherd or spinner, and call a veterinarian for sick or injured animals.
+Hand spinning is slow. A full garment can take many hours of work. Animal health, shearing, and livestock rules vary by region. Learn from an experienced shepherd or spinner, and use the Animal Health guide for sick or injured animals.

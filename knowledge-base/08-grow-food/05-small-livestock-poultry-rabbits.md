@@ -20,14 +20,19 @@ sources:
 - A heat lamp or heater is near bedding, curtains, or dry straw, or its
   cord is damaged. This is a fire risk. Fix it before you leave.
 - Sudden deaths, bloody diarrhea, swollen heads, twisted necks, or gasping
-  in birds. Separate sick birds and call a veterinarian or extension office.
-  Some bird diseases, including avian influenza, can infect people.
+  in birds. Separate sick birds at once, wear gloves, wash hands, and use
+  the Animal Health guide. Some bird diseases, including avian influenza,
+  can infect people.
 - A rabbit has not eaten or passed droppings for 12-24 hours, sits hunched,
   grinds its teeth, or drools. This may be gut stasis, an emergency.
 - A rabbit lies flat in hot weather, breathes fast, or drools. Rabbits
   can die above about 28-30 C (82-86 F).
 - Young children, pregnant people, older adults, or people with weak
   immunity handle chicks or ducklings. Keep them apart and wash hands.
+
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
 
 ## Do this now
 
@@ -52,8 +57,8 @@ sources:
    smell means change bedding and improve ventilation.
 6. **Watch animals every day.** Check eating, drinking, droppings, breathing,
    and movement. Quarantine new animals for 30 days. Separate sick animals
-   at once and ask a veterinarian or extension service for diagnosis. Do
-   not guess drug doses or use antibiotics without advice.
+   at once and follow the Animal Health guide for signs and care. Do not
+   guess drug doses or use antibiotics without advice.
 7. **Handle eggs and meat safely.** Collect eggs daily. Do not wash clean
    eggs; wash soiled ones gently and refrigerate. Cook eggs fully. For meat,
    learn humane handling and slaughter from an experienced person, keep the
@@ -92,7 +97,8 @@ sources:
   cool place for weeks. Once washed, refrigerate them. The float test shows
   age, not safety; cook eggs well if unsure.
 - **Soft night droppings from rabbits are normal.** Runny diarrhea, no
-  droppings, or a hunched rabbit that will not eat is serious; call a vet.
+  droppings, or a hunched rabbit that will not eat is serious; separate
+  the rabbit and follow the Animal Health guide at once.
 - **A broody hen can hatch chicks** if you have a rooster and fertile eggs.
   You need a quiet nest, a brooder plan, and homes for extra cockerels.
 - **Hay quality feeds rabbits.** Leafy, fine-stemmed hay with no dust or
@@ -103,7 +109,8 @@ sources:
 ## Limits
 
 Local zoning, noise rules, and animal welfare laws apply. Livestock get
-sick, and treating them needs a veterinarian who knows your species and
-local drug rules. Raw meat and eggs can carry disease. Start with small
-numbers, learn from a local keeper, and get help fast for dying or suddenly
-sick animals. Animals are a long-term commitment, not emergency food storage.
+sick, and treating them needs expert knowledge and local drug rules. Raw
+meat and eggs can carry disease. Start with small numbers, learn from a
+local keeper, and act fast for dying or suddenly sick animals using the
+Animal Health guide. Animals are a long-term commitment, not emergency
+food storage.

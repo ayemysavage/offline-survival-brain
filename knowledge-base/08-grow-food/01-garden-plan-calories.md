@@ -20,7 +20,11 @@ sources:
 - Raw manure, sewage, or compost with meat or pet waste touches food crops.
 - Anyone gets fever, diarrhea, or vomiting after eating home-grown food.
 - You feel confused, dizzy, or stop sweating in hot sun. This may be heat
-  stroke. Cool down and get help.
+  stroke. Cool down fast and move to shade.
+
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
 
 ## Do this now
 

@@ -21,6 +21,10 @@ sources:
 - Entering a pit, tank, or covered manure store. Bad air can kill in minutes.
 - A compost heap steaming hard, bone dry, or too hot to touch. This can be a fire risk.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Understand the process.** Bacteria break down manure, food scraps, and crop waste without oxygen and make biogas. The gas is mostly methane and carbon dioxide, with traces of hydrogen sulfide. It burns, and it can suffocate or explode in a closed space.

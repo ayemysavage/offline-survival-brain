@@ -25,6 +25,10 @@ sources:
 - Oily rags piled together after finishing. They can self-heat and catch
   fire.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Set up a safe bench.** Work at waist height on a sturdy bench. Clamp
@@ -89,5 +93,6 @@ sources:
 
 Hand tools cause deep cuts, eye injuries, and dust damage. This guide does
 not cover power tools, timber framing, or structural design. For roofs,
-floors, and load-bearing frames, get expert help and follow local building
-rules. Get medical care for deep cuts, eye injuries, or breathing problems.
+floors, and load-bearing frames, use proven designs and follow local
+building rules. Treat deep cuts, eye injuries, or breathing problems as
+danger signs and use the medical guides.

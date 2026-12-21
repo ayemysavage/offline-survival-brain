@@ -27,12 +27,17 @@ sources:
 - Missing shingles, a loose chimney, or a plan to climb a roof in rain, ice,
   or wind.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Make the area safe.** Keep children, older adults, pregnant people, and
    anyone with breathing or immune problems away. If water is near wiring or a
    light fixture, turn off that circuit at the breaker only if you can reach it
-   while dry. Do not touch a wet panel. Call an electrician or the utility.
+   while dry. Do not touch a wet panel. Keep everyone away from wet
+   wiring and leave that circuit off.
 2. **Remove standing water and wet belongings.** Move dry items out first.
    Wear gloves, boots, eye protection, and an N95 or P100 respirator. Open a
    window for airflow. For sewage or outdoor floodwater, do not run fans or
@@ -43,8 +48,8 @@ sources:
    damage before cleanup. Never walk on a wet or steep roof; use a stable
    ladder with a helper if you must reach an eave.
 4. **Stop or limit the leak.** Put buckets under drips and move furniture. If
-   a ceiling bulges, stay out from under it, keep the power off, and call for
-   help. A tarp tied down from the ground can cover a roof hole, but only if
+   a ceiling bulges, stay out from under it, keep the power off, and keep
+   everyone out of that room. A tarp tied down from the ground can cover a roof hole, but only if
    the roof is safe to reach. If it is not, close the room.
 5. **Dry within 24-48 hours.** Use open windows in dry weather, fans, heaters
    kept clear of flammables, and a dehumidifier with a drain hose. Remove or

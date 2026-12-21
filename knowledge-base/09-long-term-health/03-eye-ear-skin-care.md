@@ -26,33 +26,39 @@ sources:
   black skin, or pain far worse than the wound looks.
 - Fever or confusion with any of these signs.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Wash hands before and after care.** Do not rub the eyes. Use a
    clean cloth for each eye and do not share towels.
-2. **For a red eye without danger signs,** use cool compresses. See a
-   clinician for eye pain, light sensitivity, changed vision, or thick
-   pus. Do not use old antibiotic or steroid drops.
+2. **For a red eye without danger signs,** use cool compresses. Treat
+   eye pain, light sensitivity, changed vision, or thick pus as danger
+   signs. Do not use old antibiotic or steroid drops.
 3. **For a speck in the eye,** rinse gently with clean saline or clean
    water. Blink and let tears wash it out. Do not rub or use tweezers,
-   cotton swabs, or matches on the eye. Get care if it stays stuck or
-   changes vision.
+   cotton swabs, or matches on the eye. Treat a stuck object or changed
+   vision as a danger sign.
 4. **For a chemical splash,** flush with clean, cool water for at least
    15 to 20 minutes. Remove contact lenses if easy. Lime, cement, and
-   bleach are emergencies. Get eye care at once.
+   bleach are emergencies. Flush at once and keep flushing if pain or
+   cloudiness remains.
 5. **For an eye injury,** cover the eye with a rigid shield, such as the
-   bottom of a clean paper cup, without pressing on the eyeball. Go for
-   emergency care. Do not try to remove a stuck object.
+   bottom of a clean paper cup, without pressing on the eyeball. Keep the
+   person still. Do not try to remove a stuck object.
 6. **For earache,** use a warm compress and pain medicine as the package
    directs if safe. Keep water out. Ear drops do not treat every cause.
-   See a clinician for a baby under 6 months, a very sick person, fluid
-   or pus from the ear, swelling behind the ear, or worsening pain.
+   Treat a baby under 6 months, a very sick person, fluid or pus from the
+   ear, swelling behind the ear, or worsening pain as danger signs.
 7. **Do not put anything in the ear canal.** Cotton swabs push wax and
    cause injury. Ear candles burn and do not work. For an insect or
-   object in the ear, do not poke at it. Get help.
+   object in the ear, do not poke at it. Treat it as a danger sign.
 8. **For skin problems,** wash gently with soap and clean water. Keep
    wounds covered and dry. For a suspected fungal rash, keep the skin
-   dry and see a clinician for an antifungal cream. Wash towels hot. For
+   dry and use an antifungal cream only if a clinician has shown you
+   which one to use. Wash towels hot. For
    scabies, treat all household contacts at the same time with the local
    recommended product. Wash bedding and clothes hot, or seal them in a
    bag for at least 3 days.
@@ -89,6 +95,5 @@ sources:
 
 This guide does not replace an eye, ear, or skin specialist. It gives
 no prescription doses. Clean hands, clean water, eye protection, and
-fast care for severe pain, vision change, and spreading infection
-prevent most long-term harm. Local rules and emergency services come
-first.
+fast action for severe pain, vision change, and spreading infection
+prevent most long-term harm. Assume no outside help is coming.

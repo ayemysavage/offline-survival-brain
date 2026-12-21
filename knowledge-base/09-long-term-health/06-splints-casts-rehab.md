@@ -28,12 +28,17 @@ sources:
 - Fever, redness, bad smell, or worsening swelling after a splint,
   cast, or wound.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Check for danger first.** Stop bleeding with firm pressure. Cover
    an open wound with a clean dressing. Do not push a bone back in.
-   Call emergency services or evacuate for an open fracture, a bent
-   limb, numbness, or a pale, cold limb.
+   For an open fracture, a bent limb, numbness, or a pale, cold limb,
+   keep the person still, cover the wound, and do not wait for outside
+   help.
 2. **For a sprain or strain, use RICE for 48 to 72 hours.** Rest the
    injured part. Put ice in a cloth for 15 to 20 minutes every 2 to 3
    hours. Wrap with an elastic bandage snugly, not tightly. Raise the
@@ -62,7 +67,8 @@ sources:
    not the armpits.
 8. **Care for a cast or splint.** Keep it dry. Do not push objects
    inside to scratch. Do not cut the padding or tighten the wrap. Check
-   the edges for rubbing. Report pain, a bad smell, or a loose cast.
+   the edges for rubbing. Treat pain, a bad smell, or a loose cast as a
+   danger sign and loosen only the outer wrap if it is too tight.
 
 ## Do not
 
@@ -77,14 +83,15 @@ sources:
 
 ## Lesser-known
 
-- **Compartment syndrome is a surgical emergency.** Go to a hospital
-  at once for pain out of proportion, a tight swollen limb, or numbness.
-- **If a cast feels too tight,** raise the limb, loosen any outer
-  bandage, and get help. Do not wait for the next day.
+- **Compartment syndrome is a surgical emergency.** Treat pain out of
+  proportion, a tight swollen limb, or numbness as an emergency; loosen
+  the outer wrap and keep the limb still.
+- **If a cast feels too tight,** raise the limb and loosen any outer
+  bandage. Do not wait for the next day.
 - **Early movement beats long rest** for most simple sprains, as comfort
   allows.
 - **Open fractures need urgent surgery.** Cover the wound, splint it,
-  and go.
+  and keep the person still.
 - **Ankle sprains can often bear some weight** with support as pain
   allows.
 - **Swelling hides joint shape.** Check pulse and feeling again after
@@ -94,6 +101,6 @@ sources:
 
 This guide does not replace an X-ray, a clinician, or a physiotherapist.
 It gives no instructions for reducing fractures or dislocations. Safe
-splinting, circulation checks, pain relief, and early evacuation of
-serious injuries prevent lasting disability. Local rules and emergency
-services come first.
+splinting, circulation checks, pain relief, and early movement of
+serious injuries prevent lasting disability. Assume no outside help is
+coming.

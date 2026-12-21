@@ -17,11 +17,16 @@ sources:
 - You cannot name the plant with certainty, including its lookalikes.
 - Anyone with vomiting, cramps, diarrhea, drooling, confusion,
   drowsiness, seizures, vision changes, or trouble breathing after eating
-  a wild plant or mushroom. Call emergency services or poison control.
+  a wild plant or mushroom. Do not wait for outside help; keep the person
+  still, save the plant sample, and watch breathing.
 - Children or pets have been near or chewing unknown plants or berries.
 - A mushroom has an "unknown brown cap," white gills, a ring, or a cup
   at the base.
 - The site is near a road, industry, sprayed fields, or polluted water.
+
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
 
 ## Do this now
 
@@ -42,8 +47,8 @@ sources:
    wild meat and slugs can carry parasites.
 6. **Check the law.** Some plants are protected, and some parks ban
    foraging. Harvest only where allowed.
-7. **Carry the guide offline.** The local poison control number, plant
-   photos, and this file should be on your phone and on paper.
+7. **Carry the guide offline.** Plant photos, first-aid notes, and this
+   file should be on your phone and on paper.
 
 ## Do not
 

@@ -22,12 +22,16 @@ sources:
 - Air that turns very still and humid, then a sharp wind shift.
 - Any official warning, evacuation order, or fire-weather alert.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
-1. **Use real forecasts when you can.** A battery or hand-crank NOAA weather
-   radio, public radio, or a phone alert is far better than cloud watching.
-   Keep spare batteries. Write down the forecast time and trust updates over
-   old memories.
+1. **Use a radio forecast when you can.** A battery or hand-crank NOAA
+   weather radio or public radio is far better than cloud watching. Keep
+   spare batteries. Write down the forecast time and trust updates over
+   old memories. Do not rely on phone service.
 2. **Track the pressure trend.** A barometer or altimeter that falls steadily
    over several hours warns of approaching bad weather. A fast fall is more
    serious than a slow fall. A rising trend usually means improving weather.
@@ -65,8 +69,8 @@ sources:
   near trees. Dead branches fall in gust fronts.
 - Do not assume dry weather will last because the morning was clear.
   Flash floods and fast wildfires can follow a single dry storm.
-- Do not leave a weather radio or phone as your only source. Batteries die
-  and networks fail.
+- Do not leave a weather radio as your only source. Batteries die and
+  networks fail. Learn the sky signs in this guide too.
 
 ## Lesser-known
 
@@ -90,7 +94,8 @@ sources:
 ## Limits
 
 Cloud and wind signs give short warnings only, sometimes just minutes.
-They cannot replace official forecasts, warnings, or evacuations. Follow
-local authorities, especially for tornadoes, floods, and wildfires. If
-you camp, boat, or work in remote areas, carry a weather radio and know
-the nearest safe shelter before you need it.
+They cannot replace official forecasts, warnings, or evacuations. Assume
+no official warning or rescue team will reach you. Act early on danger
+signs, especially for tornadoes, floods, and wildfires. If you camp,
+boat, or work in remote areas, carry a weather radio and know the
+nearest safe shelter before you need it.

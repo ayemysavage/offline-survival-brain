@@ -22,7 +22,7 @@ and wildfire safety advice.
    knock a person down. Twelve inches (30 cm) can float most cars.
 2. **Leave early when fire comes.** Do not wait for flames or a knock
    on the door. Follow evacuation orders at once.
-3. **Cool heat stroke first and call for help.** Cold water immersion
-   and ice packs save lives. Do not wait for the person to feel better.
+3. **Cool heat stroke first.** Cold water immersion and ice packs save
+   lives. Do not wait for outside help or for the person to feel better.
 4. **When in doubt, do not cross.** Fast, deep, muddy, or rising water
    is a hard stop, not a puzzle to solve.

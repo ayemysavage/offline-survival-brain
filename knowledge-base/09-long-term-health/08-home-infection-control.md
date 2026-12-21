@@ -26,6 +26,10 @@ sources:
 - A high-risk household contact gets sick: a pregnant person, infant,
   older adult, or someone with a weak immune system.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Set up handwashing.** Put soap and clean water near the kitchen,
@@ -94,6 +98,6 @@ sources:
 
 This guide covers the household only. It does not replace public health
 rules, TB treatment, or medical care. It gives no antibiotic or
-antiviral doses. In severe outbreaks such as cholera or measles,
-follow official instructions at once. Local rules and emergency
-services come first.
+antiviral doses. In severe outbreaks such as cholera or measles, follow
+official instructions if you hear them and isolate sick people at once.
+Assume no outside health service is coming.

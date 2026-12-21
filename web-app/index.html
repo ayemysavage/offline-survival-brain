@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Offline Survival Brain: search survival manuals offline. No AI, no accounts, no network.">
+  <meta name="description" content="Offline Survival Brain: search 157 survival and thriving manuals offline. No AI, no accounts, no network.">
   <title>Offline Survival Brain</title>
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
@@ -38,6 +38,23 @@
     </div>
 
     <main class="main-grid">
+      <section class="panel start-panel" id="start-panel" aria-labelledby="start-heading">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Start here</p>
+            <h2 id="start-heading">Survive first. Then thrive.</h2>
+          </div>
+          <span id="start-progress" class="pill" role="status" aria-live="polite">0 of 20 practiced</span>
+        </div>
+        <p class="start-intro">Assume no outside help is coming and no way to call anyone. Tick each task after you practice it with your own hands. Progress is saved in this browser only.</p>
+        <div class="start-controls">
+          <button type="button" id="start-print" class="action-btn">Print checklist</button>
+          <button type="button" id="start-reset" class="action-btn secondary">Reset ticks</button>
+        </div>
+        <div id="start-stages" class="start-stages"></div>
+        <p class="start-foot">Pick at least two tasks each week. Repeat the list every season. <button type="button" class="link-btn" data-prompt="household plan template one page">Open the household plan</button></p>
+      </section>
+
       <section class="panel search-panel" id="search-panel" aria-labelledby="search-heading">
         <div class="panel-head">
           <div>
@@ -75,6 +92,10 @@
             <button type="button" class="quick-btn" data-prompt="What should I do for a snakebite?">Snakebite</button>
             <button type="button" class="quick-btn" data-prompt="Generator fumes in the house — carbon monoxide danger?">Generator fumes</button>
             <button type="button" class="quick-btn" data-prompt="How do I stay warm in wet cold conditions?">Wet cold</button>
+            <button type="button" class="quick-btn" data-prompt="What should I do during an earthquake?" data-topic="earthquake">Earthquake safety</button>
+            <button type="button" class="quick-btn" data-prompt="What should I do for a child with fever?" data-topic="child fever">Child fever</button>
+            <button type="button" class="quick-btn" data-prompt="How do I build and use a root cellar for cold storage?" data-topic="root cellar">Root cellar</button>
+            <button type="button" class="quick-btn" data-prompt="How do we keep a community treasury fair and honest?" data-topic="community treasury">Community money</button>
           </div>
         </div>
 
@@ -100,7 +121,10 @@
           <h2 id="manual-modal-title"></h2>
           <p id="manual-modal-meta" class="modal-meta"></p>
         </div>
-        <button type="button" id="manual-modal-close" class="icon-btn close-btn" aria-label="Close manual">✕</button>
+        <div class="modal-actions">
+          <button type="button" id="manual-modal-print" class="action-btn modal-print">Print guide</button>
+          <button type="button" id="manual-modal-close" class="icon-btn close-btn" aria-label="Close manual">✕</button>
+        </div>
       </div>
       <div id="manual-modal-warnings" class="warnings" hidden></div>
       <div id="manual-modal-content" class="manual-content"></div>

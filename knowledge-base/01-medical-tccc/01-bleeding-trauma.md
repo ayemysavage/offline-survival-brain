@@ -19,10 +19,14 @@ sources:
 - Blood from the mouth or nose after chest injury; severe abdominal pain.
 - A limb crushed for more than 15 minutes; a partial or complete amputation.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
-1. Make the scene safe. Call your local emergency number. Send for an AED
-   and first-aid kit.
+1. Make the scene safe. Start helping now. If an AED is close, send
+   someone to get it and bring the first-aid kit.
 2. **Stop the bleeding first.** Press directly on the wound with both hands
    and a cloth or dressing. Hold steady.
 3. For a deep limb wound, **pack the wound** tightly with hemostatic gauze
@@ -36,7 +40,8 @@ sources:
 5. **Open chest wound:** cover with a vented chest seal or a clean airtight
    dressing, as the supplies allow. If breathing gets worse, lift the seal
    briefly to let air escape and re-cover it. Only trained providers do
-   needle decompression. Call emergency care.
+   needle decompression. Do not wait for outside help; keep the person
+   warm and watch their breathing.
 6. **Shock:** lay the person flat, keep them warm, loosen tight clothing.
    Give nothing by mouth. Recheck breathing and bleeding often.
 7. **Amputated part:** wrap it in clean gauze, seal it in a plastic bag,

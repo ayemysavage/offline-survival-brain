@@ -22,6 +22,10 @@ sources:
 - The well or tank runs low, or the pump starts sucking air.
 - People get sick after eating crops watered with unsafe water.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Know the weekly need.** Most garden vegetables need about

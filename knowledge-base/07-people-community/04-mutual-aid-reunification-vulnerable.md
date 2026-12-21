@@ -14,37 +14,43 @@ sources:
 
 ## Danger signs
 
-- A missing child or a child separated from a caregiver. Report to
-  police right away; do not wait 24 hours.
+- A missing child or a child separated from a caregiver. Start a local
+  search and alert the whole neighborhood at once; do not wait.
 - Someone who needs oxygen, dialysis, insulin, or another time-critical
   medical service cannot get it.
 - A person with dementia is missing or wandering.
 - A caregiver is exhausted, sick, or unable to continue care.
 - Someone is controlling another person's money, documents, or movement.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Plan reunification before you need it.** Pick a meeting point
-   inside and outside the neighborhood, an out-of-area contact, and a
-   check-in time. Give each child a card with the contact's phone number
-   and a recent photo in their bag. Teach children not to go with
-   strangers without a verified caregiver or police.
-2. **Mark yourself safe.** Use the Red Cross Safe and Well site or local
-   reunification hotline. Check shelters, hospitals, schools, and
-   friends. Report a missing child to police immediately.
+   inside and outside the neighborhood, a trusted contact outside the
+   area, and a check-in time. Give each child a card with names, the
+   meeting point, and a recent photo in their bag. Teach children not to
+   go with strangers without a verified caregiver or a known helper.
+2. **Mark yourself safe and check known places.** Put your name on the
+   community safe list. Check shelters, schools, neighbors, and friends.
+   For a missing child, alert the whole group immediately and record
+   where the child was last seen.
 3. **Use a missing-person fact sheet.** Name, age, photo, description,
    clothing, last seen place and time, medical needs, and medicines. Do
    not post a child's full name and address publicly; share privately
-   with responders and trusted networks.
+   with trusted search teams and neighbors.
 4. **Build a vulnerable-person list.** Include children, older adults,
    people with disabilities, pregnant or new parents, people with
    chronic illness, and anyone who needs help with mobility, hearing,
    vision, speech, or thinking. Note medicines, devices, caregivers,
    animals, and language needs. Keep it private.
 5. **Keep medicines going.** Bring a medicine list, doses, and
-   prescriber. Ask a pharmacist or doctor about emergency refills. Do
-   not share prescription pills. Keep insulin from freezing and follow
-   its label. Plan cold storage and power for medical devices.
+   prescriber if you have them. Plan refills and backups with the chronic
+   illness guide. Do not share prescription pills. Keep insulin from
+   freezing and follow its label. Plan cold storage and power for
+   medical devices.
 6. **Make shelters accessible.** Step-free entry, seating, charging for
    devices, quiet space, plain language, interpreters, large print, and
    service animals. Ask each person what they need.
@@ -73,16 +79,16 @@ sources:
 
 ## Lesser-known
 
-- **An out-of-area contact** is often easier to reach when local phone
-  lines are jammed. Make sure children know the number.
-- **Safe and Well** lets survivors mark themselves safe online. Local
-  hotlines are best for active searches.
-- **Text-to-911** works in some areas only. Try a call first; follow
-  local guidance.
+- **An out-of-area contact** can relay messages when local lines fail.
+  Make sure children know the name and meeting point by heart.
+- **One safe list works.** Write names of people found safe in one public
+  place, and update it as searches end.
+- **Search in pairs and mark checked places.** Use a simple map and note
+  where you looked so no area is missed or searched twice.
 - **Dementia and autism:** a quiet, familiar person and a calm routine
   help. Look for medical ID bracelets.
-- **Power-dependent devices:** register with local emergency management
-  if your area has a medical needs registry. Keep a backup plan.
+- **Power-dependent devices:** keep a written list of neighbors with
+  medical devices and a backup power plan.
 - **Older adults** may hide hunger, pain, or confusion. Check food,
   fluids, medicine, and temperature often.
 - **Pets:** many shelters do not accept pets. Plan animal care early.
@@ -90,6 +96,7 @@ sources:
 
 ## Limits
 
-This guide does not replace emergency social services, medical care, or
-law enforcement. In immediate danger, call emergency services. Ask local
-aid groups for help with reunification and disability access.
+This guide does not replace trained social services, medical care, or
+law enforcement. Assume no outside agency is coming. In immediate danger,
+move to safety and alert neighbors. Use the community safety, family and
+mind, and disaster response guides.

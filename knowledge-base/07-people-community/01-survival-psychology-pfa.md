@@ -15,7 +15,7 @@ sources:
 ## Danger signs
 
 - Immediate danger: assault, abuse, self-harm, or a medical emergency.
-  Call emergency services.
+  Move to safety and stay with the person.
 - Someone talks about wanting to die, feeling trapped, or being a burden.
   Take it seriously. Ask directly: "Are you thinking about suicide?"
 - Confusion, hallucinations, inability to care for a child, or not
@@ -23,14 +23,19 @@ sources:
 - A person is not improving after a month, or cannot work, sleep, or care
   for themselves.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Make people safe first.** Move them from danger. Stay with a
-   suicidal person and call a crisis line or emergency services. If you
-   can do so safely, remove firearms, medicines, or other means.
+   suicidal person, do not leave them alone, and ask others nearby to
+   help watch. If you can do so safely, remove firearms, medicines, or
+   other means.
 2. **Use PFA: look, listen, link.** Look for safety, medical, and basic
    needs. Listen with respect and without pressure. Link people to
-   family, services, and honest information.
+   family, neighbors, and honest information.
 3. **Calm and ground.** Speak slowly. Give simple facts. Try grounding:
    name 5 things you can see, 4 you can touch, 3 you can hear, 2 you can
    smell, and 1 you can taste. Breathe out slowly and longer.
@@ -39,7 +44,7 @@ sources:
 5. **Connect people.** Keep families and neighbors together. Pair
    someone who is alone with a buddy. A familiar routine helps.
 6. **Help with one step at a time.** Make a short list. Handle the next
-   hour, then the day. Help with forms, phone calls, or childcare.
+   hour, then the day. Help with forms, records, or childcare.
 7. **Children:** give simple, honest answers. Keep routines. Limit scary
    news. Offer closeness, play, and chores. Do not force them to talk.
 8. **Limit overload.** News and social media can increase fear. Set
@@ -56,8 +61,8 @@ sources:
 - Do not diagnose mental illness or tell people to start or stop
   medicine. A clinician must decide.
 - Do not share someone's story or location without consent.
-- Do not promise secrecy if someone is in danger. Tell them you need to
-  get help to keep them safe.
+- Do not promise secrecy if someone is in danger. Tell them you will stay
+  with them and ask trusted people nearby to help keep them safe.
 
 ## Lesser-known
 
@@ -76,6 +81,8 @@ sources:
 
 ## Limits
 
-Psychological first aid is not therapy. Refer to a doctor, counselor,
-crisis line, or emergency services if there is danger, severe distress,
-or no improvement. Support is a sign of strength, not weakness.
+Psychological first aid is not therapy. Assume no outside counselor or
+crisis line is on the way. If there is danger, severe distress, or no
+improvement, keep the person safe, involve trusted people nearby, and use
+the Long-Term Mental Health guide. Support is a sign of strength, not
+weakness.

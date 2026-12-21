@@ -20,6 +20,10 @@ sources:
   pesticides.
 - You have less than 1 gallon (3.8 L) per person per day.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Store enough.** Minimum: **1 gallon (3.8 L) per person per day** for
@@ -69,6 +73,6 @@ sources:
 
 ## Limits
 
-If local authorities say do not drink or use tap water, follow that
-notice exactly. For infants, use commercial formula with safe water and
+If a boil-water notice or other official warning says do not drink or
+use tap water, follow it exactly. For infants, use commercial formula with safe water and
 follow label directions. Do not dilute formula.

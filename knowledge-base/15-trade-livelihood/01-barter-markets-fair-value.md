@@ -25,6 +25,10 @@ sources:
 - Stolen goods, counterfeit medicine, or spoiled food appear in the market.
 - Debts grow faster than the goods or work a person can produce.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Start with a safe, visible place.** Pick a market site that can be
@@ -98,6 +102,7 @@ sources:
 
 This guide is a starting point for community markets, not legal,
 financial, or price-control advice. Follow local laws on trading,
-weights, food safety, and taxes. If violence or organized extortion
-appears, stop trading in that place and ask local authorities or trusted
-community leaders for help.
+weights, food safety, and taxes. Assume no outside authority will come
+to settle disputes. If violence or organized extortion appears, stop
+trading in that place and work with trusted community leaders and
+neighbors to keep people safe.

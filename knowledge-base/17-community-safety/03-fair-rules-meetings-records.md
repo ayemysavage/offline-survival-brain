@@ -23,6 +23,10 @@ sources:
 - Punishment is decided without hearing the accused person.
 - Emergency powers never end.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Write a short charter of one or two pages.** State the purpose,

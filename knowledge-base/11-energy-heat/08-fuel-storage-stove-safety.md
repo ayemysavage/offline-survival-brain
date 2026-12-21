@@ -21,6 +21,10 @@ sources:
 - A rusted, dented, or leaking fuel can, or fuel stored in an unlabeled bottle.
 - A stove flame that is yellow, lifting, or making soot; a blocked chimney or flue.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Use the right container and label it.** Keep fuel only in containers made for that fuel, with a tight cap and a clear label. Never use soda bottles, milk jugs, or unmarked cans.
@@ -31,7 +35,7 @@ sources:
 6. **Use a generator outside.** Run it at least 20 ft (6 m) from houses, windows, doors, and vents. Check that exhaust blows away from the building. Never connect it to home wiring without a transfer switch installed by an electrician.
 7. **Install stoves to the label.** Keep at least 36 in (90 cm) between a stove and walls or furniture unless the maker gives a different clearance. Use a fire-resistant floor pad, a proper chimney, and working smoke and carbon monoxide alarms.
 8. **Cook safely.** Stay in the room while food cooks. Turn pot handles inward, keep children and pets at least 3 ft (1 m) away, and keep a lid and fire blanket nearby. For a grease fire, turn off the heat and cover the pan with a lid; never pour water on it.
-9. **Act fast on carbon monoxide.** If an alarm sounds or someone feels sick near a fuel-burning appliance, get everyone outside, call the fire service, and do not go back in until responders say it is safe.
+9. **Act fast on carbon monoxide.** If an alarm sounds or someone feels sick near a fuel-burning appliance, get everyone outside and keep them out. Do not go back in until the building has been checked and is safe.
 
 ## Do not
 
@@ -41,7 +45,7 @@ sources:
 - Do not store propane cylinders below ground, in a basement, or inside a vehicle.
 - Do not store fuel near a water heater, furnace, generator, or any open flame.
 - Do not pour water on a grease fire or carry a burning pan outside.
-- Do not ignore a fuel or carbon monoxide smell. Leave the area and call for help.
+- Do not ignore a fuel or carbon monoxide smell. Leave the area, get everyone into fresh air, and keep flames and switches off.
 
 ## Lesser-known
 

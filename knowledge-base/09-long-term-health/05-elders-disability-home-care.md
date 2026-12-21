@@ -28,6 +28,10 @@ sources:
   hurting themselves or the person. Also act on any sign of abuse or
   neglect.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Make a care folder.** Keep diagnoses, medicine list, allergies,
@@ -91,5 +95,6 @@ sources:
 
 This guide does not replace medical, nursing, or social care. It gives
 no medicine doses and no legal advice. Local rules and the person's own
-wishes come first. Get expert help for sudden confusion, falls, and
-caregiver crisis.
+wishes come first. Assume no outside help is coming. Treat sudden
+confusion, falls, and caregiver crisis as danger signs and use the
+medical and long-term care guides.

@@ -17,10 +17,15 @@ sources:
 - Red tide, harmful algal bloom, or a closed fishing or shellfish area.
 - Fish floating dead, acting strangely, or found in warm, low water.
 - An animal that is unusually tame, aggressive, drooling, or found dead.
-- Deep bites or scratches from any wild animal. Get care; rabies and
-  tetanus are risks.
+- Deep bites or scratches from any wild animal. Treat it as a danger
+  sign; rabies and tetanus are risks.
 - Shellfish allergy after eating insects, or any allergy signs: hives,
-  lip swelling, trouble breathing. Use epinephrine and call for help.
+  lip swelling, trouble breathing. Use prescribed epinephrine at once and
+  stay with the person.
+
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
 
 ## Do this now
 

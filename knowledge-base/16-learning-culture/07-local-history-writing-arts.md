@@ -30,6 +30,10 @@ sources:
 - Public art or a performance uses someone's song, story, face, or
   sacred object without permission. Ask the right people first.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Save everyday records.** Collect diaries, letters, maps, school

@@ -14,11 +14,16 @@ sources:
 
 ## Danger signs
 
-- You need rescue and have no cellular or Wi-Fi service.
+- You are in danger and have no cellular or Wi-Fi service. Do not rely on
+  outside rescue; move to safety and use local signals.
 - Satellite SOS is unavailable on your device, region, or plan.
 - Heavy tree cover, canyon, or indoor location blocks the sky.
 - Battery under 20% and no charger.
 - You are about to rely on an offline map or file you never tested.
+
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
 
 ## Do this now
 
@@ -32,10 +37,11 @@ sources:
    SOS via satellite in some regions. Pixel 9 and later support
    Satellite SOS in supported regions. Availability depends on model,
    country, carrier, and software. Use the phone's demo mode if offered.
-4. **In a real emergency:** go outdoors with a clear sky view. Open the
-   SOS screen and follow the prompts. Point the phone at the satellite
-   as shown. Keep still, answer the questions briefly, and share your
-   location and what you need. Keep the phone on.
+4. **Do not depend on satellite SOS.** Outside help may never come and no
+   call may get through. If your phone can try it, use it only as a
+   last-resort signal: go outdoors with a clear sky view, open the SOS
+   screen, follow the prompts, keep still, and keep the phone on. Do not
+   wait for a reply; keep working on shelter, water, and local signals.
 5. **Save an offline library.** Use Kiwix to store Wikipedia, WikiMed,
    or other ZIM files on the phone or SD card. Add this repo, your saved
    notes, and important PDFs.
@@ -70,11 +76,12 @@ sources:
   files that fit your storage.
 - **A phone's GPS can mislead indoors.** Step outside and check your
   position against landmarks.
-- **Emergency alerts:** make sure Wireless Emergency Alerts are enabled
-  in phone settings.
+- **Alerts are only a warning.** Keep a radio and rely on local signs and
+  neighbors too. Do not wait for an alert to act.
 
 ## Limits
 
-Satellite SOS is not a guarantee. If no signal is available, use a
-personal locator beacon, radio, or physical signals. Follow instructions
-from the emergency dispatcher.
+Satellite SOS is not a guarantee, and no outside help may be coming. If
+no signal is available, use a radio, a personal locator beacon if you
+have one, or physical signals. Build shelter, find water, and signal
+locally while you wait.

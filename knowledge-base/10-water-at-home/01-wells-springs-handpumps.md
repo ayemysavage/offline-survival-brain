@@ -24,6 +24,10 @@ sources:
   hard to move.
 - Anyone plans to climb down into a well, pit, or spring box.
 
+## If no help is coming
+
+Assume no outside service, supply, or expert is on the way. Use the steps below with what you have and the people near you. Start with the danger signs, then follow the actions in order.
+
 ## Do this now
 
 1. **Protect the source first.** Keep wells and springs uphill and far from
@@ -37,8 +41,10 @@ sources:
 3. **Never enter a well or pit.** Wells can hold low oxygen, methane, or
    hydrogen sulfide gas, and they collapse without warning. Use a trained
    professional for digging, deepening, or any work below ground.
-4. **Call before you dig.** Call the utility locator (811 in the U.S.) before
-digging or drilling. Buried pipes, cables, and tanks can kill.
+4. **Check for buried lines before you dig.** Assume no utility locator
+will come and no call will reach one. Learn where pipes, cables, and tanks
+run, keep a safe distance, and dig by hand with care. Buried lines can
+kill.
 5. **Develop a spring carefully.** Fence out livestock. Build a covered
    spring box with a watertight floor and walls, a screened overflow, a
    clean-out drain, and a pipe to a tank. Divert runoff uphill.
@@ -64,7 +70,8 @@ digging or drilling. Buried pipes, cables, and tanks can kill.
 - Do not assume clear spring water is safe. It can carry animal and human
   waste.
 - Do not deepen a well, install a pump, or add strong chlorine by
-  guesswork. Get trained help.
+  guesswork. Assume no trained crew is coming; use safe, proven methods
+  and keep people away from deep pits and gas.
 - Do not use a suction pump beyond its lift limit, or ignore a change in
   taste, smell, color, or flow.
 

@@ -18,5 +18,5 @@ FM 21-76 (1992, historical), FEMA Are You Ready? (2020), and CDC.
    or camp stoves inside.
 2. **Get off the ground.** Dry insulation under you is worth more than a
    thicker roof.
-3. **Cool heat stroke fast and call for help.** Cold water immersion and
-   ice packs save lives.
+3. **Cool heat stroke fast.** Cold water immersion and ice packs save
+   lives. Do not wait for outside help.
