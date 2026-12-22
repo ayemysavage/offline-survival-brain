@@ -302,8 +302,9 @@ python3 scripts/verify_build.py           # compares generated files with a fres
   animal bite washing. `test_check_library.py` proves the checks catch known
   bad sentences and accept safe qualified ones.
 - `verify_build.py` copies the source tree to a temp folder, runs every
-  builder, and compares the JSON, HTML, and ZIP contents with the working tree.
-  It also checks that the app version strings agree.
+  builder, and compares the JSON, HTML, and ZIP bytes with the working tree.
+  ZIP files use fixed timestamps, so a clean rebuild is byte-identical. It also
+  checks that the app version strings agree.
 - `add_cross_links.py` adds up to four related-guide links to every guide and
   is safe to run again. `readability_pass.py` wraps prose lines at about 100
   characters and splits paragraphs over four sentences. It skips tables,
@@ -413,7 +414,7 @@ help.
 
 - **Four gap-filling guides (177 guides, 1175 chunks):** seizures, stroke, and low blood sugar; swallowed poisons and medicine overdose; drowning, ice water, and safe water rescue; and a guide for building and double-checking local plant, mushroom, snake, and spider identification sheets.
 - **Core numbers table and checks:** `scripts/core_numbers.json` holds the canonical values for 17 safety numbers. `scripts/check_library.py` verifies each core snippet, flags conflicting sentences, and checks category READMEs. `scripts/test_check_library.py` has 10 self-tests that prove known-bad lines are caught and safe qualified lines pass.
-- **Build drift check:** `scripts/verify_build.py` runs every builder in a temp copy and compares all JSON, HTML, and ZIP contents with the working tree. It also fails when the three app version strings disagree.
+- **Build drift check:** `scripts/verify_build.py` runs every builder in a temp copy and compares all JSON, HTML, and ZIP bytes with the working tree. ZIP files use fixed timestamps so a rebuild with no source change is byte-identical. It also fails when the three app version strings disagree.
 - **Permanent workflows:** `.github/workflows/verify.yml` runs the guide check, self-tests, and drift check on pushes and pull requests. `.github/workflows/rebuild.yml` rebuilds and commits generated files when run by hand. These replace the old temporary upload-and-dispatch deploy.
 - **Compact field handbook:** `field-handbook.html` prints 14 core guides in a short, compact format. It is also included in `offline-survival-share-pack.zip` and its `START-HERE.txt`.
 - **Offline and usability testing:** `TESTING.md` records the mobile-size and offline browser checks, the real-phone Airplane Mode checklist, and the three-task usability test script. No new human participants were tested yet.

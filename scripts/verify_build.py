@@ -8,7 +8,8 @@ working tree. It also checks that app version strings agree.
 Run from anywhere:
     python3 scripts/verify_build.py
 
-Exit code 0 means all JSON, HTML, and ZIP contents match a fresh build.
+Exit code 0 means all JSON, HTML, and ZIP bytes match a fresh build. ZIP files
+use fixed timestamps, so a rebuild with no source changes is byte-identical.
 """
 
 import json
@@ -143,20 +144,25 @@ def main():
             if not fresh.is_file() or not current.is_file():
                 problems.append(f"missing zip: {rel}")
                 continue
+            if sha256_file(fresh) == sha256_file(current):
+                continue
             fresh_map = zip_contents(fresh)
             current_map = zip_contents(current)
-            if fresh_map != current_map:
+            if fresh_map == current_map:
+                detail = "zip metadata or timestamps differ"
+            else:
                 missing = sorted(set(fresh_map) - set(current_map))
                 extra = sorted(set(current_map) - set(fresh_map))
                 changed = sorted(name for name in fresh_map.keys() & current_map.keys() if fresh_map[name] != current_map[name])
-                detail = []
+                parts = []
                 if missing:
-                    detail.append(f"missing {missing[:3]}")
+                    parts.append(f"missing {missing[:3]}")
                 if extra:
-                    detail.append(f"extra {extra[:3]}")
+                    parts.append(f"extra {extra[:3]}")
                 if changed:
-                    detail.append(f"changed {changed[:3]}")
-                problems.append(f"zip contents are out of date: {rel} ({'; '.join(detail) or 'mismatch'})")
+                    parts.append(f"changed {changed[:3]}")
+                detail = "; ".join(parts) or "mismatch"
+            problems.append(f"generated zip is out of date: {rel} ({detail})")
 
         category_dir = ROOT / "web-app/data/categories"
         expected_category_files = {

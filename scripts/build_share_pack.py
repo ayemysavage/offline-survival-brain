@@ -115,8 +115,21 @@ def should_skip(path):
     return any(part.startswith(".") or part == "__pycache__" for part in parts) or path.name == ".DS_Store"
 
 
+ZIP_DATE_TIME = (2026, 1, 1, 0, 0, 0)
+
+
 def add_bytes(archive, name, data):
-    archive.writestr(name, data)
+    """Add bytes with a fixed timestamp so rebuilds are byte-identical."""
+    if isinstance(data, str):
+        data = data.encode("utf-8")
+    info = zipfile.ZipInfo(name, date_time=ZIP_DATE_TIME)
+    info.compress_type = zipfile.ZIP_DEFLATED
+    info.external_attr = 0o100644 << 16
+    archive.writestr(info, data)
+
+
+def add_file(archive, source, arcname):
+    add_bytes(archive, arcname, source.read_bytes())
 
 
 def main():
@@ -153,13 +166,13 @@ def main():
         ]:
             source = ROOT / name
             if source.exists():
-                archive.write(source, PREFIX + name)
+                add_file(archive, source, PREFIX + name)
                 count += 1
         for path in sorted(WEB_APP.rglob("*")):
             if should_skip(path) or not path.is_file():
                 continue
             rel = path.relative_to(ROOT).as_posix()
-            archive.write(path, PREFIX + rel)
+            add_file(archive, path, PREFIX + rel)
             count += 1
     tmp.replace(OUTPUT_PATH)
     size = OUTPUT_PATH.stat().st_size

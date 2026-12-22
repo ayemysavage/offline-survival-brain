@@ -22,7 +22,7 @@ python3 scripts/verify_build.py
 | --- | --- | --- |
 | Guide checker | `python3 scripts/check_library.py` | Exit 0. `PASS`. `ERRORS: 0`, `WARNINGS: 0`. It checked 177 guides, category READMEs, section order, outside-help and AI wording, links, line length, and core numbers. |
 | Checker self-tests | `python3 -m unittest discover -s scripts -p "test_*.py" -v` | Exit 0. `Ran 10 tests`, `OK`. These cover the core-number checks, including known-bad lines that must fail and qualified safe lines that must pass. |
-| Build-drift check | `python3 scripts/verify_build.py` | Exit 0. `PASS: generated files match a fresh rebuild; app version offline-survival-v17 agrees everywhere.` It rebuilds all five outputs in a temp copy and compares JSON, HTML, and ZIP contents. |
+| Build-drift check | `python3 scripts/verify_build.py` | Exit 0. `PASS: generated files match a fresh rebuild; app version offline-survival-v17 agrees everywhere.` It rebuilds all five outputs in a temp copy and compares JSON, HTML, and ZIP bytes; ZIP files use fixed timestamps. |
 | Version agreement | `scripts/verify_build.py` | `offline-survival-v17` agrees in `web-app/sw.js`, `web-app/app.js`, and `web-app/index.html`. |
 | Build outputs | Builder commands in README | Index: 177 manuals, 25 categories, 1175 chunks. Single file: 177 guides. Print master: 177 guides. Field handbook: 14 of 177 guides, builder reports about 12,229 words. Share pack: 44 files, with handbook listed in `START-HERE.txt`. |
 

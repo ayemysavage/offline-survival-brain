@@ -658,6 +658,17 @@ def write_split_index(index):
     return len(manifest_categories), total_bytes
 
 
+ZIP_DATE_TIME = (2026, 1, 1, 0, 0, 0)
+
+
+def zip_write_file(archive, source, arcname):
+    """Write one file with a fixed timestamp so rebuilds are byte-identical."""
+    info = zipfile.ZipInfo.from_file(source, arcname)
+    info.date_time = ZIP_DATE_TIME
+    info.compress_type = zipfile.ZIP_DEFLATED
+    archive.writestr(info, source.read_bytes())
+
+
 def build_zip():
     """Refresh web-app-offline.zip from the current web-app/ folder."""
     tmp = ZIP_PATH.with_suffix(".zip.tmp")
@@ -669,9 +680,11 @@ def build_zip():
                 continue
             name = str(rel).replace(os.sep, "/")
             if path.is_dir():
-                archive.writestr(name + "/", "")
+                info = zipfile.ZipInfo(name + "/", date_time=ZIP_DATE_TIME)
+                info.external_attr = (0o40755 << 16) | 0x10
+                archive.writestr(info, "")
             elif path.is_file():
-                archive.write(path, name)
+                zip_write_file(archive, path, name)
     tmp.replace(ZIP_PATH)
     return ZIP_PATH.stat().st_size
 
