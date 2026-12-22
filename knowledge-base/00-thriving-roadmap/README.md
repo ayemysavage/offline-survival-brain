@@ -3,7 +3,7 @@
 The map for the whole library. If you do not know where to begin, read the
 roadmap first. It lists what to do in the first 72 hours, the first 30 days,
 the first year, and over the long term, and it points to the guide category
-that covers each need. The library now has 173 guides in 25 categories and
+that covers each need. The library now has 177 guides in 25 categories and
 assumes no outside help is coming and no way to call anyone.
 
 | File | Use for |

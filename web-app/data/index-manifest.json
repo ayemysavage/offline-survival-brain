@@ -2,14 +2,14 @@
  "title": "Offline Survival Brain — Survival Manual Index",
  "version": 1,
  "updated": "2026-12-22",
- "manual_count": 173,
- "chunk_count": 1152,
+ "manual_count": 177,
+ "chunk_count": 1175,
  "categories": [
   {
    "id": "00-thriving-roadmap",
    "folder": "00-thriving-roadmap",
    "name": "Start Here: Thrive After Collapse",
-   "description": "The map for the whole library. If you do not know where to begin, read the roadmap first. It lists what to do in the first 72 hours, the first 30 days, the first year, and over the long term, and it points to the guide category that covers each need. The library now has 173 guides in 25 categories and assumes no outsid",
+   "description": "The map for the whole library. If you do not know where to begin, read the roadmap first. It lists what to do in the first 72 hours, the first 30 days, the first year, and over the long term, and it points to the guide category that covers each need. The library now has 177 guides in 25 categories and assumes no outsid",
    "guide_count": 3,
    "chunk_count": 33,
    "file": "categories/00-thriving-roadmap.json"
@@ -19,8 +19,8 @@
    "folder": "01-medical-tccc",
    "name": "Medical and Trauma",
    "description": "Quick, warnings-first guides based on the 2026 TCCC Guidelines, ATP 4-02.11 (March 2026), and the AHA 2025 guidelines. This is first aid for laypeople. It does not replace a doctor or hands-on training. Every guide assumes no outside help is coming, so start the steps with what you have.",
-   "guide_count": 4,
-   "chunk_count": 20,
+   "guide_count": 6,
+   "chunk_count": 32,
    "file": "categories/01-medical-tccc.json"
   },
   {
@@ -136,8 +136,8 @@
    "folder": "14-weather-navigation",
    "name": "Weather, Navigation, and Travel",
    "description": "Read the sky, move early when water or fire comes, and find your way when GPS, forecasts, and phones fail. These guides summarize NOAA, FEMA, CDC, EPA, USGS, and U.S. Army survival guidance, plus current avalanche and wildfire safety advice.",
-   "guide_count": 8,
-   "chunk_count": 46,
+   "guide_count": 9,
+   "chunk_count": 51,
    "file": "categories/14-weather-navigation.json"
   },
   {
@@ -225,9 +225,9 @@
    "id": "24-reference-tools",
    "folder": "24-reference-tools",
    "name": "Reference Tools",
-   "description": "Lookup pages that work across the whole library. They help you read the other guides with care: plain words for hard terms, safety tables for things that look alike, a map of what the library covers and lacks, and cut-out cards for the first minutes of an emergency. These pages assume no outside help is coming and no w",
-   "guide_count": 4,
-   "chunk_count": 65,
+   "description": "Lookup pages that work across the whole library. They help you read the other guides with care: plain words for hard terms, safety tables for things that look alike, a map of what the library covers and lacks, cut-out cards for the first minutes of an emergency, and a template for local identification sheets. These pag",
+   "guide_count": 5,
+   "chunk_count": 71,
    "file": "categories/24-reference-tools.json"
   }
  ]

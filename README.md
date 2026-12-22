@@ -2,7 +2,7 @@
 
 Offline Survival Brain is a pure offline **Progressive Web App (PWA)** for
 phones and laptops. It has zero backend: no server code, no accounts, no API
-keys, and no install. It currently includes **173 original field guides in 25
+keys, and no install. It currently includes **177 original field guides in 25
 categories**, source and copyright notes, and simple scripts so you can add
 more guides.
 
@@ -20,8 +20,10 @@ rules and safety, textiles, disaster response, transport and cold storage,
 animal health and feed, family and mental health care, governance and finance,
 and a reference section. The newest guides add field tools, poultry care,
 slaughter and wool, oils and edible insects, sanitation gaps, hard-condition
-water, child trauma, dementia communication boards, and regional hazard
-sheets, plus a glossary, lookalike tables, coverage map, and pocket cards.
+water, child trauma, dementia communication boards, regional hazard sheets,
+seizures/stroke/low blood sugar, poisoning and overdose, drowning rescue, and
+local identification sheets, plus a glossary, lookalike tables, coverage map,
+pocket cards, and a compact field handbook.
 It mixes current official guidance with practical, lesser-known field skills.
 
 > **Safety warning.** This is an educational backup tool, not a doctor,
@@ -37,11 +39,15 @@ It mixes current official guidance with practical, lesser-known field skills.
 |---|---|
 | [`web-app/`](web-app/) | Complete standalone PWA: instant offline search, manual reader, low-memory mode, language packs. No AI. |
 | [`web-app-offline.zip`](web-app-offline.zip) | Ready-to-share archive of `web-app/` for local offline use |
-| [`offline-survival-brain.html`](offline-survival-brain.html) | Single-file copy: the app, 173 guides, and styles in one HTML file. Double-click to open. |
-| [`print-master.html`](print-master.html) | Numbered paper edition of all 173 guides with contents and a print button |
-| [`offline-survival-share-pack.zip`](offline-survival-share-pack.zip) | One archive to copy to another person: single file, print master, PWA, launchers, START-HERE, license, credits |
-| [`knowledge-base/`](knowledge-base/) | Currently 173 original field guides + category indexes, updated 2026-12-22 |
-| [`scripts/`](scripts/) | Guide maker, check and link tools, index/zip builder, single-file, print master, share pack, language pack, source tools |
+| [`offline-survival-brain.html`](offline-survival-brain.html) | Single-file copy: the app, 177 guides, and styles in one HTML file. Double-click to open. |
+| [`print-master.html`](print-master.html) | Numbered paper edition of all 177 guides with contents and a print button |
+| [`field-handbook.html`](field-handbook.html) | Compact printable handbook of 14 core guides for a first-aid kit |
+| [`offline-survival-share-pack.zip`](offline-survival-share-pack.zip) | One archive to copy to another person: single file, print master, field handbook, PWA, launchers, START-HERE, license, credits |
+| [`knowledge-base/`](knowledge-base/) | Currently 177 original field guides + category indexes, updated 2026-12-22 |
+| [`scripts/`](scripts/) | Guide maker, check/test/drift tools, core numbers table, index/zip builder, single-file, print master, field handbook, share pack, language pack, source tools |
+| [`translations/`](translations/) | Draft Spanish pilot card and review checklist; not shipped in the app |
+| [`TESTING.md`](TESTING.md) | Offline acceptance checklist, browser test record, and usability test plan |
+| [`.github/workflows/`](.github/workflows/) | Permanent verify and rebuild workflows for GitHub Actions |
 | [`ATTRIBUTION.md`](ATTRIBUTION.md) | Sources, licenses, and what is not copied |
 | [`LICENSE`](LICENSE) | MIT license for this repository's original work |
 
@@ -97,14 +103,14 @@ confidence tag in its frontmatter.
 ## What the PWA does
 
 - **First 5 minutes card:** five pinned steps (bleeding, airway/CPR, fire or fumes, safe water, check people). Tap a step to open its guide. A pocket-cards button opens the printable cards.
-- **Offline search across all 173 guides** using `web-app/data/survival-index.json`. Matching uses whole words, so "eat" does not match "heat" or "leather". Typo-tolerant search catches small spelling errors; built-in synonym groups and urgent-phrase rules lead plain questions such as "broken arm", "passed out", "baby not breathing", or "land records" to the right guide.
+- **Offline search across all 177 guides** using `web-app/data/survival-index.json`. Matching uses whole words, so "eat" does not match "heat" or "leather". Typo-tolerant search catches small spelling errors; built-in synonym groups and urgent-phrase rules lead plain questions such as "broken arm", "passed out", "baby not breathing", or "land records" to the right guide.
 - **Filters and no-match help:** filter by category, confidence level, or guide section (Danger signs, Do not, Limits, and more). When nothing matches, the app suggests nearest topics and offers one-tap **Clear filters** and **Browse all guides**.
 - **Emergency helper and quick questions:** a fixed question tree (no AI) asks what is happening and opens the right guide. 29 quick-question buttons in life-threat, daily-needs, and thrive groups fill the search box using the same local search.
 - **Start here checklist** with four stages: Today, First Week, First Month, and First Year. Ticks, bookmarks, practiced dates, notes, and display settings stay in this browser only, never on a server. **Print checklist** makes a clean paper sheet; every task has a **Find guide** button.
 - **Browse all:** list all guides A-Z, browse the 25 categories, and open **My shelf** to see bookmarks, practiced dates, and notes. Search, quick questions, and manual reading work in any modern browser with no network.
 - **Manual reader:** danger warnings, source metadata, a section table of contents, bookmark and practiced buttons, per-guide notes (they reopen with the guide), See also links to related guides, tables, task boxes, and printable forms.
 - **Display & data:** small, normal, large, and extra-large text; dark, light, and high-contrast themes; narrow text column; **low-memory mode**; language pack menu; and JSON **export/import** to back up ticks, bookmarks, notes, and settings.
-- **Low-memory mode for old phones:** loads a small manifest and one category file at a time from `web-app/data/categories/`. Turn it off to search all 173 guides at once. The single-file copy does not use low-memory mode.
+- **Low-memory mode for old phones:** loads a small manifest and one category file at a time from `web-app/data/categories/`. Turn it off to search all 177 guides at once. The single-file copy does not use low-memory mode.
 - **Language packs:** the app can load a translated library with the same shell. English is the only pack shipped; see [`web-app/lang/README.md`](web-app/lang/README.md) and `scripts/build_language_pack.py`. Safety text needs fluent human review.
 - **Offline check:** shows whether the network is online, the service worker is active, the app shell, full index, and all 25 category files are cached, plus the app version, guide count, and storage used. Use it before an Airplane Mode test.
 - **Printing:** print a pocket card, one guide, a category index list, the full field index, blank fill-in forms, or the full book with numbered guides and a table of contents. Separate files `print-master.html` and `offline-survival-brain.html` give a paper book and a one-file app.
@@ -148,7 +154,7 @@ confidence tag in its frontmatter.
    and the manual reader should all work. Nothing is uploaded and no AI model
    is downloaded.
 
-### Single-file copy, print master, and share pack
+### Single-file copy, print master, field handbook, and share pack
 
 - **Single-file copy:** open [`offline-survival-brain.html`](offline-survival-brain.html)
   in any modern browser. It contains the app, full index, styles, and icons, so
@@ -157,12 +163,16 @@ confidence tag in its frontmatter.
   the file.
 - **Print master:** open [`print-master.html`](print-master.html), press
   **Print this book**, and turn on page numbers in your browser print box. It
-  has all 173 guides with guide numbers and a table of contents.
+  has all 177 guides with guide numbers and a table of contents.
+- **Field handbook:** open [`field-handbook.html`](field-handbook.html) and
+  press **Print handbook**. It is a short, compact paper handbook of 14 core
+  guides with compact type and a contents page. Print it double-sided and keep
+  it with your first-aid kit.
 - **Share pack:** copy [`offline-survival-share-pack.zip`](offline-survival-share-pack.zip)
-  to another person. It holds the single file, print master, `web-app/` and
-  launchers, `START-HERE.txt`, `LICENSE`, and `ATTRIBUTION.md`. Inside the app,
-  you can also print pocket cards, a category index, blank forms, the full
-  book, or one guide.
+  to another person. It holds the single file, print master, field handbook,
+  `web-app/` and launchers, `START-HERE.txt`, `LICENSE`, and `ATTRIBUTION.md`.
+  Inside the app, you can also print pocket cards, a category index, blank
+  forms, the full book, or one guide.
 
 ## Add or extend the knowledge base
 
@@ -267,20 +277,33 @@ All scripts use only Python 3 standard library modules (no `pip` or `npm`).
 After adding or editing guides, run these from the repository root:
 
 ```bash
-python3 scripts/check_library.py          # checks sections, unsafe wording, links, length
+python3 scripts/check_library.py          # sections, wording, core numbers, links, length
 python3 scripts/add_cross_links.py        # adds or refreshes ## See also links
 python3 scripts/readability_pass.py       # wraps long prose lines and splits long paragraphs
 python3 scripts/build_survival_index.py   # full index, manifest, 25 category files, zip
 python3 scripts/build_single_file.py      # offline-survival-brain.html
 python3 scripts/build_print_master.py     # print-master.html
+python3 scripts/build_field_handbook.py   # field-handbook.html
 python3 scripts/build_share_pack.py       # offline-survival-share-pack.zip
+python3 -m unittest discover -s scripts -p "test_*.py"   # checker self-tests
+python3 scripts/verify_build.py           # compares generated files with a fresh rebuild
 ```
 
 - `check_library.py` checks danger-sign and section rules, banned outside-help
   and AI wording, broken See also links, long lines, and long paragraphs. It
   also flags unqualified wording that sends readers to outside care or
-  authorities, and runs the wording checks on category READMEs. It supports
+  authorities, runs the wording checks on category READMEs, and compares safety
+  numbers with the canonical values in `scripts/core_numbers.json`. It supports
   `--guide PATH`, `--no-warnings`, and `--errors-only`.
+- `core_numbers.json` is the single numbers table for values repeated across
+  guides: water boiling, bleach wait, ORS, beans, bleeding pads, dehydration,
+  burn and chemical flushes, frostbite, food temperature, cooking and
+  pasteurizing temperatures, generator distance, CPR, low-acid canning, and
+  animal bite washing. `test_check_library.py` proves the checks catch known
+  bad sentences and accept safe qualified ones.
+- `verify_build.py` copies the source tree to a temp folder, runs every
+  builder, and compares the JSON, HTML, and ZIP contents with the working tree.
+  It also checks that the app version strings agree.
 - `add_cross_links.py` adds up to four related-guide links to every guide and
   is safe to run again. `readability_pass.py` wraps prose lines at about 100
   characters and splits paragraphs over four sentences. It skips tables,
@@ -293,29 +316,35 @@ python3 scripts/build_share_pack.py       # offline-survival-share-pack.zip
     (used by low-memory mode), and
   - `web-app-offline.zip` (archive of the web app). Use `--no-zip` to skip the
     archive.
-- `build_single_file.py`, `build_print_master.py`, and `build_share_pack.py`
-  rebuild the one-file app, the numbered paper book, and the share archive.
-  Rebuild them after any guide, index, or app change.
+- `build_single_file.py`, `build_print_master.py`, `build_field_handbook.py`,
+  and `build_share_pack.py` rebuild the one-file app, the numbered paper book,
+  the compact field handbook, and the share archive. Rebuild them after any
+  guide, index, or app change.
 
 ### Test and publish your change
 
-1. Run `python3 scripts/check_library.py` and fix errors. Use `--guide PATH` to
-   check one guide.
+1. Run `python3 scripts/check_library.py`, the checker self-tests, and
+   `python3 scripts/verify_build.py`; fix errors. Use `--guide PATH` to check
+   one guide.
 2. Open the live PWA or run the local launcher from `web-app/`. Search for a
    phrase from the new guide, try a small typo, use filters, open the guide, and
-   run **Offline check**.
+   run **Offline check**. On a phone, use the checklist in `TESTING.md`.
 3. Run the builders above so the index, split category files,
-   `web-app-offline.zip`, single file, print master, and share pack all match
-   the guides.
-4. Publish the updated files (guides, generated data, archives, and app files).
-   When the PWA is online, its service worker fetches JSON data from the network
-   first, so new guides appear on the next online open without reinstalling the
-   app. Offline, it uses the last cached copy.
+   `web-app-offline.zip`, single file, print master, field handbook, and share
+   pack all match the guides, then run `python3 scripts/verify_build.py`.
+4. Publish by pushing or merging to `main`. GitHub Pages serves the `main`
+   branch root, so the live `/web-app/` updates from that push. Permanent
+   workflows in `.github/workflows/` replace the old temporary upload:
+   `verify.yml` runs the guide check, self-tests, and build-drift check on
+   pushes and pull requests; `rebuild.yml` can be run by hand to rebuild and
+   commit generated files. When the PWA is online, its service worker fetches
+   JSON data from the network first, so new guides appear on the next online
+   open without reinstalling the app. Offline, it uses the last cached copy.
 5. If you change app files (`index.html`, `app.js`, `styles.css`,
    `manifest.json`, or `sw.js`), bump `VERSION` in `web-app/sw.js` and
    `APP_VERSION` in `web-app/app.js` (and the static version text in
    `web-app/index.html`) so installed PWAs replace their cached app shell and
-   category files.
+   category files. `verify_build.py` fails if the three strings differ.
 
 ### Optional: add plain-language search words
 
@@ -328,7 +357,9 @@ then bump the app version and rebuild.
 
 The app has a language menu under **Display & data**. No translated guides ship
 by default. Safety, medical, and technical text must be reviewed by a fluent
-human before release; do not ship machine translation without review. Put
+human before release; do not ship machine translation without review. A draft
+Spanish first-5-minutes card is in [`translations/es/`](translations/es/) for
+human review; it is not shipped and not listed in the app menu. Put reviewed
 translated guides in `knowledge-base-<code>/` with the same folder layout and
 translated category README headings, then run:
 
@@ -370,24 +401,36 @@ python3 scripts/fetch_public_manuals.py --verify
 The original 28 guides were written or reviewed on **2026-12-16**. On
 **2026-12-21** the library grew in three steps: first 81 new guides (109
 guides in 19 categories), then 48 more (157 guides in 24 categories), then
-16 more for **173 guides in 25 categories** and 1152 search chunks. Guides
-updated in that expansion carry `updated: 2026-12-21`; guides fixed in the
-**2026-12-22** review carry `updated: 2026-12-22`. Every guide has an
+16 more for 173 guides in 25 categories. On **2026-12-22** a safety review fixed
+older guides, and then four gap-filling guides and tooling updates brought the
+library to **177 guides in 25 categories** and **1175 search chunks**. Guides
+fixed or added on 2026-12-22 carry `updated: 2026-12-22`. Every guide has an
 `## If no help is coming` section right after its danger signs, and avoids
 wording that tells the reader to call emergency services or wait for outside
 help.
+
+### New in the 2026-12-22 gap, numbers, and tooling update
+
+- **Four gap-filling guides (177 guides, 1175 chunks):** seizures, stroke, and low blood sugar; swallowed poisons and medicine overdose; drowning, ice water, and safe water rescue; and a guide for building and double-checking local plant, mushroom, snake, and spider identification sheets.
+- **Core numbers table and checks:** `scripts/core_numbers.json` holds the canonical values for 17 safety numbers. `scripts/check_library.py` verifies each core snippet, flags conflicting sentences, and checks category READMEs. `scripts/test_check_library.py` has 10 self-tests that prove known-bad lines are caught and safe qualified lines pass.
+- **Build drift check:** `scripts/verify_build.py` runs every builder in a temp copy and compares all JSON, HTML, and ZIP contents with the working tree. It also fails when the three app version strings disagree.
+- **Permanent workflows:** `.github/workflows/verify.yml` runs the guide check, self-tests, and drift check on pushes and pull requests. `.github/workflows/rebuild.yml` rebuilds and commits generated files when run by hand. These replace the old temporary upload-and-dispatch deploy.
+- **Compact field handbook:** `field-handbook.html` prints 14 core guides in a short, compact format. It is also included in `offline-survival-share-pack.zip` and its `START-HERE.txt`.
+- **Offline and usability testing:** `TESTING.md` records the mobile-size and offline browser checks, the real-phone Airplane Mode checklist, and the three-task usability test script. No new human participants were tested yet.
+- **Spanish pilot draft:** `translations/es/` has a draft first-5-minutes card, a printable HTML draft, and a two-reviewer checklist. It is not shipped and not in the language menu until human review is signed.
+- **App and cache:** `offline-survival-v17` is in `web-app/sw.js`, `web-app/app.js`, and `web-app/index.html`; all generated copies were rebuilt.
 
 ### New in the third 2026-12-21 expansion: reference and field tools
 
 - **New reference category (24 Reference Tools, 4 guides):** a plain-language glossary for field terms; lookalike safety tables for plants, mushrooms, snakes, stings, and chemicals; a coverage map with honest gaps; and pocket cards for the first 5 minutes and key emergencies.
 - **New field guides (12):** sanitation gaps (menstrual hygiene, baby waste, flies, flooded latrines, dead animals); hard-condition water (desert, snow and ice, muddy floodwater, high altitude); medicine labels, rehydration, and pain care without a pharmacy; dementia communication boards; child trauma and grief by age; poultry care and parasites; clean slaughter, butchering, and wool; oils, sweeteners, and trapping insects; field tool making (fish hooks, needles, scales, rain gauge, sundial); community forms and fill-in templates; faith, sports, and craft clubs; and regional hazard sheets.
-- **Cross-links:** every one of the 173 guides now ends with a `## See also` list (692 links) to related guides.
+- **Cross-links:** every guide now ends with a `## See also` list (692 links at that step) to related guides.
 - **Readability and checks:** long prose lines and paragraphs were wrapped and split, and `scripts/check_library.py` checks section rules, banned outside-help and AI wording, links, and length warnings. `scripts/add_cross_links.py` and `scripts/readability_pass.py` are included.
 - **Safety review:** the new guides were reviewed for unsafe wording and checked against core guides for numbers (bleach doses, boiling times, ORS, CPR, hypothermia, wound care, and food safety). Fixes added safer wording for carcass disposal, anaphylaxis positioning, syrup storage, poultry stunning, rain-gauge height, rabies and anaphylaxis glossary entries, and the pocket-card bleach line.
 - **Older-guide review (2026-12-22):** the 157 older guides and category indexes were checked again for unsafe outside-help wording and number clashes with the core guides. Fixes removed unqualified instructions to get medical care, report to authorities, contact health services, or wait for officials; made "skilled help if one is already nearby" wording consistent; and matched core numbers for kidney beans (30 minutes hard boil), heavy bleeding (2 pads an hour for 2 hours), chemical and eye flushes (at least 20 minutes), dehydration (no urine for 6 hours), food safety (1 hour above 32 C / 90 F), and bean cooking in a haybox. All guides pass `scripts/check_library.py` with 0 errors and 0 warnings.
 - **App changes:** a fixed **Emergency helper** question tree (no AI); **First 5 minutes** pinned card; **29 quick questions** in groups; typo-tolerant search plus category, confidence, and section filters; nearest-topic suggestions and one-tap clear filters when nothing matches; **Browse all** with A-Z, By category (25), and My shelf (bookmarks, practiced dates, notes); per-guide notes that reopen with the guide; table of contents and See also guide links; **Display & data** with text sizes, light and high-contrast themes, narrow column, **low-memory mode** (loads one category at a time from split category files), language pack menu, and JSON **export/import** for ticks, bookmarks, notes, and settings; an **Offline check** that tests the app shell, full index, and all 25 category files; print support for pocket cards, a category index, blank forms, the full book, and one guide.
-- **New copies and data:** `offline-survival-brain.html` single-file app (173 guides), `print-master.html` numbered book, `offline-survival-share-pack.zip`, split `web-app/data/index-manifest.json` and `web-app/data/categories/*.json`, and a language pack registry with `scripts/build_language_pack.py` (English only shipped; human review required before adding translations).
-- **Service worker:** the cache is now `offline-survival-v16` (bumped for the 2026-12-22 data rebuild). It pre-caches the app shell, full index, manifest, all 25 category files, and any installed language packs.
+- **New copies and data:** `offline-survival-brain.html` single-file app (now 177 guides), `print-master.html` numbered book, `offline-survival-share-pack.zip`, split `web-app/data/index-manifest.json` and `web-app/data/categories/*.json`, and a language pack registry with `scripts/build_language_pack.py` (English only shipped; human review required before adding translations).
+- **Service worker:** the cache was `offline-survival-v16` at that rebuild; the current cache is `offline-survival-v17`. It pre-caches the app shell, full index, manifest, all 25 category files, and any installed language packs.
 
 ### New in the second 2026-12-21 expansion: survive, then thrive
 
@@ -552,6 +595,14 @@ See [`ATTRIBUTION.md`](ATTRIBUTION.md) for the full source table and
 - Low-memory mode loads one category at a time and needs the category files
   cached for offline use. **Offline check** shows 25 of 25 category files when
   ready. The single-file copy does not use low-memory mode.
-- No translated language pack ships by default. Add translations only after a
-  fluent speaker reviews every safety, medical, and technical fact; see
+- No translated language pack ships by default. A draft Spanish pilot in
+  [`translations/es/`](translations/es/) is not shipped until two human
+  reviewers sign its checklist. Add translations only after a fluent speaker
+  reviews every safety, medical, and technical fact; see
   [`web-app/lang/README.md`](web-app/lang/README.md).
+- Real-device tests (low-end Android, iPhone, Airplane Mode install) and a
+  new-user usability study are still pending. [`TESTING.md`](TESTING.md) has
+  the checklist, the automated browser results, and the usability script.
+- Repeated safety numbers live in `scripts/core_numbers.json`. Change a value
+  only by updating the table, the core guide, every guide that repeats it, and
+  the self-tests together.

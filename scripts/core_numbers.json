@@ -1,0 +1,310 @@
+{
+  "updated": "2026-12-22",
+  "note": "Single source of truth for safety numbers that many guides repeat. scripts/check_library.py verifies every canonical snippet in its core guide, checks each sentence rule, and checks each guide rule. If a core value truly changes, update this file and every guide together.",
+  "canonical": [
+    {
+      "id": "water_boil",
+      "topic": "Boiling drinking water",
+      "core_guide": "02-water-sanitation/01-water-disinfection.md",
+      "value": "Rolling boil for 1 minute; 3 minutes above 6,500 ft (2,000 m).",
+      "snippets": [
+        "rolling boil for 1 minute",
+        "3 minutes above 6,500 ft (2,000 m)"
+      ]
+    },
+    {
+      "id": "bleach_wait",
+      "topic": "Chlorine bleach treatment",
+      "core_guide": "02-water-sanitation/01-water-disinfection.md",
+      "value": "Plain unscented bleach at 6% or 8.25%; stir and wait 30 minutes; double the dose for cloudy, colored, or very cold water.",
+      "snippets": [
+        "6% or 8.25% sodium hypochlorite",
+        "stir and wait 30 minutes before use",
+        "double the dose for cloudy, colored, or very cold water"
+      ]
+    },
+    {
+      "id": "ors_recipe",
+      "topic": "Homemade ORS",
+      "core_guide": "02-water-sanitation/04-disease-outbreak.md",
+      "value": "1 liter safe water + 6 level teaspoons sugar + 1/2 level teaspoon salt.",
+      "snippets": [
+        "1 liter of safe water + 6 level teaspoons of sugar + 1/2 level teaspoon of salt"
+      ]
+    },
+    {
+      "id": "kidney_beans",
+      "topic": "Kidney bean boiling time",
+      "core_guide": "04-food-foraging/05-milling-baking-staple-cooking.md",
+      "value": "Boil hard for at least 30 minutes before simmering.",
+      "snippets": [
+        "for kidney beans, boil hard for at least 30 minutes before simmering"
+      ]
+    },
+    {
+      "id": "other_beans",
+      "topic": "Other dry bean boiling time",
+      "core_guide": "04-food-foraging/05-milling-baking-staple-cooking.md",
+      "value": "Rolling boil for at least 10 minutes, then simmer.",
+      "snippets": [
+        "bring to a rolling boil for at least 10 minutes,"
+      ]
+    },
+    {
+      "id": "heavy_bleeding",
+      "topic": "Heavy vaginal bleeding threshold",
+      "core_guide": "22-family-mind/03-pregnancy-loss-miscarriage.md",
+      "value": "Soaking 2 pads an hour for 2 hours or more.",
+      "snippets": [
+        "soaking 2 pads an hour for 2 hours or more"
+      ]
+    },
+    {
+      "id": "dehydration",
+      "topic": "Severe dehydration urine threshold",
+      "core_guide": "09-long-term-health/09-medicine-label-rehydration-pain.md",
+      "value": "No urine for 6 hours or more.",
+      "snippets": [
+        "no urine for 6 hours or more"
+      ]
+    },
+    {
+      "id": "burn_cooling",
+      "topic": "Thermal burn cooling",
+      "core_guide": "01-medical-tccc/03-environmental-burns.md",
+      "value": "Cool with cool running water for 20 minutes.",
+      "snippets": [
+        "cool with cool running water for 20 minutes"
+      ]
+    },
+    {
+      "id": "chemical_eye_flush",
+      "topic": "Chemical and eye flush",
+      "core_guide": "01-medical-tccc/03-environmental-burns.md",
+      "value": "Flush with water for at least 20 minutes.",
+      "snippets": [
+        "flush with lots of water for at least 20 minutes",
+        "flush with clean, cool water for at least 20 minutes"
+      ]
+    },
+    {
+      "id": "frostbite",
+      "topic": "Frostbite rewarming",
+      "core_guide": "01-medical-tccc/03-environmental-burns.md",
+      "value": "Warm in 37-39°C (98.6-102.2°F) water for 15-30 minutes.",
+      "snippets": [
+        "37-39°c (98.6-102.2°f) water for 15-30 minutes"
+      ]
+    },
+    {
+      "id": "food_temp_rule",
+      "topic": "Perishable food time and temperature",
+      "core_guide": "04-food-foraging/01-food-safety-supply.md",
+      "value": "Discard perishables above 4 C (40 F) for more than 2 hours, or above 32 C (90 F) for more than 1 hour.",
+      "snippets": [
+        "above 4 c (40 f) for more than 2 hours",
+        "above 32 c (90 f) for more than 1 hour"
+      ]
+    },
+    {
+      "id": "cook_temps",
+      "topic": "Cooking temperatures",
+      "core_guide": "04-food-foraging/01-food-safety-supply.md",
+      "value": "Poultry 74 C (165 F); ground meat 71 C (160 F); fish 63 C (145 F); leftovers 74 C (165 F).",
+      "snippets": [
+        "poultry and game birds to 74 c (165 f)",
+        "ground meat to 71 c (160 f)",
+        "fish to 63 c (145 f)",
+        "leftovers reheated to 74 c (165 f)"
+      ]
+    },
+    {
+      "id": "milk_pasteurize",
+      "topic": "Milk pasteurization",
+      "core_guide": "04-food-foraging/06-dairy-meat-fish-preservation.md",
+      "value": "63 C (145 F) for 30 minutes, or 72 C (161 F) for 15 seconds.",
+      "snippets": [
+        "heat milk to 63 c (145 f) for 30 minutes, or to 72 c (161 f) for 15 seconds"
+      ]
+    },
+    {
+      "id": "generator_distance",
+      "topic": "Generator carbon monoxide distance",
+      "core_guide": "03-shelter-fire-cold/03-cold-heat-co.md",
+      "value": "Generators outdoors only, at least 20 ft (6 m) from houses, windows, doors, and vents.",
+      "snippets": [
+        "at least 20 ft (6 m) from houses, windows, doors"
+      ]
+    },
+    {
+      "id": "cpr",
+      "topic": "Adult CPR",
+      "core_guide": "01-medical-tccc/02-airway-cpr.md",
+      "value": "30 chest compressions, then 2 rescue breaths; switch compressors about every 2 minutes.",
+      "snippets": [
+        "30 chest compressions, then 2 rescue breaths",
+        "switch compressors about every 2 minutes"
+      ]
+    },
+    {
+      "id": "low_acid_canning",
+      "topic": "Low-acid home-canned food",
+      "core_guide": "04-food-foraging/01-food-safety-supply.md",
+      "value": "Boil low-acid home-canned food for 10 minutes before eating, adding time for altitude.",
+      "snippets": [
+        "boil low-acid home-canned food for 10 minutes before eating"
+      ]
+    },
+    {
+      "id": "animal_bite_wash",
+      "topic": "Animal and human bite washing",
+      "core_guide": "01-medical-tccc/04-wounds-bites-austere.md",
+      "value": "Wash with soap and running water for 15 minutes.",
+      "snippets": [
+        "wash with soap and running water for 15 minutes"
+      ]
+    }
+  ],
+  "sentence_rules": [
+    {
+      "id": "kidney_beans_minutes",
+      "topic": "Kidney bean boiling time",
+      "when": "(?:kidney beans?[^.]{0,120}\\b\\d{1,2}\\s*(?:minutes?|min)\\b|\\b\\d{1,2}\\s*(?:minutes?|min)\\b[^.]{0,120}kidney beans?)",
+      "require": "\\b30\\s*(?:minutes?|min)\\b",
+      "message": "Kidney beans need a hard boil of at least 30 minutes before simmering."
+    },
+    {
+      "id": "heavy_bleeding_rate",
+      "topic": "Heavy vaginal bleeding threshold",
+      "forbid": "\\b(?:soak(?:ing|ed)?\\s+)?(?:1|3|4|5|6|7|8|9|\\d{2,})\\s+pads?\\s+(?:an|per)\\s+hour\\b",
+      "message": "Heavy vaginal bleeding is 2 pads an hour for 2 hours or more."
+    },
+    {
+      "id": "heavy_bleeding_duration",
+      "topic": "Heavy vaginal bleeding threshold",
+      "forbid": "\\b2\\s+pads?\\s+(?:an|per)\\s+hour\\s+for\\s+(?:1|3|4|5|6|7|8|9|\\d{2,})\\s+hours?\\b",
+      "message": "Heavy vaginal bleeding is 2 pads an hour for 2 hours or more."
+    },
+    {
+      "id": "dehydration_six_hours",
+      "topic": "Severe dehydration urine threshold",
+      "when": "(?:no urine|not (?:passed|made) urine)[^.]{0,30}\\b(?:hours?|day|days)\\b",
+      "require": "\\b6\\s*hours?\\b",
+      "message": "Severe dehydration is no urine for 6 hours or more."
+    },
+    {
+      "id": "burn_cooling_minutes",
+      "topic": "Thermal burn cooling",
+      "when": "^(?=.*\\bcool(?:ing)?\\b)(?=.*\\b(?:burns?|scalds?|scalded)\\b)(?=.*\\b\\d+\\s*minutes?\\b).*$",
+      "require": "\\b20\\s*minutes?\\b",
+      "message": "Cool thermal burns with cool running water for 20 minutes."
+    },
+    {
+      "id": "flush_twenty_minutes",
+      "topic": "Chemical and eye flush",
+      "when": "^(?=.*\\b(?:flush|rinse)(?:ing|ed|es)?\\b)(?=.*\\b\\d+\\s*minutes?\\b).*$",
+      "require": "\\b20\\s*minutes?\\b",
+      "message": "Chemical, eye, lye, and fuel flushes need at least 20 minutes of water."
+    },
+    {
+      "id": "frostbite_water",
+      "topic": "Frostbite rewarming",
+      "when": "^(?=.*\\bwarm\\b)(?=.*\\bwater\\b)(?=.*\\b\\d+\\s*(?:-|to)?\\s*\\d*\\s*(?:minutes?|min)\\b).*$",
+      "require": "^(?=.*37\\s*-\\s*39)(?=.*15\\s*(?:-|to)\\s*30).*$",
+      "message": "Warm frostbite in 37-39 C (98.6-102.2 F) water for 15-30 minutes."
+    },
+    {
+      "id": "food_hot_rule",
+      "topic": "Perishable food hot-weather rule",
+      "forbid": "(?:above|over)\\s*(?:32|90)\\s*°?\\s*(?:c|f)\\b[^.;]{0,50}\\b(?:more than\\s+)?(?:2|3|4|5|6|7|8|9|1\\d)\\s+hours?\\b(?!\\s+(?:above|over)\\s*(?:4|40)\\b)",
+      "message": "Food above 32 C (90 F) is unsafe after 1 hour, not 2 or more."
+    },
+    {
+      "id": "food_cold_rule",
+      "topic": "Perishable food cold rule",
+      "forbid": "(?:above|over)\\s*(?:4|40)\\s*°?\\s*(?:c|f)\\b[^.;]{0,50}\\b(?:more than\\s+)?(?:1|3|4|5|6|7|8|9|1\\d)\\s+hours?\\b(?!\\s+(?:above|over)\\s*(?:32|90)\\b)",
+      "message": "Food above 4 C (40 F) is unsafe after 2 hours."
+    },
+    {
+      "id": "cook_poultry_temp",
+      "topic": "Poultry cooking temperature",
+      "when": "\\b(?:poultry|game birds?|chicken|turkey)\\b[^.;]{0,25}\\bto\\s+\\d+\\s*°?\\s*c\\b",
+      "require": "(?:\\b74\\s*°?\\s*c\\b|\\b165\\s*°?\\s*f\\b)",
+      "message": "Cook poultry and game birds to 74 C (165 F)."
+    },
+    {
+      "id": "cook_ground_meat_temp",
+      "topic": "Ground meat cooking temperature",
+      "when": "\\bground meat\\b[^.;]{0,25}\\bto\\s+\\d+\\s*°?\\s*c\\b",
+      "require": "(?:\\b71\\s*°?\\s*c\\b|\\b160\\s*°?\\s*f\\b)",
+      "message": "Cook ground meat to 71 C (160 F)."
+    },
+    {
+      "id": "cook_fish_temp",
+      "topic": "Fish cooking temperature",
+      "when": "\\bfish\\b[^.;]{0,25}\\bto\\s+\\d+\\s*°?\\s*c\\b",
+      "require": "(?:\\b63\\s*°?\\s*c\\b|\\b145\\s*°?\\s*f\\b)",
+      "message": "Cook fish to 63 C (145 F)."
+    },
+    {
+      "id": "cook_leftovers_temp",
+      "topic": "Leftover reheating temperature",
+      "when": "\\bleftovers?\\b[^.;]{0,25}\\b(?:to|at)\\s+\\d+\\s*°?\\s*c\\b",
+      "require": "(?:\\b74\\s*°?\\s*c\\b|\\b165\\s*°?\\s*f\\b)",
+      "message": "Reheat leftovers to 74 C (165 F)."
+    },
+    {
+      "id": "milk_pasteurize_heat",
+      "topic": "Milk pasteurization",
+      "forbid": "\\b(?:heat|warm)\\s+milk\\s+to\\s+(?:60|62|65|70|74|80)\\s*°?\\s*c\\b",
+      "message": "Pasteurize milk at 63 C (145 F) for 30 minutes, or 72 C (161 F) for 15 seconds."
+    },
+    {
+      "id": "milk_pasteurize_time",
+      "topic": "Milk pasteurization",
+      "forbid": "\\b63\\s*°?\\s*c\\s*(?:\\([^)]*\\))?\\s*(?:and\\s+hold\\s+)?for\\s+(?:10|15|20|45|60)\\s+minutes?\\b",
+      "message": "Pasteurize milk at 63 C (145 F) for 30 minutes, or 72 C (161 F) for 15 seconds."
+    },
+    {
+      "id": "generator_distance_low",
+      "topic": "Generator carbon monoxide distance",
+      "forbid": "^(?=.*\\bgenerator\\b)(?=.*\\b(?:5|10|15)\\s*(?:ft|feet|m\\b|meters?)\\b).*$",
+      "message": "Run generators outdoors at least 20 ft (6 m) from houses, windows, doors, and vents."
+    },
+    {
+      "id": "cpr_ratio",
+      "topic": "Adult CPR",
+      "forbid": "\\b(?:15|20|40|50)\\s+(?:chest\\s+)?compressions?\\b",
+      "message": "Adult CPR is 30 chest compressions, then 2 rescue breaths."
+    },
+    {
+      "id": "cpr_switch_time",
+      "topic": "Adult CPR",
+      "forbid": "^(?=.*\\bswitch\\s+compressors?\\b)(?=.*\\bevery\\s+(?:1|3|4|5)\\s+minutes?\\b).*$",
+      "message": "Switch CPR compressors about every 2 minutes."
+    },
+    {
+      "id": "low_acid_canning_minutes",
+      "topic": "Low-acid home-canned food",
+      "when": "^(?=.*\\blow-acid\\b)(?=.*\\b(?:boil|boiling)\\b)(?=.*\\b\\d+\\s*minutes?\\b).*$",
+      "require": "\\b10\\s*minutes?\\b",
+      "message": "Boil suspect low-acid home-canned food for 10 minutes before eating, adding time for altitude."
+    },
+    {
+      "id": "animal_bite_wash",
+      "topic": "Animal and human bite washing",
+      "when": "^(?=.*\\b(?:animal|human|dog|cat|bat|monkey|raccoon|fox)\\b[^.]{0,30}\\bbites?\\b)(?=.*\\bwash\\w*\\b)(?=.*\\b\\d+\\s*minutes?\\b).*$",
+      "require": "\\b15\\s*minutes?\\b",
+      "message": "Wash animal and human bites with soap and running water for 15 minutes."
+    }
+  ],
+  "guide_rules": [
+    {
+      "id": "food_temp_rule_complete",
+      "topic": "Perishable food hot-weather rule",
+      "when": "above 4\\s*°?\\s*c\\s*\\(40\\s*°?\\s*f\\)",
+      "require": "32\\s*°?\\s*c\\s*\\(90\\s*°?\\s*f\\)",
+      "message": "This guide gives the 4 C (40 F) rule but not the 32 C (90 F) / 1 hour hot-weather rule."
+    }
+  ]
+}

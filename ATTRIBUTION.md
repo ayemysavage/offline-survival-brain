@@ -81,6 +81,16 @@ Traditional craft and people skills are summarized from FM 21-76, FM 21-76-1
 Child Traumatic Stress Network PFA materials, the FTC consumer scam pages,
 and general disaster-behavior research. Modern safety notes are original.
 
+## 2026-12-22 review and gap-filling guides
+
+The four guides added on 2026-12-22 — seizures, stroke, and low blood sugar;
+swallowed poisons and medicine overdose; drowning and water rescue; and local
+identification sheets — summarize guidance from the AHA 2025 First Aid
+Guidelines, WHO Basic Emergency Care and drowning guidance, CDC, NOAA/NWS,
+the American Red Cross, the Epilepsy Foundation, American Diabetes Association
+Standards of Care (2025), USDA Cooperative Extension, FAO, and poison-control
+first-aid guidance. These sources are cited and summarized, not copied.
+
 ## Expanded library sources (added 2026-12-21)
 
 The guides added on 2026-12-21 (81 guides, then 48 more, then 16 more for 173

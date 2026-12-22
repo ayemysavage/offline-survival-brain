@@ -4,13 +4,13 @@
   "folder": "14-weather-navigation",
   "name": "Weather, Navigation, and Travel",
   "description": "Read the sky, move early when water or fire comes, and find your way when GPS, forecasts, and phones fail. These guides summarize NOAA, FEMA, CDC, EPA, USGS, and U.S. Army survival guidance, plus current avalanche and wildfire safety advice.",
-  "guide_count": 8,
-  "chunk_count": 46,
+  "guide_count": 9,
+  "chunk_count": 51,
   "file": "categories/14-weather-navigation.json"
  },
  "updated": "2026-12-22",
- "manual_count": 8,
- "chunk_count": 46,
+ "manual_count": 9,
+ "chunk_count": 51,
  "manuals": [
   {
    "id": "14-weather-navigation/01-weather-without-forecasts",
@@ -205,6 +205,30 @@
     "NOAA National Weather Service, Turn Around Don't Drown"
    ],
    "chunk_count": 6
+  },
+  {
+   "id": "14-weather-navigation/09-drowning-water-rescue",
+   "title": "Drowning, Ice Water, and Safe Water Rescue",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "updated": "2026-12-22",
+   "confidence": "high",
+   "path": "knowledge-base/14-weather-navigation/09-drowning-water-rescue.md",
+   "warnings": [
+    "A person is in fast water, floodwater, cold water, or on thin ice, and cannot get out.",
+    "A quiet struggle: the head tilts back, the mouth is at water level, and the arms press down. A drowning person often cannot shout or wave.",
+    "A child is missing near a pond, pool, tank, ditch, or river for even a few minutes.",
+    "After rescue: coughing, trouble breathing, blue lips, confusion, sleepiness, or vomiting.",
+    "Water is flowing over a road or bridge, or ice is cracked, dark, or near a current."
+   ],
+   "sources": [
+    "AHA 2025 First Aid and CPR Guidelines",
+    "WHO, Drowning Prevention and First Aid Guidance (current)",
+    "CDC, Drowning Prevention",
+    "American Red Cross, Water Safety and Reach or Throw, Don't Go",
+    "NOAA National Weather Service, Turn Around Don't Drown"
+   ],
+   "chunk_count": 5
   }
  ],
  "chunks": [
@@ -1219,6 +1243,116 @@
    ],
    "id": "14-weather-navigation-08-foot-travel-river-crossing-c06",
    "chars": 135
+  },
+  {
+   "manual_id": "14-weather-navigation/09-drowning-water-rescue",
+   "manual_title": "Drowning, Ice Water, and Safe Water Rescue",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- A person is in fast water, floodwater, cold water, or on thin ice, and cannot get out.\n\n- A quiet struggle: the head tilts back, the mouth is at water level, and the arms press down. A\n  drowning person often cannot shout or wave.\n\n- A child is missing near a pond, pool, tank, ditch, or river for even a few minutes.\n\n- After rescue: coughing, trouble breathing, blue lips, confusion, sleepiness, or vomiting.\n\n- Water is flowing over a road or bridge, or ice is cracked, dark, or near a current.\n\n## If no help is coming\n\nAssume no rescue team or boat is on the way. Use reach and throw methods from solid ground. Do not\nbecome the next victim. Start rescue breathing and CPR at once if the person is not breathing.\n\n## Do this now\n\n1. **Shout and keep eyes on the person.** Point and tell someone to bring a pole, rope, or float.\n   If you are alone, keep watching while you look for a reach or throw tool.",
+   "keywords": [
+    "water",
+    "person",
+    "rescue",
+    "breathing",
+    "cannot",
+    "danger",
+    "drowning",
+    "near",
+    "reach",
+    "shout"
+   ],
+   "id": "14-weather-navigation-09-drowning-water-rescue-c01",
+   "chars": 928
+  },
+  {
+   "manual_id": "14-weather-navigation/09-drowning-water-rescue",
+   "manual_title": "Drowning, Ice Water, and Safe Water Rescue",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "section": "Do this now",
+   "text": "2. **Reach or throw. Do not go.** From stable ground, reach with a pole, branch, oar, or ladder. Or\n   throw a float or rope and pull the person to the edge. Stay low and braced so you do not fall in.\n\n3. **Do not enter the water unless you are trained and have a float.** A panicked person can pull a\n   rescuer under. Do not form a human chain on weak ice or in moving water.\n\n4. **Ice rescue.** Lie flat to spread your weight. Push a pole, rope, or ladder ahead of you. Do not\n   run or stand upright on thin ice. Call to the person to stay still and lie flat if they can.\n\n5. **After rescue, check breathing.** Clear the mouth. If the person is not breathing normally,\n   start CPR from the airway guide. Drowning often needs rescue breaths early. Keep going until the\n   person breathes or you cannot continue.",
+   "keywords": [
+    "person",
+    "rescue",
+    "water",
+    "breathing",
+    "drowning",
+    "flat",
+    "float",
+    "ladder",
+    "pole",
+    "pull"
+   ],
+   "id": "14-weather-navigation-09-drowning-water-rescue-c02",
+   "chars": 815
+  },
+  {
+   "manual_id": "14-weather-navigation/09-drowning-water-rescue",
+   "manual_title": "Drowning, Ice Water, and Safe Water Rescue",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "section": "Do this now + Do not",
+   "text": "6. **Keep the person warm.** Remove wet clothes if you can do it without delaying CPR. Wrap the\n   trunk and head in dry blankets or coats. Handle a cold person gently. Do not rub the limbs, give\n   alcohol, or put them in a hot bath.\n\n7. **Watch after a near drowning.** Even a person who seems fine can get worse later. Trouble\n   breathing, cough, confusion, or sleepiness needs skilled help if one is already nearby. Do not\n   wait; keep them warm and resting while you watch.\n\n8. **Keep others back from floodwater and ice.** Move to high solid ground and keep children and\n   animals away from the edge.\n\n## Do not\n\n- Do not jump in or swim out unless you are a trained rescuer with a float and a backup person.\n\n- Do not drive or walk into floodwater to reach the person. Six inches (15 cm) of fast water can\n  knock you down.\n\n- Do not use a rope tied to a rescuer in fast water unless you are trained.",
+   "keywords": [
+    "person",
+    "water",
+    "drowning",
+    "fast",
+    "floodwater",
+    "rescuer",
+    "trained",
+    "unless",
+    "warm",
+    "watch"
+   ],
+   "id": "14-weather-navigation-09-drowning-water-rescue-c03",
+   "chars": 910
+  },
+  {
+   "manual_id": "14-weather-navigation/09-drowning-water-rescue",
+   "manual_title": "Drowning, Ice Water, and Safe Water Rescue",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not leave a rescued person alone, asleep, or lying flat if they are confused or vomiting. Roll\n  them onto their side if they are breathing.\n\n- Do not give alcohol, hot drinks, or hot baths to a cold person.\n\n- Do not assume a person who coughed and recovered is safe. Watch them for several hours.\n\n## Lesser-known\n\n- **Drowning is silent.** Children often slip under without a splash or shout. Check ponds and\n  tanks first when a child is missing.\n\n- **Cold water can stop breathing fast.** Cold shock and gasping start within seconds. Keep your\n  own movements slow and stay low.\n\n- **Cold water can protect the brain for a time.** A cold, apparently dead person may survive after\n  rescue efforts. Start CPR and keep going.\n\n- **Ice needs four inches (10 cm) of solid new ice for one person on foot.** Do not trust a single\n  measurement. Moving water, snow cover, and warm spells make ice weak.\n\n- **Floodwater hides hazards.** It can carry live wires, sharp metal, and sewage. Stay on high solid\n  ground.",
+   "keywords": [
+    "cold",
+    "person",
+    "water",
+    "breathing",
+    "drowning",
+    "lesser-known",
+    "rescue",
+    "safe",
+    "solid",
+    "start"
+   ],
+   "id": "14-weather-navigation-09-drowning-water-rescue-c04",
+   "chars": 1017
+  },
+  {
+   "manual_id": "14-weather-navigation/09-drowning-water-rescue",
+   "manual_title": "Drowning, Ice Water, and Safe Water Rescue",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Practice reach and throw before you need it.** Keep a rope and float near ponds, wells, and\n  small boats.\n\n## Limits\n\nWater rescue is dangerous and needs training and equipment. This guide does not cover submerged\nvehicles, diving, boat rescue, or advanced resuscitation. Get skilled help if one is already nearby\nand do not wait for outside help. Keep breathing support and warmth going until danger passes.\n\n## See also\n\n- [Airway, Choking, and CPR](../01-medical-tccc/02-airway-cpr.md) — Medical and Trauma\n\n- [Carbon Monoxide, Cold, and Heat](../03-shelter-fire-cold/03-cold-heat-co.md) — Shelter, Fire,\n  Cold, and Urban Disaster\n\n- [Floods and Flash Floods](../14-weather-navigation/02-floods-flash-floods.md) — Weather,\n  Navigation, and Travel\n\n- [Foot Travel, Loads, and River Crossing](../14-weather-navigation/08-foot-travel-river-crossing.md)\n  — Weather, Navigation, and Travel",
+   "keywords": [
+    "rescue",
+    "travel",
+    "water",
+    "cold",
+    "floods",
+    "help",
+    "navigation",
+    "weather",
+    "weather-navigation",
+    "advanced"
+   ],
+   "id": "14-weather-navigation-09-drowning-water-rescue-c05",
+   "chars": 895
   }
  ]
 }

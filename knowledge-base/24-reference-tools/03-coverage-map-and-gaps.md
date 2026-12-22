@@ -1,7 +1,7 @@
 ---
 title: "Coverage Map and Gaps — What This Library Covers and What It Does Not"
 category: 24-reference-tools
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "Internal audit of the Offline Survival Brain knowledge base (2026-12-21)"
@@ -37,7 +37,7 @@ your local hazard, water, food, health, and neighbors.
 
 ## Do this now
 
-1. **Know the size of the library.** The library has 173 guides in 25 categories. It starts with a
+1. **Know the size of the library.** The library has 177 guides in 25 categories. It starts with a
    roadmap and grows through survival, daily life, and thriving skills.
 2. **Use the category table to find a topic.** Open the category folder or type its search words in
    the app search box.
@@ -55,7 +55,7 @@ your local hazard, water, food, health, and neighbors.
 | Folder | Category | Guides | Main coverage |
 |---|---|---:|---|
 | `00-thriving-roadmap` | Start Here: Thrive After Collapse | 3 | Roadmap, household plan template, practice checklists, learning path |
-| `01-medical-tccc` | Medical and Trauma | 4 | Bleeding, airway and CPR, burns and cold, wounds and bites |
+| `01-medical-tccc` | Medical and Trauma | 6 | Bleeding, airway and CPR, seizures/stroke/low blood sugar, poisoning, burns and cold, wounds and bites |
 | `02-water-sanitation` | Water and Sanitation | 5 | Disinfection, storage, sanitation, outbreak control, sanitation gaps for women, babies, floods, and dead animals |
 | `03-shelter-fire-cold` | Shelter, Fire, Cold, and Urban Disaster | 4 | Shelter, fire, carbon monoxide, cold and heat, urban utilities |
 | `04-food-foraging` | Food and Foraging | 7 | Food safety, foraging safety, wild food, preservation, milling and baking, dairy and meat, oils, sweeteners, trapping, and insects |
@@ -68,7 +68,7 @@ your local hazard, water, food, health, and neighbors.
 | `11-energy-heat` | Energy, Fuel, and Heat | 8 | Firewood, charcoal, biogas, micro-hydro, wind, passive heating, lighting, solar heat, fuel storage |
 | `12-building-repair` | Building and Repair | 7 | Weatherizing, roof and windows, earth and masonry, wood and bamboo, stoves and chimneys, drainage, salvage |
 | `13-workshop-making` | Workshop and Making | 13 | Soap, salt and ferments, lime, pottery, blacksmithing, leather, candles, woodworking, glass, glue, paint, paper, field tool making |
-| `14-weather-navigation` | Weather, Navigation, and Travel | 8 | Weather signs, floods, wildfire, winter storms, heat and drought, map and compass, lost and signaling, river crossing |
+| `14-weather-navigation` | Weather, Navigation, and Travel | 9 | Weather signs, floods, wildfire, winter storms, heat and drought, map and compass, lost and signaling, river crossing, drowning and water rescue |
 | `15-trade-livelihood` | Trade and Livelihood | 6 | Barter, bookkeeping, agreements and credit, storage and pests, cottage trades, measuring |
 | `16-learning-culture` | Learning and Culture | 10 | Reading and writing, math and science, libraries, apprenticeships, early childhood, music and stories, history, printing, media literacy, faith, sports, and craft clubs |
 | `17-community-safety` | Community Rules and Safety | 8 | Neighborhood plans, safety without weapons, fair rules, safeguarding, mediation, inclusion, leadership limits, death and burial |
@@ -78,7 +78,7 @@ your local hazard, water, food, health, and neighbors.
 | `21-animal-health-feed` | Animal Health and Feed | 8 | Livestock health, feed and silage, breeding, draft animals, fish ponds, working dogs, poultry care, clean slaughter and wool |
 | `22-family-mind` | Family and Mind | 8 | Child health, reproductive health, pregnancy loss, mental health, addiction, palliative care, dementia and communication, child trauma |
 | `23-governance-finance` | Governance and Finance | 7 | Land records, community treasury, cooperatives, money and claims, vital records, outside agencies, community forms |
-| `24-reference-tools` | Reference Tools | 4 | Glossary, lookalike safety tables, this coverage map, pocket cards |
+| `24-reference-tools` | Reference Tools | 5 | Glossary, lookalike safety tables, this coverage map, pocket cards, local identification sheets |
 
 ### The 12 foundations of thriving
 
@@ -110,8 +110,10 @@ The library is broad, but it is not complete. These gaps are known:
   and danger signs only.
 - **No region-specific plant or animal identification key.** Local experts and regional guides must
   confirm wild foods, mushrooms, snakes, and spiders. The lookalike tables are screens, not proof.
-- **No translations yet.** The library is in English. Local words and languages need local
-  additions.
+  The local identification sheet guide helps a group build and double-check its own regional sheets.
+- **No reviewed translations yet.** The library ships in English. A draft Spanish
+  first-5-minutes card is in `translations/es/` for human review. Local words and
+  languages need local additions.
 - **No lab testing.** Water and soil guides describe simple checks; they do not replace a
   laboratory.
 - **No legal advice.** Record and governance templates are starting points. Local law, custom, and
@@ -151,7 +153,7 @@ The library is broad, but it is not complete. These gaps are known:
 
 ## Lesser-known
 
-- **Thin does not mean weak.** With 173 guides, most core life-safety topics have coverage. The
+- **Thin does not mean weak.** With 177 guides, most core life-safety topics have coverage. The
   largest gaps are local detail, translation, and hands-on practice.
 - **Use confidence tags.** `high` means the core facts match several current official sources.
   `medium` means sources are older or vary by region. Treat medium topics with extra care.
@@ -166,9 +168,9 @@ The library is broad, but it is not complete. These gaps are known:
 
 ## Limits
 
-This coverage map describes the library on 2026-12-21 and is not a promise
-of completeness or safety. Category counts include all four guides in this
-reference category and reflect the 2026-12-21 expansion. The library assumes
+This coverage map describes the library on 2026-12-22 and is not a promise
+of completeness or safety. Category counts include all five guides in this
+reference category and reflect the 2026-12-22 review. The library assumes
 no outside help is coming and no way to call anyone. Local knowledge, skilled
 helpers, practice, and local law still decide what is safe and right for your
 place.

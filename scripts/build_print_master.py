@@ -8,10 +8,9 @@ Uses ONLY Python standard library modules. Run:
 
 Open print-master.html in a browser and print it. Turn on headers and footers
 in the browser print box to add page numbers. Every guide also prints its own
-guide number (for example "Guide 17 of 173").
+guide number (for example "Guide 17 of 177").
 """
 
-import datetime
 import html as html_lib
 import re
 from pathlib import Path
@@ -255,7 +254,6 @@ def build_html(guides):
     guide_numbers = {guide["id"]: position + 1 for position, guide in enumerate(guides)}
     total = len(guides)
     reviewed = max((guide["updated"] for guide in guides if guide["updated"]), default="")
-    generated = datetime.date.today().isoformat()
     category_counts = {}
     for guide in guides:
         category_counts[guide["category_name"]] = category_counts.get(guide["category_name"], 0) + 1
@@ -300,7 +298,7 @@ def build_html(guides):
 <div class="page">
 <section class="cover">
   <h1>Offline Survival Brain<br>Full Field Book</h1>
-  <p>{total} original guides in {len(category_counts)} categories. Reviewed {html_lib.escape(reviewed)}. Generated {generated}.</p>
+  <p>{total} original guides in {len(category_counts)} categories. Library review date: {html_lib.escape(reviewed)}.</p>
   <p>This paper edition prints each guide on a new page with a guide number. A table of contents follows the cover.</p>
   <p>Turn on headers and footers in your browser print box to add page numbers.</p>
   <div class="safety"><strong>Safety warning.</strong> This is an educational backup tool. It assumes no outside help is coming and no way to call anyone. Field guides contain simplified summaries. Use local knowledge where you have it. Never eat a wild plant or mushroom unless a local expert confirms it. Never guess doses, measurements, or treatments. Check local laws and hazards.</div>

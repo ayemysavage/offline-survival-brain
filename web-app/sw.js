@@ -3,7 +3,7 @@
  * search, manual reading, and low-memory mode work without a network.
  * There is no AI runtime or model cache.
  */
-const VERSION = "offline-survival-v16";
+const VERSION = "offline-survival-v17";
 const SHELL_CACHE = VERSION + "-shell";
 const PRECACHE_REQUIRED = [
   "./",

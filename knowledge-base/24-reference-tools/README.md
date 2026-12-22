@@ -2,8 +2,8 @@
 
 Lookup pages that work across the whole library. They help you read the other
 guides with care: plain words for hard terms, safety tables for things that
-look alike, a map of what the library covers and lacks, and cut-out cards for
-the first minutes of an emergency. These pages assume no outside help is
+look alike, a map of what the library covers and lacks, cut-out cards for the
+first minutes of an emergency, and a template for local identification sheets. These pages assume no outside help is
 coming and no way to call anyone.
 
 | File | Use for |
@@ -12,6 +12,7 @@ coming and no way to call anyone.
 | `02-lookalike-safety-tables.md` | Dangerous lookalikes: wild plants, mushrooms, snakes, spiders and stings, and household chemicals |
 | `03-coverage-map-and-gaps.md` | All 25 categories, guide counts, the 12 foundations of thriving, and honest gaps in the library |
 | `04-pocket-cards-first-5-minutes.md` | Copy-ready pocket cards: first 5 minutes, bleeding, CPR, choking, burns, water, carbon monoxide, cold and heat, snakebite, and child fever |
+| `05-local-identification-sheets.md` | Build and double-check local plant, mushroom, snake, and spider identification sheets |
 
 **Core rules to remember**
 

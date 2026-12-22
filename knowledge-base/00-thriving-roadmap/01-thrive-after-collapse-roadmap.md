@@ -114,7 +114,7 @@ the skills and fair systems that let people thrive.
 | Culture | Music, stories, faith, arts, and celebration | 16, 22 |
 
 Numbers in the table are the first two digits of each guide folder in this
-library. The library now has 173 guides in 25 categories.
+library. The library now has 177 guides in 25 categories.
 
 ## A one-year learning path
 

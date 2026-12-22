@@ -11,6 +11,8 @@ outside help is coming, so start the steps with what you have.
 | `02-airway-cpr.md` | Choking, unresponsive person, CPR, AED, naloxone |
 | `03-environmental-burns.md` | Burns, smoke, heat illness, hypothermia, frostbite |
 | `04-wounds-bites-austere.md` | Wound cleaning, infection, bites, snakebite, dental, austere limits |
+| `05-seizures-stroke-low-blood-sugar.md` | Seizure first aid, stroke signs and time, low and high blood sugar |
+| `06-poisoning-overdose.md` | Swallowed poisons, chemical contact, medicine overdose, naloxone, delayed harm |
 
 **Current 2026 points to remember**
 

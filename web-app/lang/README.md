@@ -32,6 +32,12 @@ not ship machine-translated safety instructions without human review.
    `python3 scripts/build_survival_index.py`, and redeploy. The service worker
    pre-caches the language registry and each pack index listed there.
 
+## Pilot translation (draft only)
+
+A draft Spanish first-5-minutes card is in `translations/es/`. It is not shipped and not listed in
+`web-app/lang/index.json`. Two human reviewers must sign its checklist before any Spanish text is
+added to the app. See `translations/es/README.md`.
+
 ## Notes and limits
 
 - Language packs use the full index. Low-memory mode is off while a translated

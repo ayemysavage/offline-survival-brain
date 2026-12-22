@@ -3,14 +3,14 @@
   "id": "24-reference-tools",
   "folder": "24-reference-tools",
   "name": "Reference Tools",
-  "description": "Lookup pages that work across the whole library. They help you read the other guides with care: plain words for hard terms, safety tables for things that look alike, a map of what the library covers and lacks, and cut-out cards for the first minutes of an emergency. These pages assume no outside help is coming and no w",
-  "guide_count": 4,
-  "chunk_count": 65,
+  "description": "Lookup pages that work across the whole library. They help you read the other guides with care: plain words for hard terms, safety tables for things that look alike, a map of what the library covers and lacks, cut-out cards for the first minutes of an emergency, and a template for local identification sheets. These pag",
+  "guide_count": 5,
+  "chunk_count": 71,
   "file": "categories/24-reference-tools.json"
  },
  "updated": "2026-12-22",
- "manual_count": 4,
- "chunk_count": 65,
+ "manual_count": 5,
+ "chunk_count": 71,
  "manuals": [
   {
    "id": "24-reference-tools/01-glossary-plain-language",
@@ -66,7 +66,7 @@
    "title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/24-reference-tools/03-coverage-map-and-gaps.md",
    "warnings": [
@@ -110,6 +110,29 @@
     "EPA, Emergency Disinfection of Drinking Water (2017)"
    ],
    "chunk_count": 11
+  },
+  {
+   "id": "24-reference-tools/05-local-identification-sheets",
+   "title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "updated": "2026-12-22",
+   "confidence": "high",
+   "path": "knowledge-base/24-reference-tools/05-local-identification-sheets.md",
+   "warnings": [
+    "You plan to eat a wild plant, mushroom, or animal based only on an app, a single photo, or one feature.",
+    "A local person says \"we always eat it\" but cannot show the exact difference from a dangerous lookalike.",
+    "You have not confirmed local names, season, habitat, or lookalikes with two local experts.",
+    "A child or animal has eaten an unknown plant and has vomiting, drooling, confusion, seizures, or sleepiness.",
+    "A snake or spider bite has spreading pain, swelling, bleeding, drooping eyelids, or trouble breathing."
+   ],
+   "sources": [
+    "CDC, Poisonous Plants and Mushroom Safety Guidance",
+    "WHO and FAO, Food Safety and Wild Food Guidance",
+    "USDA Cooperative Extension, Local Flora and Wildlife Resources",
+    "Poisonous Plants and Venomous Animals: Regional Extension Guides (current)"
+   ],
+   "chunk_count": 6
   }
  ],
  "chunks": [
@@ -1043,7 +1066,7 @@
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
    "section": "Do this now",
-   "text": "## Do this now\n\n1. **Know the size of the library.** The library has 173 guides in 25 categories. It starts with a\n   roadmap and grows through survival, daily life, and thriving skills.\n\n2. **Use the category table to find a topic.** Open the category folder or type its search words in\n   the app search box.\n\n3. **Check the foundation table.** Every one of the 12 foundations of thriving should have at least\n   one practiced skill in your household.\n\n4. **Mark the thin areas that apply to you.** Write local sources, experts, and practice tasks\n   beside each gap.\n\n5. **Read the limits of each guide.** Each guide has a Limits section before See also.\n   Respect it.\n\n6. **Review this map every season.** Add new local guides with `scripts/new_guide.py` , rebuild the\n   library, and update this page if your group adds a category.\n\n### All 25 categories",
+   "text": "## Do this now\n\n1. **Know the size of the library.** The library has 177 guides in 25 categories. It starts with a\n   roadmap and grows through survival, daily life, and thriving skills.\n\n2. **Use the category table to find a topic.** Open the category folder or type its search words in\n   the app search box.\n\n3. **Check the foundation table.** Every one of the 12 foundations of thriving should have at least\n   one practiced skill in your household.\n\n4. **Mark the thin areas that apply to you.** Write local sources, experts, and practice tasks\n   beside each gap.\n\n5. **Read the limits of each guide.** Each guide has a Limits section before See also.\n   Respect it.\n\n6. **Review this map every season.** Add new local guides with `scripts/new_guide.py` , rebuild the\n   library, and update this page if your group adds a category.\n\n### All 25 categories",
    "keywords": [
     "library",
     "category",
@@ -1065,7 +1088,7 @@
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
    "section": "Do this now",
-   "text": "| Folder | Category | Guides | Main coverage |\n|---|---|---:|---|\n| `00-thriving-roadmap` | Start Here: Thrive After Collapse | 3 | Roadmap, household plan template, practice checklists, learning path |\n| `01-medical-tccc` | Medical and Trauma | 4 | Bleeding, airway and CPR, burns and cold, wounds and bites |\n| `02-water-sanitation` | Water and Sanitation | 5 | Disinfection, storage, sanitation, outbreak control, sanitation gaps for women, babies, floods, and dead animals |\n| `03-shelter-fire-cold` | Shelter, Fire, Cold, and Urban Disaster | 4 | Shelter, fire, carbon monoxide, cold and heat, urban utilities |\n| `04-food-foraging` | Food and Foraging | 7 | Food safety, foraging safety, wild food, preservation, milling and baking, dairy and meat, oils, sweeteners, trapping, and insects |\n| `05-radio-solar-repair` | Radio, Solar, and Repair | 4 | Radio and mesh, satellite and offline tools, solar and batteries, repair |\n| `06-tools-crafting` | Tools and Crafting | 4 | Tool kits, sharpening, knots and rope, sewing and field crafts |",
+   "text": "| Folder | Category | Guides | Main coverage |\n|---|---|---:|---|\n| `00-thriving-roadmap` | Start Here: Thrive After Collapse | 3 | Roadmap, household plan template, practice checklists, learning path |\n| `01-medical-tccc` | Medical and Trauma | 6 | Bleeding, airway and CPR, seizures/stroke/low blood sugar, poisoning, burns and cold, wounds and bites |\n| `02-water-sanitation` | Water and Sanitation | 5 | Disinfection, storage, sanitation, outbreak control, sanitation gaps for women, babies, floods, and dead animals |\n| `03-shelter-fire-cold` | Shelter, Fire, Cold, and Urban Disaster | 4 | Shelter, fire, carbon monoxide, cold and heat, urban utilities |\n| `04-food-foraging` | Food and Foraging | 7 | Food safety, foraging safety, wild food, preservation, milling and baking, dairy and meat, oils, sweeteners, trapping, and insects |\n| `05-radio-solar-repair` | Radio, Solar, and Repair | 4 | Radio and mesh, satellite and offline tools, solar and batteries, repair |",
    "keywords": [
     "cold",
     "food",
@@ -1079,6 +1102,72 @@
     "safety"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c03",
+   "chars": 974
+  },
+  {
+   "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
+   "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do this now",
+   "text": "| `06-tools-crafting` | Tools and Crafting | 4 | Tool kits, sharpening, knots and rope, sewing and field crafts |\n| `07-people-community` | People and Community | 4 | Survival psychology, psychological first aid, group decisions, conflict and scams, mutual aid |\n| `08-grow-food` | Growing Food | 11 | Garden planning, soil, seed saving, staple crops, chickens, rabbits, goats, bees, fruit, fish, pests, rotation, greenhouses |\n| `09-long-term-health` | Long-Term Health and Care | 9 | Chronic illness, dental, eye and ear, birth, elders and disability, splints, herbs, infection control, medicine labels, rehydration, and pain care |\n| `10-water-at-home` | Water at Home and on the Land | 10 | Wells, rainwater, plumbing, greywater, irrigation, testing, community systems, dams, desalination, hard-condition water |\n| `11-energy-heat` | Energy, Fuel, and Heat | 8 | Firewood, charcoal, biogas, micro-hydro, wind, passive heating, lighting, solar heat, fuel storage |",
+   "keywords": [
+    "care",
+    "community",
+    "fuel",
+    "heat",
+    "water",
+    "bees",
+    "biogas",
+    "birth",
+    "charcoal",
+    "chickens"
+   ],
+   "id": "24-reference-tools-03-coverage-map-and-gaps-c04",
+   "chars": 967
+  },
+  {
+   "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
+   "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do this now",
+   "text": "| `12-building-repair` | Building and Repair | 7 | Weatherizing, roof and windows, earth and masonry, wood and bamboo, stoves and chimneys, drainage, salvage |\n| `13-workshop-making` | Workshop and Making | 13 | Soap, salt and ferments, lime, pottery, blacksmithing, leather, candles, woodworking, glass, glue, paint, paper, field tool making |\n| `14-weather-navigation` | Weather, Navigation, and Travel | 9 | Weather signs, floods, wildfire, winter storms, heat and drought, map and compass, lost and signaling, river crossing, drowning and water rescue |\n| `15-trade-livelihood` | Trade and Livelihood | 6 | Barter, bookkeeping, agreements and credit, storage and pests, cottage trades, measuring |\n| `16-learning-culture` | Learning and Culture | 10 | Reading and writing, math and science, libraries, apprenticeships, early childhood, music and stories, history, printing, media literacy, faith, sports, and craft clubs |",
+   "keywords": [
+    "making",
+    "weather",
+    "agreements",
+    "apprenticeships",
+    "bamboo",
+    "barter",
+    "blacksmithing",
+    "bookkeeping",
+    "building",
+    "building-repair"
+   ],
+   "id": "24-reference-tools-03-coverage-map-and-gaps-c05",
+   "chars": 926
+  },
+  {
+   "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
+   "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do this now",
+   "text": "| `17-community-safety` | Community Rules and Safety | 8 | Neighborhood plans, safety without weapons, fair rules, safeguarding, mediation, inclusion, leadership limits, death and burial |\n| `18-textiles-clothing` | Textiles and Clothing | 6 | Fibers and spinning, natural dyes, hand-sewn clothing, laundry and pests, bedding, basketry and weaving |\n| `19-disaster-response` | Disaster Response | 8 | Earthquakes, storms, hazmat, community firefighting, search and rescue, pandemics, shelters, regional hazard sheets |\n| `20-transport-cold-chain` | Transport and Cold Chain | 7 | Bicycles and carts, pack animals, boats, roads and bridges, cold storage, couriers, transport fuel |\n| `21-animal-health-feed` | Animal Health and Feed | 8 | Livestock health, feed and silage, breeding, draft animals, fish ponds, working dogs, poultry care, clean slaughter and wool |\n| `22-family-mind` | Family and Mind | 8 | Child health, reproductive health, pregnancy loss, mental health, addiction, palliative care, dementia and communication, child trauma |",
+   "keywords": [
+    "health",
+    "animals",
+    "care",
+    "child",
+    "clothing",
+    "cold",
+    "community",
+    "feed",
+    "rules",
+    "safety"
+   ],
+   "id": "24-reference-tools-03-coverage-map-and-gaps-c06",
    "chars": 1044
   },
   {
@@ -1087,87 +1176,21 @@
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
    "section": "Do this now",
-   "text": "| `07-people-community` | People and Community | 4 | Survival psychology, psychological first aid, group decisions, conflict and scams, mutual aid |\n| `08-grow-food` | Growing Food | 11 | Garden planning, soil, seed saving, staple crops, chickens, rabbits, goats, bees, fruit, fish, pests, rotation, greenhouses |\n| `09-long-term-health` | Long-Term Health and Care | 9 | Chronic illness, dental, eye and ear, birth, elders and disability, splints, herbs, infection control, medicine labels, rehydration, and pain care |\n| `10-water-at-home` | Water at Home and on the Land | 10 | Wells, rainwater, plumbing, greywater, irrigation, testing, community systems, dams, desalination, hard-condition water |\n| `11-energy-heat` | Energy, Fuel, and Heat | 8 | Firewood, charcoal, biogas, micro-hydro, wind, passive heating, lighting, solar heat, fuel storage |\n| `12-building-repair` | Building and Repair | 7 | Weatherizing, roof and windows, earth and masonry, wood and bamboo, stoves and chimneys, drainage, salvage |",
+   "text": "| `23-governance-finance` | Governance and Finance | 7 | Land records, community treasury, cooperatives, money and claims, vital records, outside agencies, community forms |\n| `24-reference-tools` | Reference Tools | 5 | Glossary, lookalike safety tables, this coverage map, pocket cards, local identification sheets |\n\n### The 12 foundations of thriving",
    "keywords": [
-    "care",
     "community",
-    "fuel",
-    "heat",
-    "water",
-    "bamboo",
-    "bees",
-    "biogas",
-    "birth",
-    "building"
-   ],
-   "id": "24-reference-tools-03-coverage-map-and-gaps-c04",
-   "chars": 1013
-  },
-  {
-   "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
-   "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
-   "category": "24-reference-tools",
-   "category_name": "Reference Tools",
-   "section": "Do this now",
-   "text": "| `13-workshop-making` | Workshop and Making | 13 | Soap, salt and ferments, lime, pottery, blacksmithing, leather, candles, woodworking, glass, glue, paint, paper, field tool making |\n| `14-weather-navigation` | Weather, Navigation, and Travel | 8 | Weather signs, floods, wildfire, winter storms, heat and drought, map and compass, lost and signaling, river crossing |\n| `15-trade-livelihood` | Trade and Livelihood | 6 | Barter, bookkeeping, agreements and credit, storage and pests, cottage trades, measuring |\n| `16-learning-culture` | Learning and Culture | 10 | Reading and writing, math and science, libraries, apprenticeships, early childhood, music and stories, history, printing, media literacy, faith, sports, and craft clubs |\n| `17-community-safety` | Community Rules and Safety | 8 | Neighborhood plans, safety without weapons, fair rules, safeguarding, mediation, inclusion, leadership limits, death and burial |",
-   "keywords": [
-    "making",
-    "rules",
-    "safety",
-    "weather",
-    "agreements",
-    "apprenticeships",
-    "barter",
-    "blacksmithing",
-    "bookkeeping",
-    "burial"
-   ],
-   "id": "24-reference-tools-03-coverage-map-and-gaps-c05",
-   "chars": 928
-  },
-  {
-   "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
-   "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
-   "category": "24-reference-tools",
-   "category_name": "Reference Tools",
-   "section": "Do this now",
-   "text": "| `18-textiles-clothing` | Textiles and Clothing | 6 | Fibers and spinning, natural dyes, hand-sewn clothing, laundry and pests, bedding, basketry and weaving |\n| `19-disaster-response` | Disaster Response | 8 | Earthquakes, storms, hazmat, community firefighting, search and rescue, pandemics, shelters, regional hazard sheets |\n| `20-transport-cold-chain` | Transport and Cold Chain | 7 | Bicycles and carts, pack animals, boats, roads and bridges, cold storage, couriers, transport fuel |\n| `21-animal-health-feed` | Animal Health and Feed | 8 | Livestock health, feed and silage, breeding, draft animals, fish ponds, working dogs, poultry care, clean slaughter and wool |\n| `22-family-mind` | Family and Mind | 8 | Child health, reproductive health, pregnancy loss, mental health, addiction, palliative care, dementia and communication, child trauma |\n| `23-governance-finance` | Governance and Finance | 7 | Land records, community treasury, cooperatives, money and claims, vital records, outside agencies, community forms |",
-   "keywords": [
-    "health",
-    "community",
-    "animals",
-    "care",
-    "child",
-    "clothing",
-    "cold",
-    "feed",
-    "records",
-    "transport"
-   ],
-   "id": "24-reference-tools-03-coverage-map-and-gaps-c06",
-   "chars": 1029
-  },
-  {
-   "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
-   "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
-   "category": "24-reference-tools",
-   "category_name": "Reference Tools",
-   "section": "Do this now",
-   "text": "| `24-reference-tools` | Reference Tools | 4 | Glossary, lookalike safety tables, this coverage map, pocket cards |\n\n### The 12 foundations of thriving",
-   "keywords": [
     "coverage",
+    "records",
+    "agencies",
     "cards",
+    "claims",
+    "cooperatives",
     "covers",
-    "foundations",
-    "gaps",
-    "glossary",
-    "library",
-    "lookalike",
-    "pocket",
-    "reference"
+    "finance",
+    "forms"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c07",
-   "chars": 151
+   "chars": 354
   },
   {
    "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
@@ -1197,21 +1220,21 @@
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
    "section": "Do this now",
-   "text": "Category 24 supports all 12 foundations as a lookup layer. Numbers are the\nfirst two digits of each folder name.\n\n### Known gaps and honest limits\n\nThe library is broad, but it is not complete. These gaps are known:\n\n- **No prescription doses or drug choices.** Guides explain safety and storage, not dosing. A\n  trained health worker or the medicine label decides.\n\n- **No surgery, extractions, or complex birth instructions.** Guides give first aid, stabilization,\n  and danger signs only.\n\n- **No region-specific plant or animal identification key.** Local experts and regional guides must\n  confirm wild foods, mushrooms, snakes, and spiders. The lookalike tables are screens, not proof.\n\n- **No translations yet.** The library is in English. Local words and languages need local\n  additions.\n\n- **No lab testing.** Water and soil guides describe simple checks; they do not replace a\n  laboratory.\n\n- **No legal advice.** Record and governance templates are starting points. Local law, custom, and\n  fairness decide how to use them.",
+   "text": "Category 24 supports all 12 foundations as a lookup layer. Numbers are the\nfirst two digits of each folder name.\n\n### Known gaps and honest limits\n\nThe library is broad, but it is not complete. These gaps are known:\n\n- **No prescription doses or drug choices.** Guides explain safety and storage, not dosing. A\n  trained health worker or the medicine label decides.\n\n- **No surgery, extractions, or complex birth instructions.** Guides give first aid, stabilization,\n  and danger signs only.\n\n- **No region-specific plant or animal identification key.** Local experts and regional guides must\n  confirm wild foods, mushrooms, snakes, and spiders. The lookalike tables are screens, not proof.\n  The local identification sheet guide helps a group build and double-check its own regional sheets.\n\n- **No reviewed translations yet.** The library ships in English. A draft Spanish\n  first-5-minutes card is in `translations/es/` for human review. Local words and\n  languages need local additions.",
    "keywords": [
-    "guides",
     "local",
     "gaps",
+    "guides",
     "library",
+    "identification",
     "known",
+    "regional",
+    "translations",
     "additions",
-    "advice",
-    "animal",
-    "birth",
-    "broad"
+    "animal"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c09",
-   "chars": 1036
+   "chars": 991
   },
   {
    "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
@@ -1219,87 +1242,87 @@
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
    "section": "Do this now",
-   "text": "- **No guarantee for local law, climate, or building codes.** Check what is allowed and safe where\n  you live.\n\n- **Changing technology.** Radio rules, satellite features, device models, and battery specs change\n  fast. Verify them for your country and device.\n\n- **Summaries, not full manuals.** Each guide is a short original summary. Sources and confidence\n  tags are in the frontmatter. Listen to skilled people near you when they know more.\n\n- **No substitute for practice and training.** A guide you have read once is weaker than a skill you\n  have practiced many times.\n\n### Where to go next\n\n- **Find any guide fast:** type search words such as `bleeding` , `compost` , `soap` ,\n  `land records` , `earthquake` , `pocket cards` , or `glossary` .\n\n- **Start with a plan:** open category `00-thriving-roadmap` and print the household plan and\n  practice checklists.\n\n- **Prepare for your local hazard:** open\n  `19-disaster-response/08-regional-hazard-sheets.md`.",
+   "text": "- **No lab testing.** Water and soil guides describe simple checks; they do not replace a\n  laboratory.\n\n- **No legal advice.** Record and governance templates are starting points. Local law, custom, and\n  fairness decide how to use them.\n\n- **No guarantee for local law, climate, or building codes.** Check what is allowed and safe where\n  you live.\n\n- **Changing technology.** Radio rules, satellite features, device models, and battery specs change\n  fast. Verify them for your country and device.\n\n- **Summaries, not full manuals.** Each guide is a short original summary. Sources and confidence\n  tags are in the frontmatter. Listen to skilled people near you when they know more.\n\n- **No substitute for practice and training.** A guide you have read once is weaker than a skill you\n  have practiced many times.\n\n### Where to go next\n\n- **Find any guide fast:** type search words such as `bleeding` , `compost` , `soap` ,\n  `land records` , `earthquake` , `pocket cards` , or `glossary` .",
    "keywords": [
     "guide",
     "device",
     "fast",
     "local",
-    "open",
-    "plan",
-    "practice",
+    "advice",
     "allowed",
     "battery",
-    "bleeding"
+    "bleeding",
+    "building",
+    "cards"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c10",
-   "chars": 969
+   "chars": 993
   },
   {
    "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
    "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
-   "section": "Do this now + 2 more",
-   "text": "- **Check a strange plant or smell:** open `24-reference-tools` and the\n  matching category guide.\n\n- **Fill a gap:** write a short guide with `scripts/new_guide.py` , add local facts and sources,\n  then rebuild the index.\n\n## Do not\n\n- Do not treat this map as proof that every danger is covered.\n\n- Do not use the library for doses, surgery, complex birth, or legal\n  judgments.\n\n- Do not skip local knowledge or local skilled people.\n\n- Do not ignore a known gap because a guide on a nearby topic exists.\n\n- Do not hand the whole library to one person and treat it as a plan.\n\n- Do not assume a guide applies unchanged in every climate, country, or\n  culture.\n\n## Lesser-known\n\n- **Thin does not mean weak.** With 173 guides, most core life-safety topics have coverage. The\n  largest gaps are local detail, translation, and hands-on practice.\n\n- **Use confidence tags.** `high` means the core facts match several current official sources.\n  `medium` means sources are older or vary by region. Treat medium topics with extra care.",
+   "section": "Do this now + Do not",
+   "text": "- **Start with a plan:** open category `00-thriving-roadmap` and print the household plan and\n  practice checklists.\n\n- **Prepare for your local hazard:** open\n  `19-disaster-response/08-regional-hazard-sheets.md`.\n\n- **Check a strange plant or smell:** open `24-reference-tools` and the\n  matching category guide.\n\n- **Fill a gap:** write a short guide with `scripts/new_guide.py` , add local facts and sources,\n  then rebuild the index.\n\n## Do not\n\n- Do not treat this map as proof that every danger is covered.\n\n- Do not use the library for doses, surgery, complex birth, or legal\n  judgments.\n\n- Do not skip local knowledge or local skilled people.\n\n- Do not ignore a known gap because a guide on a nearby topic exists.\n\n- Do not hand the whole library to one person and treat it as a plan.\n\n- Do not assume a guide applies unchanged in every climate, country, or\n  culture.",
    "keywords": [
     "guide",
     "local",
     "library",
-    "sources",
-    "treat",
-    "core",
-    "coverage",
+    "open",
+    "plan",
+    "category",
     "every",
-    "facts",
-    "gaps"
+    "treat",
+    "applies",
+    "assume"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c11",
-   "chars": 1032
+   "chars": 878
   },
   {
    "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
    "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
-   "section": "Lesser-known + Limits",
-   "text": "- **One guide can serve several foundations.** Water guides support water, hygiene, and health at\n  the same time.\n\n- **Your own additions count.** A one-page local note on a well, a plant, or a neighbor's skill can\n  be more useful than a long generic guide.\n\n- **Review the map with neighbors.** Different households will spot different gaps, such as baby\n  care, disability access, or livestock.\n\n- **Date your notes.** Add the review date and sources so others can trust and update the page\n  later.\n\n## Limits\n\nThis coverage map describes the library on 2026-12-21 and is not a promise\nof completeness or safety. Category counts include all four guides in this\nreference category and reflect the 2026-12-21 expansion. The library assumes\nno outside help is coming and no way to call anyone. Local knowledge, skilled\nhelpers, practice, and local law still decide what is safe and right for your\nplace.",
+   "section": "Lesser-known",
+   "text": "## Lesser-known\n\n- **Thin does not mean weak.** With 177 guides, most core life-safety topics have coverage. The\n  largest gaps are local detail, translation, and hands-on practice.\n\n- **Use confidence tags.** `high` means the core facts match several current official sources.\n  `medium` means sources are older or vary by region. Treat medium topics with extra care.\n\n- **One guide can serve several foundations.** Water guides support water, hygiene, and health at\n  the same time.\n\n- **Your own additions count.** A one-page local note on a well, a plant, or a neighbor's skill can\n  be more useful than a long generic guide.\n\n- **Review the map with neighbors.** Different households will spot different gaps, such as baby\n  care, disability access, or livestock.\n\n- **Date your notes.** Add the review date and sources so others can trust and update the page\n  later.",
    "keywords": [
-    "library",
-    "local",
-    "category",
+    "gaps",
+    "sources",
+    "care",
+    "core",
     "coverage",
     "date",
     "different",
-    "gaps",
     "guide",
     "guides",
-    "limits"
+    "lesser-known"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c12",
-   "chars": 905
+   "chars": 873
   },
   {
    "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
    "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
-   "section": "See also",
-   "text": "## See also\n\n- [Thrive After Collapse — The Complete Roadmap](../00-thriving-roadmap/01-thrive-after-collapse-roadmap.md)\n  — Start Here: Thrive After Collapse\n\n- [Practice Checklists — Today, First Week, First Month, First Year](../00-thriving-roadmap/03-practice-checklists.md)\n  — Start Here: Thrive After Collapse\n\n- [Plain-Language Glossary — Field Terms in Simple Words](../24-reference-tools/01-glossary-plain-language.md)\n  — Reference Tools\n\n- [Pocket Cards — First 5 Minutes and Key Emergencies](../24-reference-tools/04-pocket-cards-first-5-minutes.md)\n  — Reference Tools",
+   "section": "Limits + See also",
+   "text": "## Limits\n\nThis coverage map describes the library on 2026-12-22 and is not a promise\nof completeness or safety. Category counts include all five guides in this\nreference category and reflect the 2026-12-22 review. The library assumes\nno outside help is coming and no way to call anyone. Local knowledge, skilled\nhelpers, practice, and local law still decide what is safe and right for your\nplace.\n\n## See also\n\n- [Thrive After Collapse — The Complete Roadmap](../00-thriving-roadmap/01-thrive-after-collapse-roadmap.md)\n  — Start Here: Thrive After Collapse\n\n- [Practice Checklists — Today, First Week, First Month, First Year](../00-thriving-roadmap/03-practice-checklists.md)\n  — Start Here: Thrive After Collapse\n\n- [Plain-Language Glossary — Field Terms in Simple Words](../24-reference-tools/01-glossary-plain-language.md)\n  — Reference Tools\n\n- [Pocket Cards — First 5 Minutes and Key Emergencies](../24-reference-tools/04-pocket-cards-first-5-minutes.md)\n  — Reference Tools",
    "keywords": [
     "collapse",
-    "thrive",
+    "library",
     "reference",
-    "reference-tools",
-    "start",
-    "thriving-roadmap",
-    "tools",
-    "cards",
-    "checklists",
-    "complete"
+    "thrive",
+    "category",
+    "coverage",
+    "limits",
+    "local",
+    "practice",
+    "reference-tools"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c13",
-   "chars": 583
+   "chars": 982
   },
   {
    "manual_id": "24-reference-tools/04-pocket-cards-first-5-minutes",
@@ -1542,6 +1565,138 @@
    ],
    "id": "24-reference-tools-04-pocket-cards-first-5-minutes-c11",
    "chars": 283
+  },
+  {
+   "manual_id": "24-reference-tools/05-local-identification-sheets",
+   "manual_title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Danger signs + If no help is coming",
+   "text": "## Danger signs\n\n- You plan to eat a wild plant, mushroom, or animal based only on an app, a single photo, or one\n  feature.\n\n- A local person says \"we always eat it\" but cannot show the exact difference from a dangerous\n  lookalike.\n\n- You have not confirmed local names, season, habitat, or lookalikes with two local experts.\n\n- A child or animal has eaten an unknown plant and has vomiting, drooling, confusion, seizures, or\n  sleepiness.\n\n- A snake or spider bite has spreading pain, swelling, bleeding, drooping eyelids, or trouble\n  breathing.\n\n## If no help is coming\n\nAssume no laboratory, internet, or outside expert is on the way. Local people who know the land\nare the best source. Build paper sheets with them, check each entry twice, and never eat a wild\nfood when there is any doubt.",
+   "keywords": [
+    "local",
+    "animal",
+    "build",
+    "check",
+    "coming",
+    "danger",
+    "help",
+    "plant",
+    "sheets",
+    "signs"
+   ],
+   "id": "24-reference-tools-05-local-identification-sheets-c01",
+   "chars": 797
+  },
+  {
+   "manual_id": "24-reference-tools/05-local-identification-sheets",
+   "manual_title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do this now",
+   "text": "## Do this now\n\n1. **Pick the local list.** Ask local elders, farmers, hunters, and health workers if one is\n   already nearby about the most used wild foods and the most dangerous lookalikes. List local\n   food plants, poisonous plants, mushrooms, venomous snakes and spiders, and stinging plants.\n\n2. **Fill one sheet per species.** Use the template below. Draw or photograph the plant or animal\n   from a safe distance. Record the place, date, season, and habitat. Note local names and key\n   features that do not change with age.\n\n3. **Record the lookalikes.** For each safe food, write the top two dangerous lookalikes and the\n   exact differences. For mushrooms, record gills, cap, ring, stem base, and spore print color.\n   For snakes, record pattern, head shape, and scale clues from a safe distance or a photo.\n\n4. **Verify with two local experts.** Ask two people who know the area to check each sheet\n   separately. Watch a safe field walk with them if they invite you. Mark anything uncertain as \"do\n   not use.\"",
+   "keywords": [
+    "local",
+    "record",
+    "safe",
+    "lookalikes",
+    "plants",
+    "check",
+    "dangerous",
+    "distance",
+    "food",
+    "list"
+   ],
+   "id": "24-reference-tools-05-local-identification-sheets-c02",
+   "chars": 1024
+  },
+  {
+   "manual_id": "24-reference-tools/05-local-identification-sheets",
+   "manual_title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do this now",
+   "text": "5. **Store copies where people can reach them.** Keep paper sheets with the pocket cards, in the\n   kitchen, and in each search bag. Put copies in the school and with neighbors. Protect them from\n   water.\n\n6. **Review every season.** Species look different at each stage. Update sheets after a local\n   expert review and write the review date. Throw out old sheets that no longer match.\n\n7. **If poisoning is suspected, save clues.** Save leftover food, plant parts, and photos for a\n   trained helper if one is already nearby. Do not make the person vomit. Follow the poisoning\n   guide.\n\n### Sheet template",
+   "keywords": [
+    "sheets",
+    "review",
+    "copies",
+    "guide",
+    "local",
+    "poisoning",
+    "save",
+    "already",
+    "build",
+    "cards"
+   ],
+   "id": "24-reference-tools-05-local-identification-sheets-c03",
+   "chars": 609
+  },
+  {
+   "manual_id": "24-reference-tools/05-local-identification-sheets",
+   "manual_title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do this now + Do not",
+   "text": "| Field | What to write |\n|---|---|\n| Local name and other names | Words people use in this area |\n| Safe or dangerous | Food, medicine, touch hazard, or poison |\n| Where and when seen | Village, field, forest, season, date |\n| Key features | Leaf, stem, flower, fruit, gills, scales, pattern |\n| Dangerous lookalikes | Names and exact differences |\n| First aid if touched or eaten | Poisoning or wound guide steps |\n| Verified by | Two local experts and review date |\n\n## Do not\n\n- Do not use a phone app, a single photo, or this library's lookalike tables as proof of identity.\n\n- Do not taste, chew, or test an unknown plant. Do not eat a wild mushroom unless a local expert\n  confirms it with certainty.\n\n- Do not touch live snakes, spiders, or dead animals with bare hands. Take a photo from a safe\n  distance.\n\n- Do not copy a sheet from another region. Species and local names change from place to place.\n\n- Do not let children collect unknown berries, seeds, or mushrooms.",
+   "keywords": [
+    "local",
+    "names",
+    "dangerous",
+    "date",
+    "field",
+    "guide",
+    "photo",
+    "place",
+    "safe",
+    "touch"
+   ],
+   "id": "24-reference-tools-05-local-identification-sheets-c04",
+   "chars": 980
+  },
+  {
+   "manual_id": "24-reference-tools/05-local-identification-sheets",
+   "manual_title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not ignore a \"do not use\" mark during hard times. Doubt is a stop sign.\n\n## Lesser-known\n\n- **Poisonous plants can look like food.** Seedlings, mature leaves, roots, and fruit can look\n  different. A safe fruit does not mean the leaves or root are safe.\n\n- **Mushroom features change with age.** Rain, insects, and age can remove a ring or change a cap.\n  Use several features and a local expert.\n\n- **Snake patterns vary.** Young snakes may look different from adults. A photo from a safe\n  distance helps a trained helper.\n\n- **Local names are not proof.** The same name can mean different plants in nearby villages. Use\n  two names and a photo.\n\n- **Write down who checked it.** Names and dates help the next person trust or correct the sheet.\n\n- **Practice identification without eating.** Point out features on a safe walk and check your\n  answers with a local expert.",
+   "keywords": [
+    "local",
+    "safe",
+    "different",
+    "features",
+    "look",
+    "names",
+    "change",
+    "check",
+    "expert",
+    "fruit"
+   ],
+   "id": "24-reference-tools-05-local-identification-sheets-c05",
+   "chars": 878
+  },
+  {
+   "manual_id": "24-reference-tools/05-local-identification-sheets",
+   "manual_title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Limits + See also",
+   "text": "## Limits\n\nThese local sheets are not a regional species key and do not replace a local expert, laboratory, or\ntrained medical care. They cover only what your group checks. Get skilled help if one is already\nnearby and do not wait for outside help. This library does not provide a universal plant, mushroom,\nsnake, or spider identification key.\n\n## See also\n\n- [Lookalike Safety Tables — Plants, Mushrooms, Snakes, Stings, and Chemicals](../24-reference-tools/02-lookalike-safety-tables.md)\n  — Reference Tools\n\n- [Foraging Safety and Poisonous Lookalikes](../04-food-foraging/02-foraging-safety.md) — Food and\n  Foraging\n\n- [Wounds, Bites, and Austere Care](../01-medical-tccc/04-wounds-bites-austere.md) — Medical and\n  Trauma\n\n- [Pocket Cards — First 5 Minutes and Key Emergencies](../24-reference-tools/04-pocket-cards-first-5-minutes.md)\n  — Reference Tools",
+   "keywords": [
+    "local",
+    "care",
+    "foraging",
+    "help",
+    "identification",
+    "limits",
+    "medical",
+    "reference",
+    "reference-tools",
+    "regional"
+   ],
+   "id": "24-reference-tools-05-local-identification-sheets-c06",
+   "chars": 862
   }
  ]
 }

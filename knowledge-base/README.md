@@ -1,6 +1,6 @@
 # Knowledge Base
 
-This folder is a 173-guide offline field library for the Offline Survival Brain
+This folder is a 177-guide offline field library for the Offline Survival Brain
 PWA, in 25 categories. Every guide is original writing. Facts come from
 public-domain, open-license, or clearly permitted official sources, plus
 current 2025-2026 updates. The repository does not copy link-only,
@@ -150,12 +150,14 @@ The guide is still indexed, but fix the warning before you rely on it.
 
 ## Date and confidence tags
 
-- `updated: 2026-12-16` or `updated: 2026-12-21` means the guide was written
-  or reviewed on that date. The 2026-12-21 expansions grew the library from 28
-  to 173 guides in 25 categories: first 81 new guides, then 48 more, then 16
-  more (12 new guides in existing categories plus 4 guides in the new
-  `24-reference-tools/` category). All guides include `## If no help is coming`
-  and `## See also`.
+- `updated: 2026-12-16`, `2026-12-21`, or `2026-12-22` means the guide was
+  written or reviewed on that date. The 2026-12-21 expansions grew the library
+  from 28 to 173 guides in 25 categories: first 81 new guides, then 48 more,
+  then 16 more (12 new guides in existing categories plus 4 guides in the new
+  `24-reference-tools/` category). The 2026-12-22 review added four gap-filling
+  guides (seizures/stroke/low blood sugar, poisoning and overdose, drowning
+  rescue, and local identification sheets) for **177 guides in 25 categories**.
+  All guides include `## If no help is coming` and `## See also`.
 - `confidence: high` means the core facts match multiple current official
   sources. `confidence: medium` means sources are older or vary by region.
 - Rules change. Radio frequencies, phone satellite features, battery specs,

@@ -2,13 +2,15 @@
 """Build offline-survival-share-pack.zip: one archive to copy to another person.
 
 It contains the web app and launchers, the single-file HTML copy, the print
-master, a one-page START-HERE sheet, and license/credit files. Uses ONLY Python
-standard library modules. Run after build_survival_index.py,
-build_single_file.py, and build_print_master.py:
+master, the compact field handbook, a one-page START-HERE sheet, and
+license/credit files. Uses ONLY Python standard library modules. Run after
+build_survival_index.py, build_single_file.py, build_print_master.py, and
+build_field_handbook.py:
 
     python3 scripts/build_share_pack.py
 """
 
+import json
 import zipfile
 from pathlib import Path
 
@@ -17,15 +19,16 @@ WEB_APP = ROOT / "web-app"
 OUTPUT_PATH = ROOT / "offline-survival-share-pack.zip"
 PREFIX = "offline-survival-share-pack/"
 
-START_HERE = """OFFLINE SURVIVAL BRAIN — START HERE
+def start_here_text(guide_count, category_count):
+    return f"""OFFLINE SURVIVAL BRAIN — START HERE
 ===================================
 
 What this is
 ------------
-A free, offline library of 173 field guides in 25 categories for surviving an
-emergency and building a life that works without outside help. It assumes no
-outside help is coming and no way to call anyone. It uses no AI, no accounts,
-and no network.
+A free, offline library of {guide_count} field guides in {category_count} categories for
+surviving an emergency and building a life that works without outside help. It
+assumes no outside help is coming and no way to call anyone. It uses no AI, no
+accounts, and no network.
 
 What is in this pack
 --------------------
@@ -51,11 +54,15 @@ What is in this pack
       online so the service worker saves the files.
 
 3. print-master.html
-   A numbered paper edition of all 173 guides with a table of contents.
+   A numbered paper edition of all {guide_count} guides with a table of contents.
    Open it in a browser, press "Print this book", and turn on page numbers in
    the print box. Keep a paper copy where your household can reach it.
 
-4. LICENSE and ATTRIBUTION.md
+4. field-handbook.html
+   A short, compact paper handbook of core life-safety guides. Print it
+   double-sided and keep it with your first-aid kit.
+
+5. LICENSE and ATTRIBUTION.md
    The MIT license for original work and the source credits.
 
 Quick start (first 5 minutes)
@@ -82,7 +89,7 @@ In the app
 - Export and import ticks, bookmarks, notes, and settings as a backup file.
 - Print pocket cards, category indexes, blank forms, the full book, or a guide.
 - Low-memory mode loads one category at a time for old phones. Offline check
-  shows whether the app, full index, and all 25 category files are saved.
+  shows whether the app, full index, and all {category_count} category files are saved.
 - Language packs: English only at present. See web-app/lang/README.md to add
   a pack reviewed by fluent speakers.
 
@@ -118,18 +125,32 @@ def main():
         missing.append("offline-survival-brain.html (run scripts/build_single_file.py)")
     if not (ROOT / "print-master.html").exists():
         missing.append("print-master.html (run scripts/build_print_master.py)")
+    if not (ROOT / "field-handbook.html").exists():
+        missing.append("field-handbook.html (run scripts/build_field_handbook.py)")
+    manifest_path = WEB_APP / "data" / "index-manifest.json"
+    if not manifest_path.exists():
+        missing.append("web-app/data/index-manifest.json (run scripts/build_survival_index.py)")
     if missing:
         print("Missing files:")
         for item in missing:
             print(f"  - {item}")
         return 1
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    guide_count = int(manifest.get("manual_count", 0))
+    category_count = len(manifest.get("categories", [])) or 25
 
     tmp = OUTPUT_PATH.with_suffix(".zip.tmp")
     count = 0
     with zipfile.ZipFile(tmp, "w", compression=zipfile.ZIP_DEFLATED) as archive:
-        add_bytes(archive, PREFIX + "START-HERE.txt", START_HERE)
+        add_bytes(archive, PREFIX + "START-HERE.txt", start_here_text(guide_count, category_count))
         count += 1
-        for name in ["offline-survival-brain.html", "print-master.html", "LICENSE", "ATTRIBUTION.md"]:
+        for name in [
+            "offline-survival-brain.html",
+            "print-master.html",
+            "field-handbook.html",
+            "LICENSE",
+            "ATTRIBUTION.md",
+        ]:
             source = ROOT / name
             if source.exists():
                 archive.write(source, PREFIX + name)
@@ -143,7 +164,7 @@ def main():
     tmp.replace(OUTPUT_PATH)
     size = OUTPUT_PATH.stat().st_size
     print(f"Wrote {OUTPUT_PATH.relative_to(ROOT)} ({size} bytes, {count} files).")
-    print("Inside: START-HERE.txt, single-file HTML, print master, web-app with launchers, license, credits.")
+    print("Inside: START-HERE.txt, single-file HTML, print master, field handbook, web-app with launchers, license, credits.")
     return 0
 
 

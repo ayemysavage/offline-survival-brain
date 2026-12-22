@@ -3,7 +3,7 @@
   "id": "00-thriving-roadmap",
   "folder": "00-thriving-roadmap",
   "name": "Start Here: Thrive After Collapse",
-  "description": "The map for the whole library. If you do not know where to begin, read the roadmap first. It lists what to do in the first 72 hours, the first 30 days, the first year, and over the long term, and it points to the guide category that covers each need. The library now has 173 guides in 25 categories and assumes no outsid",
+  "description": "The map for the whole library. If you do not know where to begin, read the roadmap first. It lists what to do in the first 72 hours, the first 30 days, the first year, and over the long term, and it points to the guide category that covers each need. The library now has 177 guides in 25 categories and assumes no outsid",
   "guide_count": 3,
   "chunk_count": 33,
   "file": "categories/00-thriving-roadmap.json"
@@ -248,7 +248,7 @@
    "category": "00-thriving-roadmap",
    "category_name": "Start Here: Thrive After Collapse",
    "section": "The 12 foundations of thriving + A one-year learning path",
-   "text": "Numbers in the table are the first two digits of each guide folder in this\nlibrary. The library now has 173 guides in 25 categories.\n\n## A one-year learning path\n\n- **Month 1:** water treatment, handwashing, first aid, fire safety, household plan, and the\n  disaster plan for your local hazard.\n\n- **Month 2:** cooking from stored food with staples, safe food storage, dairy and meat\n  preservation, basic sewing, and repairs.\n\n- **Month 3:** seed starting, compost, and garden bed preparation; plant\n  pest and weed prevention.\n\n- **Months 4 to 6:** small livestock or fish, animal health and feed, food preservation, cold\n  storage, rain catchment, and solar or other backup power.\n\n- **Months 7 to 9:** child and family health basics, chronic and dental care, splinting, home\n  insulation, bike or cart repair, and a simple trade or repair skill; start a shared tool group or\n  coop.",
+   "text": "Numbers in the table are the first two digits of each guide folder in this\nlibrary. The library now has 177 guides in 25 categories.\n\n## A one-year learning path\n\n- **Month 1:** water treatment, handwashing, first aid, fire safety, household plan, and the\n  disaster plan for your local hazard.\n\n- **Month 2:** cooking from stored food with staples, safe food storage, dairy and meat\n  preservation, basic sewing, and repairs.\n\n- **Month 3:** seed starting, compost, and garden bed preparation; plant\n  pest and weed prevention.\n\n- **Months 4 to 6:** small livestock or fish, animal health and feed, food preservation, cold\n  storage, rain catchment, and solar or other backup power.\n\n- **Months 7 to 9:** child and family health basics, chronic and dental care, splinting, home\n  insulation, bike or cart repair, and a simple trade or repair skill; start a shared tool group or\n  coop.",
    "keywords": [
     "food",
     "month",

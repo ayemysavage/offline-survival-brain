@@ -7,14 +7,14 @@
  "max_chunk_chars": 1050,
  "avg_chunk_chars": 876,
  "max_observed_chunk_chars": 1050,
- "manual_count": 173,
- "chunk_count": 1152,
+ "manual_count": 177,
+ "chunk_count": 1175,
  "categories": [
   {
    "id": "00-thriving-roadmap",
    "folder": "00-thriving-roadmap",
    "name": "Start Here: Thrive After Collapse",
-   "description": "The map for the whole library. If you do not know where to begin, read the roadmap first. It lists what to do in the first 72 hours, the first 30 days, the first year, and over the long term, and it points to the guide category that covers each need. The library now has 173 guides in 25 categories and assumes no outsid",
+   "description": "The map for the whole library. If you do not know where to begin, read the roadmap first. It lists what to do in the first 72 hours, the first 30 days, the first year, and over the long term, and it points to the guide category that covers each need. The library now has 177 guides in 25 categories and assumes no outsid",
    "guide_count": 3,
    "chunk_count": 33,
    "file": "categories/00-thriving-roadmap.json"
@@ -24,8 +24,8 @@
    "folder": "01-medical-tccc",
    "name": "Medical and Trauma",
    "description": "Quick, warnings-first guides based on the 2026 TCCC Guidelines, ATP 4-02.11 (March 2026), and the AHA 2025 guidelines. This is first aid for laypeople. It does not replace a doctor or hands-on training. Every guide assumes no outside help is coming, so start the steps with what you have.",
-   "guide_count": 4,
-   "chunk_count": 20,
+   "guide_count": 6,
+   "chunk_count": 32,
    "file": "categories/01-medical-tccc.json"
   },
   {
@@ -141,8 +141,8 @@
    "folder": "14-weather-navigation",
    "name": "Weather, Navigation, and Travel",
    "description": "Read the sky, move early when water or fire comes, and find your way when GPS, forecasts, and phones fail. These guides summarize NOAA, FEMA, CDC, EPA, USGS, and U.S. Army survival guidance, plus current avalanche and wildfire safety advice.",
-   "guide_count": 8,
-   "chunk_count": 46,
+   "guide_count": 9,
+   "chunk_count": 51,
    "file": "categories/14-weather-navigation.json"
   },
   {
@@ -230,9 +230,9 @@
    "id": "24-reference-tools",
    "folder": "24-reference-tools",
    "name": "Reference Tools",
-   "description": "Lookup pages that work across the whole library. They help you read the other guides with care: plain words for hard terms, safety tables for things that look alike, a map of what the library covers and lacks, and cut-out cards for the first minutes of an emergency. These pages assume no outside help is coming and no w",
-   "guide_count": 4,
-   "chunk_count": 65,
+   "description": "Lookup pages that work across the whole library. They help you read the other guides with care: plain words for hard terms, safety tables for things that look alike, a map of what the library covers and lacks, cut-out cards for the first minutes of an emergency, and a template for local identification sheets. These pag",
+   "guide_count": 5,
+   "chunk_count": 71,
    "file": "categories/24-reference-tools.json"
   }
  ],
@@ -399,6 +399,53 @@
     "CDC tick, rabies, and animal bite guidance"
    ],
    "chunk_count": 5
+  },
+  {
+   "id": "01-medical-tccc/05-seizures-stroke-low-blood-sugar",
+   "title": "Seizures, Stroke, and Low Blood Sugar — Time-Critical First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "updated": "2026-12-22",
+   "confidence": "high",
+   "path": "knowledge-base/01-medical-tccc/05-seizures-stroke-low-blood-sugar.md",
+   "warnings": [
+    "A seizure that lasts more than 5 minutes, or seizures that repeat without the person waking between them.",
+    "Trouble breathing, blue lips, a head injury, or the person does not wake after the shaking stops.",
+    "Sudden face droop, arm or leg weakness on one side, trouble speaking or seeing, or a sudden severe headache. Think stroke and note the time.",
+    "Low blood sugar with confusion, sweating, shaking, a seizure, or inability to swallow. Or high sugar with vomiting, fast breathing, fruity breath, and sleepiness.",
+    "An unconscious person, a seizure in water, or a first seizure with no known cause."
+   ],
+   "sources": [
+    "AHA 2025 First Aid Guidelines",
+    "WHO, Basic Emergency Care: Approach to the Acutely Ill and Injured",
+    "CDC, Stroke Signs and Symptoms",
+    "Epilepsy Foundation, Seizure First Aid (current)",
+    "American Diabetes Association, Standards of Care in Diabetes (2025)"
+   ],
+   "chunk_count": 6
+  },
+  {
+   "id": "01-medical-tccc/06-poisoning-overdose",
+   "title": "Swallowed Poisons and Medicine Overdose — First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "updated": "2026-12-22",
+   "confidence": "high",
+   "path": "knowledge-base/01-medical-tccc/06-poisoning-overdose.md",
+   "warnings": [
+    "Trouble breathing, swelling of the lips or tongue, fainting, a seizure, or sleepiness after swallowing a medicine, plant, or chemical.",
+    "Burns in the mouth or throat, drooling, trouble swallowing, or severe chest or belly pain after a chemical.",
+    "Vomiting blood, black stools, new yellow eyes, confusion, or unusual sleepiness.",
+    "An opened or empty medicine bottle, missing pills, burns around a child's mouth, or chewed plant or berry pieces.",
+    "A swallowed button battery, a strong cleaner, or a pesticide. These can cause severe injury fast."
+   ],
+   "sources": [
+    "WHO, Basic Emergency Care: Approach to the Acutely Ill and Injured",
+    "American Heart Association 2025 First Aid Guidelines",
+    "CDC, Poisoning Prevention and First Aid Guidance",
+    "American Association of Poison Control Centers, First Aid Guidance (current)"
+   ],
+   "chunk_count": 6
   },
   {
    "id": "02-water-sanitation/01-water-disinfection",
@@ -2653,6 +2700,30 @@
    "chunk_count": 6
   },
   {
+   "id": "14-weather-navigation/09-drowning-water-rescue",
+   "title": "Drowning, Ice Water, and Safe Water Rescue",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "updated": "2026-12-22",
+   "confidence": "high",
+   "path": "knowledge-base/14-weather-navigation/09-drowning-water-rescue.md",
+   "warnings": [
+    "A person is in fast water, floodwater, cold water, or on thin ice, and cannot get out.",
+    "A quiet struggle: the head tilts back, the mouth is at water level, and the arms press down. A drowning person often cannot shout or wave.",
+    "A child is missing near a pond, pool, tank, ditch, or river for even a few minutes.",
+    "After rescue: coughing, trouble breathing, blue lips, confusion, sleepiness, or vomiting.",
+    "Water is flowing over a road or bridge, or ice is cracked, dark, or near a current."
+   ],
+   "sources": [
+    "AHA 2025 First Aid and CPR Guidelines",
+    "WHO, Drowning Prevention and First Aid Guidance (current)",
+    "CDC, Drowning Prevention",
+    "American Red Cross, Water Safety and Reach or Throw, Don't Go",
+    "NOAA National Weather Service, Turn Around Don't Drown"
+   ],
+   "chunk_count": 5
+  },
+  {
    "id": "15-trade-livelihood/01-barter-markets-fair-value",
    "title": "Barter, Markets, and Fair Value",
    "category": "15-trade-livelihood",
@@ -4371,7 +4442,7 @@
    "title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/24-reference-tools/03-coverage-map-and-gaps.md",
    "warnings": [
@@ -4415,6 +4486,29 @@
     "EPA, Emergency Disinfection of Drinking Water (2017)"
    ],
    "chunk_count": 11
+  },
+  {
+   "id": "24-reference-tools/05-local-identification-sheets",
+   "title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "updated": "2026-12-22",
+   "confidence": "high",
+   "path": "knowledge-base/24-reference-tools/05-local-identification-sheets.md",
+   "warnings": [
+    "You plan to eat a wild plant, mushroom, or animal based only on an app, a single photo, or one feature.",
+    "A local person says \"we always eat it\" but cannot show the exact difference from a dangerous lookalike.",
+    "You have not confirmed local names, season, habitat, or lookalikes with two local experts.",
+    "A child or animal has eaten an unknown plant and has vomiting, drooling, confusion, seizures, or sleepiness.",
+    "A snake or spider bite has spreading pain, swelling, bleeding, drooping eyelids, or trouble breathing."
+   ],
+   "sources": [
+    "CDC, Poisonous Plants and Mushroom Safety Guidance",
+    "WHO and FAO, Food Safety and Wild Food Guidance",
+    "USDA Cooperative Extension, Local Flora and Wildlife Resources",
+    "Poisonous Plants and Venomous Animals: Regional Extension Guides (current)"
+   ],
+   "chunk_count": 6
   }
  ],
  "chunks": [
@@ -4578,7 +4672,7 @@
    "category": "00-thriving-roadmap",
    "category_name": "Start Here: Thrive After Collapse",
    "section": "The 12 foundations of thriving + A one-year learning path",
-   "text": "Numbers in the table are the first two digits of each guide folder in this\nlibrary. The library now has 173 guides in 25 categories.\n\n## A one-year learning path\n\n- **Month 1:** water treatment, handwashing, first aid, fire safety, household plan, and the\n  disaster plan for your local hazard.\n\n- **Month 2:** cooking from stored food with staples, safe food storage, dairy and meat\n  preservation, basic sewing, and repairs.\n\n- **Month 3:** seed starting, compost, and garden bed preparation; plant\n  pest and weed prevention.\n\n- **Months 4 to 6:** small livestock or fish, animal health and feed, food preservation, cold\n  storage, rain catchment, and solar or other backup power.\n\n- **Months 7 to 9:** child and family health basics, chronic and dental care, splinting, home\n  insulation, bike or cart repair, and a simple trade or repair skill; start a shared tool group or\n  coop.",
+   "text": "Numbers in the table are the first two digits of each guide folder in this\nlibrary. The library now has 177 guides in 25 categories.\n\n## A one-year learning path\n\n- **Month 1:** water treatment, handwashing, first aid, fire safety, household plan, and the\n  disaster plan for your local hazard.\n\n- **Month 2:** cooking from stored food with staples, safe food storage, dairy and meat\n  preservation, basic sewing, and repairs.\n\n- **Month 3:** seed starting, compost, and garden bed preparation; plant\n  pest and weed prevention.\n\n- **Months 4 to 6:** small livestock or fish, animal health and feed, food preservation, cold\n  storage, rain catchment, and solar or other backup power.\n\n- **Months 7 to 9:** child and family health basics, chronic and dental care, splinting, home\n  insulation, bike or cart repair, and a simple trade or repair skill; start a shared tool group or\n  coop.",
    "keywords": [
     "food",
     "month",
@@ -5583,6 +5677,270 @@
    ],
    "id": "01-medical-tccc-04-wounds-bites-austere-c05",
    "chars": 850
+  },
+  {
+   "manual_id": "01-medical-tccc/05-seizures-stroke-low-blood-sugar",
+   "manual_title": "Seizures, Stroke, and Low Blood Sugar — Time-Critical First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- A seizure that lasts more than 5 minutes, or seizures that repeat without the person waking between them.\n\n- Trouble breathing, blue lips, a head injury, or the person does not wake after the shaking stops.\n\n- Sudden face droop, arm or leg weakness on one side, trouble speaking or seeing, or a sudden severe\n  headache. Think stroke and note the time.\n\n- Low blood sugar with confusion, sweating, shaking, a seizure, or inability to swallow. Or high\n  sugar with vomiting, fast breathing, fruity breath, and sleepiness.\n\n- An unconscious person, a seizure in water, or a first seizure with no known cause.\n\n## If no help is coming\n\nAssume no ambulance, clinic, or doctor is on the way. Use the steps below with what you have and\nthe people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Protect the person during a seizure.** Move hard objects away. Put something soft under the\n   head. Loosen a tight collar. Note the start time. Do not hold the person down.",
+   "keywords": [
+    "person",
+    "seizure",
+    "danger",
+    "signs",
+    "sugar",
+    "blood",
+    "breathing",
+    "head",
+    "note",
+    "seizures"
+   ],
+   "id": "01-medical-tccc-05-seizures-stroke-low-blood-sugar-c01",
+   "chars": 1028
+  },
+  {
+   "manual_id": "01-medical-tccc/05-seizures-stroke-low-blood-sugar",
+   "manual_title": "Seizures, Stroke, and Low Blood Sugar — Time-Critical First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now",
+   "text": "2. **Keep the airway clear.** Do not put anything in the mouth. Do not give food, drink, or pills\n   until the person is fully awake. When the shaking stops, roll the person onto their side and\n   check breathing.\n\n3. **Check breathing after the seizure.** If the person is not breathing normally, start CPR from\n   the airway guide. Drowning, a head injury, or a cold body can make breathing worse.\n\n4. **Act fast for stroke.** Ask the person to smile, raise both arms, and repeat a short sentence.\n   Note the exact time the person was last known to be well. Keep them still and calm. Give nothing\n   by mouth if they are sleepy, weak, or have trouble swallowing. Do not give aspirin for a\n   suspected stroke. Skilled stroke care is time-critical; get it if one is already nearby and do\n   not wait.",
+   "keywords": [
+    "person",
+    "breathing",
+    "stroke",
+    "airway",
+    "check",
+    "mouth",
+    "time-critical",
+    "already",
+    "anything",
+    "arms"
+   ],
+   "id": "01-medical-tccc-05-seizures-stroke-low-blood-sugar-c02",
+   "chars": 802
+  },
+  {
+   "manual_id": "01-medical-tccc/05-seizures-stroke-low-blood-sugar",
+   "manual_title": "Seizures, Stroke, and Low Blood Sugar — Time-Critical First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now",
+   "text": "5. **Treat low blood sugar while the person is awake.** Give about 15 g of fast sugar, such as\n   4 oz (120 mL) juice or 1 tablespoon of sugar. Recheck in 15 minutes. Repeat once if the person\n   is still confused or shaky and can swallow. Then give a snack or meal if you have one.\n\n6. **If low blood sugar makes the person unconscious or unable to swallow, give nothing by\n   mouth.** Roll them onto their side, check breathing, and start CPR if they are not breathing\n   normally. Get skilled help if one is already nearby and do not wait.\n\n7. **Watch for high sugar warning signs.** Vomiting, fast deep breathing, fruity breath, severe\n   thirst, and sleepiness need urgent care. Small sips of water help only if the person is fully\n   alert and can swallow. Do not give insulin unless the person's own written plan from a trained\n   prescriber says exactly what to do.",
+   "keywords": [
+    "sugar",
+    "person",
+    "blood",
+    "breathing",
+    "swallow",
+    "fast",
+    "help",
+    "alert",
+    "already",
+    "awake"
+   ],
+   "id": "01-medical-tccc-05-seizures-stroke-low-blood-sugar-c03",
+   "chars": 873
+  },
+  {
+   "manual_id": "01-medical-tccc/05-seizures-stroke-low-blood-sugar",
+   "manual_title": "Seizures, Stroke, and Low Blood Sugar — Time-Critical First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now + 2 more",
+   "text": "8. **Write down what happened.** Record the time, symptoms, how long they lasted, medicines taken,\n   and any sugar reading. Keep the person warm and resting. Watch for a second seizure.\n\n## Do not\n\n- Do not put a spoon, cloth, finger, or any object in the mouth during a seizure.\n\n- Do not hold the person down or try to stop the shaking.\n\n- Do not give food, drink, or medicine to a person who is unconscious or sleepy.\n\n- Do not give aspirin or blood thinners for a suspected stroke unless the person's own plan says to\n  and a trained helper is already nearby.\n\n- Do not give insulin or change a diabetes medicine dose on your own.\n\n- Do not let a person who had a seizure go back to swimming, driving, or climbing alone until a\n  trained helper says it is safe.\n\n## Lesser-known\n\n- **Low blood sugar can look like a stroke or seizure.** Confusion, sweating, and a racing heart are\n  clues. Check sugar if you have a meter.",
+   "keywords": [
+    "person",
+    "seizure",
+    "sugar",
+    "blood",
+    "stroke",
+    "helper",
+    "medicine",
+    "says",
+    "trained",
+    "alone"
+   ],
+   "id": "01-medical-tccc-05-seizures-stroke-low-blood-sugar-c04",
+   "chars": 927
+  },
+  {
+   "manual_id": "01-medical-tccc/05-seizures-stroke-low-blood-sugar",
+   "manual_title": "Seizures, Stroke, and Low Blood Sugar — Time-Critical First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Lesser-known + Limits",
+   "text": "- **A \"mini-stroke\" is a warning.** Brief weakness, numbness, or trouble speaking can pass in\n  minutes. Treat it as a stroke and get skilled help if one is already nearby.\n\n- **Heat stroke, head injury, and poisoning can cause seizures.** Check for the other danger signs\n  and treat those too.\n\n- **A fever seizure in a small child needs a check.** Follow the child health guide and watch\n  breathing and alertness after the seizure.\n\n- **After a seizure, the person may be confused for hours.** Stay nearby, reassure them, and keep\n  the room quiet and safe.\n\n- **A prescribed rescue medicine may exist.** Use it only when the person's own written plan and a\n  trained helper say how.\n\n## Limits\n\nThis guide gives first aid only. It does not cover stroke scans, clot-removing treatment, seizure\nmedicines, insulin doses, or intensive care. Those need trained staff and equipment. Get skilled\nhelp if one is already nearby and do not wait for outside help. Keep supporting breathing and\nsafety until the danger passes.",
+   "keywords": [
+    "seizure",
+    "stroke",
+    "help",
+    "nearby",
+    "already",
+    "breathing",
+    "check",
+    "child",
+    "danger",
+    "guide"
+   ],
+   "id": "01-medical-tccc-05-seizures-stroke-low-blood-sugar-c05",
+   "chars": 1020
+  },
+  {
+   "manual_id": "01-medical-tccc/05-seizures-stroke-low-blood-sugar",
+   "manual_title": "Seizures, Stroke, and Low Blood Sugar — Time-Critical First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "See also",
+   "text": "## See also\n\n- [Airway, Choking, and CPR](../01-medical-tccc/02-airway-cpr.md) — Medical and Trauma\n\n- [Burns, Smoke, Heat, and Cold](../01-medical-tccc/03-environmental-burns.md) — Medical and Trauma\n\n- [Chronic Illness and Medicines Without a Pharmacy](../09-long-term-health/01-chronic-illness-medicines.md)\n  — Long-Term Health and Care\n\n- [Child Health, Common Illness, and Warning Signs](../22-family-mind/01-child-health-illness.md)\n  — Family and Mind",
+   "keywords": [
+    "health",
+    "illness",
+    "medical",
+    "medical-tccc",
+    "trauma",
+    "airway",
+    "airway-cpr",
+    "blood",
+    "burns",
+    "care"
+   ],
+   "id": "01-medical-tccc-05-seizures-stroke-low-blood-sugar-c06",
+   "chars": 459
+  },
+  {
+   "manual_id": "01-medical-tccc/06-poisoning-overdose",
+   "manual_title": "Swallowed Poisons and Medicine Overdose — First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- Trouble breathing, swelling of the lips or tongue, fainting, a seizure, or sleepiness after\n  swallowing a medicine, plant, or chemical.\n\n- Burns in the mouth or throat, drooling, trouble swallowing, or severe chest or belly pain after a\n  chemical.\n\n- Vomiting blood, black stools, new yellow eyes, confusion, or unusual sleepiness.\n\n- An opened or empty medicine bottle, missing pills, burns around a child's mouth, or chewed plant\n  or berry pieces.\n\n- A swallowed button battery, a strong cleaner, or a pesticide. These can cause severe injury fast.\n\n## If no help is coming\n\nAssume no ambulance, poison center, or doctor is on the way. Remove the source, protect yourself,\nand support breathing. Save the container and any remaining pills or plant pieces for a trained\nhelper if one is already nearby.\n\n## Do this now\n\n1. **Make the scene safe.** Open a window or move the person to fresh air if there are fumes. Put\n   on gloves if you have them. Do not mix cleaners or touch unknown powders with bare hands.",
+   "keywords": [
+    "medicine",
+    "plant",
+    "breathing",
+    "burns",
+    "chemical",
+    "danger",
+    "mouth",
+    "pieces",
+    "pills",
+    "severe"
+   ],
+   "id": "01-medical-tccc-06-poisoning-overdose-c01",
+   "chars": 1033
+  },
+  {
+   "manual_id": "01-medical-tccc/06-poisoning-overdose",
+   "manual_title": "Swallowed Poisons and Medicine Overdose — First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now",
+   "text": "2. **Check response and breathing.** If the person is not breathing normally, start CPR from the\n   airway guide. If they are unconscious but breathing, roll them onto their side and watch the\n   airway. Give nothing by mouth to a drowsy or unconscious person.\n\n3. **Find out what was taken.** Save the bottle, label, wrapper, or plant pieces. Note the time and\n   how much is missing. Do not taste or smell an unknown substance on purpose. Keep the clues with\n   the person for a trained helper.\n\n4. **Do not make the person vomit.** Vomiting can burn the throat again or choke the lungs. Rinse\n   the mouth with water if the person is awake. If they swallowed a non-corrosive substance and are\n   fully alert, small sips of water may help. Do not force drinks.",
+   "keywords": [
+    "person",
+    "breathing",
+    "airway",
+    "mouth",
+    "substance",
+    "swallowed",
+    "unconscious",
+    "water",
+    "alert",
+    "awake"
+   ],
+   "id": "01-medical-tccc-06-poisoning-overdose-c02",
+   "chars": 762
+  },
+  {
+   "manual_id": "01-medical-tccc/06-poisoning-overdose",
+   "manual_title": "Swallowed Poisons and Medicine Overdose — First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do this now",
+   "text": "5. **Chemical on skin or in eyes.** Brush off dry powder first. Flush with plenty of cool water for\n   at least 20 minutes. Remove contaminated clothes. For eye splashes, flush with clean, cool water\n   for at least 20 minutes and do not rub the eye. Get skilled help if one is already nearby and do\n   not wait.\n\n6. **Suspected opioid overdose.** Give naloxone if it is available, as the airway guide shows. Give\n   rescue breaths or CPR. Do not wait for outside help.\n\n7. **Do not give activated charcoal or home remedies.** Activated charcoal is not a routine home\n   cure. Give it only if a trained clinician is already nearby and says to.\n\n8. **Watch for delayed harm.** Some poisons, such as acetaminophen (paracetamol) and certain\n   mushrooms, cause liver injury many hours later. A swallowed button battery or strong cleaner is\n   an emergency. Get skilled help if one is already nearby and do not wait. Keep watching for 24\n   hours after a serious exposure.",
+   "keywords": [
+    "already",
+    "help",
+    "nearby",
+    "wait",
+    "activated",
+    "charcoal",
+    "cool",
+    "flush",
+    "home",
+    "hours"
+   ],
+   "id": "01-medical-tccc-06-poisoning-overdose-c03",
+   "chars": 968
+  },
+  {
+   "manual_id": "01-medical-tccc/06-poisoning-overdose",
+   "manual_title": "Swallowed Poisons and Medicine Overdose — First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Do not + Lesser-known",
+   "text": "## Do not\n\n- Do not make the person vomit. Do not give salt water, mustard, oil, or vinegar to \"neutralize\"\n  a poison.\n\n- Do not give activated charcoal, syrup of ipecac, or raw eggs at home.\n\n- Do not give food, drink, or pills to a person who is unconscious, sleepy, or having a seizure.\n\n- Do not leave the person alone if they are confused, sleepy, or have trouble breathing.\n\n- Do not put poison or medicine in drink bottles or food containers. Keep labels on everything.\n\n- Do not use a pesticide or cleaner in a way the label forbids.\n\n## Lesser-known\n\n- **A child who is quiet after a poisoning may be getting worse.** Sleepiness and slow breathing can\n  start after a calm period. Check breathing often.\n\n- **Button batteries are a special emergency.** They can burn through tissue within hours. Get\n  skilled help if one is already nearby and do not wait.\n\n- **Carbon monoxide is a poison too.** Move everyone to fresh air and use the cold, heat, and carbon\n  monoxide guide.",
+   "keywords": [
+    "breathing",
+    "person",
+    "poison",
+    "carbon",
+    "drink",
+    "food",
+    "lesser-known",
+    "medicine",
+    "monoxide",
+    "sleepy"
+   ],
+   "id": "01-medical-tccc-06-poisoning-overdose-c04",
+   "chars": 986
+  },
+  {
+   "manual_id": "01-medical-tccc/06-poisoning-overdose",
+   "manual_title": "Swallowed Poisons and Medicine Overdose — First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Food poisoning is different from chemical poisoning.** Do not make yourself vomit after a\n  suspect meal. Save leftovers and follow the food and outbreak guides.\n\n- **Multiple products may share one ingredient.** Check every label so a person does not take two\n  doses of the same medicine.\n\n- **Write a medicine list and keep it with the person.** It helps any trained helper know what was\n  taken.\n\n## Limits\n\nThis guide gives first aid only. It does not cover antidotes, stomach pumping, dialysis, or\nintensive care. Those need trained staff and equipment. Get skilled help if one is already nearby\nand do not wait for outside help. Keep the person safe and watch breathing until danger passes.\n\n## See also\n\n- [Airway, Choking, and CPR](../01-medical-tccc/02-airway-cpr.md) — Medical and Trauma\n\n- [Burns, Smoke, Heat, and Cold](../01-medical-tccc/03-environmental-burns.md) — Medical and Trauma\n\n- [Herbal Remedies and Home Care Safety](../09-long-term-health/07-herbal-home-remedies-safety.md)\n  — Long-Term Health and Care",
+   "keywords": [
+    "care",
+    "medicine",
+    "person",
+    "food",
+    "help",
+    "medical",
+    "medical-tccc",
+    "poisoning",
+    "trained",
+    "trauma"
+   ],
+   "id": "01-medical-tccc-06-poisoning-overdose-c05",
+   "chars": 1033
+  },
+  {
+   "manual_id": "01-medical-tccc/06-poisoning-overdose",
+   "manual_title": "Swallowed Poisons and Medicine Overdose — First Aid",
+   "category": "01-medical-tccc",
+   "category_name": "Medical and Trauma",
+   "section": "See also",
+   "text": "- [Food Safety and Emergency Food Supply](../04-food-foraging/01-food-safety-supply.md) — Food and\n  Foraging",
+   "keywords": [
+    "food",
+    "emergency",
+    "food-foraging",
+    "food-safety-supply",
+    "foraging",
+    "medicine",
+    "overdose",
+    "poisons",
+    "safety",
+    "supply"
+   ],
+   "id": "01-medical-tccc-06-poisoning-overdose-c06",
+   "chars": 109
   },
   {
    "manual_id": "02-water-sanitation/01-water-disinfection",
@@ -18081,6 +18439,116 @@
    "chars": 135
   },
   {
+   "manual_id": "14-weather-navigation/09-drowning-water-rescue",
+   "manual_title": "Drowning, Ice Water, and Safe Water Rescue",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "section": "Danger signs + 2 more",
+   "text": "## Danger signs\n\n- A person is in fast water, floodwater, cold water, or on thin ice, and cannot get out.\n\n- A quiet struggle: the head tilts back, the mouth is at water level, and the arms press down. A\n  drowning person often cannot shout or wave.\n\n- A child is missing near a pond, pool, tank, ditch, or river for even a few minutes.\n\n- After rescue: coughing, trouble breathing, blue lips, confusion, sleepiness, or vomiting.\n\n- Water is flowing over a road or bridge, or ice is cracked, dark, or near a current.\n\n## If no help is coming\n\nAssume no rescue team or boat is on the way. Use reach and throw methods from solid ground. Do not\nbecome the next victim. Start rescue breathing and CPR at once if the person is not breathing.\n\n## Do this now\n\n1. **Shout and keep eyes on the person.** Point and tell someone to bring a pole, rope, or float.\n   If you are alone, keep watching while you look for a reach or throw tool.",
+   "keywords": [
+    "water",
+    "person",
+    "rescue",
+    "breathing",
+    "cannot",
+    "danger",
+    "drowning",
+    "near",
+    "reach",
+    "shout"
+   ],
+   "id": "14-weather-navigation-09-drowning-water-rescue-c01",
+   "chars": 928
+  },
+  {
+   "manual_id": "14-weather-navigation/09-drowning-water-rescue",
+   "manual_title": "Drowning, Ice Water, and Safe Water Rescue",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "section": "Do this now",
+   "text": "2. **Reach or throw. Do not go.** From stable ground, reach with a pole, branch, oar, or ladder. Or\n   throw a float or rope and pull the person to the edge. Stay low and braced so you do not fall in.\n\n3. **Do not enter the water unless you are trained and have a float.** A panicked person can pull a\n   rescuer under. Do not form a human chain on weak ice or in moving water.\n\n4. **Ice rescue.** Lie flat to spread your weight. Push a pole, rope, or ladder ahead of you. Do not\n   run or stand upright on thin ice. Call to the person to stay still and lie flat if they can.\n\n5. **After rescue, check breathing.** Clear the mouth. If the person is not breathing normally,\n   start CPR from the airway guide. Drowning often needs rescue breaths early. Keep going until the\n   person breathes or you cannot continue.",
+   "keywords": [
+    "person",
+    "rescue",
+    "water",
+    "breathing",
+    "drowning",
+    "flat",
+    "float",
+    "ladder",
+    "pole",
+    "pull"
+   ],
+   "id": "14-weather-navigation-09-drowning-water-rescue-c02",
+   "chars": 815
+  },
+  {
+   "manual_id": "14-weather-navigation/09-drowning-water-rescue",
+   "manual_title": "Drowning, Ice Water, and Safe Water Rescue",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "section": "Do this now + Do not",
+   "text": "6. **Keep the person warm.** Remove wet clothes if you can do it without delaying CPR. Wrap the\n   trunk and head in dry blankets or coats. Handle a cold person gently. Do not rub the limbs, give\n   alcohol, or put them in a hot bath.\n\n7. **Watch after a near drowning.** Even a person who seems fine can get worse later. Trouble\n   breathing, cough, confusion, or sleepiness needs skilled help if one is already nearby. Do not\n   wait; keep them warm and resting while you watch.\n\n8. **Keep others back from floodwater and ice.** Move to high solid ground and keep children and\n   animals away from the edge.\n\n## Do not\n\n- Do not jump in or swim out unless you are a trained rescuer with a float and a backup person.\n\n- Do not drive or walk into floodwater to reach the person. Six inches (15 cm) of fast water can\n  knock you down.\n\n- Do not use a rope tied to a rescuer in fast water unless you are trained.",
+   "keywords": [
+    "person",
+    "water",
+    "drowning",
+    "fast",
+    "floodwater",
+    "rescuer",
+    "trained",
+    "unless",
+    "warm",
+    "watch"
+   ],
+   "id": "14-weather-navigation-09-drowning-water-rescue-c03",
+   "chars": 910
+  },
+  {
+   "manual_id": "14-weather-navigation/09-drowning-water-rescue",
+   "manual_title": "Drowning, Ice Water, and Safe Water Rescue",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not leave a rescued person alone, asleep, or lying flat if they are confused or vomiting. Roll\n  them onto their side if they are breathing.\n\n- Do not give alcohol, hot drinks, or hot baths to a cold person.\n\n- Do not assume a person who coughed and recovered is safe. Watch them for several hours.\n\n## Lesser-known\n\n- **Drowning is silent.** Children often slip under without a splash or shout. Check ponds and\n  tanks first when a child is missing.\n\n- **Cold water can stop breathing fast.** Cold shock and gasping start within seconds. Keep your\n  own movements slow and stay low.\n\n- **Cold water can protect the brain for a time.** A cold, apparently dead person may survive after\n  rescue efforts. Start CPR and keep going.\n\n- **Ice needs four inches (10 cm) of solid new ice for one person on foot.** Do not trust a single\n  measurement. Moving water, snow cover, and warm spells make ice weak.\n\n- **Floodwater hides hazards.** It can carry live wires, sharp metal, and sewage. Stay on high solid\n  ground.",
+   "keywords": [
+    "cold",
+    "person",
+    "water",
+    "breathing",
+    "drowning",
+    "lesser-known",
+    "rescue",
+    "safe",
+    "solid",
+    "start"
+   ],
+   "id": "14-weather-navigation-09-drowning-water-rescue-c04",
+   "chars": 1017
+  },
+  {
+   "manual_id": "14-weather-navigation/09-drowning-water-rescue",
+   "manual_title": "Drowning, Ice Water, and Safe Water Rescue",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "section": "Lesser-known + 2 more",
+   "text": "- **Practice reach and throw before you need it.** Keep a rope and float near ponds, wells, and\n  small boats.\n\n## Limits\n\nWater rescue is dangerous and needs training and equipment. This guide does not cover submerged\nvehicles, diving, boat rescue, or advanced resuscitation. Get skilled help if one is already nearby\nand do not wait for outside help. Keep breathing support and warmth going until danger passes.\n\n## See also\n\n- [Airway, Choking, and CPR](../01-medical-tccc/02-airway-cpr.md) — Medical and Trauma\n\n- [Carbon Monoxide, Cold, and Heat](../03-shelter-fire-cold/03-cold-heat-co.md) — Shelter, Fire,\n  Cold, and Urban Disaster\n\n- [Floods and Flash Floods](../14-weather-navigation/02-floods-flash-floods.md) — Weather,\n  Navigation, and Travel\n\n- [Foot Travel, Loads, and River Crossing](../14-weather-navigation/08-foot-travel-river-crossing.md)\n  — Weather, Navigation, and Travel",
+   "keywords": [
+    "rescue",
+    "travel",
+    "water",
+    "cold",
+    "floods",
+    "help",
+    "navigation",
+    "weather",
+    "weather-navigation",
+    "advanced"
+   ],
+   "id": "14-weather-navigation-09-drowning-water-rescue-c05",
+   "chars": 895
+  },
+  {
    "manual_id": "15-trade-livelihood/01-barter-markets-fair-value",
    "manual_title": "Barter, Markets, and Fair Value",
    "category": "15-trade-livelihood",
@@ -29262,7 +29730,7 @@
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
    "section": "Do this now",
-   "text": "## Do this now\n\n1. **Know the size of the library.** The library has 173 guides in 25 categories. It starts with a\n   roadmap and grows through survival, daily life, and thriving skills.\n\n2. **Use the category table to find a topic.** Open the category folder or type its search words in\n   the app search box.\n\n3. **Check the foundation table.** Every one of the 12 foundations of thriving should have at least\n   one practiced skill in your household.\n\n4. **Mark the thin areas that apply to you.** Write local sources, experts, and practice tasks\n   beside each gap.\n\n5. **Read the limits of each guide.** Each guide has a Limits section before See also.\n   Respect it.\n\n6. **Review this map every season.** Add new local guides with `scripts/new_guide.py` , rebuild the\n   library, and update this page if your group adds a category.\n\n### All 25 categories",
+   "text": "## Do this now\n\n1. **Know the size of the library.** The library has 177 guides in 25 categories. It starts with a\n   roadmap and grows through survival, daily life, and thriving skills.\n\n2. **Use the category table to find a topic.** Open the category folder or type its search words in\n   the app search box.\n\n3. **Check the foundation table.** Every one of the 12 foundations of thriving should have at least\n   one practiced skill in your household.\n\n4. **Mark the thin areas that apply to you.** Write local sources, experts, and practice tasks\n   beside each gap.\n\n5. **Read the limits of each guide.** Each guide has a Limits section before See also.\n   Respect it.\n\n6. **Review this map every season.** Add new local guides with `scripts/new_guide.py` , rebuild the\n   library, and update this page if your group adds a category.\n\n### All 25 categories",
    "keywords": [
     "library",
     "category",
@@ -29284,7 +29752,7 @@
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
    "section": "Do this now",
-   "text": "| Folder | Category | Guides | Main coverage |\n|---|---|---:|---|\n| `00-thriving-roadmap` | Start Here: Thrive After Collapse | 3 | Roadmap, household plan template, practice checklists, learning path |\n| `01-medical-tccc` | Medical and Trauma | 4 | Bleeding, airway and CPR, burns and cold, wounds and bites |\n| `02-water-sanitation` | Water and Sanitation | 5 | Disinfection, storage, sanitation, outbreak control, sanitation gaps for women, babies, floods, and dead animals |\n| `03-shelter-fire-cold` | Shelter, Fire, Cold, and Urban Disaster | 4 | Shelter, fire, carbon monoxide, cold and heat, urban utilities |\n| `04-food-foraging` | Food and Foraging | 7 | Food safety, foraging safety, wild food, preservation, milling and baking, dairy and meat, oils, sweeteners, trapping, and insects |\n| `05-radio-solar-repair` | Radio, Solar, and Repair | 4 | Radio and mesh, satellite and offline tools, solar and batteries, repair |\n| `06-tools-crafting` | Tools and Crafting | 4 | Tool kits, sharpening, knots and rope, sewing and field crafts |",
+   "text": "| Folder | Category | Guides | Main coverage |\n|---|---|---:|---|\n| `00-thriving-roadmap` | Start Here: Thrive After Collapse | 3 | Roadmap, household plan template, practice checklists, learning path |\n| `01-medical-tccc` | Medical and Trauma | 6 | Bleeding, airway and CPR, seizures/stroke/low blood sugar, poisoning, burns and cold, wounds and bites |\n| `02-water-sanitation` | Water and Sanitation | 5 | Disinfection, storage, sanitation, outbreak control, sanitation gaps for women, babies, floods, and dead animals |\n| `03-shelter-fire-cold` | Shelter, Fire, Cold, and Urban Disaster | 4 | Shelter, fire, carbon monoxide, cold and heat, urban utilities |\n| `04-food-foraging` | Food and Foraging | 7 | Food safety, foraging safety, wild food, preservation, milling and baking, dairy and meat, oils, sweeteners, trapping, and insects |\n| `05-radio-solar-repair` | Radio, Solar, and Repair | 4 | Radio and mesh, satellite and offline tools, solar and batteries, repair |",
    "keywords": [
     "cold",
     "food",
@@ -29298,6 +29766,72 @@
     "safety"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c03",
+   "chars": 974
+  },
+  {
+   "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
+   "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do this now",
+   "text": "| `06-tools-crafting` | Tools and Crafting | 4 | Tool kits, sharpening, knots and rope, sewing and field crafts |\n| `07-people-community` | People and Community | 4 | Survival psychology, psychological first aid, group decisions, conflict and scams, mutual aid |\n| `08-grow-food` | Growing Food | 11 | Garden planning, soil, seed saving, staple crops, chickens, rabbits, goats, bees, fruit, fish, pests, rotation, greenhouses |\n| `09-long-term-health` | Long-Term Health and Care | 9 | Chronic illness, dental, eye and ear, birth, elders and disability, splints, herbs, infection control, medicine labels, rehydration, and pain care |\n| `10-water-at-home` | Water at Home and on the Land | 10 | Wells, rainwater, plumbing, greywater, irrigation, testing, community systems, dams, desalination, hard-condition water |\n| `11-energy-heat` | Energy, Fuel, and Heat | 8 | Firewood, charcoal, biogas, micro-hydro, wind, passive heating, lighting, solar heat, fuel storage |",
+   "keywords": [
+    "care",
+    "community",
+    "fuel",
+    "heat",
+    "water",
+    "bees",
+    "biogas",
+    "birth",
+    "charcoal",
+    "chickens"
+   ],
+   "id": "24-reference-tools-03-coverage-map-and-gaps-c04",
+   "chars": 967
+  },
+  {
+   "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
+   "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do this now",
+   "text": "| `12-building-repair` | Building and Repair | 7 | Weatherizing, roof and windows, earth and masonry, wood and bamboo, stoves and chimneys, drainage, salvage |\n| `13-workshop-making` | Workshop and Making | 13 | Soap, salt and ferments, lime, pottery, blacksmithing, leather, candles, woodworking, glass, glue, paint, paper, field tool making |\n| `14-weather-navigation` | Weather, Navigation, and Travel | 9 | Weather signs, floods, wildfire, winter storms, heat and drought, map and compass, lost and signaling, river crossing, drowning and water rescue |\n| `15-trade-livelihood` | Trade and Livelihood | 6 | Barter, bookkeeping, agreements and credit, storage and pests, cottage trades, measuring |\n| `16-learning-culture` | Learning and Culture | 10 | Reading and writing, math and science, libraries, apprenticeships, early childhood, music and stories, history, printing, media literacy, faith, sports, and craft clubs |",
+   "keywords": [
+    "making",
+    "weather",
+    "agreements",
+    "apprenticeships",
+    "bamboo",
+    "barter",
+    "blacksmithing",
+    "bookkeeping",
+    "building",
+    "building-repair"
+   ],
+   "id": "24-reference-tools-03-coverage-map-and-gaps-c05",
+   "chars": 926
+  },
+  {
+   "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
+   "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do this now",
+   "text": "| `17-community-safety` | Community Rules and Safety | 8 | Neighborhood plans, safety without weapons, fair rules, safeguarding, mediation, inclusion, leadership limits, death and burial |\n| `18-textiles-clothing` | Textiles and Clothing | 6 | Fibers and spinning, natural dyes, hand-sewn clothing, laundry and pests, bedding, basketry and weaving |\n| `19-disaster-response` | Disaster Response | 8 | Earthquakes, storms, hazmat, community firefighting, search and rescue, pandemics, shelters, regional hazard sheets |\n| `20-transport-cold-chain` | Transport and Cold Chain | 7 | Bicycles and carts, pack animals, boats, roads and bridges, cold storage, couriers, transport fuel |\n| `21-animal-health-feed` | Animal Health and Feed | 8 | Livestock health, feed and silage, breeding, draft animals, fish ponds, working dogs, poultry care, clean slaughter and wool |\n| `22-family-mind` | Family and Mind | 8 | Child health, reproductive health, pregnancy loss, mental health, addiction, palliative care, dementia and communication, child trauma |",
+   "keywords": [
+    "health",
+    "animals",
+    "care",
+    "child",
+    "clothing",
+    "cold",
+    "community",
+    "feed",
+    "rules",
+    "safety"
+   ],
+   "id": "24-reference-tools-03-coverage-map-and-gaps-c06",
    "chars": 1044
   },
   {
@@ -29306,87 +29840,21 @@
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
    "section": "Do this now",
-   "text": "| `07-people-community` | People and Community | 4 | Survival psychology, psychological first aid, group decisions, conflict and scams, mutual aid |\n| `08-grow-food` | Growing Food | 11 | Garden planning, soil, seed saving, staple crops, chickens, rabbits, goats, bees, fruit, fish, pests, rotation, greenhouses |\n| `09-long-term-health` | Long-Term Health and Care | 9 | Chronic illness, dental, eye and ear, birth, elders and disability, splints, herbs, infection control, medicine labels, rehydration, and pain care |\n| `10-water-at-home` | Water at Home and on the Land | 10 | Wells, rainwater, plumbing, greywater, irrigation, testing, community systems, dams, desalination, hard-condition water |\n| `11-energy-heat` | Energy, Fuel, and Heat | 8 | Firewood, charcoal, biogas, micro-hydro, wind, passive heating, lighting, solar heat, fuel storage |\n| `12-building-repair` | Building and Repair | 7 | Weatherizing, roof and windows, earth and masonry, wood and bamboo, stoves and chimneys, drainage, salvage |",
+   "text": "| `23-governance-finance` | Governance and Finance | 7 | Land records, community treasury, cooperatives, money and claims, vital records, outside agencies, community forms |\n| `24-reference-tools` | Reference Tools | 5 | Glossary, lookalike safety tables, this coverage map, pocket cards, local identification sheets |\n\n### The 12 foundations of thriving",
    "keywords": [
-    "care",
     "community",
-    "fuel",
-    "heat",
-    "water",
-    "bamboo",
-    "bees",
-    "biogas",
-    "birth",
-    "building"
-   ],
-   "id": "24-reference-tools-03-coverage-map-and-gaps-c04",
-   "chars": 1013
-  },
-  {
-   "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
-   "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
-   "category": "24-reference-tools",
-   "category_name": "Reference Tools",
-   "section": "Do this now",
-   "text": "| `13-workshop-making` | Workshop and Making | 13 | Soap, salt and ferments, lime, pottery, blacksmithing, leather, candles, woodworking, glass, glue, paint, paper, field tool making |\n| `14-weather-navigation` | Weather, Navigation, and Travel | 8 | Weather signs, floods, wildfire, winter storms, heat and drought, map and compass, lost and signaling, river crossing |\n| `15-trade-livelihood` | Trade and Livelihood | 6 | Barter, bookkeeping, agreements and credit, storage and pests, cottage trades, measuring |\n| `16-learning-culture` | Learning and Culture | 10 | Reading and writing, math and science, libraries, apprenticeships, early childhood, music and stories, history, printing, media literacy, faith, sports, and craft clubs |\n| `17-community-safety` | Community Rules and Safety | 8 | Neighborhood plans, safety without weapons, fair rules, safeguarding, mediation, inclusion, leadership limits, death and burial |",
-   "keywords": [
-    "making",
-    "rules",
-    "safety",
-    "weather",
-    "agreements",
-    "apprenticeships",
-    "barter",
-    "blacksmithing",
-    "bookkeeping",
-    "burial"
-   ],
-   "id": "24-reference-tools-03-coverage-map-and-gaps-c05",
-   "chars": 928
-  },
-  {
-   "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
-   "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
-   "category": "24-reference-tools",
-   "category_name": "Reference Tools",
-   "section": "Do this now",
-   "text": "| `18-textiles-clothing` | Textiles and Clothing | 6 | Fibers and spinning, natural dyes, hand-sewn clothing, laundry and pests, bedding, basketry and weaving |\n| `19-disaster-response` | Disaster Response | 8 | Earthquakes, storms, hazmat, community firefighting, search and rescue, pandemics, shelters, regional hazard sheets |\n| `20-transport-cold-chain` | Transport and Cold Chain | 7 | Bicycles and carts, pack animals, boats, roads and bridges, cold storage, couriers, transport fuel |\n| `21-animal-health-feed` | Animal Health and Feed | 8 | Livestock health, feed and silage, breeding, draft animals, fish ponds, working dogs, poultry care, clean slaughter and wool |\n| `22-family-mind` | Family and Mind | 8 | Child health, reproductive health, pregnancy loss, mental health, addiction, palliative care, dementia and communication, child trauma |\n| `23-governance-finance` | Governance and Finance | 7 | Land records, community treasury, cooperatives, money and claims, vital records, outside agencies, community forms |",
-   "keywords": [
-    "health",
-    "community",
-    "animals",
-    "care",
-    "child",
-    "clothing",
-    "cold",
-    "feed",
-    "records",
-    "transport"
-   ],
-   "id": "24-reference-tools-03-coverage-map-and-gaps-c06",
-   "chars": 1029
-  },
-  {
-   "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
-   "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
-   "category": "24-reference-tools",
-   "category_name": "Reference Tools",
-   "section": "Do this now",
-   "text": "| `24-reference-tools` | Reference Tools | 4 | Glossary, lookalike safety tables, this coverage map, pocket cards |\n\n### The 12 foundations of thriving",
-   "keywords": [
     "coverage",
+    "records",
+    "agencies",
     "cards",
+    "claims",
+    "cooperatives",
     "covers",
-    "foundations",
-    "gaps",
-    "glossary",
-    "library",
-    "lookalike",
-    "pocket",
-    "reference"
+    "finance",
+    "forms"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c07",
-   "chars": 151
+   "chars": 354
   },
   {
    "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
@@ -29416,21 +29884,21 @@
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
    "section": "Do this now",
-   "text": "Category 24 supports all 12 foundations as a lookup layer. Numbers are the\nfirst two digits of each folder name.\n\n### Known gaps and honest limits\n\nThe library is broad, but it is not complete. These gaps are known:\n\n- **No prescription doses or drug choices.** Guides explain safety and storage, not dosing. A\n  trained health worker or the medicine label decides.\n\n- **No surgery, extractions, or complex birth instructions.** Guides give first aid, stabilization,\n  and danger signs only.\n\n- **No region-specific plant or animal identification key.** Local experts and regional guides must\n  confirm wild foods, mushrooms, snakes, and spiders. The lookalike tables are screens, not proof.\n\n- **No translations yet.** The library is in English. Local words and languages need local\n  additions.\n\n- **No lab testing.** Water and soil guides describe simple checks; they do not replace a\n  laboratory.\n\n- **No legal advice.** Record and governance templates are starting points. Local law, custom, and\n  fairness decide how to use them.",
+   "text": "Category 24 supports all 12 foundations as a lookup layer. Numbers are the\nfirst two digits of each folder name.\n\n### Known gaps and honest limits\n\nThe library is broad, but it is not complete. These gaps are known:\n\n- **No prescription doses or drug choices.** Guides explain safety and storage, not dosing. A\n  trained health worker or the medicine label decides.\n\n- **No surgery, extractions, or complex birth instructions.** Guides give first aid, stabilization,\n  and danger signs only.\n\n- **No region-specific plant or animal identification key.** Local experts and regional guides must\n  confirm wild foods, mushrooms, snakes, and spiders. The lookalike tables are screens, not proof.\n  The local identification sheet guide helps a group build and double-check its own regional sheets.\n\n- **No reviewed translations yet.** The library ships in English. A draft Spanish\n  first-5-minutes card is in `translations/es/` for human review. Local words and\n  languages need local additions.",
    "keywords": [
-    "guides",
     "local",
     "gaps",
+    "guides",
     "library",
+    "identification",
     "known",
+    "regional",
+    "translations",
     "additions",
-    "advice",
-    "animal",
-    "birth",
-    "broad"
+    "animal"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c09",
-   "chars": 1036
+   "chars": 991
   },
   {
    "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
@@ -29438,87 +29906,87 @@
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
    "section": "Do this now",
-   "text": "- **No guarantee for local law, climate, or building codes.** Check what is allowed and safe where\n  you live.\n\n- **Changing technology.** Radio rules, satellite features, device models, and battery specs change\n  fast. Verify them for your country and device.\n\n- **Summaries, not full manuals.** Each guide is a short original summary. Sources and confidence\n  tags are in the frontmatter. Listen to skilled people near you when they know more.\n\n- **No substitute for practice and training.** A guide you have read once is weaker than a skill you\n  have practiced many times.\n\n### Where to go next\n\n- **Find any guide fast:** type search words such as `bleeding` , `compost` , `soap` ,\n  `land records` , `earthquake` , `pocket cards` , or `glossary` .\n\n- **Start with a plan:** open category `00-thriving-roadmap` and print the household plan and\n  practice checklists.\n\n- **Prepare for your local hazard:** open\n  `19-disaster-response/08-regional-hazard-sheets.md`.",
+   "text": "- **No lab testing.** Water and soil guides describe simple checks; they do not replace a\n  laboratory.\n\n- **No legal advice.** Record and governance templates are starting points. Local law, custom, and\n  fairness decide how to use them.\n\n- **No guarantee for local law, climate, or building codes.** Check what is allowed and safe where\n  you live.\n\n- **Changing technology.** Radio rules, satellite features, device models, and battery specs change\n  fast. Verify them for your country and device.\n\n- **Summaries, not full manuals.** Each guide is a short original summary. Sources and confidence\n  tags are in the frontmatter. Listen to skilled people near you when they know more.\n\n- **No substitute for practice and training.** A guide you have read once is weaker than a skill you\n  have practiced many times.\n\n### Where to go next\n\n- **Find any guide fast:** type search words such as `bleeding` , `compost` , `soap` ,\n  `land records` , `earthquake` , `pocket cards` , or `glossary` .",
    "keywords": [
     "guide",
     "device",
     "fast",
     "local",
-    "open",
-    "plan",
-    "practice",
+    "advice",
     "allowed",
     "battery",
-    "bleeding"
+    "bleeding",
+    "building",
+    "cards"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c10",
-   "chars": 969
+   "chars": 993
   },
   {
    "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
    "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
-   "section": "Do this now + 2 more",
-   "text": "- **Check a strange plant or smell:** open `24-reference-tools` and the\n  matching category guide.\n\n- **Fill a gap:** write a short guide with `scripts/new_guide.py` , add local facts and sources,\n  then rebuild the index.\n\n## Do not\n\n- Do not treat this map as proof that every danger is covered.\n\n- Do not use the library for doses, surgery, complex birth, or legal\n  judgments.\n\n- Do not skip local knowledge or local skilled people.\n\n- Do not ignore a known gap because a guide on a nearby topic exists.\n\n- Do not hand the whole library to one person and treat it as a plan.\n\n- Do not assume a guide applies unchanged in every climate, country, or\n  culture.\n\n## Lesser-known\n\n- **Thin does not mean weak.** With 173 guides, most core life-safety topics have coverage. The\n  largest gaps are local detail, translation, and hands-on practice.\n\n- **Use confidence tags.** `high` means the core facts match several current official sources.\n  `medium` means sources are older or vary by region. Treat medium topics with extra care.",
+   "section": "Do this now + Do not",
+   "text": "- **Start with a plan:** open category `00-thriving-roadmap` and print the household plan and\n  practice checklists.\n\n- **Prepare for your local hazard:** open\n  `19-disaster-response/08-regional-hazard-sheets.md`.\n\n- **Check a strange plant or smell:** open `24-reference-tools` and the\n  matching category guide.\n\n- **Fill a gap:** write a short guide with `scripts/new_guide.py` , add local facts and sources,\n  then rebuild the index.\n\n## Do not\n\n- Do not treat this map as proof that every danger is covered.\n\n- Do not use the library for doses, surgery, complex birth, or legal\n  judgments.\n\n- Do not skip local knowledge or local skilled people.\n\n- Do not ignore a known gap because a guide on a nearby topic exists.\n\n- Do not hand the whole library to one person and treat it as a plan.\n\n- Do not assume a guide applies unchanged in every climate, country, or\n  culture.",
    "keywords": [
     "guide",
     "local",
     "library",
-    "sources",
-    "treat",
-    "core",
-    "coverage",
+    "open",
+    "plan",
+    "category",
     "every",
-    "facts",
-    "gaps"
+    "treat",
+    "applies",
+    "assume"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c11",
-   "chars": 1032
+   "chars": 878
   },
   {
    "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
    "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
-   "section": "Lesser-known + Limits",
-   "text": "- **One guide can serve several foundations.** Water guides support water, hygiene, and health at\n  the same time.\n\n- **Your own additions count.** A one-page local note on a well, a plant, or a neighbor's skill can\n  be more useful than a long generic guide.\n\n- **Review the map with neighbors.** Different households will spot different gaps, such as baby\n  care, disability access, or livestock.\n\n- **Date your notes.** Add the review date and sources so others can trust and update the page\n  later.\n\n## Limits\n\nThis coverage map describes the library on 2026-12-21 and is not a promise\nof completeness or safety. Category counts include all four guides in this\nreference category and reflect the 2026-12-21 expansion. The library assumes\nno outside help is coming and no way to call anyone. Local knowledge, skilled\nhelpers, practice, and local law still decide what is safe and right for your\nplace.",
+   "section": "Lesser-known",
+   "text": "## Lesser-known\n\n- **Thin does not mean weak.** With 177 guides, most core life-safety topics have coverage. The\n  largest gaps are local detail, translation, and hands-on practice.\n\n- **Use confidence tags.** `high` means the core facts match several current official sources.\n  `medium` means sources are older or vary by region. Treat medium topics with extra care.\n\n- **One guide can serve several foundations.** Water guides support water, hygiene, and health at\n  the same time.\n\n- **Your own additions count.** A one-page local note on a well, a plant, or a neighbor's skill can\n  be more useful than a long generic guide.\n\n- **Review the map with neighbors.** Different households will spot different gaps, such as baby\n  care, disability access, or livestock.\n\n- **Date your notes.** Add the review date and sources so others can trust and update the page\n  later.",
    "keywords": [
-    "library",
-    "local",
-    "category",
+    "gaps",
+    "sources",
+    "care",
+    "core",
     "coverage",
     "date",
     "different",
-    "gaps",
     "guide",
     "guides",
-    "limits"
+    "lesser-known"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c12",
-   "chars": 905
+   "chars": 873
   },
   {
    "manual_id": "24-reference-tools/03-coverage-map-and-gaps",
    "manual_title": "Coverage Map and Gaps — What This Library Covers and What It Does Not",
    "category": "24-reference-tools",
    "category_name": "Reference Tools",
-   "section": "See also",
-   "text": "## See also\n\n- [Thrive After Collapse — The Complete Roadmap](../00-thriving-roadmap/01-thrive-after-collapse-roadmap.md)\n  — Start Here: Thrive After Collapse\n\n- [Practice Checklists — Today, First Week, First Month, First Year](../00-thriving-roadmap/03-practice-checklists.md)\n  — Start Here: Thrive After Collapse\n\n- [Plain-Language Glossary — Field Terms in Simple Words](../24-reference-tools/01-glossary-plain-language.md)\n  — Reference Tools\n\n- [Pocket Cards — First 5 Minutes and Key Emergencies](../24-reference-tools/04-pocket-cards-first-5-minutes.md)\n  — Reference Tools",
+   "section": "Limits + See also",
+   "text": "## Limits\n\nThis coverage map describes the library on 2026-12-22 and is not a promise\nof completeness or safety. Category counts include all five guides in this\nreference category and reflect the 2026-12-22 review. The library assumes\nno outside help is coming and no way to call anyone. Local knowledge, skilled\nhelpers, practice, and local law still decide what is safe and right for your\nplace.\n\n## See also\n\n- [Thrive After Collapse — The Complete Roadmap](../00-thriving-roadmap/01-thrive-after-collapse-roadmap.md)\n  — Start Here: Thrive After Collapse\n\n- [Practice Checklists — Today, First Week, First Month, First Year](../00-thriving-roadmap/03-practice-checklists.md)\n  — Start Here: Thrive After Collapse\n\n- [Plain-Language Glossary — Field Terms in Simple Words](../24-reference-tools/01-glossary-plain-language.md)\n  — Reference Tools\n\n- [Pocket Cards — First 5 Minutes and Key Emergencies](../24-reference-tools/04-pocket-cards-first-5-minutes.md)\n  — Reference Tools",
    "keywords": [
     "collapse",
-    "thrive",
+    "library",
     "reference",
-    "reference-tools",
-    "start",
-    "thriving-roadmap",
-    "tools",
-    "cards",
-    "checklists",
-    "complete"
+    "thrive",
+    "category",
+    "coverage",
+    "limits",
+    "local",
+    "practice",
+    "reference-tools"
    ],
    "id": "24-reference-tools-03-coverage-map-and-gaps-c13",
-   "chars": 583
+   "chars": 982
   },
   {
    "manual_id": "24-reference-tools/04-pocket-cards-first-5-minutes",
@@ -29761,6 +30229,138 @@
    ],
    "id": "24-reference-tools-04-pocket-cards-first-5-minutes-c11",
    "chars": 283
+  },
+  {
+   "manual_id": "24-reference-tools/05-local-identification-sheets",
+   "manual_title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Danger signs + If no help is coming",
+   "text": "## Danger signs\n\n- You plan to eat a wild plant, mushroom, or animal based only on an app, a single photo, or one\n  feature.\n\n- A local person says \"we always eat it\" but cannot show the exact difference from a dangerous\n  lookalike.\n\n- You have not confirmed local names, season, habitat, or lookalikes with two local experts.\n\n- A child or animal has eaten an unknown plant and has vomiting, drooling, confusion, seizures, or\n  sleepiness.\n\n- A snake or spider bite has spreading pain, swelling, bleeding, drooping eyelids, or trouble\n  breathing.\n\n## If no help is coming\n\nAssume no laboratory, internet, or outside expert is on the way. Local people who know the land\nare the best source. Build paper sheets with them, check each entry twice, and never eat a wild\nfood when there is any doubt.",
+   "keywords": [
+    "local",
+    "animal",
+    "build",
+    "check",
+    "coming",
+    "danger",
+    "help",
+    "plant",
+    "sheets",
+    "signs"
+   ],
+   "id": "24-reference-tools-05-local-identification-sheets-c01",
+   "chars": 797
+  },
+  {
+   "manual_id": "24-reference-tools/05-local-identification-sheets",
+   "manual_title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do this now",
+   "text": "## Do this now\n\n1. **Pick the local list.** Ask local elders, farmers, hunters, and health workers if one is\n   already nearby about the most used wild foods and the most dangerous lookalikes. List local\n   food plants, poisonous plants, mushrooms, venomous snakes and spiders, and stinging plants.\n\n2. **Fill one sheet per species.** Use the template below. Draw or photograph the plant or animal\n   from a safe distance. Record the place, date, season, and habitat. Note local names and key\n   features that do not change with age.\n\n3. **Record the lookalikes.** For each safe food, write the top two dangerous lookalikes and the\n   exact differences. For mushrooms, record gills, cap, ring, stem base, and spore print color.\n   For snakes, record pattern, head shape, and scale clues from a safe distance or a photo.\n\n4. **Verify with two local experts.** Ask two people who know the area to check each sheet\n   separately. Watch a safe field walk with them if they invite you. Mark anything uncertain as \"do\n   not use.\"",
+   "keywords": [
+    "local",
+    "record",
+    "safe",
+    "lookalikes",
+    "plants",
+    "check",
+    "dangerous",
+    "distance",
+    "food",
+    "list"
+   ],
+   "id": "24-reference-tools-05-local-identification-sheets-c02",
+   "chars": 1024
+  },
+  {
+   "manual_id": "24-reference-tools/05-local-identification-sheets",
+   "manual_title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do this now",
+   "text": "5. **Store copies where people can reach them.** Keep paper sheets with the pocket cards, in the\n   kitchen, and in each search bag. Put copies in the school and with neighbors. Protect them from\n   water.\n\n6. **Review every season.** Species look different at each stage. Update sheets after a local\n   expert review and write the review date. Throw out old sheets that no longer match.\n\n7. **If poisoning is suspected, save clues.** Save leftover food, plant parts, and photos for a\n   trained helper if one is already nearby. Do not make the person vomit. Follow the poisoning\n   guide.\n\n### Sheet template",
+   "keywords": [
+    "sheets",
+    "review",
+    "copies",
+    "guide",
+    "local",
+    "poisoning",
+    "save",
+    "already",
+    "build",
+    "cards"
+   ],
+   "id": "24-reference-tools-05-local-identification-sheets-c03",
+   "chars": 609
+  },
+  {
+   "manual_id": "24-reference-tools/05-local-identification-sheets",
+   "manual_title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do this now + Do not",
+   "text": "| Field | What to write |\n|---|---|\n| Local name and other names | Words people use in this area |\n| Safe or dangerous | Food, medicine, touch hazard, or poison |\n| Where and when seen | Village, field, forest, season, date |\n| Key features | Leaf, stem, flower, fruit, gills, scales, pattern |\n| Dangerous lookalikes | Names and exact differences |\n| First aid if touched or eaten | Poisoning or wound guide steps |\n| Verified by | Two local experts and review date |\n\n## Do not\n\n- Do not use a phone app, a single photo, or this library's lookalike tables as proof of identity.\n\n- Do not taste, chew, or test an unknown plant. Do not eat a wild mushroom unless a local expert\n  confirms it with certainty.\n\n- Do not touch live snakes, spiders, or dead animals with bare hands. Take a photo from a safe\n  distance.\n\n- Do not copy a sheet from another region. Species and local names change from place to place.\n\n- Do not let children collect unknown berries, seeds, or mushrooms.",
+   "keywords": [
+    "local",
+    "names",
+    "dangerous",
+    "date",
+    "field",
+    "guide",
+    "photo",
+    "place",
+    "safe",
+    "touch"
+   ],
+   "id": "24-reference-tools-05-local-identification-sheets-c04",
+   "chars": 980
+  },
+  {
+   "manual_id": "24-reference-tools/05-local-identification-sheets",
+   "manual_title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Do not + Lesser-known",
+   "text": "- Do not ignore a \"do not use\" mark during hard times. Doubt is a stop sign.\n\n## Lesser-known\n\n- **Poisonous plants can look like food.** Seedlings, mature leaves, roots, and fruit can look\n  different. A safe fruit does not mean the leaves or root are safe.\n\n- **Mushroom features change with age.** Rain, insects, and age can remove a ring or change a cap.\n  Use several features and a local expert.\n\n- **Snake patterns vary.** Young snakes may look different from adults. A photo from a safe\n  distance helps a trained helper.\n\n- **Local names are not proof.** The same name can mean different plants in nearby villages. Use\n  two names and a photo.\n\n- **Write down who checked it.** Names and dates help the next person trust or correct the sheet.\n\n- **Practice identification without eating.** Point out features on a safe walk and check your\n  answers with a local expert.",
+   "keywords": [
+    "local",
+    "safe",
+    "different",
+    "features",
+    "look",
+    "names",
+    "change",
+    "check",
+    "expert",
+    "fruit"
+   ],
+   "id": "24-reference-tools-05-local-identification-sheets-c05",
+   "chars": 878
+  },
+  {
+   "manual_id": "24-reference-tools/05-local-identification-sheets",
+   "manual_title": "Local Identification Sheets — Build and Check a Regional Guide",
+   "category": "24-reference-tools",
+   "category_name": "Reference Tools",
+   "section": "Limits + See also",
+   "text": "## Limits\n\nThese local sheets are not a regional species key and do not replace a local expert, laboratory, or\ntrained medical care. They cover only what your group checks. Get skilled help if one is already\nnearby and do not wait for outside help. This library does not provide a universal plant, mushroom,\nsnake, or spider identification key.\n\n## See also\n\n- [Lookalike Safety Tables — Plants, Mushrooms, Snakes, Stings, and Chemicals](../24-reference-tools/02-lookalike-safety-tables.md)\n  — Reference Tools\n\n- [Foraging Safety and Poisonous Lookalikes](../04-food-foraging/02-foraging-safety.md) — Food and\n  Foraging\n\n- [Wounds, Bites, and Austere Care](../01-medical-tccc/04-wounds-bites-austere.md) — Medical and\n  Trauma\n\n- [Pocket Cards — First 5 Minutes and Key Emergencies](../24-reference-tools/04-pocket-cards-first-5-minutes.md)\n  — Reference Tools",
+   "keywords": [
+    "local",
+    "care",
+    "foraging",
+    "help",
+    "identification",
+    "limits",
+    "medical",
+    "reference",
+    "reference-tools",
+    "regional"
+   ],
+   "id": "24-reference-tools-05-local-identification-sheets-c06",
+   "chars": 862
   }
  ]
 }

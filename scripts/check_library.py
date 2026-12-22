@@ -18,6 +18,7 @@ ERRORS (exit code 1):
 - wording that tells the reader to call or contact outside help
 - unqualified wording that sends the reader to outside care or authorities
 - stale AI-assistant wording (not a line that clearly says no AI)
+- number conflicts with the canonical values in `scripts/core_numbers.json`
 - broken backticked guide references such as `01-medical-tccc/01-bleeding-trauma.md`
 
 WARNINGS (do not fail the check):
@@ -29,6 +30,7 @@ WARNINGS (do not fail the check):
 """
 
 import argparse
+import json
 import re
 from datetime import date
 from pathlib import Path
@@ -62,6 +64,40 @@ HEADING_ALIASES = {
 }
 
 SOURCES_HEADING_NAMES = {"sources", "source list", "references"}
+
+CORE_NUMBERS_PATH = Path(__file__).resolve().parent / "core_numbers.json"
+
+
+def load_core_numbers():
+    if not CORE_NUMBERS_PATH.is_file():
+        return {"canonical": [], "sentence_rules": [], "guide_rules": []}
+    data = json.loads(CORE_NUMBERS_PATH.read_text(encoding="utf-8"))
+    compiled = {
+        "canonical": data.get("canonical", []),
+        "sentence_rules": [],
+        "guide_rules": [],
+    }
+    for rule in data.get("sentence_rules", []):
+        item = dict(rule)
+        for key in ("when", "require", "forbid"):
+            if item.get(key):
+                item[key + "_re"] = re.compile(item[key], re.I)
+        compiled["sentence_rules"].append(item)
+    for rule in data.get("guide_rules", []):
+        item = dict(rule)
+        for key in ("when", "require"):
+            if item.get(key):
+                item[key + "_re"] = re.compile(item[key], re.I)
+        compiled["guide_rules"].append(item)
+    return compiled
+
+
+CORE_NUMBERS = load_core_numbers()
+
+
+def normalize_number_text(text):
+    text = str(text or "").replace("**", "").replace("__", "").replace("`", "")
+    return re.sub(r"\s+", " ", text).strip().lower()
 
 # Backticked guide references look like `NN-category/file.md`.
 BACKTICK_REF_RE = re.compile(
@@ -657,6 +693,65 @@ def scan_help_wording(units, h2s, path, report):
                 )
 
 
+def check_core_number_sources(report):
+    """Check that each canonical value still appears in its core guide."""
+    for item in CORE_NUMBERS["canonical"]:
+        rel = str(item.get("core_guide") or "")
+        path = KNOWLEDGE_BASE / rel
+        if not path.is_file():
+            report.error(CORE_NUMBERS_PATH, 1, f"core numbers table points to missing guide: {rel}")
+            continue
+        try:
+            text = normalize_number_text(path.read_text(encoding="utf-8-sig"))
+        except (OSError, UnicodeDecodeError) as exc:
+            report.error(path, 1, f"cannot read file: {exc}")
+            continue
+        for snippet in item.get("snippets", []):
+            if normalize_number_text(snippet) not in text:
+                report.error(
+                    path,
+                    1,
+                    f"core number changed or missing for {item.get('id')}: expected \"{snippet}\" "
+                    "(update scripts/core_numbers.json and all guides if the value truly changed)",
+                )
+
+
+def scan_core_numbers(units, path, report):
+    """Flag sentences or guides whose safety numbers clash with core_numbers.json."""
+    for unit in units:
+        text = unit["text"]
+        for sent_start, sent_end in split_sentence_spans(text):
+            sentence = normalize_number_text(text[sent_start:sent_end])
+            if not sentence:
+                continue
+            for rule in CORE_NUMBERS["sentence_rules"]:
+                when_re = rule.get("when_re")
+                if when_re and not when_re.search(sentence):
+                    continue
+                problem = None
+                if rule.get("require_re") and not rule["require_re"].search(sentence):
+                    problem = rule.get("message") or "value differs from the core guide"
+                elif rule.get("forbid_re") and rule["forbid_re"].search(sentence):
+                    problem = rule.get("message") or "value differs from the core guide"
+                if problem:
+                    lineno = line_for_offset(unit, sent_start)
+                    report.error(
+                        path,
+                        lineno,
+                        f"number conflict with core guide ({rule.get('id')}): {problem}",
+                    )
+    body_text = normalize_number_text(" ".join(unit["text"] for unit in units))
+    for rule in CORE_NUMBERS["guide_rules"]:
+        when_re = rule.get("when_re")
+        require_re = rule.get("require_re")
+        if when_re and require_re and when_re.search(body_text) and not require_re.search(body_text):
+            report.error(
+                path,
+                1,
+                f"number rule incomplete ({rule.get('id')}): {rule.get('message')}",
+            )
+
+
 def scan_ai_wording(units, path, report):
     for unit in units:
         text = unit["text"]
@@ -926,6 +1021,7 @@ def check_guide(path, report, show_warnings):
     units = build_units(body_lines, body_start_line)
     scan_call_wording(units, h2s, path, report)
     scan_help_wording(units, h2s, path, report)
+    scan_core_numbers(units, path, report)
     scan_ai_wording(units, path, report)
 
     # Broken backticked guide references in the whole guide.
@@ -1051,6 +1147,9 @@ def main(argv=None):
     for path in guides:
         check_guide(path, report, show_warnings)
 
+    if not args.guide:
+        check_core_number_sources(report)
+
     for doc in docs:
         try:
             text = doc.read_text(encoding="utf-8-sig")
@@ -1064,6 +1163,7 @@ def main(argv=None):
             check_broken_refs(text, doc, report)
             scan_call_wording(units, [], doc, report)
             scan_help_wording(units, [], doc, report)
+            scan_core_numbers(units, doc, report)
 
     print("Offline Survival Brain - Library Check")
     print(f"Guides checked: {len(guides)}")
