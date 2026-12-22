@@ -1,7 +1,7 @@
 ---
 title: "Lime, Mortar, and Cement"
 category: 13-workshop-making
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: medium
 sources:
   - "Portland Cement Association, Cement and Concrete Basics"
@@ -50,8 +50,8 @@ and the people near you. Start with the danger signs, then follow the actions in
    shaded for about 7 days, and protect them from freezing. Lime mortar hardens slowly in air. Keep
    it damp and covered for several days, away from hot sun and strong wind.
 7. **Wash skin right away.** Rinse wet cement or mortar off skin with plenty of clean water. Remove
-   contaminated boots and clothes. For eye contact, flush with clean water for at least 15-20
-   minutes and get medical care.
+   contaminated boots and clothes. For eye contact, flush with clean water for at least 20 minutes and get
+   skilled help if one is already nearby; do not wait.
 8. **Store binders dry.** Keep lime and cement off the ground in sealed, waterproof containers.
    Lumps in cement mean it has taken in moisture. Use fresh material for important work.
 
@@ -85,7 +85,8 @@ and the people near you. Start with the danger signs, then follow the actions in
 
 Masonry is structural. Chimneys, retaining walls, foundations, and load- bearing repairs need an
 engineer or experienced mason. This guide does not cover high-strength or reinforced concrete
-design. Cement and lime burns need medical care.
+design. Cement and lime burns need skilled care; get help if one is already nearby
+and do not wait.
 
 Local building rules override this guide.
 

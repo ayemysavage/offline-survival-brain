@@ -1,9 +1,9 @@
 {
  "title": "Offline Survival Brain — Survival Manual Index",
  "version": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 173,
- "chunk_count": 1142,
+ "chunk_count": 1152,
  "categories": [
   {
    "id": "00-thriving-roadmap",
@@ -20,7 +20,7 @@
    "name": "Medical and Trauma",
    "description": "Quick, warnings-first guides based on the 2026 TCCC Guidelines, ATP 4-02.11 (March 2026), and the AHA 2025 guidelines. This is first aid for laypeople. It does not replace a doctor or hands-on training. Every guide assumes no outside help is coming, so start the steps with what you have.",
    "guide_count": 4,
-   "chunk_count": 19,
+   "chunk_count": 20,
    "file": "categories/01-medical-tccc.json"
   },
   {
@@ -29,7 +29,7 @@
    "name": "Water and Sanitation",
    "description": "Water first, then hygiene, then sanitation. These files summarize EPA, CDC, WHO, and U.S. Army public-domain guidance, including ATP 4-25.12 (August 2025) and TC 4-02.3.",
    "guide_count": 5,
-   "chunk_count": 27,
+   "chunk_count": 28,
    "file": "categories/02-water-sanitation.json"
   },
   {
@@ -83,7 +83,7 @@
    "name": "Growing Food",
    "description": "Food security after a collapse comes from healthy soil, saved seed, staple crops, and small animals that fit your land and labor. These guides cover practical, low-cost ways to grow calories and nutrition, build soil, start small livestock, keep bees, and plant food that lasts for years.",
    "guide_count": 11,
-   "chunk_count": 73,
+   "chunk_count": 74,
    "file": "categories/08-grow-food.json"
   },
   {
@@ -92,7 +92,7 @@
    "name": "Long-Term Health and Care",
    "description": "Ongoing health care when pharmacies, clinics, and hospitals are far away or closed. These guides help people live well with chronic conditions, care for older adults and people with disabilities, keep teeth, eyes, ears, and skin healthy, handle birth and newborn danger signs, read medicine labels, mix oral rehydration ",
    "guide_count": 9,
-   "chunk_count": 56,
+   "chunk_count": 57,
    "file": "categories/09-long-term-health.json"
   },
   {
@@ -101,7 +101,7 @@
    "name": "Water at Home and on the Land",
    "description": "Long-term water skills for households and small farms. These guides cover finding and protecting a source, catching rain, storing and moving water, reusing wash water safely, irrigating food crops, testing what you drink, and finding water in deserts, mountains, frozen ground, and floods. They summarize WHO, EPA, USDA,",
    "guide_count": 10,
-   "chunk_count": 63,
+   "chunk_count": 64,
    "file": "categories/10-water-at-home.json"
   },
   {
@@ -128,7 +128,7 @@
    "name": "Workshop and Making",
    "description": "Small-scale ways to make essential goods from local materials: soap and cleaners, salt and vinegar, lime and mortar, clay and bricks, ironwork, leather, candles, wooden tools and furniture, glass repair, glues, paints, paper, and simple field tools. Every guide puts burns, dust, fumes, and toxic chemicals first. Source",
    "guide_count": 13,
-   "chunk_count": 82,
+   "chunk_count": 83,
    "file": "categories/13-workshop-making.json"
   },
   {
@@ -137,7 +137,7 @@
    "name": "Weather, Navigation, and Travel",
    "description": "Read the sky, move early when water or fire comes, and find your way when GPS, forecasts, and phones fail. These guides summarize NOAA, FEMA, CDC, EPA, USGS, and U.S. Army survival guidance, plus current avalanche and wildfire safety advice.",
    "guide_count": 8,
-   "chunk_count": 43,
+   "chunk_count": 46,
    "file": "categories/14-weather-navigation.json"
   },
   {
@@ -155,7 +155,7 @@
    "name": "Learning and Culture",
    "description": "Survival is not only food and shelter. People thrive when children keep learning, adults pass on skills, knowledge is saved and copied, and the community still has music, stories, play, faith, sport, craft clubs, and holidays. These guides use low-cost methods that work with few books, little power, and no internet. Th",
    "guide_count": 10,
-   "chunk_count": 60,
+   "chunk_count": 61,
    "file": "categories/16-learning-culture.json"
   },
   {
@@ -180,7 +180,7 @@
    "id": "19-disaster-response",
    "folder": "19-disaster-response",
    "name": "Disaster Response",
-   "description": "What to do when a specific disaster hits and no fire crew, rescue team, aid convoy, or emergency service is coming. These guides cover natural hazards, hazardous materials, community firefighting, search and rescue, pandemics, temporary shelters, and printable hazard sheets. They assume no outside help and focus on wha",
+   "description": "What to do when a specific disaster hits and no fire crew, rescue team, aid convoy, or other outside help is coming. These guides cover natural hazards, hazardous materials, community firefighting, search and rescue, pandemics, temporary shelters, and printable hazard sheets. They assume no outside help and focus on wh",
    "guide_count": 8,
    "chunk_count": 60,
    "file": "categories/19-disaster-response.json"

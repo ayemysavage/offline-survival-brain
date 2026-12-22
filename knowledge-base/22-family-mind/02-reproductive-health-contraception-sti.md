@@ -1,7 +1,7 @@
 ---
 title: "Reproductive Health, Family Planning, and STIs"
 category: 22-family-mind
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "WHO, Selected Practice Recommendations for Contraceptive Use, 3rd ed. (2016)"
@@ -15,7 +15,7 @@ sources:
 
 ## Danger signs
 
-- Heavy vaginal bleeding: soaking a pad every hour for 2 hours or more,
+- Heavy vaginal bleeding: soaking 2 pads an hour for 2 hours or more,
   or passing large clots.
 - Fever with lower belly pain, bad-smelling discharge, or pain during
   sex.

@@ -1,7 +1,7 @@
 ---
 title: "Leadership Limits and Corruption"
 category: 17-community-safety
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "Transparency International, anti-corruption and community accountability guidance (current)"
@@ -88,7 +88,8 @@ and the people near you. Start with the danger signs, then follow the actions in
 
 Formal charities, cooperatives, and local governments have their own laws and rules. Get local legal
 advice when you can. Do not use violence to remove a leader. If a leader commits a crime, protect
-people, record facts, and report to authorities.
+people, record facts, and use the group's fair rules and recall process.
+Assume no outside authority is coming; keep records for later review.
 
 This guide cannot replace a court or formal oversight body.
 

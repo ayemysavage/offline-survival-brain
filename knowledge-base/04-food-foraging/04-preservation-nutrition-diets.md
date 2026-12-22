@@ -1,7 +1,7 @@
 ---
 title: Food Preservation, Nutrition, and Special Diets
 category: 04-food-foraging
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: high
 sources:
   - "USDA FSIS and National Center for Home Food Preservation"
@@ -48,11 +48,11 @@ and the people near you. Start with the danger signs, then follow the actions in
    breastfeeding in emergencies; it protects against infection and is safe. Do not give honey to a
    baby under 1 year.
 7. **Pregnancy:** eat safe, cooked foods and take prenatal vitamins as prescribed. Avoid high-risk
-   raw foods and contact health care early.
+   raw foods. Get skilled care early if one is already nearby; do not wait for outside help.
 8. **Older adults and sick people:** offer small, soft, frequent meals and fluids. Check for
    dehydration and confusion.
 9. **Refrigerated foods:** freeze or cook them before they spend 2 hours
-   above 4 C (40 F).
+   above 4 C (40 F), or 1 hour above 32 C (90 F).
 
 ## Do not
 
@@ -87,8 +87,8 @@ and the people near you. Start with the danger signs, then follow the actions in
 ## Limits
 
 Canning, infant feeding, and medical diets need precise guidance. Use
-USDA/NCHFP tested recipes and ask a clinician or dietitian for your
-situation.
+USDA/NCHFP tested recipes and ask a clinician or dietitian if one is already
+nearby for your situation.
 
 ## See also
 

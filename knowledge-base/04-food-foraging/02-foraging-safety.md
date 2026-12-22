@@ -1,7 +1,7 @@
 ---
 title: Foraging Safety and Poisonous Lookalikes
 category: 04-food-foraging
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: high
 sources:
   - "CDC, Foraging Safety guidance (Apr 2026)"
@@ -77,7 +77,7 @@ and the people near you. Start with the danger signs, then follow the actions in
 ## Lesser-known
 
 - **Delayed poisoning is common.** Symptoms can start 6-24 hours after a meal. Save leftovers and
-  photos of the plant for the hospital.
+  photos of the plant for any trained helper.
 - **Giant hogweed** sap plus sunlight causes severe blisters. Do not
   touch it.
 - **Deadly mushrooms can be pure white or brown.** White mushrooms are

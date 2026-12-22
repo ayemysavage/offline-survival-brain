@@ -1,7 +1,7 @@
 ---
 title: "Herbal Remedies and Home Care Safety"
 category: 09-long-term-health
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "WHO, Quality Control Methods for Herbal Materials (2011)"
@@ -24,7 +24,8 @@ sources:
 - Severe diarrhea or vomiting with dizziness, little urine, or
   weakness.
 - Chest pain, trouble breathing, high fever, new weakness, heavy bleeding, stiff neck, or severe
-  belly pain. These need medical care, not a home remedy.
+  belly pain. These need skilled care, not a home remedy. Get skilled help if one is already nearby
+  and do not wait.
 - A baby, pregnant or breastfeeding person, older adult, or someone with kidney or liver disease
   feels unwell after a remedy.
 

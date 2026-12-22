@@ -24,7 +24,8 @@ care is always better when you can reach it.
 **Core rules to remember**
 
 - **Never stop chronic medicines suddenly.** Ask a clinician or
-  pharmacist first.
+  pharmacist if one is already nearby; otherwise do not stop the medicine on
+  your own.
 - **Facial swelling with fever or trouble swallowing is an emergency.**
   It can close the airway.
 - **Heavy bleeding, severe headache, seizure, or a baby who will not

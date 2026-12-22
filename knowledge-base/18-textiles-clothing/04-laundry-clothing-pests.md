@@ -1,7 +1,7 @@
 ---
 title: "Laundry, Clothing Care, and Pests"
 category: 18-textiles-clothing
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "CDC, guidance on bedbugs, head lice, and scabies (current)"
@@ -52,7 +52,8 @@ and the people near you. Start with the danger signs, then follow the actions in
    months without feeding, so a sealed bag alone is not a quick fix.
 7. **Control scabies.** Wash bedding, towels, and clothes worn during the past three days in hot
    water and dry on hot. Seal items that cannot be washed in a bag for at least three days. Every
-   person in the household usually needs treatment at the same time; ask a health worker.
+   person in the household usually needs treatment at the same time; ask a health worker if one is
+   already nearby.
 8. **Protect stored clothes.** Wash and dry wool before storage. Seal clean, dry woolens with cedar
    blocks or dried lavender, and inspect them monthly. Keep food sealed and garbage covered to
    prevent cockroaches and rodents.
@@ -90,7 +91,8 @@ and the people near you. Start with the danger signs, then follow the actions in
 
 ## Limits
 
-Pest infestations, skin infections, and severe allergic reactions need medical or pest-control help.
+Pest infestations, skin infections, and severe allergic reactions need skilled
+care; get help if one is already nearby.
 Pesticides and fumigants are dangerous; do not improvise with them. Follow local public health
 advice when available, especially for children, pregnant people, and people with weak immune
 systems.

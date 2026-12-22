@@ -8,7 +8,7 @@
   "chunk_count": 18,
   "file": "categories/03-shelter-fire-cold.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 4,
  "chunk_count": 18,
  "manuals": [
@@ -17,7 +17,7 @@
    "title": "Emergency Shelter and Exposure Protection",
    "category": "03-shelter-fire-cold",
    "category_name": "Shelter, Fire, Cold, and Urban Disaster",
-   "updated": "2026-12-16",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/03-shelter-fire-cold/01-shelter-exposure.md",
    "warnings": [
@@ -63,7 +63,7 @@
    "title": "Carbon Monoxide, Cold, and Heat",
    "category": "03-shelter-fire-cold",
    "category_name": "Shelter, Fire, Cold, and Urban Disaster",
-   "updated": "2026-12-16",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/03-shelter-fire-cold/03-cold-heat-co.md",
    "warnings": [
@@ -85,7 +85,7 @@
    "title": "Urban Disasters and Utilities",
    "category": "03-shelter-fire-cold",
    "category_name": "Shelter, Fire, Cold, and Urban Disaster",
-   "updated": "2026-12-16",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/03-shelter-fire-cold/04-urban-disaster-utilities.md",
    "warnings": [
@@ -110,7 +110,7 @@
    "category": "03-shelter-fire-cold",
    "category_name": "Shelter, Fire, Cold, and Urban Disaster",
    "section": "Danger signs + 2 more",
-   "text": "## Danger signs\n\n- Rising water, a wildfire, a tornado warning, or a tsunami warning.\n\n- Your shelter is in a dry creek bed, below a cliff, or under a dead tree.\n\n- Shivering, wet clothes, numbness, confusion, or slurred speech.\n\n- A damaged building that is leaning, cracking, or smells of gas.\n\n- Wildfire smoke, or fire inside a small shelter.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Pick a safe site.** High ground above flooding, away from dead limbs, loose rock, and avalanche\n   paths. Stay out of dry stream beds. Get inland and uphill from a tsunami warning.\n\n2. **Use a building first.** For storms, go to an interior room with no windows. For floods, go to a\n   higher floor or an official shelter. For an earthquake, drop, cover, and hold on, then inspect\n   before staying.",
+   "text": "## Danger signs\n\n- Rising water, a wildfire, a tornado warning, or a tsunami warning.\n\n- Your shelter is in a dry creek bed, below a cliff, or under a dead tree.\n\n- Shivering, wet clothes, numbness, confusion, or slurred speech.\n\n- A damaged building that is leaning, cracking, or smells of gas.\n\n- Wildfire smoke, or fire inside a small shelter.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Pick a safe site.** High ground above flooding, away from dead limbs, loose rock, and avalanche\n   paths. Stay out of dry stream beds. Get inland and uphill from a tsunami warning.\n\n2. **Use a building first.** For storms, go to an interior room with no windows. For floods, go to a\n   higher floor or a safe shelter you can reach on your own. Do not wait for an official shelter.\n   For an earthquake, drop, cover, and hold on, then inspect before staying.",
    "keywords": [
     "shelter",
     "danger",
@@ -119,12 +119,12 @@
     "below",
     "building",
     "dead",
+    "safe",
     "tsunami",
-    "wildfire",
-    "above"
+    "wildfire"
    ],
    "id": "03-shelter-fire-cold-01-shelter-exposure-c01",
-   "chars": 981
+   "chars": 1039
   },
   {
    "manual_id": "03-shelter-fire-cold/01-shelter-exposure",
@@ -352,21 +352,21 @@
    "category": "03-shelter-fire-cold",
    "category_name": "Shelter, Fire, Cold, and Urban Disaster",
    "section": "Lesser-known + 2 more",
-   "text": "## Lesser-known\n\n- **CO alarms have a life span.** Replace the unit as the maker says, often every 10 years, and test\n  batteries monthly.\n\n- **Snow can block a generator exhaust or furnace vent.** Check outside\n  vents after storms.\n\n- **Hypothermia can happen above freezing** when someone is wet and\n  windy.\n\n- **A severely cold person may look dead.** Start CPR if not breathing normally. Medical teams may\n  still revive a cold patient.\n\n- **Cool first, transport second** for heat stroke. Every minute of\n  cooling matters.\n\n- **Some medicines and health conditions** raise heat and cold risk. Ask a clinician or pharmacist\n  for a personal plan.\n\n## Limits\n\nCO poisoning needs oxygen and medical evaluation. Severe hypothermia,\nfrostbite, and heat stroke need hospital care. This guide covers first\naid only.\n\n## See also\n\n- [Burns, Smoke, Heat, and Cold](../01-medical-tccc/03-environmental-burns.md) — Medical and Trauma",
+   "text": "## Lesser-known\n\n- **CO alarms have a life span.** Replace the unit as the maker says, often every 10 years, and test\n  batteries monthly.\n\n- **Snow can block a generator exhaust or furnace vent.** Check outside\n  vents after storms.\n\n- **Hypothermia can happen above freezing** when someone is wet and\n  windy.\n\n- **A severely cold person may look dead.** Start CPR if not breathing normally. Cold patients can\n  sometimes be revived, so keep going until a trained helper takes over or you cannot continue.\n\n- **Cool first, transport second** for heat stroke. Every minute of\n  cooling matters.\n\n- **Some medicines and health conditions** raise heat and cold risk. Ask a clinician or pharmacist\n  if one is already nearby for a personal plan.\n\n## Limits\n\nCO poisoning needs oxygen and medical evaluation. Severe hypothermia,\nfrostbite, and heat stroke need hospital care. This guide covers first\naid only.\n\n## See also\n\n- [Burns, Smoke, Heat, and Cold](../01-medical-tccc/03-environmental-burns.md) — Medical and Trauma",
    "keywords": [
     "cold",
     "heat",
-    "medical",
     "every",
     "hypothermia",
     "lesser-known",
+    "medical",
     "stroke",
     "above",
     "alarms",
-    "batteries"
+    "already"
    ],
    "id": "03-shelter-fire-cold-03-cold-heat-co-c04",
-   "chars": 930
+   "chars": 1020
   },
   {
    "manual_id": "03-shelter-fire-cold/03-cold-heat-co",
@@ -396,21 +396,21 @@
    "category": "03-shelter-fire-cold",
    "category_name": "Shelter, Fire, Cold, and Urban Disaster",
    "section": "Danger signs + 2 more",
-   "text": "## Danger signs\n\n- Smell of rotten eggs or gas, or a hissing sound.\n\n- Downed power lines, sparking wires, or water near electrical outlets.\n\n- Water rising fast, or water moving fast enough to carry debris.\n\n- Building leaning, wide cracks, sagging roof, or doors that suddenly\n  stick after a quake.\n\n- Boil-water notice, loss of water pressure, or cloudy tap water.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Power outage:** use flashlights, not candles. Keep the fridge and freezer closed. Keep phones\n   charged. Check on neighbors who need help.\n\n2. **Food safety:** a closed fridge keeps food cold about 4 hours. A full freezer holds about 48\n   hours; half-full about 24 hours. Discard meat, dairy, eggs, and leftovers left above 4 C (40 F)\n   for more than 2 hours.",
+   "text": "## Danger signs\n\n- Smell of rotten eggs or gas, or a hissing sound.\n\n- Downed power lines, sparking wires, or water near electrical outlets.\n\n- Water rising fast, or water moving fast enough to carry debris.\n\n- Building leaning, wide cracks, sagging roof, or doors that suddenly\n  stick after a quake.\n\n- Boil-water notice, loss of water pressure, or cloudy tap water.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Power outage:** use flashlights, not candles. Keep the fridge and freezer closed. Keep phones\n   charged. Check on neighbors who need help.\n\n2. **Food safety:** a closed fridge keeps food cold about 4 hours. A full freezer holds about 48\n   hours; half-full about 24 hours. Discard meat, dairy, eggs, and leftovers left above 4 C (40 F)\n   for more than 2 hours, or above 32 C (90 F) for more than 1 hour.",
    "keywords": [
     "water",
     "hours",
     "danger",
     "signs",
+    "above",
     "closed",
     "eggs",
     "fast",
     "food",
-    "freezer",
-    "fridge"
+    "freezer"
    ],
    "id": "03-shelter-fire-cold-04-urban-disaster-utilities-c01",
-   "chars": 966
+   "chars": 1009
   },
   {
    "manual_id": "03-shelter-fire-cold/04-urban-disaster-utilities",
@@ -462,7 +462,7 @@
    "category": "03-shelter-fire-cold",
    "category_name": "Shelter, Fire, Cold, and Urban Disaster",
    "section": "Lesser-known + 2 more",
-   "text": "- **Photograph damage** before you move or clean anything, if it is safe, for insurance and aid\n  claims.\n\n- **Floodwater can hide live wires, sharp metal, snakes, and sewage.** Wear waterproof boots and\n  gloves.\n\n- **Outage medical plan:** keep a written medicine list, backup power, or a plan to move to a\n  shelter if someone uses home oxygen, dialysis, or refrigerated medicine.\n\n## Limits\n\nFollow evacuation orders and official utility notices. This guide does\nnot cover structural inspection, gas repair, or electrical work. Those\njobs need trained professionals. Assume no utility crew is coming; keep\npeople away from unsafe buildings and lines.\n\n## See also\n\n- [Floods and Flash Floods](../14-weather-navigation/02-floods-flash-floods.md) — Weather,\n  Navigation, and Travel\n\n- [Earthquakes, Tsunamis, and Landslides](../19-disaster-response/01-earthquakes-tsunamis-landslides.md)\n  — Disaster Response",
+   "text": "- **Photograph damage** before you move or clean anything, if it is safe, for insurance and aid\n  claims.\n\n- **Floodwater can hide live wires, sharp metal, snakes, and sewage.** Wear waterproof boots and\n  gloves.\n\n- **Outage medical plan:** keep a written medicine list, backup power, or a plan to move to a\n  shelter if someone uses home oxygen, dialysis, or refrigerated medicine.\n\n## Limits\n\nIf you hear an evacuation order or official utility notice, follow it. Do not\nwait for one before you act on danger you can see or smell. This guide does\nnot cover structural inspection, gas repair, or electrical work. Those jobs\nneed trained professionals. Assume no utility crew is coming; keep people away\nfrom unsafe buildings and lines.\n\n## See also\n\n- [Floods and Flash Floods](../14-weather-navigation/02-floods-flash-floods.md) — Weather,\n  Navigation, and Travel\n\n- [Earthquakes, Tsunamis, and Landslides](../19-disaster-response/01-earthquakes-tsunamis-landslides.md)\n  — Disaster Response",
    "keywords": [
     "floods",
     "medicine",
@@ -476,7 +476,7 @@
     "boots"
    ],
    "id": "03-shelter-fire-cold-04-urban-disaster-utilities-c04",
-   "chars": 912
+   "chars": 995
   },
   {
    "manual_id": "03-shelter-fire-cold/04-urban-disaster-utilities",

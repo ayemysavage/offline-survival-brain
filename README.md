@@ -40,7 +40,7 @@ It mixes current official guidance with practical, lesser-known field skills.
 | [`offline-survival-brain.html`](offline-survival-brain.html) | Single-file copy: the app, 173 guides, and styles in one HTML file. Double-click to open. |
 | [`print-master.html`](print-master.html) | Numbered paper edition of all 173 guides with contents and a print button |
 | [`offline-survival-share-pack.zip`](offline-survival-share-pack.zip) | One archive to copy to another person: single file, print master, PWA, launchers, START-HERE, license, credits |
-| [`knowledge-base/`](knowledge-base/) | Currently 173 original field guides + category indexes, updated 2026-12-21 |
+| [`knowledge-base/`](knowledge-base/) | Currently 173 original field guides + category indexes, updated 2026-12-22 |
 | [`scripts/`](scripts/) | Guide maker, check and link tools, index/zip builder, single-file, print master, share pack, language pack, source tools |
 | [`ATTRIBUTION.md`](ATTRIBUTION.md) | Sources, licenses, and what is not copied |
 | [`LICENSE`](LICENSE) | MIT license for this repository's original work |
@@ -278,7 +278,9 @@ python3 scripts/build_share_pack.py       # offline-survival-share-pack.zip
 
 - `check_library.py` checks danger-sign and section rules, banned outside-help
   and AI wording, broken See also links, long lines, and long paragraphs. It
-  supports `--guide PATH`, `--no-warnings`, and `--errors-only`.
+  also flags unqualified wording that sends readers to outside care or
+  authorities, and runs the wording checks on category READMEs. It supports
+  `--guide PATH`, `--no-warnings`, and `--errors-only`.
 - `add_cross_links.py` adds up to four related-guide links to every guide and
   is safe to run again. `readability_pass.py` wraps prose lines at about 100
   characters and splits paragraphs over four sentences. It skips tables,
@@ -363,15 +365,17 @@ python3 scripts/fetch_public_manuals.py --verify
   failures and continues; open the link in a browser and download manually
   if needed. Only public-domain or clearly reusable sources are allowlisted.
 
-## What is current (dated 2026-12-21)
+## What is current (dated 2026-12-22)
 
 The original 28 guides were written or reviewed on **2026-12-16**. On
 **2026-12-21** the library grew in three steps: first 81 new guides (109
 guides in 19 categories), then 48 more (157 guides in 24 categories), then
-16 more for **173 guides in 25 categories** and 1142 search chunks. The guides
-carry `updated: 2026-12-21`. Every guide has an `## If no help is coming`
-section right after its danger signs, and avoids wording that tells the reader
-to call emergency services or wait for outside help.
+16 more for **173 guides in 25 categories** and 1152 search chunks. Guides
+updated in that expansion carry `updated: 2026-12-21`; guides fixed in the
+**2026-12-22** review carry `updated: 2026-12-22`. Every guide has an
+`## If no help is coming` section right after its danger signs, and avoids
+wording that tells the reader to call emergency services or wait for outside
+help.
 
 ### New in the third 2026-12-21 expansion: reference and field tools
 
@@ -380,9 +384,10 @@ to call emergency services or wait for outside help.
 - **Cross-links:** every one of the 173 guides now ends with a `## See also` list (692 links) to related guides.
 - **Readability and checks:** long prose lines and paragraphs were wrapped and split, and `scripts/check_library.py` checks section rules, banned outside-help and AI wording, links, and length warnings. `scripts/add_cross_links.py` and `scripts/readability_pass.py` are included.
 - **Safety review:** the new guides were reviewed for unsafe wording and checked against core guides for numbers (bleach doses, boiling times, ORS, CPR, hypothermia, wound care, and food safety). Fixes added safer wording for carcass disposal, anaphylaxis positioning, syrup storage, poultry stunning, rain-gauge height, rabies and anaphylaxis glossary entries, and the pocket-card bleach line.
+- **Older-guide review (2026-12-22):** the 157 older guides and category indexes were checked again for unsafe outside-help wording and number clashes with the core guides. Fixes removed unqualified instructions to get medical care, report to authorities, contact health services, or wait for officials; made "skilled help if one is already nearby" wording consistent; and matched core numbers for kidney beans (30 minutes hard boil), heavy bleeding (2 pads an hour for 2 hours), chemical and eye flushes (at least 20 minutes), dehydration (no urine for 6 hours), food safety (1 hour above 32 C / 90 F), and bean cooking in a haybox. All guides pass `scripts/check_library.py` with 0 errors and 0 warnings.
 - **App changes:** a fixed **Emergency helper** question tree (no AI); **First 5 minutes** pinned card; **29 quick questions** in groups; typo-tolerant search plus category, confidence, and section filters; nearest-topic suggestions and one-tap clear filters when nothing matches; **Browse all** with A-Z, By category (25), and My shelf (bookmarks, practiced dates, notes); per-guide notes that reopen with the guide; table of contents and See also guide links; **Display & data** with text sizes, light and high-contrast themes, narrow column, **low-memory mode** (loads one category at a time from split category files), language pack menu, and JSON **export/import** for ticks, bookmarks, notes, and settings; an **Offline check** that tests the app shell, full index, and all 25 category files; print support for pocket cards, a category index, blank forms, the full book, and one guide.
 - **New copies and data:** `offline-survival-brain.html` single-file app (173 guides), `print-master.html` numbered book, `offline-survival-share-pack.zip`, split `web-app/data/index-manifest.json` and `web-app/data/categories/*.json`, and a language pack registry with `scripts/build_language_pack.py` (English only shipped; human review required before adding translations).
-- **Service worker:** the cache is now `offline-survival-v15`. It pre-caches the app shell, full index, manifest, all 25 category files, and any installed language packs.
+- **Service worker:** the cache is now `offline-survival-v16` (bumped for the 2026-12-22 data rebuild). It pre-caches the app shell, full index, manifest, all 25 category files, and any installed language packs.
 
 ### New in the second 2026-12-21 expansion: survive, then thrive
 

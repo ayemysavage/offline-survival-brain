@@ -5,19 +5,19 @@
   "name": "Long-Term Health and Care",
   "description": "Ongoing health care when pharmacies, clinics, and hospitals are far away or closed. These guides help people live well with chronic conditions, care for older adults and people with disabilities, keep teeth, eyes, ears, and skin healthy, handle birth and newborn danger signs, read medicine labels, mix oral rehydration ",
   "guide_count": 9,
-  "chunk_count": 56,
+  "chunk_count": 57,
   "file": "categories/09-long-term-health.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 9,
- "chunk_count": 56,
+ "chunk_count": 57,
  "manuals": [
   {
    "id": "09-long-term-health/01-chronic-illness-medicines",
    "title": "Chronic Illness and Medicines Without a Pharmacy",
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/09-long-term-health/01-chronic-illness-medicines.md",
    "warnings": [
@@ -35,14 +35,14 @@
     "U.S. FDA, Information Regarding Insulin Storage and Switching Between Products in an Emergency",
     "American Diabetes Association, Standards of Care in Diabetes (2025)"
    ],
-   "chunk_count": 5
+   "chunk_count": 6
   },
   {
    "id": "09-long-term-health/02-dental-pain-prevention",
    "title": "Dental Pain, Tooth Injury, and Daily Care",
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/09-long-term-health/02-dental-pain-prevention.md",
    "warnings": [
@@ -67,7 +67,7 @@
    "title": "Eye, Ear, and Skin Care in Austere Settings",
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/09-long-term-health/03-eye-ear-skin-care.md",
    "warnings": [
@@ -92,7 +92,7 @@
    "title": "Pregnancy, Birth, and Newborn Emergencies",
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/09-long-term-health/04-pregnancy-birth-newborn.md",
    "warnings": [
@@ -117,7 +117,7 @@
    "title": "Home Care for Older Adults and People with Disabilities",
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/09-long-term-health/05-elders-disability-home-care.md",
    "warnings": [
@@ -167,7 +167,7 @@
    "title": "Herbal Remedies and Home Care Safety",
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/09-long-term-health/07-herbal-home-remedies-safety.md",
    "warnings": [
@@ -175,7 +175,7 @@
     "Yellow eyes or skin, dark urine, severe belly pain, ongoing vomiting, or confusion after a remedy. This may be liver injury.",
     "Seizure, irregular heartbeat, severe headache, blurred vision, or extreme sleepiness.",
     "Severe diarrhea or vomiting with dizziness, little urine, or weakness.",
-    "Chest pain, trouble breathing, high fever, new weakness, heavy bleeding, stiff neck, or severe belly pain. These need medical care, not a home remedy.",
+    "Chest pain, trouble breathing, high fever, new weakness, heavy bleeding, stiff neck, or severe belly pain. These need skilled care, not a home remedy. Get skilled help if one is already nearby and do not wait.",
     "A baby, pregnant or breastfeeding person, older adult, or someone with kidney or liver disease feels unwell after a remedy."
    ],
    "sources": [
@@ -192,12 +192,12 @@
    "title": "Home Infection Control and Isolation",
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/09-long-term-health/08-home-infection-control.md",
    "warnings": [
     "Trouble breathing, chest pain, blue lips, confusion, or fainting.",
-    "Cannot keep fluids down, no urine for many hours, sunken eyes, or extreme sleepiness.",
+    "Cannot keep fluids down, no urine for 6 hours or more, sunken eyes, or extreme sleepiness.",
     "Fever lasting more than 3 days, very high fever, stiff neck, a rash that does not fade under pressure, or a seizure.",
     "Blood in vomit or stool, or severe belly pain.",
     "Cough for more than 2 weeks with night sweats, weight loss, or blood in the spit.",
@@ -267,21 +267,21 @@
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
    "section": "Do this now",
-   "text": "2. **Do not stop medicines suddenly on your own.** Blood pressure, heart, seizure, thyroid,\n   diabetes, mental health, and steroid medicines can cause a dangerous crisis. Ask a clinician\n   first.\n\n3. **Refill early and rotate stock.** Build a 30 to 90 day supply when allowed. Use older packages\n   first. Store medicines cool, dry, dark, and in labelled containers. Check expiry dates and ask a\n   pharmacist if an old medicine is still safe.\n\n4. **Store insulin with care.** Unopened insulin stays at 2 to 8 C (36 to 46 F) and never freezes.\n   In-use vials stay at room temperature as the label says, away from heat. Do not use insulin that\n   was frozen, is clumpy, changed colour, or got very hot. A clay pot with a damp cloth helps in\n   heat. Never put insulin directly on ice. Never skip insulin without a clinician.",
+   "text": "2. **Do not stop medicines suddenly on your own.** Blood pressure, heart, seizure, thyroid,\n   diabetes, mental health, and steroid medicines can cause a dangerous crisis. Ask a clinician\n   first if one is already nearby, and do not stop the medicine on your own.\n\n3. **Refill early and rotate stock.** Build a 30 to 90 day supply when allowed. Use older packages\n   first. Store medicines cool, dry, dark, and in labelled containers. Check expiry dates and ask a\n   pharmacist if one is already nearby whether an old medicine is still safe.\n\n4. **Store insulin with care.** Unopened insulin stays at 2 to 8 C (36 to 46 F) and never freezes.\n   In-use vials stay at room temperature as the label says, away from heat. Do not use insulin that\n   was frozen, is clumpy, changed colour, or got very hot. A clay pot with a damp cloth helps in\n   heat. Never put insulin directly on ice. Never skip insulin without a clinician.",
    "keywords": [
     "insulin",
     "medicines",
     "never",
+    "already",
     "clinician",
     "heat",
-    "store",
-    "allowed",
-    "away",
-    "blood",
-    "build"
+    "medicine",
+    "nearby",
+    "stop",
+    "store"
    ],
    "id": "09-long-term-health-01-chronic-illness-medicines-c02",
-   "chars": 826
+   "chars": 923
   },
   {
    "manual_id": "09-long-term-health/01-chronic-illness-medicines",
@@ -311,21 +311,21 @@
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
    "section": "Do not + Lesser-known",
-   "text": "- Do not double the next dose after a missed dose unless a pharmacist\n  or clinician tells you to.\n\n- Do not store medicines in a bathroom, hot car, or direct sunlight.\n\n- Do not stop steroid medicines suddenly.\n\n- Do not buy \"fish antibiotics\" or unknown online pills.\n\n- Do not replace insulin, epinephrine, or heart medicine with a home\n  remedy.\n\n## Lesser-known\n\n- **Generic names travel better.** Learn the generic name of every medicine, because brand names\n  change between countries.\n\n- **Heat cuts potency.** Many medicines and all insulin lose strength in a hot car or dark bag.\n  Carry them in a shaded, insulated pouch.\n\n- **Keep a \"sick day\" plan.** Ask your clinician what to do about medicines, fluids, and sugar\n  during vomiting, fever, or diarrhea.\n\n- **Steroid cards matter.** People on steroids for more than a few weeks may need extra doses during\n  serious illness or surgery.\n\n- **Cold can also harm.** Some liquids and injectables must not freeze.",
+   "text": "- Do not double the next dose after a missed dose unless a pharmacist\n  or clinician tells you to.\n\n- Do not store medicines in a bathroom, hot car, or direct sunlight.\n\n- Do not stop steroid medicines suddenly.\n\n- Do not buy \"fish antibiotics\" or unknown online pills.\n\n- Do not replace insulin, epinephrine, or heart medicine with a home\n  remedy.\n\n## Lesser-known\n\n- **Generic names travel better.** Learn the generic name of every medicine, because brand names\n  change between countries.\n\n- **Heat cuts potency.** Many medicines and all insulin lose strength in a hot car or dark bag.\n  Carry them in a shaded, insulated pouch.\n\n- **Keep a \"sick day\" plan.** Ask your clinician if one is already nearby what to do about\n  medicines, fluids, and sugar during vomiting, fever, or diarrhea. Otherwise follow the medicine\n  label and drink safe fluids.\n\n- **Steroid cards matter.** People on steroids for more than a few weeks may need extra doses during\n  serious illness or surgery.",
    "keywords": [
     "medicines",
+    "medicine",
     "clinician",
     "dose",
+    "fluids",
     "generic",
     "illness",
     "insulin",
     "lesser-known",
-    "medicine",
-    "names",
-    "steroid"
+    "names"
    ],
    "id": "09-long-term-health-01-chronic-illness-medicines-c04",
-   "chars": 972
+   "chars": 985
   },
   {
    "manual_id": "09-long-term-health/01-chronic-illness-medicines",
@@ -333,7 +333,7 @@
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
    "section": "Lesser-known + 2 more",
-   "text": "- **A paper log beats memory.** Record blood pressure, sugar readings, medicine changes, and refill\n  dates.\n\n## Limits\n\nThis guide does not replace a doctor or pharmacist. It gives no doses\nand no advice for changing prescriptions. Local rules and your own\nclinician's plan come first. Assume no outside help is on the way, and\nact at once for chest pain, stroke signs, breathing trouble, severe high\nor low sugar, and any shortage that could stop life-saving treatment.\n\n## See also\n\n- [Medicine Labels, Rehydration, and Pain Care Without a Pharmacy](../09-long-term-health/09-medicine-label-rehydration-pain.md)\n  — Long-Term Health and Care\n\n- [Herbal Remedies and Home Care Safety](../09-long-term-health/07-herbal-home-remedies-safety.md) —\n  Long-Term Health and Care\n\n- [Child Health, Common Illness, and Warning Signs](../22-family-mind/01-child-health-illness.md) —\n  Family and Mind\n\n- [Mutual Aid, Reunification, and People with Extra Needs](../07-people-community/04-mutual-aid-reunification-vulnerable.md)\n  — People and Community",
+   "text": "- **Cold can also harm.** Some liquids and injectables must not freeze.\n\n- **A paper log beats memory.** Record blood pressure, sugar readings, medicine changes, and refill\n  dates.\n\n## Limits\n\nThis guide does not replace a doctor or pharmacist. It gives no doses\nand no advice for changing prescriptions. Local rules and your own\nclinician's plan come first. Assume no outside help is on the way, and\nact at once for chest pain, stroke signs, breathing trouble, severe high\nor low sugar, and any shortage that could stop life-saving treatment.\n\n## See also\n\n- [Medicine Labels, Rehydration, and Pain Care Without a Pharmacy](../09-long-term-health/09-medicine-label-rehydration-pain.md)\n  — Long-Term Health and Care\n\n- [Herbal Remedies and Home Care Safety](../09-long-term-health/07-herbal-home-remedies-safety.md) —\n  Long-Term Health and Care\n\n- [Child Health, Common Illness, and Warning Signs](../22-family-mind/01-child-health-illness.md) —\n  Family and Mind",
    "keywords": [
     "care",
     "health",
@@ -342,12 +342,34 @@
     "long-term-health",
     "medicine",
     "pain",
-    "people",
     "pharmacy",
-    "signs"
+    "signs",
+    "sugar"
    ],
    "id": "09-long-term-health-01-chronic-illness-medicines-c05",
-   "chars": 1044
+   "chars": 966
+  },
+  {
+   "manual_id": "09-long-term-health/01-chronic-illness-medicines",
+   "manual_title": "Chronic Illness and Medicines Without a Pharmacy",
+   "category": "09-long-term-health",
+   "category_name": "Long-Term Health and Care",
+   "section": "See also",
+   "text": "- [Mutual Aid, Reunification, and People with Extra Needs](../07-people-community/04-mutual-aid-reunification-vulnerable.md)\n  — People and Community",
+   "keywords": [
+    "people",
+    "chronic",
+    "community",
+    "extra",
+    "illness",
+    "medicines",
+    "mutual",
+    "mutual-aid-reunification-vulnerable",
+    "needs",
+    "people-community"
+   ],
+   "id": "09-long-term-health-01-chronic-illness-medicines-c06",
+   "chars": 149
   },
   {
    "manual_id": "09-long-term-health/02-dental-pain-prevention",
@@ -421,21 +443,21 @@
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
    "section": "Do not + Lesser-known",
-   "text": "- Do not give aspirin to a child or teenager with a fever.\n\n- Do not use someone else's leftover antibiotics or pain pills.\n\n## Lesser-known\n\n- **Pain relief is not a cure.** A tooth that stops hurting can still have an infection that later\n  spreads.\n\n- **Dry socket** causes severe pain 2 to 4 days after an extraction. It needs dental care, not more\n  pain pills alone.\n\n- **Pregnancy dental care is important.** Tell the dental worker if\n  the person is pregnant.\n\n- **Dry mouth raises decay risk.** Sip water often and avoid sugary\n  drinks.\n\n- **Children need help brushing** until about age 8 or when their hands can manage well. Check their\n  teeth monthly in good light.\n\n- **A mouth injury with a head injury** needs a check for concussion,\n  even if the tooth looks fine.",
+   "text": "- Do not give aspirin to a child or teenager with a fever.\n\n- Do not use someone else's leftover antibiotics or pain pills.\n\n## Lesser-known\n\n- **Pain relief is not a cure.** A tooth that stops hurting can still have an infection that later\n  spreads.\n\n- **Dry socket** causes severe pain 2 to 4 days after an extraction. It needs dental care if one\n  is already nearby, not more pain pills alone.\n\n- **Pregnancy dental care is important.** Tell the dental worker if one\n  is already nearby and the person is pregnant.\n\n- **Dry mouth raises decay risk.** Sip water often and avoid sugary\n  drinks.\n\n- **Children need help brushing** until about age 8 or when their hands can manage well. Check their\n  teeth monthly in good light.\n\n- **A mouth injury with a head injury** needs a check for concussion,\n  even if the tooth looks fine.",
    "keywords": [
     "pain",
     "dental",
     "care",
     "injury",
     "tooth",
+    "already",
     "check",
     "lesser-known",
     "mouth",
-    "needs",
-    "pills"
+    "nearby"
    ],
    "id": "09-long-term-health-02-dental-pain-prevention-c04",
-   "chars": 782
+   "chars": 833
   },
   {
    "manual_id": "09-long-term-health/02-dental-pain-prevention",
@@ -487,7 +509,7 @@
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
    "section": "Do this now",
-   "text": "2. **For a red eye without danger signs,** use cool compresses. Treat eye pain, light sensitivity,\n   changed vision, or thick pus as danger signs. Do not use old antibiotic or steroid drops.\n\n3. **For a speck in the eye,** rinse gently with clean saline or clean water. Blink and let tears\n   wash it out. Do not rub or use tweezers, cotton swabs, or matches on the eye. Treat a stuck\n   object or changed vision as a danger sign.\n\n4. **For a chemical splash,** flush with clean, cool water for at least 15 to 20 minutes. Remove\n   contact lenses if easy. Lime, cement, and bleach are emergencies. Flush at once and keep flushing\n   if pain or cloudiness remains.\n\n5. **For an eye injury,** cover the eye with a rigid shield, such as the bottom of a clean paper\n   cup, without pressing on the eyeball. Keep the person still. Do not try to remove a stuck object.",
+   "text": "2. **For a red eye without danger signs,** use cool compresses. Treat eye pain, light sensitivity,\n   changed vision, or thick pus as danger signs. Do not use old antibiotic or steroid drops.\n\n3. **For a speck in the eye,** rinse gently with clean saline or clean water. Blink and let tears\n   wash it out. Do not rub or use tweezers, cotton swabs, or matches on the eye. Treat a stuck\n   object or changed vision as a danger sign.\n\n4. **For a chemical splash,** flush with clean, cool water for at least 20 minutes. Remove\n   contact lenses if easy. Lime, cement, and bleach are emergencies. Flush at once and keep flushing\n   if pain or cloudiness remains.\n\n5. **For an eye injury,** cover the eye with a rigid shield, such as the bottom of a clean paper\n   cup, without pressing on the eyeball. Keep the person still. Do not try to remove a stuck object.",
    "keywords": [
     "clean",
     "danger",
@@ -501,7 +523,7 @@
     "stuck"
    ],
    "id": "09-long-term-health-03-eye-ear-skin-care-c02",
-   "chars": 863
+   "chars": 857
   },
   {
    "manual_id": "09-long-term-health/03-eye-ear-skin-care",
@@ -531,7 +553,7 @@
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
    "section": "Do this now + 2 more",
-   "text": "9. **Prevent pressure sores.** Shift a person who cannot move every 2 hours, even at night. Check\n   heels, hips, tailbone, and ears. Keep skin clean and dry. Use soft cushions.\n\n10. **Protect eyes and ears.** Use hats, sunglasses, and ear protection\n    around loud tools.\n\n## Do not\n\n- Do not use breast milk, urine, herbal drops, or unprescribed honey in\n  the eye.\n\n- Do not use steroid eye drops without an eye clinician. They can make some infections and ulcers\n  worse.\n\n- Do not squeeze or drain a skin sore, boil, or pustule.\n\n- Do not stop a prescribed antifungal or scabies treatment early.\n\n- Do not share eye medicine, towels, razors, or earplugs.\n\n- Do not ignore a sudden change in hearing or vision in one ear or eye.\n\n## Lesser-known\n\n- **Flashes and floaters can mean a retinal tear.** Sudden new floaters with flashes need same-day\n  eye care.\n\n- **Fungal rashes often form a ring.** Steroid creams can make them\n  spread. Use the right medicine.",
+   "text": "9. **Prevent pressure sores.** Shift a person who cannot move every 2 hours, even at night. Check\n   heels, hips, tailbone, and ears. Keep skin clean and dry. Use soft cushions.\n\n10. **Protect eyes and ears.** Use hats, sunglasses, and ear protection\n    around loud tools.\n\n## Do not\n\n- Do not use breast milk, urine, herbal drops, or unprescribed honey in\n  the eye.\n\n- Do not use steroid eye drops without an eye clinician. They can make some infections and ulcers\n  worse.\n\n- Do not squeeze or drain a skin sore, boil, or pustule.\n\n- Do not stop a prescribed antifungal or scabies treatment early.\n\n- Do not share eye medicine, towels, razors, or earplugs.\n\n- Do not ignore a sudden change in hearing or vision in one ear or eye.\n\n## Lesser-known\n\n- **Flashes and floaters can mean a retinal tear.** Sudden new floaters with flashes need same-day\n  eye care if one is already nearby; do not wait.\n\n- **Fungal rashes often form a ring.** Steroid creams can make them\n  spread. Use the right medicine.",
    "keywords": [
     "skin",
     "care",
@@ -542,10 +564,10 @@
     "medicine",
     "steroid",
     "sudden",
-    "antifungal"
+    "already"
    ],
    "id": "09-long-term-health-03-eye-ear-skin-care-c04",
-   "chars": 965
+   "chars": 1003
   },
   {
    "manual_id": "09-long-term-health/03-eye-ear-skin-care",
@@ -619,7 +641,7 @@
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
    "section": "Do this now",
-   "text": "## Do this now\n\n1. **Plan birth with skilled help.** A midwife, doctor, or hospital is far safer than birth alone.\n   Go to antenatal visits, plan transport, and pack a clean kit: soap, water, cloths, sterile blade\n   or scissors, ties, gloves, blankets, hats, and pads.\n\n2. **If birth starts with no help coming,** prepare a clean, warm room, clean hands, and a clean\n   surface. Stay calm and let the mother push when her body tells her to. Do not pull the baby.\n\n3. **Support the head as it comes out.** If a loose cord is around the neck, gently slip it over the\n   head. If it is tight and cannot be slipped over the head, clamp it in two places and cut between\n   them with a clean sterile blade, then deliver the baby at once. Never pull on the cord.\n\n4. **Dry the baby at once.** Wipe the face, head, and body with a clean dry cloth. Put the baby\n   skin-to-skin on the mother's chest. Cover both with a dry blanket and hat. Keep the room warm,\n   about 25 to 28 C (77 to 82 F).",
+   "text": "## Do this now\n\n1. **Plan birth with skilled help if one is within reach.** A midwife, doctor, or hospital is far\n   safer than birth alone. Go to antenatal visits if you can, plan transport, and pack a clean kit:\n   soap, water, cloths, sterile blade or scissors, ties, gloves, blankets, hats, and pads.\n\n2. **If birth starts with no help coming,** prepare a clean, warm room, clean hands, and a clean\n   surface. Stay calm and let the mother push when her body tells her to. Do not pull the baby.\n\n3. **Support the head as it comes out.** If a loose cord is around the neck, gently slip it over the\n   head. If it is tight and cannot be slipped over the head, clamp it in two places and cut between\n   them with a clean sterile blade, then deliver the baby at once. Never pull on the cord.\n\n4. **Dry the baby at once.** Wipe the face, head, and body with a clean dry cloth. Put the baby\n   skin-to-skin on the mother's chest. Cover both with a dry blanket and hat. Keep the room warm,\n   about 25 to 28 C (77 to 82 F).",
    "keywords": [
     "clean",
     "baby",
@@ -633,7 +655,7 @@
     "pull"
    ],
    "id": "09-long-term-health-04-pregnancy-birth-newborn-c02",
-   "chars": 986
+   "chars": 1020
   },
   {
    "manual_id": "09-long-term-health/04-pregnancy-birth-newborn",
@@ -729,7 +751,7 @@
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
    "section": "Do this now",
-   "text": "## Do this now\n\n1. **Make a care folder.** Keep diagnoses, medicine list, allergies, doctors, pharmacy, emergency\n   contacts, advance care wishes, and a recent photo. Keep one copy in a bag. Note the person's\n   normal thinking and walking, so you can spot changes early.\n\n2. **Keep a calm daily routine.** Use the same times for waking, meals, medicines, washing, moving,\n   and sleep. Put a large clock and calendar where they can see them. Help with glasses, hearing\n   aids, and teeth.\n\n3. **Prevent falls.** Clear clutter and cords. Add night lights and grab bars by the toilet and\n   shower. Use non-slip footwear. Keep the walker within reach. Ask a clinician to review medicines\n   that cause dizziness. After a fall, check for injury before lifting.",
+   "text": "## Do this now\n\n1. **Make a care folder.** Keep diagnoses, medicine list, allergies, doctors, pharmacy, emergency\n   contacts, advance care wishes, and a recent photo. Keep one copy in a bag. Note the person's\n   normal thinking and walking, so you can spot changes early.\n\n2. **Keep a calm daily routine.** Use the same times for waking, meals, medicines, washing, moving,\n   and sleep. Put a large clock and calendar where they can see them. Help with glasses, hearing\n   aids, and teeth.\n\n3. **Prevent falls.** Clear clutter and cords. Add night lights and grab bars by the toilet and\n   shower. Use non-slip footwear. Keep the walker within reach. Ask a clinician to review medicines\n   that cause dizziness if one is already nearby. After a fall, check for injury before lifting.",
    "keywords": [
     "care",
     "medicines",
@@ -737,13 +759,13 @@
     "advance",
     "aids",
     "allergies",
+    "already",
     "bars",
     "calendar",
-    "calm",
-    "cause"
+    "calm"
    ],
    "id": "09-long-term-health-05-elders-disability-home-care-c02",
-   "chars": 759
+   "chars": 784
   },
   {
    "manual_id": "09-long-term-health/05-elders-disability-home-care",
@@ -971,21 +993,21 @@
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
    "section": "Danger signs + If no help is coming",
-   "text": "## Danger signs\n\n- Swelling of the lips, tongue, or throat, trouble breathing, hives, or fainting after any herb,\n  tea, or supplement.\n\n- Yellow eyes or skin, dark urine, severe belly pain, ongoing vomiting, or confusion after a remedy.\n  This may be liver injury.\n\n- Seizure, irregular heartbeat, severe headache, blurred vision, or\n  extreme sleepiness.\n\n- Severe diarrhea or vomiting with dizziness, little urine, or\n  weakness.\n\n- Chest pain, trouble breathing, high fever, new weakness, heavy bleeding, stiff neck, or severe\n  belly pain. These need medical care, not a home remedy.\n\n- A baby, pregnant or breastfeeding person, older adult, or someone with kidney or liver disease\n  feels unwell after a remedy.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.",
+   "text": "## Danger signs\n\n- Swelling of the lips, tongue, or throat, trouble breathing, hives, or fainting after any herb,\n  tea, or supplement.\n\n- Yellow eyes or skin, dark urine, severe belly pain, ongoing vomiting, or confusion after a remedy.\n  This may be liver injury.\n\n- Seizure, irregular heartbeat, severe headache, blurred vision, or\n  extreme sleepiness.\n\n- Severe diarrhea or vomiting with dizziness, little urine, or\n  weakness.\n\n- Chest pain, trouble breathing, high fever, new weakness, heavy bleeding, stiff neck, or severe\n  belly pain. These need skilled care, not a home remedy. Get skilled help if one is already nearby\n  and do not wait.\n\n- A baby, pregnant or breastfeeding person, older adult, or someone with kidney or liver disease\n  feels unwell after a remedy.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.",
    "keywords": [
     "severe",
     "danger",
+    "help",
     "pain",
     "remedy",
     "signs",
     "belly",
     "breathing",
     "care",
-    "coming",
-    "help"
+    "coming"
    ],
    "id": "09-long-term-health-07-herbal-home-remedies-safety-c01",
-   "chars": 930
+   "chars": 991
   },
   {
    "manual_id": "09-long-term-health/07-herbal-home-remedies-safety",
@@ -1103,7 +1125,7 @@
    "category": "09-long-term-health",
    "category_name": "Long-Term Health and Care",
    "section": "Danger signs + If no help is coming",
-   "text": "## Danger signs\n\n- Trouble breathing, chest pain, blue lips, confusion, or fainting.\n\n- Cannot keep fluids down, no urine for many hours, sunken eyes, or\n  extreme sleepiness.\n\n- Fever lasting more than 3 days, very high fever, stiff neck, a rash that does not fade under\n  pressure, or a seizure.\n\n- Blood in vomit or stool, or severe belly pain.\n\n- Cough for more than 2 weeks with night sweats, weight loss, or blood\n  in the spit.\n\n- A high-risk household contact gets sick: a pregnant person, infant, older adult, or someone with a\n  weak immune system.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.",
+   "text": "## Danger signs\n\n- Trouble breathing, chest pain, blue lips, confusion, or fainting.\n\n- Cannot keep fluids down, no urine for 6 hours or more, sunken eyes, or\n  extreme sleepiness.\n\n- Fever lasting more than 3 days, very high fever, stiff neck, a rash that does not fade under\n  pressure, or a seizure.\n\n- Blood in vomit or stool, or severe belly pain.\n\n- Cough for more than 2 weeks with night sweats, weight loss, or blood\n  in the spit.\n\n- A high-risk household contact gets sick: a pregnant person, infant, older adult, or someone with a\n  weak immune system.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.",
    "keywords": [
     "danger",
     "signs",
@@ -1117,7 +1139,7 @@
     "assume"
    ],
    "id": "09-long-term-health-08-home-infection-control-c01",
-   "chars": 771
+   "chars": 776
   },
   {
    "manual_id": "09-long-term-health/08-home-infection-control",

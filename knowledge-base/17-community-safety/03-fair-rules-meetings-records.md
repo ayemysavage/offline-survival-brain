@@ -1,7 +1,7 @@
 ---
 title: "Fair Rules, Meetings, and Records"
 category: 17-community-safety
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "FEMA, Ready.gov: Community Emergency Response Team (CERT) Basic Training (current)"
@@ -91,7 +91,9 @@ and the people near you. Start with the danger signs, then follow the actions in
 This guide is for small groups, shelters, and neighborhoods. Formal
 organizations, cooperatives, and charities may need legal advice and
 local registration rules. No charter can override local law or human
-rights. Violence, abuse, and serious crime go to trained authorities.
+rights. Violence, abuse, and serious crime need trained protection and
+medical care. Assume no outside authority is coming, so the group must plan
+to protect people and keep records for later review.
 
 ## See also
 

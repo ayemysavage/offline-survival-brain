@@ -1,7 +1,7 @@
 ---
 title: "Wildfire, Smoke, and Evacuation"
 category: 14-weather-navigation
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "FEMA Ready.gov, Wildfires and Smoke"
@@ -38,8 +38,9 @@ and the people near you. Start with the danger signs, then follow the actions in
    and stack firewood away from the house. Follow local rules.
 3. **Harden the home.** Clear gutters and roof edges. Cover vents and screens. Close windows and
    doors. Move flammable furniture away from windows. Close the garage and pet doors.
-4. **Evacuate early.** When an order comes, leave at once. Do not wait for flames. Take your go bag,
-   pets, medicines, and phone. Tell someone where you are going. Check on neighbors who need help.
+4. **Evacuate early.** Leave at once if fire approaches or you are told to go. Do not wait for
+   flames or an official order. Take your go bag, pets, medicines, and phone. Tell someone where you
+   are going. Check on neighbors who need help.
 5. **Keep smoke out of your lungs.** Stay indoors with windows closed. Use a clean-air room if you
    can: a room with few windows, a door closed to the rest of the house, and a HEPA air cleaner or a
    box fan with a clean MERV 13 filter. Do not use fans that pull outside air in.
@@ -50,7 +51,8 @@ and the people near you. Start with the danger signs, then follow the actions in
    recirculate. Drive to a cleared area or a safe evacuation route only if it is passable. Do not
    try to outrun a wall of flame on foot.
 8. **After the fire passes, watch for hotspots and ash.** Embers and ash can stay hot. Wear gloves,
-   long sleeves, and boots. Do not enter a damaged building until officials say it is safe.
+   long sleeves, and boots. Do not enter a damaged building until you have checked that it
+   is safe; if officials are nearby, follow their advice.
 
 ## Do not
 
@@ -61,8 +63,8 @@ and the people near you. Start with the danger signs, then follow the actions in
 - Do not run swamp coolers, whole-house fans, or open windows during
   heavy smoke.
 - Do not use an ozone generator in a home with people or pets present.
-- Do not re-enter burned areas until officials say it is safe. Hot spots, falling trees, and damaged
-  utilities remain dangerous.
+- Do not re-enter burned areas until the ground is cool and you have checked for hot spots,
+  falling trees, and damaged utilities. If officials are nearby, follow their advice.
 
 ## Lesser-known
 
@@ -75,16 +77,18 @@ and the people near you. Start with the danger signs, then follow the actions in
 - **A wet towel over the face is not a respirator.** It gives almost no protection against fine
   smoke particles.
 - **Wildfire can move faster than you think.** Wind shifts can turn a distant fire toward you in
-  minutes. Leave when told, or earlier.
-- **Ash can be toxic.** Do not sweep it with a leaf blower. Dampen it lightly and clean it up with
-  gloves, or leave cleanup to professionals if the ash is thick or from burned structures.
+  minutes. Leave early on your own warning signs; do not wait for someone to tell you.
+- **Ash can be toxic.** Do not sweep it with a leaf blower. Dampen it lightly and clean up small
+  amounts with gloves. Do not clean thick ash from burned structures yourself, and keep children
+  away.
 
 ## Limits
 
-Wildfire behavior is dangerous and fast-changing. Follow all evacuation
-orders and local fire rules. This guide does not teach firefighting or
-structural protection under direct flame. If you have heart or lung
-disease and smoke is heavy, get medical advice and move to cleaner air.
+Wildfire behavior is dangerous and fast-changing. Follow any evacuation
+order you hear and local fire rules; do not wait for an order before you
+leave. This guide does not teach firefighting or structural protection under
+direct flame. If you have heart or lung disease and smoke is heavy, move
+to cleaner air and get skilled help if one is already nearby.
 
 ## See also
 

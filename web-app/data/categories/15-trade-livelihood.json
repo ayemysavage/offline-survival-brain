@@ -8,7 +8,7 @@
   "chunk_count": 38,
   "file": "categories/15-trade-livelihood.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 6,
  "chunk_count": 38,
  "manuals": [
@@ -41,7 +41,7 @@
    "title": "Bookkeeping, Records, and Inventory",
    "category": "15-trade-livelihood",
    "category_name": "Trade and Livelihood",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/15-trade-livelihood/02-bookkeeping-inventory.md",
    "warnings": [
@@ -137,7 +137,7 @@
    "title": "Measuring, Weighing, and Quality",
    "category": "15-trade-livelihood",
    "category_name": "Trade and Livelihood",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/15-trade-livelihood/06-measuring-weighing-quality.md",
    "warnings": [
@@ -384,21 +384,21 @@
    "category": "15-trade-livelihood",
    "category_name": "Trade and Livelihood",
    "section": "Lesser-known + 2 more",
-   "text": "- **Check the arithmetic twice.** Add each column in both directions. Most \"missing\" money is a\n  simple sum error.\n\n- **Keep a decision book.** Write big choices, who agreed, and why. A handover note helps when roles\n  rotate or leaders change.\n\n- **Use batch codes.** A short code with the production date on each batch lets you trace a problem\n  and recall only the affected goods.\n\n## Limits\n\nThis guide teaches simple internal records, not formal accounting,\ntax filing, or audit. Local law may require specific books, receipts,\nor record-keeping periods. For a larger business or group, ask an\naccountant or a trained treasurer to check your system. Good records\nsupport fairness, but they cannot replace open discussion and honest\nleadership.\n\n## See also\n\n- [Community Treasury, Fees, and Public Money](../23-governance-finance/02-community-treasury-public-money.md)\n  — Governance and Finance\n\n- [Community Forms and Records — Fill-In Templates](../23-governance-finance/07-community-forms-templates.md)\n  — Governance and Finance",
+   "text": "- **Check the arithmetic twice.** Add each column in both directions. Most \"missing\" money is a\n  simple sum error.\n\n- **Keep a decision book.** Write big choices, who agreed, and why. A handover note helps when roles\n  rotate or leaders change.\n\n- **Use batch codes.** A short code with the production date on each batch lets you trace a problem\n  and recall only the affected goods.\n\n## Limits\n\nThis guide teaches simple internal records, not formal accounting,\ntax filing, or audit. Local law may require specific books, receipts,\nor record-keeping periods. For a larger business or group, ask an\naccountant or a trained treasurer if one is already nearby to check your system. Good records\nsupport fairness, but they cannot replace open discussion and honest\nleadership.\n\n## See also\n\n- [Community Treasury, Fees, and Public Money](../23-governance-finance/02-community-treasury-public-money.md)\n  — Governance and Finance",
    "keywords": [
     "records",
     "batch",
     "check",
-    "community",
-    "finance",
-    "governance",
-    "governance-finance",
     "money",
     "simple",
-    "accountant"
+    "accountant",
+    "accounting",
+    "affected",
+    "agreed",
+    "already"
    ],
    "id": "15-trade-livelihood-02-bookkeeping-inventory-c05",
-   "chars": 1039
+   "chars": 926
   },
   {
    "manual_id": "15-trade-livelihood/02-bookkeeping-inventory",
@@ -406,9 +406,10 @@
    "category": "15-trade-livelihood",
    "category_name": "Trade and Livelihood",
    "section": "See also",
-   "text": "- [Barter, Markets, and Fair Value](../15-trade-livelihood/01-barter-markets-fair-value.md) — Trade\n  and Livelihood\n\n- [Agreements, Credit, and Local Scrip](../15-trade-livelihood/03-agreements-credit-scrip.md) —\n  Trade and Livelihood",
+   "text": "- [Community Forms and Records — Fill-In Templates](../23-governance-finance/07-community-forms-templates.md)\n  — Governance and Finance\n\n- [Barter, Markets, and Fair Value](../15-trade-livelihood/01-barter-markets-fair-value.md) — Trade\n  and Livelihood\n\n- [Agreements, Credit, and Local Scrip](../15-trade-livelihood/03-agreements-credit-scrip.md) —\n  Trade and Livelihood",
    "keywords": [
     "livelihood",
+    "records",
     "trade",
     "trade-livelihood",
     "agreements",
@@ -416,11 +417,10 @@
     "barter",
     "barter-markets-fair-value",
     "bookkeeping",
-    "credit",
-    "fair"
+    "community"
    ],
    "id": "15-trade-livelihood-02-bookkeeping-inventory-c06",
-   "chars": 236
+   "chars": 374
   },
   {
    "manual_id": "15-trade-livelihood/03-agreements-credit-scrip",
@@ -911,22 +911,22 @@
    "manual_title": "Measuring, Weighing, and Quality",
    "category": "15-trade-livelihood",
    "category_name": "Trade and Livelihood",
-   "section": "Do this now + 2 more",
-   "text": "9. **Record and review.** Write batch number, ingredients, weights, supplier, and results. When a\n   complaint comes, trace the batch and fix the cause. Check every scale at the start and end of\n   market day.\n\n## Do not\n\n- Do not use a scale that is bent, rusty, unbalanced, or does not return\n  to zero.\n\n- Do not switch scoops, stones, or containers between buyers.\n\n- Do not use volume for grain, berries, or other goods that settle.\n\n- Do not add water, chalk, sawdust, or other fillers to food or goods to increase weight. This is\n  adulteration and can be dangerous.\n\n- Do not copy another maker's label or use false weights or grades.\n\n- Do not use kitchen spoons to measure medicine. Use only the device that comes with the medicine,\n  and ask a pharmacist or clinician.\n\n- Do not mix a new batch into an old batch without labeling the mix.\n\n## Lesser-known\n\n- **A simple balance scale is easy to check.** Compare two loads, then swap them from pan to pan. If\n  the swap does not balance, the arms are not equal. Use a known weight to check.",
+   "section": "Do this now + Do not",
+   "text": "9. **Record and review.** Write batch number, ingredients, weights, supplier, and results. When a\n   complaint comes, trace the batch and fix the cause. Check every scale at the start and end of\n   market day.\n\n## Do not\n\n- Do not use a scale that is bent, rusty, unbalanced, or does not return\n  to zero.\n\n- Do not switch scoops, stones, or containers between buyers.\n\n- Do not use volume for grain, berries, or other goods that settle.\n\n- Do not add water, chalk, sawdust, or other fillers to food or goods to increase weight. This is\n  adulteration and can be dangerous.\n\n- Do not copy another maker's label or use false weights or grades.\n\n- Do not use kitchen spoons to measure medicine. Use only the device that comes with the medicine,\n  and ask a pharmacist or clinician if one is already nearby.\n\n- Do not mix a new batch into an old batch without labeling the mix.",
    "keywords": [
     "batch",
-    "check",
-    "scale",
-    "balance",
     "comes",
     "goods",
     "medicine",
-    "swap",
-    "weight",
-    "weights"
+    "scale",
+    "weights",
+    "adulteration",
+    "already",
+    "another",
+    "bent"
    ],
    "id": "15-trade-livelihood-06-measuring-weighing-quality-c04",
-   "chars": 1050
+   "chars": 874
   },
   {
    "manual_id": "15-trade-livelihood/06-measuring-weighing-quality",
@@ -934,21 +934,21 @@
    "category": "15-trade-livelihood",
    "category_name": "Trade and Livelihood",
    "section": "Lesser-known",
-   "text": "- **Water is a handy check.** 1 L of clean water weighs about 1 kg at room temperature. Use it to\n  test a scale, not to test medicine.\n\n- **Tare matters at market.** Weighing grain in a heavy bucket without subtracting the bucket can\n  cost the buyer a whole extra share.\n\n- **Seed germination test:** count 20 seeds, keep them moist and warm in a cloth for the days listed\n  on the seed packet, and count sprouts. Ten sprouts from 20 seeds means about half may grow; do not\n  sell that lot as top quality.\n\n- **Moisture changes weight.** Wet grain is heavier but spoils faster. Record moisture or use the\n  feel and bite test, and store only dry grain.\n\n- **Keep master weights sealed.** Label them and store them away from damp and rust. Recheck them\n  against a trusted standard once a year.\n\n- **Standard recipes make standard products.** Write down the exact weights and times for each\n  batch, rather than \"a little\" or \"until it looks right.\"",
+   "text": "## Lesser-known\n\n- **A simple balance scale is easy to check.** Compare two loads, then swap them from pan to pan. If\n  the swap does not balance, the arms are not equal. Use a known weight to check.\n\n- **Water is a handy check.** 1 L of clean water weighs about 1 kg at room temperature. Use it to\n  test a scale, not to test medicine.\n\n- **Tare matters at market.** Weighing grain in a heavy bucket without subtracting the bucket can\n  cost the buyer a whole extra share.\n\n- **Seed germination test:** count 20 seeds, keep them moist and warm in a cloth for the days listed\n  on the seed packet, and count sprouts. Ten sprouts from 20 seeds means about half may grow; do not\n  sell that lot as top quality.\n\n- **Moisture changes weight.** Wet grain is heavier but spoils faster. Record moisture or use the\n  feel and bite test, and store only dry grain.\n\n- **Keep master weights sealed.** Label them and store them away from damp and rust. Recheck them\n  against a trusted standard once a year.",
    "keywords": [
     "test",
+    "check",
     "grain",
-    "standard",
+    "balance",
     "bucket",
     "count",
+    "lesser-known",
     "moisture",
     "quality",
-    "seed",
-    "seeds",
-    "sprouts"
+    "scale"
    ],
    "id": "15-trade-livelihood-06-measuring-weighing-quality-c05",
-   "chars": 950
+   "chars": 996
   },
   {
    "manual_id": "15-trade-livelihood/06-measuring-weighing-quality",
@@ -956,21 +956,21 @@
    "category": "15-trade-livelihood",
    "category_name": "Trade and Livelihood",
    "section": "Lesser-known + 2 more",
-   "text": "- **Honest labels prevent allergies.** Even a small amount of peanut, milk, egg, or wheat can harm\n  an allergic person. List it clearly.\n\n## Limits\n\nThis guide covers practical measuring and basic quality control, not legal-for-trade verification or\nlaboratory testing. Many places regulate scales used for commerce. Ask the local\nweights-and-measures office if you sell by weight. For food safety, follow local rules and ask an\nextension or health worker when a batch is unsafe.\n\nNever use home measures for medicine doses.\n\n## See also\n\n- [Barter, Markets, and Fair Value](../15-trade-livelihood/01-barter-markets-fair-value.md) — Trade\n  and Livelihood\n\n- [Cottage Trades and Small Business](../15-trade-livelihood/05-cottage-trades-small-business.md) —\n  Trade and Livelihood\n\n- [Field Tool Making — Needles, Hooks, Scales, Rain Gauge, and Sun Clock](../13-workshop-making/13-field-tool-making.md)\n  — Workshop and Making",
+   "text": "- **Standard recipes make standard products.** Write down the exact weights and times for each\n  batch, rather than \"a little\" or \"until it looks right.\"\n\n- **Honest labels prevent allergies.** Even a small amount of peanut, milk, egg, or wheat can harm\n  an allergic person. List it clearly.\n\n## Limits\n\nThis guide covers practical measuring and basic quality control, not legal-for-trade verification or\nlaboratory testing. Many places regulate scales used for commerce. Ask the local\nweights-and-measures office if one is already nearby when you sell by weight. For food safety,\nfollow local rules and ask an extension or health worker if one is already nearby when a batch is\nunsafe.\n\nNever use home measures for medicine doses.\n\n## See also\n\n- [Barter, Markets, and Fair Value](../15-trade-livelihood/01-barter-markets-fair-value.md) — Trade\n  and Livelihood\n\n- [Cottage Trades and Small Business](../15-trade-livelihood/05-cottage-trades-small-business.md) —\n  Trade and Livelihood",
    "keywords": [
+    "already",
+    "batch",
     "livelihood",
     "local",
-    "making",
     "measuring",
+    "nearby",
     "quality",
-    "scales",
     "small",
-    "trade",
-    "trade-livelihood",
-    "allergic"
+    "standard",
+    "trade"
    ],
    "id": "15-trade-livelihood-06-measuring-weighing-quality-c06",
-   "chars": 926
+   "chars": 987
   },
   {
    "manual_id": "15-trade-livelihood/06-measuring-weighing-quality",
@@ -978,21 +978,21 @@
    "category": "15-trade-livelihood",
    "category_name": "Trade and Livelihood",
    "section": "See also",
-   "text": "- [Milling, Baking, and Cooking with Staple Foods](../04-food-foraging/05-milling-baking-staple-cooking.md)\n  — Food and Foraging",
+   "text": "- [Field Tool Making — Needles, Hooks, Scales, Rain Gauge, and Sun Clock](../13-workshop-making/13-field-tool-making.md)\n  — Workshop and Making\n\n- [Milling, Baking, and Cooking with Staple Foods](../04-food-foraging/05-milling-baking-staple-cooking.md)\n  — Food and Foraging",
    "keywords": [
+    "making",
     "baking",
+    "clock",
     "cooking",
+    "field",
+    "field-tool-making",
     "food",
     "food-foraging",
     "foods",
-    "foraging",
-    "measuring",
-    "milling",
-    "milling-baking-staple-cooking",
-    "quality"
+    "foraging"
    ],
    "id": "15-trade-livelihood-06-measuring-weighing-quality-c07",
-   "chars": 129
+   "chars": 275
   }
  ]
 }

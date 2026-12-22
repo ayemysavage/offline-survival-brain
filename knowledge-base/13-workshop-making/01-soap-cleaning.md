@@ -1,7 +1,7 @@
 ---
 title: "Making Soap and Cleaning Supplies"
 category: 13-workshop-making
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: medium
 sources:
   - "WHO, Guidelines on Hand Hygiene in Health Care (2009)"
@@ -31,9 +31,9 @@ and the people near you. Start with the danger signs, then follow the actions in
    pets away. Wear goggles or a face shield, rubber gloves, long sleeves, long pants, and closed
    shoes.
 2. **Keep water and vinegar nearby.** If lye touches skin, brush off dry granules, then rinse with
-   plenty of cool water for at least 15 minutes. Vinegar can help on small skin spills, but never
-   put vinegar in an eye. For an eye splash, rinse with clean water for 15-20 minutes and get
-   medical help.
+   plenty of cool water for at least 20 minutes. Vinegar can help on small skin spills, but never
+   put vinegar in an eye. For an eye splash, rinse with clean water for at least 20 minutes and get
+   skilled help if one is already nearby; do not wait.
 3. **Understand the basic recipe.** Bar soap is made from fat or oil plus sodium hydroxide (lye)
    plus water. Each fat needs a different amount of lye. Use a tested beginner recipe or a soap
    calculator. Do not guess. Weigh everything by weight with a digital scale.

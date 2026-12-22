@@ -1,7 +1,7 @@
 ---
 title: "Home Infection Control and Isolation"
 category: 09-long-term-health
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "WHO, Infection Prevention and Control Guidance (current edition)"
@@ -16,7 +16,7 @@ sources:
 ## Danger signs
 
 - Trouble breathing, chest pain, blue lips, confusion, or fainting.
-- Cannot keep fluids down, no urine for many hours, sunken eyes, or
+- Cannot keep fluids down, no urine for 6 hours or more, sunken eyes, or
   extreme sleepiness.
 - Fever lasting more than 3 days, very high fever, stiff neck, a rash that does not fade under
   pressure, or a seizure.

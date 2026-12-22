@@ -13,7 +13,8 @@ field notes mixed with public-domain radio and photovoltaic manuals.
 **2026 essentials**
 
 - Satellite SOS is on iPhone 14 and later and Pixel 9 and later in
-  supported regions. It needs a clear sky and a supported service.
+  supported regions. It needs a clear sky and a supported service. Do not
+  depend on it; no outside help may come.
 - Meshtastic's default **LongFast** channel uses a published key. It is
   public. Make a private channel for anything sensitive.
 - Briar entered maintenance mode in July 2026. It still works, but check

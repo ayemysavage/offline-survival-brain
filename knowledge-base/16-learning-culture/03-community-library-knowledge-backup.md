@@ -1,7 +1,7 @@
 ---
 title: "Community Library and Knowledge Backup"
 category: 16-learning-culture
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "International Federation of Library Associations (IFLA), preservation and disaster planning guidance"
@@ -67,8 +67,7 @@ and the people near you. Start with the danger signs, then follow the actions in
 ## Do not
 
 - Do not store books in a basement, attic, leaky shed, or direct sun.
-- Do not use water or bleach on moldy paper. If mold is heavy, ask a librarian or archivist for
-  advice and isolate the item.
+- Do not use water or bleach on moldy paper. If mold is heavy, isolate the item and ask a librarian or archivist for advice if one is already nearby.
 - Do not keep all digital copies in one bag, house, or device.
 - Do not lend rare or single copies. Scan or photograph them for daily use and keep the original
   safe.
@@ -97,8 +96,8 @@ and the people near you. Start with the danger signs, then follow the actions in
 ## Limits
 
 This guide is a basic community library method, not professional
-archival conservation. For valuable old records, mold outbreaks, or
-water damage, ask a trained archivist or librarian quickly. Local
+archival conservation. For valuable old records, mold outbreaks, or water damage, ask a trained
+archivist or librarian if one is already nearby. Local
 copyright law applies. A library serves everyone; keep it free of
 political and religious pressure.
 

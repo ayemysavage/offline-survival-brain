@@ -8,7 +8,7 @@
   "chunk_count": 45,
   "file": "categories/04-food-foraging.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 7,
  "chunk_count": 45,
  "manuals": [
@@ -17,7 +17,7 @@
    "title": "Food Safety and Emergency Food Supply",
    "category": "04-food-foraging",
    "category_name": "Food and Foraging",
-   "updated": "2026-12-16",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/04-food-foraging/01-food-safety-supply.md",
    "warnings": [
@@ -40,7 +40,7 @@
    "title": "Foraging Safety and Poisonous Lookalikes",
    "category": "04-food-foraging",
    "category_name": "Food and Foraging",
-   "updated": "2026-12-16",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/04-food-foraging/02-foraging-safety.md",
    "warnings": [
@@ -86,7 +86,7 @@
    "title": "Food Preservation, Nutrition, and Special Diets",
    "category": "04-food-foraging",
    "category_name": "Food and Foraging",
-   "updated": "2026-12-16",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/04-food-foraging/04-preservation-nutrition-diets.md",
    "warnings": [
@@ -252,7 +252,7 @@
    "category": "04-food-foraging",
    "category_name": "Food and Foraging",
    "section": "Lesser-known + 2 more",
-   "text": "## Lesser-known\n\n- **Group food in the freezer.** A full freezer stays cold longer. Ice packs or frozen water bottles\n  in the fridge add margin.\n\n- **A full fridge stays colder.** Keep doors shut and open them only\n  briefly.\n\n- **Canned food can be eaten cold.** Keep a manual can opener.\n\n- **Pets and medical foods** need shelf space too. Store 2 weeks for\n  pets.\n\n- **Special diets continue in emergencies.** Keep shelf-stable food for allergies, diabetes, kidney\n  disease, and older adults.\n\n- **Powdered formula is not sterile.** Use safe water and ask a health worker how to prepare it for\n  a baby at highest risk.\n\n## Limits\n\nThis guide does not cover home food processing safety in detail. For\ncanning, drying, and fermenting, use tested USDA or National Center for\nHome Food Preservation recipes for your altitude.\n\n## See also\n\n- [Food Preservation, Nutrition, and Special Diets](../04-food-foraging/04-preservation-nutrition-diets.md)\n  — Food and Foraging",
+   "text": "## Lesser-known\n\n- **Group food in the freezer.** A full freezer stays cold longer. Ice packs or frozen water bottles\n  in the fridge add margin.\n\n- **A full fridge stays colder.** Keep doors shut and open them only\n  briefly.\n\n- **Canned food can be eaten cold.** Keep a manual can opener.\n\n- **Pets and medical foods** need shelf space too. Store 2 weeks for\n  pets.\n\n- **Special diets continue in emergencies.** Keep shelf-stable food for allergies, diabetes, kidney\n  disease, and older adults.\n\n- **Powdered formula is not sterile.** Use safe water and ask a health worker how to prepare it for\n  a baby at highest risk if one is already nearby.\n\n## Limits\n\nThis guide does not cover home food processing safety in detail. For\ncanning, drying, and fermenting, use tested USDA or National Center for\nHome Food Preservation recipes for your altitude.\n\n## See also\n\n- [Food Preservation, Nutrition, and Special Diets](../04-food-foraging/04-preservation-nutrition-diets.md)\n  — Food and Foraging",
    "keywords": [
     "food",
     "cold",
@@ -266,7 +266,7 @@
     "preservation"
    ],
    "id": "04-food-foraging-01-food-safety-supply-c04",
-   "chars": 972
+   "chars": 997
   },
   {
    "manual_id": "04-food-foraging/01-food-safety-supply",
@@ -362,7 +362,7 @@
    "category": "04-food-foraging",
    "category_name": "Food and Foraging",
    "section": "Common dangerous plants and lookalikes + Lesser-known",
-   "text": "- **Foxglove, oleander, monkshood, castor bean:** very toxic. Do not\n  use for teas or \"medicine.\"\n\n- **Death camas:** grass-like leaves and white flowers; looks like wild onion. Wild onion smells\n  like onion; death camas does not. Smell alone is not full ID.\n\n- **Poison ivy/oak/sumac:** \"leaves of three\" for ivy/oak; smoke from\n  burning it can injure lungs.\n\n## Lesser-known\n\n- **Delayed poisoning is common.** Symptoms can start 6-24 hours after a meal. Save leftovers and\n  photos of the plant for the hospital.\n\n- **Giant hogweed** sap plus sunlight causes severe blisters. Do not\n  touch it.\n\n- **Deadly mushrooms can be pure white or brown.** White mushrooms are\n  not automatically safe.\n\n- **Some safe foods need processing.** Acorns are rich in calories but need tannin leaching. Cattail\n  roots are cooked; do not eat raw.\n\n- **Foraging is slow calories.** In an emergency, stored food and fishing may beat foraging for\n  energy.",
+   "text": "- **Foxglove, oleander, monkshood, castor bean:** very toxic. Do not\n  use for teas or \"medicine.\"\n\n- **Death camas:** grass-like leaves and white flowers; looks like wild onion. Wild onion smells\n  like onion; death camas does not. Smell alone is not full ID.\n\n- **Poison ivy/oak/sumac:** \"leaves of three\" for ivy/oak; smoke from\n  burning it can injure lungs.\n\n## Lesser-known\n\n- **Delayed poisoning is common.** Symptoms can start 6-24 hours after a meal. Save leftovers and\n  photos of the plant for any trained helper.\n\n- **Giant hogweed** sap plus sunlight causes severe blisters. Do not\n  touch it.\n\n- **Deadly mushrooms can be pure white or brown.** White mushrooms are\n  not automatically safe.\n\n- **Some safe foods need processing.** Acorns are rich in calories but need tannin leaching. Cattail\n  roots are cooked; do not eat raw.\n\n- **Foraging is slow calories.** In an emergency, stored food and fishing may beat foraging for\n  energy.",
    "keywords": [
     "foraging",
     "onion",
@@ -376,7 +376,7 @@
     "like"
    ],
    "id": "04-food-foraging-02-foraging-safety-c04",
-   "chars": 943
+   "chars": 949
   },
   {
    "manual_id": "04-food-foraging/02-foraging-safety",
@@ -560,21 +560,21 @@
    "category": "04-food-foraging",
    "category_name": "Food and Foraging",
    "section": "Do this now + Do not",
-   "text": "5. **Plan for special diets.** Keep 2 weeks of safe foods for allergies, diabetes, kidney disease,\n   celiac disease, pregnancy, infants, and older adults. Read labels for ingredients.\n\n6. **Infants:** breast milk or infant formula is the main food under 6 months. Continue\n   breastfeeding in emergencies; it protects against infection and is safe. Do not give honey to a\n   baby under 1 year.\n\n7. **Pregnancy:** eat safe, cooked foods and take prenatal vitamins as prescribed. Avoid high-risk\n   raw foods and contact health care early.\n\n8. **Older adults and sick people:** offer small, soft, frequent meals and fluids. Check for\n   dehydration and confusion.\n\n9. **Refrigerated foods:** freeze or cook them before they spend 2 hours\n   above 4 C (40 F).\n\n## Do not\n\n- Do not use untested canning recipes, oven canning, or open-kettle\n  canning for low-acid foods.\n\n- Do not taste a suspect jar, or \"smell it to check.\" Botulinum toxin has no reliable smell or\n  taste.",
+   "text": "5. **Plan for special diets.** Keep 2 weeks of safe foods for allergies, diabetes, kidney disease,\n   celiac disease, pregnancy, infants, and older adults. Read labels for ingredients.\n\n6. **Infants:** breast milk or infant formula is the main food under 6 months. Continue\n   breastfeeding in emergencies; it protects against infection and is safe. Do not give honey to a\n   baby under 1 year.\n\n7. **Pregnancy:** eat safe, cooked foods and take prenatal vitamins as prescribed. Avoid high-risk\n   raw foods. Get skilled care early if one is already nearby; do not wait for outside help.\n\n8. **Older adults and sick people:** offer small, soft, frequent meals and fluids. Check for\n   dehydration and confusion.\n\n9. **Refrigerated foods:** freeze or cook them before they spend 2 hours\n   above 4 C (40 F), or 1 hour above 32 C (90 F).\n\n## Do not\n\n- Do not use untested canning recipes, oven canning, or open-kettle\n  canning for low-acid foods.\n\n- Do not taste a suspect jar, or \"smell it to check.\" Botulinum toxin has no reliable smell or\n  taste.",
    "keywords": [
     "foods",
     "canning",
     "safe",
+    "above",
     "adults",
     "check",
     "diets",
     "disease",
     "food",
-    "infants",
-    "older"
+    "infants"
    ],
    "id": "04-food-foraging-04-preservation-nutrition-diets-c03",
-   "chars": 972
+   "chars": 1050
   },
   {
    "manual_id": "04-food-foraging/04-preservation-nutrition-diets",
@@ -604,7 +604,7 @@
    "category": "04-food-foraging",
    "category_name": "Food and Foraging",
    "section": "Lesser-known + 2 more",
-   "text": "- **ORS** for dehydration: 1 L safe water + 6 level tsp sugar + 1/2 level tsp salt. Use within 24\n  hours.\n\n- **Breastfeeding is easier than mixing formula** in an emergency. Support breastfeeding mothers\n  with water, food, rest, and privacy.\n\n## Limits\n\nCanning, infant feeding, and medical diets need precise guidance. Use\nUSDA/NCHFP tested recipes and ask a clinician or dietitian for your\nsituation.\n\n## See also\n\n- [Food Safety and Emergency Food Supply](../04-food-foraging/01-food-safety-supply.md) — Food and\n  Foraging\n\n- [Salt, Vinegar, and Fermenting Food](../13-workshop-making/02-salt-vinegar-fermentation.md) —\n  Workshop and Making\n\n- [Preserving Dairy, Meat, and Fish Without Power](../04-food-foraging/06-dairy-meat-fish-preservation.md)\n  — Food and Foraging\n\n- [Child Health, Common Illness, and Warning Signs](../22-family-mind/01-child-health-illness.md) —\n  Family and Mind",
+   "text": "- **ORS** for dehydration: 1 L safe water + 6 level tsp sugar + 1/2 level tsp salt. Use within 24\n  hours.\n\n- **Breastfeeding is easier than mixing formula** in an emergency. Support breastfeeding mothers\n  with water, food, rest, and privacy.\n\n## Limits\n\nCanning, infant feeding, and medical diets need precise guidance. Use\nUSDA/NCHFP tested recipes and ask a clinician or dietitian if one is already\nnearby for your situation.\n\n## See also\n\n- [Food Safety and Emergency Food Supply](../04-food-foraging/01-food-safety-supply.md) — Food and\n  Foraging\n\n- [Salt, Vinegar, and Fermenting Food](../13-workshop-making/02-salt-vinegar-fermentation.md) —\n  Workshop and Making\n\n- [Preserving Dairy, Meat, and Fish Without Power](../04-food-foraging/06-dairy-meat-fish-preservation.md)\n  — Food and Foraging\n\n- [Child Health, Common Illness, and Warning Signs](../22-family-mind/01-child-health-illness.md) —\n  Family and Mind",
    "keywords": [
     "food",
     "breastfeeding",
@@ -615,10 +615,10 @@
     "level",
     "salt",
     "water",
-    "canning"
+    "already"
    ],
    "id": "04-food-foraging-04-preservation-nutrition-diets-c05",
-   "chars": 896
+   "chars": 921
   },
   {
    "manual_id": "04-food-foraging/05-milling-baking-staple-cooking",

@@ -1,7 +1,7 @@
 ---
 title: "Staple Crops — Grains, Potatoes, and Legumes"
 category: 08-grow-food
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "FAO, Staple Crops and the State of Food Security and Nutrition reports"
@@ -55,8 +55,8 @@ and the people near you. Start with the danger signs, then follow the actions in
    to your soil. Harvest dry pods before they shatter, finish drying in a dry, airy place, and
    thresh by hand.
 7. **Cook legumes safely.** Soak dry beans, discard the water, then boil at a rolling boil for at
-   least 10 minutes before simmering until soft. Never slow-cook raw kidney beans without that
-   initial boil.
+   least 10 minutes before simmering until soft. For kidney beans, boil hard for at least 30
+   minutes before simmering. Never slow-cook raw kidney beans without that initial boil.
 8. **Store like a warehouse.** Keep grain, flour, and dry beans cool, dry, dark, and protected from
    rodents and insects. Use airtight bins or sealed bags. Freeze dry beans 2-3 days after drying to
    kill weevils, then store airtight. Eat oldest stock first and check monthly.
@@ -95,10 +95,11 @@ and the people near you. Start with the danger signs, then follow the actions in
 ## Limits
 
 Staple yields depend on climate, soil, water, and local varieties. These crops need land, saved
-seed, tools, and a full season. Ask local extension workers for adapted varieties and storage
-methods. Moldy grain and cassava poisoning are serious.
+seed, tools, and a full season. Ask local extension workers if one is already nearby for adapted varieties
+and storage methods. Moldy grain and cassava poisoning are serious.
 
-When in doubt, discard suspect food and get medical care.
+When in doubt, discard suspect food. If someone has signs of serious illness, get skilled help
+if one is already nearby and do not wait.
 
 ## See also
 

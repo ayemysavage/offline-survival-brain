@@ -1,7 +1,7 @@
 ---
 title: Emergency Shelter and Exposure Protection
 category: 03-shelter-fire-cold
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: high
 sources:
   - "TC 21-3, Survival (Sep 2025)"
@@ -30,8 +30,8 @@ and the people near you. Start with the danger signs, then follow the actions in
 1. **Pick a safe site.** High ground above flooding, away from dead limbs, loose rock, and avalanche
    paths. Stay out of dry stream beds. Get inland and uphill from a tsunami warning.
 2. **Use a building first.** For storms, go to an interior room with no windows. For floods, go to a
-   higher floor or an official shelter. For an earthquake, drop, cover, and hold on, then inspect
-   before staying.
+   higher floor or a safe shelter you can reach on your own. Do not wait for an official shelter.
+   For an earthquake, drop, cover, and hold on, then inspect before staying.
 3. **Make a windbreak and roof.** A tarp tied between two strong anchors with a steep slope sheds
    rain. Overlap edges and stake them down. Use rocks only where they cannot fall.
 4. **Build a debris shelter if needed.** Make a low A-frame with a ridge pole, ribs, and a thick

@@ -1,7 +1,7 @@
 ---
 title: Food Safety and Emergency Food Supply
 category: 04-food-foraging
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: high
 sources:
   - "USDA FSIS, Food Safety During a Power Outage"
@@ -73,7 +73,7 @@ and the people near you. Start with the danger signs, then follow the actions in
 - **Special diets continue in emergencies.** Keep shelf-stable food for allergies, diabetes, kidney
   disease, and older adults.
 - **Powdered formula is not sterile.** Use safe water and ask a health worker how to prepare it for
-  a baby at highest risk.
+  a baby at highest risk if one is already nearby.
 
 ## Limits
 

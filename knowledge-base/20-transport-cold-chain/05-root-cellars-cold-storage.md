@@ -1,7 +1,7 @@
 ---
 title: "Root Cellars, Ice Houses, and Cold Storage"
 category: 20-transport-cold-chain
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "USDA, Food Safety and Inspection Service, Food Safety During Power Outages (current)"
@@ -16,7 +16,7 @@ sources:
 
 - Frozen or moldy food, or food with a bad smell, slime, or gas.
 - Milk, meat, fish, or cooked food kept above 4 C (40 F) for more than
-  2 hours.
+  2 hours, or above 32 C (90 F) for more than 1 hour.
 - A cellar with a strong musty smell, black mold, or no air movement.
 - Gas, smoke, or dampness inside a cold room or ice house.
 - Ice houses or old wells with weak roofs, deep water, or thin ice.
@@ -66,7 +66,8 @@ storage slows decay; it does not make unsafe food safe.
 9. **Handle outages safely.** Keep the fridge and freezer doors closed. A full fridge keeps food
    cold for about 4 hours. A full freezer keeps food frozen for about 24 to 48 hours if the door
    stays shut. Pack frozen water bottles or snow in the freezer to add cold. If meat, dairy, fish,
-   or cooked food stays above 4 C (40 F) for more than 2 hours, throw it away. If you are unsure,
+   or cooked food stays above 4 C (40 F) for more than 2 hours, or above 32 C (90 F) for more than
+   1 hour, throw it away. If you are unsure,
    throw it away.
 10. **Use cold storage for medicine too.** Many medicines need cool, dry storage, not a freezer.
     Insulin needs steady cool storage and must not freeze. Keep medicines sealed with a dry packet

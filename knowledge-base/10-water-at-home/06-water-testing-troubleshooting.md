@@ -1,7 +1,7 @@
 ---
 title: "Water Testing and Troubleshooting"
 category: 10-water-at-home
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "WHO, Guidelines for Drinking-water Quality (4th ed., 2022)"
@@ -53,8 +53,8 @@ and the people near you. Start with the danger signs, then follow the actions in
    not remove nitrate, arsenic, fluoride, lead, salt, or fuel. Reverse osmosis, distillation, ion
    exchange, or a new source may be needed. Get advice before buying a unit.
 8. **Record and retest.** Keep a log of results, dates, repairs, and treatments. Retest after any
-   fix. Share problem results with neighbors and the local health office if others use the same
-   source.
+   fix. Share problem results with neighbors, and with any local health worker if one is already
+   nearby, when others use the same source.
 
 ## Do not
 
@@ -68,8 +68,8 @@ and the people near you. Start with the danger signs, then follow the actions in
   source.
 - Do not assume one filter removes everything. Check what it is certified to remove and change
   cartridges on time.
-- Do not ignore repeated stomach illness in a household or village. Get medical and public health
-  help.
+- Do not ignore repeated stomach illness in a household or village. Get skilled medical help if
+  one is already nearby, and treat the water while you look for the cause.
 
 ## Lesser-known
 
@@ -87,9 +87,12 @@ and the people near you. Start with the danger signs, then follow the actions in
 ## Limits
 
 Field tests cannot find every chemical. Lab methods and safe levels vary
-by country. If contamination is suspected, use
-bottled or delivered water and follow official notices. This guide does
-not replace a health department, lab, or water engineer.
+by country.
+
+If contamination is suspected, stop drinking that water. Use another source
+you can confirm is clean, such as bottled water, and follow any official
+notice you can hear or read. This guide does not replace a health department,
+lab, or water engineer. Assume no outside service is coming.
 
 ## See also
 

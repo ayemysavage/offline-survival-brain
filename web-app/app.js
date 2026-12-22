@@ -251,7 +251,7 @@ const START_STAGES = [
   }
 ];
 
-const APP_VERSION = "offline-survival-v15";
+const APP_VERSION = "offline-survival-v16";
 const PERSONAL_STORAGE_KEY = "osb.personal.v1";
 const SETTINGS_STORAGE_KEY = "osb.settings.v1";
 const DEFAULT_SETTINGS = {

@@ -8,7 +8,7 @@
   "chunk_count": 57,
   "file": "categories/22-family-mind.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 8,
  "chunk_count": 57,
  "manuals": [
@@ -42,11 +42,11 @@
    "title": "Reproductive Health, Family Planning, and STIs",
    "category": "22-family-mind",
    "category_name": "Family and Mind",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/22-family-mind/02-reproductive-health-contraception-sti.md",
    "warnings": [
-    "Heavy vaginal bleeding: soaking a pad every hour for 2 hours or more, or passing large clots.",
+    "Heavy vaginal bleeding: soaking 2 pads an hour for 2 hours or more, or passing large clots.",
     "Fever with lower belly pain, bad-smelling discharge, or pain during sex.",
     "Severe one-sided belly pain, dizziness, or fainting. This can be a pregnancy outside the womb.",
     "A painful, swollen testicle, or discharge with pain when urinating.",
@@ -165,13 +165,13 @@
    "title": "Dementia Care and Low-Tech Communication Boards",
    "category": "22-family-mind",
    "category_name": "Family and Mind",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/22-family-mind/07-dementia-communication-boards.md",
    "warnings": [
     "Sudden new confusion, sleepiness, shaking, or a change in behavior over hours or a day. This may be delirium from infection, dehydration, a head injury, or a new medicine. Treat it as an emergency.",
     "Trouble swallowing, choking, a wet gurgly voice, or coughing with every sip. Stop thin drinks and get skilled help if one is near.",
-    "Not drinking, not eating, or no urine for a day. The person can dry out fast.",
+    "Not drinking, not eating, or no urine for 6 hours or more. The person can dry out fast.",
     "A fall with a head strike, a new weak side, face droop, or trouble speaking. These are stroke or injury signs.",
     "The person is missing or has walked toward a road, water, a stove, or steep ground. Start the search plan at once.",
     "The caregiver is exhausted, afraid they will hurt the person, or has thoughts of self-harm. That is a danger sign too."
@@ -350,7 +350,7 @@
    "category": "22-family-mind",
    "category_name": "Family and Mind",
    "section": "Danger signs + 2 more",
-   "text": "## Danger signs\n\n- Heavy vaginal bleeding: soaking a pad every hour for 2 hours or more,\n  or passing large clots.\n\n- Fever with lower belly pain, bad-smelling discharge, or pain during\n  sex.\n\n- Severe one-sided belly pain, dizziness, or fainting. This can be a\n  pregnancy outside the womb.\n\n- A painful, swollen testicle, or discharge with pain when urinating.\n\n- A sore that does not heal, or a rash on the palms and soles.\n\n- In pregnancy: bleeding, severe headache, blurred vision, fever, or seizure. Use the pregnancy and\n  birth guide too.\n\n## If no help is coming\n\nAssume no clinic, pharmacy, or nurse is on the way. Condoms, clean\nwater, clean cloths, and shared written information protect health\nwithout outside supply. Treat infections with the care you can give,\nand keep partners and families talking honestly.\n\n## Do this now\n\n1. **Plan your family on purpose.** Decide if and when you want children. Talk with your partner\n   about consent, money, food, and housing. No one should be pressured.",
+   "text": "## Danger signs\n\n- Heavy vaginal bleeding: soaking 2 pads an hour for 2 hours or more,\n  or passing large clots.\n\n- Fever with lower belly pain, bad-smelling discharge, or pain during\n  sex.\n\n- Severe one-sided belly pain, dizziness, or fainting. This can be a\n  pregnancy outside the womb.\n\n- A painful, swollen testicle, or discharge with pain when urinating.\n\n- A sore that does not heal, or a rash on the palms and soles.\n\n- In pregnancy: bleeding, severe headache, blurred vision, fever, or seizure. Use the pregnancy and\n  birth guide too.\n\n## If no help is coming\n\nAssume no clinic, pharmacy, or nurse is on the way. Condoms, clean\nwater, clean cloths, and shared written information protect health\nwithout outside supply. Treat infections with the care you can give,\nand keep partners and families talking honestly.\n\n## Do this now\n\n1. **Plan your family on purpose.** Decide if and when you want children. Talk with your partner\n   about consent, money, food, and housing. No one should be pressured.",
    "keywords": [
     "pain",
     "pregnancy",
@@ -364,7 +364,7 @@
     "health"
    ],
    "id": "22-family-mind-02-reproductive-health-contraception-sti-c01",
-   "chars": 1011
+   "chars": 1009
   },
   {
    "manual_id": "22-family-mind/02-reproductive-health-contraception-sti",
@@ -1010,21 +1010,21 @@
    "category": "22-family-mind",
    "category_name": "Family and Mind",
    "section": "Danger signs",
-   "text": "## Danger signs\n\n- Sudden new confusion, sleepiness, shaking, or a change in behavior over hours or a day. This may\n  be delirium from infection, dehydration, a head injury, or a new medicine. Treat it as an\n  emergency.\n\n- Trouble swallowing, choking, a wet gurgly voice, or coughing with every sip. Stop thin drinks and\n  get skilled help if one is near.\n\n- Not drinking, not eating, or no urine for a day. The person can dry out\n  fast.\n\n- A fall with a head strike, a new weak side, face droop, or trouble speaking. These are stroke or\n  injury signs.\n\n- The person is missing or has walked toward a road, water, a stove, or steep ground. Start the\n  search plan at once.\n\n- The caregiver is exhausted, afraid they will hurt the person, or has thoughts of self-harm. That\n  is a danger sign too.",
+   "text": "## Danger signs\n\n- Sudden new confusion, sleepiness, shaking, or a change in behavior over hours or a day. This may\n  be delirium from infection, dehydration, a head injury, or a new medicine. Treat it as an\n  emergency.\n\n- Trouble swallowing, choking, a wet gurgly voice, or coughing with every sip. Stop thin drinks and\n  get skilled help if one is near.\n\n- Not drinking, not eating, or no urine for 6 hours or more. The person can dry out\n  fast.\n\n- A fall with a head strike, a new weak side, face droop, or trouble speaking. These are stroke or\n  injury signs.\n\n- The person is missing or has walked toward a road, water, a stove, or steep ground. Start the\n  search plan at once.\n\n- The caregiver is exhausted, afraid they will hurt the person, or has thoughts of self-harm. That\n  is a danger sign too.",
    "keywords": [
     "danger",
     "person",
     "signs",
     "head",
+    "hours",
     "injury",
     "trouble",
     "afraid",
     "behavior",
-    "boards",
-    "care"
+    "boards"
    ],
    "id": "22-family-mind-07-dementia-communication-boards-c01",
-   "chars": 799
+   "chars": 809
   },
   {
    "manual_id": "22-family-mind/07-dementia-communication-boards",

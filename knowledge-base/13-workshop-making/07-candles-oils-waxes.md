@@ -1,7 +1,7 @@
 ---
 title: "Candles, Oils, and Waxes"
 category: 13-workshop-making
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "U.S. Consumer Product Safety Commission, Candle Safety Guidance"
@@ -82,8 +82,9 @@ and the people near you. Start with the danger signs, then follow the actions in
 ## Limits
 
 Open flames are a major fire risk in tents, vehicles, and crowded shelters. Battery lights are
-safer. This guide does not cover kerosene heaters, gas lamps, or fuel production. Cool burns with
-running water and get medical care for deep or large burns.
+safer. This guide does not cover kerosene heaters, gas lamps, or fuel production. Cool burns with cool
+running water for 20 minutes. For deep or large burns, get skilled help if one is already nearby
+and do not wait.
 
 Local fire rules override this guide.
 

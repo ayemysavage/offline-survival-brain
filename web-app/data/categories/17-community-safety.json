@@ -8,7 +8,7 @@
   "chunk_count": 48,
   "file": "categories/17-community-safety.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 8,
  "chunk_count": 48,
  "manuals": [
@@ -67,7 +67,7 @@
    "title": "Fair Rules, Meetings, and Records",
    "category": "17-community-safety",
    "category_name": "Community Rules and Safety",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/17-community-safety/03-fair-rules-meetings-records.md",
    "warnings": [
@@ -167,7 +167,7 @@
    "title": "Leadership Limits and Corruption",
    "category": "17-community-safety",
    "category_name": "Community Rules and Safety",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/17-community-safety/07-leadership-limits-corruption.md",
    "warnings": [
@@ -572,21 +572,21 @@
    "category": "17-community-safety",
    "category_name": "Community Rules and Safety",
    "section": "Lesser-known + 2 more",
-   "text": "- **A decision log** with dates and reasons helps new members and stops\n  repeated arguments.\n\n- **In-kind gifts count.** Record donated food, fuel, tools, and labor,\n  not only cash.\n\n- **Access matters.** Childcare, a quiet room, and meetings at different times bring more voices\n  into the room.\n\n## Limits\n\nThis guide is for small groups, shelters, and neighborhoods. Formal\norganizations, cooperatives, and charities may need legal advice and\nlocal registration rules. No charter can override local law or human\nrights. Violence, abuse, and serious crime go to trained authorities.\n\n## See also\n\n- [Leadership Limits and Corruption](../17-community-safety/07-leadership-limits-corruption.md) —\n  Community Rules and Safety\n\n- [Group Roles, Decisions, and Fair Rationing](../07-people-community/02-group-roles-decisions.md) —\n  People and Community\n\n- [Community Treasury, Fees, and Public Money](../23-governance-finance/02-community-treasury-public-money.md)\n  — Governance and Finance",
+   "text": "- **A decision log** with dates and reasons helps new members and stops\n  repeated arguments.\n\n- **In-kind gifts count.** Record donated food, fuel, tools, and labor,\n  not only cash.\n\n- **Access matters.** Childcare, a quiet room, and meetings at different times bring more voices\n  into the room.\n\n## Limits\n\nThis guide is for small groups, shelters, and neighborhoods. Formal\norganizations, cooperatives, and charities may need legal advice and\nlocal registration rules. No charter can override local law or human\nrights. Violence, abuse, and serious crime need trained protection and\nmedical care. Assume no outside authority is coming, so the group must plan\nto protect people and keep records for later review.\n\n## See also\n\n- [Leadership Limits and Corruption](../17-community-safety/07-leadership-limits-corruption.md) —\n  Community Rules and Safety\n\n- [Group Roles, Decisions, and Fair Rationing](../07-people-community/02-group-roles-decisions.md) —\n  People and Community",
    "keywords": [
-    "community",
     "rules",
+    "community",
     "fair",
+    "group",
     "limits",
     "local",
     "meetings",
-    "room",
-    "abuse",
-    "access",
-    "advice"
+    "people",
+    "records",
+    "room"
    ],
    "id": "17-community-safety-03-fair-rules-meetings-records-c05",
-   "chars": 991
+   "chars": 982
   },
   {
    "manual_id": "17-community-safety/03-fair-rules-meetings-records",
@@ -594,21 +594,21 @@
    "category": "17-community-safety",
    "category_name": "Community Rules and Safety",
    "section": "See also",
-   "text": "- [Inclusion, Newcomers, and Differences](../17-community-safety/06-inclusion-newcomers-differences.md)\n  — Community Rules and Safety",
+   "text": "- [Community Treasury, Fees, and Public Money](../23-governance-finance/02-community-treasury-public-money.md)\n  — Governance and Finance\n\n- [Inclusion, Newcomers, and Differences](../17-community-safety/06-inclusion-newcomers-differences.md)\n  — Community Rules and Safety",
    "keywords": [
-    "rules",
     "community",
+    "rules",
     "community-safety",
+    "community-treasury-public-money",
     "differences",
     "fair",
-    "inclusion",
-    "inclusion-newcomers-differences",
-    "meetings",
-    "newcomers",
-    "records"
+    "fees",
+    "finance",
+    "governance",
+    "governance-finance"
    ],
    "id": "17-community-safety-03-fair-rules-meetings-records-c06",
-   "chars": 134
+   "chars": 273
   },
   {
    "manual_id": "17-community-safety/04-safeguarding-abuse-exploitation",
@@ -1078,21 +1078,21 @@
    "category": "17-community-safety",
    "category_name": "Community Rules and Safety",
    "section": "Lesser-known + 2 more",
-   "text": "- **Multiple messengers stop rumors.** Share the main decisions on a notice board, in meetings, and\n  through block contacts.\n\n- **Use a \"two-key\" cash box.** Cash needs two signatures to enter or leave. Keep the box visible\n  and count it in public once a week.\n\n- **Plan succession early.** A group that can replace a leader calmly is\n  stronger in a crisis.\n\n- **Recall and term limits are normal tools.** They make it easier for good people to serve without\n  being trapped.\n\n## Limits\n\nFormal charities, cooperatives, and local governments have their own laws and rules. Get local legal\nadvice when you can. Do not use violence to remove a leader. If a leader commits a crime, protect\npeople, record facts, and report to authorities.\n\nThis guide cannot replace a court or formal oversight body.\n\n## See also\n\n- [Fair Rules, Meetings, and Records](../17-community-safety/03-fair-rules-meetings-records.md) —\n  Community Rules and Safety",
+   "text": "- **Multiple messengers stop rumors.** Share the main decisions on a notice board, in meetings, and\n  through block contacts.\n\n- **Use a \"two-key\" cash box.** Cash needs two signatures to enter or leave. Keep the box visible\n  and count it in public once a week.\n\n- **Plan succession early.** A group that can replace a leader calmly is\n  stronger in a crisis.\n\n- **Recall and term limits are normal tools.** They make it easier for good people to serve without\n  being trapped.\n\n## Limits\n\nFormal charities, cooperatives, and local governments have their own laws and rules. Get local legal\nadvice when you can. Do not use violence to remove a leader. If a leader commits a crime, protect\npeople, record facts, and use the group's fair rules and recall process.\nAssume no outside authority is coming; keep records for later review.\n\nThis guide cannot replace a court or formal oversight body.\n\n## See also\n\n- [Fair Rules, Meetings, and Records](../17-community-safety/03-fair-rules-meetings-records.md) —\n  Community Rules and Safety",
    "keywords": [
+    "rules",
     "leader",
     "limits",
-    "rules",
     "cash",
+    "fair",
     "formal",
     "local",
     "meetings",
     "people",
-    "replace",
-    "advice"
+    "recall"
    ],
    "id": "17-community-safety-07-leadership-limits-corruption-c05",
-   "chars": 940
+   "chars": 1034
   },
   {
    "manual_id": "17-community-safety/07-leadership-limits-corruption",

@@ -1,7 +1,7 @@
 ---
 title: "Winter Storms and Cold-Weather Travel"
 category: 14-weather-navigation
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "NOAA National Weather Service, Winter Weather Safety"
@@ -89,7 +89,8 @@ Winter travel and avalanche terrain need training and proper gear.
 This guide does not replace a winter travel or avalanche course. For
 severe hypothermia, confusion, stiff limbs, or frostbite with blisters,
 treat them as life-threatening and act at once. Follow local road closures
-and evacuation orders.
+and evacuation orders if you hear them; do not wait for an order before you
+leave.
 
 ## See also
 

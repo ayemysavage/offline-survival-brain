@@ -1,7 +1,7 @@
 ---
 title: "Local History, Writing, and Arts"
 category: 16-learning-culture
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "Library of Congress, personal archiving and preservation guidance"
@@ -96,7 +96,7 @@ and the people near you. Start with the danger signs, then follow the actions in
 ## Limits
 
 This is a basic community history and arts method, not professional
-archival or trauma care. Ask a librarian, archivist, or health worker
+archival or trauma care. Ask a librarian, archivist, or health worker if one is already nearby
 for help with valuable records, severe distress, or legal questions.
 Local heritage and copyright laws apply. Do not share other people's
 stories without their permission.

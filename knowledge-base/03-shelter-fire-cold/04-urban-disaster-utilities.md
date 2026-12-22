@@ -1,7 +1,7 @@
 ---
 title: Urban Disasters and Utilities
 category: 03-shelter-fire-cold
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: high
 sources:
   - "FEMA Ready.gov, Power Outages, Earthquakes, Floods"
@@ -31,7 +31,7 @@ and the people near you. Start with the danger signs, then follow the actions in
    charged. Check on neighbors who need help.
 2. **Food safety:** a closed fridge keeps food cold about 4 hours. A full freezer holds about 48
    hours; half-full about 24 hours. Discard meat, dairy, eggs, and leftovers left above 4 C (40 F)
-   for more than 2 hours.
+   for more than 2 hours, or above 32 C (90 F) for more than 1 hour.
 3. **Gas leak:** leave the building right away. Do not flip switches, use a phone, or open the
    garage door from inside. Stay outside, keep others away, and do not re-enter until the building
    is made safe.
@@ -74,10 +74,11 @@ and the people near you. Start with the danger signs, then follow the actions in
 
 ## Limits
 
-Follow evacuation orders and official utility notices. This guide does
-not cover structural inspection, gas repair, or electrical work. Those
-jobs need trained professionals. Assume no utility crew is coming; keep
-people away from unsafe buildings and lines.
+If you hear an evacuation order or official utility notice, follow it. Do not
+wait for one before you act on danger you can see or smell. This guide does
+not cover structural inspection, gas repair, or electrical work. Those jobs
+need trained professionals. Assume no utility crew is coming; keep people away
+from unsafe buildings and lines.
 
 ## See also
 

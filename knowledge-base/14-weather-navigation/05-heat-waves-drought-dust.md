@@ -1,7 +1,7 @@
 ---
 title: "Heat Waves, Drought, and Dust Storms"
 category: 14-weather-navigation
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "NOAA National Weather Service, Heat Safety and Dust Storm Safety"
@@ -14,8 +14,8 @@ sources:
 
 ## Danger signs
 
-- Hot skin, confusion, fainting, seizure, or coma in hot weather. This is heat stroke and needs
-  emergency care at once.
+- Hot skin, confusion, fainting, seizure, or coma in hot weather. This is heat stroke. Start
+  cooling at once; do not wait for outside help.
 - Heavy sweating, weakness, headache, nausea, dizziness, or muscle cramps
   in the heat.
 - Dark urine, no urine, dry mouth, fast pulse, or confusion from
@@ -74,8 +74,8 @@ and the people near you. Start with the danger signs, then follow the actions in
 - **Heat stroke is a race against time.** Cool the person at once, without waiting for help. Every
   minute of high body temperature increases the danger.
 - **Some medicines and health conditions raise heat risk.** People with heart, kidney, or mental
-  health conditions and those taking some prescription drugs need extra care. Ask a clinician or
-  pharmacist.
+  health conditions and those taking some prescription drugs need extra care. Ask a clinician or pharmacist
+  if one is already nearby.
 - **Drought concentrates contaminants.** Shallow wells and slow rivers can become more polluted.
   Boil, filter, or test drinking water.
 - **Dust can carry germs and irritants.** After a dust storm, clean surfaces with damp cloths and

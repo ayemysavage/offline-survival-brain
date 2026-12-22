@@ -1,7 +1,7 @@
 ---
 title: Satellite SOS and Offline Apps
 category: 05-radio-solar-repair
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: high
 sources:
   - "Apple Support, Emergency SOS via satellite"
@@ -32,13 +32,13 @@ and the people near you. Start with the danger signs, then follow the actions in
    use. Download your state or country now. Keep a paper map as backup.
 2. **Test airplane mode.** Turn on airplane mode and check that the map, GPS location, and saved
    guides open. GPS works without cellular, but the map must be stored on the phone.
-3. **Learn your satellite SOS.** iPhone 14 and later support Emergency SOS via satellite in some
-   regions. Pixel 9 and later support Satellite SOS in supported regions. Availability depends on
-   model, country, carrier, and software. Use the phone's demo mode if offered.
-4. **Do not depend on satellite SOS.** Outside help may never come and no call may get through. If
-   your phone can try it, use it only as a last-resort signal: go outdoors with a clear sky view,
-   open the SOS screen, follow the prompts, keep still, and keep the phone on. Do not wait for a
-   reply; keep working on shelter, water, and local signals.
+3. **Know the limits of satellite SOS.** iPhone 14 and later support Emergency SOS via satellite
+   in some regions. Pixel 9 and later support Satellite SOS in supported regions. Availability
+   depends on model, country, carrier, and software. Use the phone's demo mode if offered so you
+   understand it without sending a false alarm.
+4. **Do not depend on satellite SOS.** Outside help may never come and no call may get through.
+   Do not count on a satellite message to bring rescue. Put your effort into shelter, water, and
+   signals that people nearby can see or hear.
 5. **Save an offline library.** Use Kiwix to store Wikipedia, WikiMed, or other ZIM files on the
    phone or SD card. Add this repo, your saved notes, and important PDFs.
 6. **Protect your accounts offline.** Save two-factor backup codes on paper or an encrypted offline
@@ -75,10 +75,10 @@ and the people near you. Start with the danger signs, then follow the actions in
 
 ## Limits
 
-Satellite SOS is not a guarantee, and no outside help may be coming. If
-no signal is available, use a radio, a personal locator beacon if you
-have one, or physical signals. Build shelter, find water, and signal
-locally while you wait.
+Satellite SOS is not a guarantee, and no outside help is coming. If no
+signal is available, use a radio or physical signals. Build shelter, find
+water, and signal locally to people who can reach you. Do not wait for
+rescue.
 
 ## See also
 

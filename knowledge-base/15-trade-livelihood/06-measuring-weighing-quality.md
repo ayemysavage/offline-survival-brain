@@ -1,7 +1,7 @@
 ---
 title: "Measuring, Weighing, and Quality"
 category: 15-trade-livelihood
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "NIST, Handbook 44 and Weights and Measures Program guidance"
@@ -69,7 +69,7 @@ and the people near you. Start with the danger signs, then follow the actions in
   adulteration and can be dangerous.
 - Do not copy another maker's label or use false weights or grades.
 - Do not use kitchen spoons to measure medicine. Use only the device that comes with the medicine,
-  and ask a pharmacist or clinician.
+  and ask a pharmacist or clinician if one is already nearby.
 - Do not mix a new batch into an old batch without labeling the mix.
 
 ## Lesser-known
@@ -96,8 +96,9 @@ and the people near you. Start with the danger signs, then follow the actions in
 
 This guide covers practical measuring and basic quality control, not legal-for-trade verification or
 laboratory testing. Many places regulate scales used for commerce. Ask the local
-weights-and-measures office if you sell by weight. For food safety, follow local rules and ask an
-extension or health worker when a batch is unsafe.
+weights-and-measures office if one is already nearby when you sell by weight. For food safety,
+follow local rules and ask an extension or health worker if one is already nearby when a batch is
+unsafe.
 
 Never use home measures for medicine doses.
 

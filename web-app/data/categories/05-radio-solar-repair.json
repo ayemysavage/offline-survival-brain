@@ -8,7 +8,7 @@
   "chunk_count": 18,
   "file": "categories/05-radio-solar-repair.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 4,
  "chunk_count": 18,
  "manuals": [
@@ -39,7 +39,7 @@
    "title": "Satellite SOS and Offline Apps",
    "category": "05-radio-solar-repair",
    "category_name": "Radio, Solar, and Repair",
-   "updated": "2026-12-16",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/05-radio-solar-repair/02-satellite-offline-apps.md",
    "warnings": [
@@ -242,21 +242,21 @@
    "category": "05-radio-solar-repair",
    "category_name": "Radio, Solar, and Repair",
    "section": "Do this now",
-   "text": "3. **Learn your satellite SOS.** iPhone 14 and later support Emergency SOS via satellite in some\n   regions. Pixel 9 and later support Satellite SOS in supported regions. Availability depends on\n   model, country, carrier, and software. Use the phone's demo mode if offered.\n\n4. **Do not depend on satellite SOS.** Outside help may never come and no call may get through. If\n   your phone can try it, use it only as a last-resort signal: go outdoors with a clear sky view,\n   open the SOS screen, follow the prompts, keep still, and keep the phone on. Do not wait for a\n   reply; keep working on shelter, water, and local signals.\n\n5. **Save an offline library.** Use Kiwix to store Wikipedia, WikiMed, or other ZIM files on the\n   phone or SD card. Add this repo, your saved notes, and important PDFs.\n\n6. **Protect your accounts offline.** Save two-factor backup codes on paper or an encrypted offline\n   USB drive. SMS codes fail without cellular service.",
+   "text": "3. **Know the limits of satellite SOS.** iPhone 14 and later support Emergency SOS via satellite\n   in some regions. Pixel 9 and later support Satellite SOS in supported regions. Availability\n   depends on model, country, carrier, and software. Use the phone's demo mode if offered so you\n   understand it without sending a false alarm.\n\n4. **Do not depend on satellite SOS.** Outside help may never come and no call may get through.\n   Do not count on a satellite message to bring rescue. Put your effort into shelter, water, and\n   signals that people nearby can see or hear.\n\n5. **Save an offline library.** Use Kiwix to store Wikipedia, WikiMed, or other ZIM files on the\n   phone or SD card. Add this repo, your saved notes, and important PDFs.\n\n6. **Protect your accounts offline.** Save two-factor backup codes on paper or an encrypted offline\n   USB drive. SMS codes fail without cellular service.",
    "keywords": [
     "satellite",
     "offline",
-    "phone",
     "codes",
     "later",
     "regions",
     "save",
     "support",
     "accounts",
+    "alarm",
     "apps"
    ],
    "id": "05-radio-solar-repair-02-satellite-offline-apps-c02",
-   "chars": 958
+   "chars": 905
   },
   {
    "manual_id": "05-radio-solar-repair/02-satellite-offline-apps",
@@ -286,7 +286,7 @@
    "category": "05-radio-solar-repair",
    "category_name": "Radio, Solar, and Repair",
    "section": "Lesser-known + 2 more",
-   "text": "- **Kiwix files are large.** Choose the compact Wikipedia or medical ZIM files that fit your\n  storage.\n\n- **A phone's GPS can mislead indoors.** Step outside and check your\n  position against landmarks.\n\n- **Alerts are only a warning.** Keep a radio and rely on local signs and neighbors too. Do not wait\n  for an alert to act.\n\n## Limits\n\nSatellite SOS is not a guarantee, and no outside help may be coming. If\nno signal is available, use a radio, a personal locator beacon if you\nhave one, or physical signals. Build shelter, find water, and signal\nlocally while you wait.\n\n## See also\n\n- [Radio, Phone, and Mesh Communications](../05-radio-solar-repair/01-radio-mesh-comms.md) — Radio,\n  Solar, and Repair\n\n- [Neighborhood Emergency Plans](../17-community-safety/01-neighborhood-emergency-plan.md) —\n  Community Rules and Safety\n\n- [Community Library and Knowledge Backup](../16-learning-culture/03-community-library-knowledge-backup.md)\n  — Learning and Culture",
+   "text": "- **Kiwix files are large.** Choose the compact Wikipedia or medical ZIM files that fit your\n  storage.\n\n- **A phone's GPS can mislead indoors.** Step outside and check your\n  position against landmarks.\n\n- **Alerts are only a warning.** Keep a radio and rely on local signs and neighbors too. Do not wait\n  for an alert to act.\n\n## Limits\n\nSatellite SOS is not a guarantee, and no outside help is coming. If no\nsignal is available, use a radio or physical signals. Build shelter, find\nwater, and signal locally to people who can reach you. Do not wait for\nrescue.\n\n## See also\n\n- [Radio, Phone, and Mesh Communications](../05-radio-solar-repair/01-radio-mesh-comms.md) — Radio,\n  Solar, and Repair\n\n- [Neighborhood Emergency Plans](../17-community-safety/01-neighborhood-emergency-plan.md) —\n  Community Rules and Safety\n\n- [Community Library and Knowledge Backup](../16-learning-culture/03-community-library-knowledge-backup.md)\n  — Learning and Culture",
    "keywords": [
     "radio",
     "community",
@@ -300,7 +300,7 @@
     "alerts"
    ],
    "id": "05-radio-solar-repair-02-satellite-offline-apps-c04",
-   "chars": 966
+   "chars": 955
   },
   {
    "manual_id": "05-radio-solar-repair/02-satellite-offline-apps",

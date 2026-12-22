@@ -1,7 +1,7 @@
 # 19 — Disaster Response
 
 What to do when a specific disaster hits and no fire crew, rescue team,
-aid convoy, or emergency service is coming. These guides cover natural
+aid convoy, or other outside help is coming. These guides cover natural
 hazards, hazardous materials, community firefighting, search and rescue,
 pandemics, temporary shelters, and printable hazard sheets. They assume
 no outside help and focus on what neighbors can do safely with what they

@@ -5,19 +5,19 @@
   "name": "Water at Home and on the Land",
   "description": "Long-term water skills for households and small farms. These guides cover finding and protecting a source, catching rain, storing and moving water, reusing wash water safely, irrigating food crops, testing what you drink, and finding water in deserts, mountains, frozen ground, and floods. They summarize WHO, EPA, USDA,",
   "guide_count": 10,
-  "chunk_count": 63,
+  "chunk_count": 64,
   "file": "categories/10-water-at-home.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 10,
- "chunk_count": 63,
+ "chunk_count": 64,
  "manuals": [
   {
    "id": "10-water-at-home/01-wells-springs-handpumps",
    "title": "Wells, Springs, and Hand Pumps",
    "category": "10-water-at-home",
    "category_name": "Water at Home and on the Land",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/10-water-at-home/01-wells-springs-handpumps.md",
    "warnings": [
@@ -139,7 +139,7 @@
    "title": "Water Testing and Troubleshooting",
    "category": "10-water-at-home",
    "category_name": "Water at Home and on the Land",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/10-water-at-home/06-water-testing-troubleshooting.md",
    "warnings": [
@@ -154,7 +154,7 @@
     "U.S. EPA, Drinking Water from Household Wells (2002)",
     "U.S. EPA, Emergency Disinfection of Drinking Water (2017)"
    ],
-   "chunk_count": 5
+   "chunk_count": 6
   },
   {
    "id": "10-water-at-home/07-community-water-systems",
@@ -286,21 +286,21 @@
    "category": "10-water-at-home",
    "category_name": "Water at Home and on the Land",
    "section": "Do this now",
-   "text": "2. **Keep surface water out.** Build a raised, watertight apron around the well or spring box,\n   sloped away from the opening. Fix cracks, raise the casing 1 ft (0.3 m) above flood level, and\n   keep a tight, screened cap.\n\n3. **Never enter a well or pit.** Wells can hold low oxygen, methane, or hydrogen sulfide gas, and\n   they collapse without warning. Use a trained professional for digging, deepening, or any work\n   below ground.\n\n4. **Check for buried lines before you dig.** Assume no utility locator\nwill come and no call will reach one. Learn where pipes, cables, and tanks\nrun, keep a safe distance, and dig by hand with care. Buried lines can\nkill.\n\n5. **Develop a spring carefully.** Fence out livestock. Build a covered spring box with a watertight\n   floor and walls, a screened overflow, a clean-out drain, and a pipe to a tank. Divert runoff\n   uphill.",
+   "text": "2. **Keep surface water out.** Build a raised, watertight apron around the well or spring box,\n   sloped away from the opening. Fix cracks, raise the casing 1 ft (0.3 m) above flood level, and\n   keep a tight, screened cap.\n\n3. **Never enter a well or pit.** Wells can hold low oxygen, methane, or hydrogen sulfide gas, and\n   they collapse without warning. Use a trained professional if one is available for digging, deepening, or any work below ground;\n   never do this work alone.\n\n4. **Check for buried lines before you dig.** Assume no utility locator\nwill come and no call will reach one. Learn where pipes, cables, and tanks\nrun, keep a safe distance, and dig by hand with care. Buried lines can\nkill.\n\n5. **Develop a spring carefully.** Fence out livestock. Build a covered spring box with a watertight\n   floor and walls, a screened overflow, a clean-out drain, and a pipe to a tank. Divert runoff\n   uphill.",
    "keywords": [
     "spring",
     "build",
     "buried",
     "hand",
     "lines",
+    "never",
     "screened",
     "watertight",
     "well",
-    "wells",
-    "above"
+    "wells"
    ],
    "id": "10-water-at-home-01-wells-springs-handpumps-c02",
-   "chars": 871
+   "chars": 917
   },
   {
    "manual_id": "10-water-at-home/01-wells-springs-handpumps",
@@ -858,7 +858,7 @@
    "category": "10-water-at-home",
    "category_name": "Water at Home and on the Land",
    "section": "Do this now",
-   "text": "5. **Follow a boil-water notice.** Boil water for a rolling **1 minute**; boil **3 minutes above\n   6,500 ft (2,000 m)**. Or use bottled water. Do not use tap water for drinking, brushing teeth,\n   ice, or washing ready-to-eat food. After the notice ends, flush pipes and replace filters.\n\n6. **Find the source.** Compare raw source, tank, and tap water. Check the well cap, casing, septic\n   separation, animal pens, gutters, first-flush diverter, and tank lid. If only hot water smells,\n   the heater may be the cause.\n\n7. **Match the fix to the problem.** Boil, certified filters, or chlorine kill many germs. They do\n   not remove nitrate, arsenic, fluoride, lead, salt, or fuel. Reverse osmosis, distillation, ion\n   exchange, or a new source may be needed. Get advice before buying a unit.\n\n8. **Record and retest.** Keep a log of results, dates, repairs, and treatments. Retest after any\n   fix. Share problem results with neighbors and the local health office if others use the same\n   source.",
+   "text": "5. **Follow a boil-water notice.** Boil water for a rolling **1 minute**; boil **3 minutes above\n   6,500 ft (2,000 m)**. Or use bottled water. Do not use tap water for drinking, brushing teeth,\n   ice, or washing ready-to-eat food. After the notice ends, flush pipes and replace filters.\n\n6. **Find the source.** Compare raw source, tank, and tap water. Check the well cap, casing, septic\n   separation, animal pens, gutters, first-flush diverter, and tank lid. If only hot water smells,\n   the heater may be the cause.\n\n7. **Match the fix to the problem.** Boil, certified filters, or chlorine kill many germs. They do\n   not remove nitrate, arsenic, fluoride, lead, salt, or fuel. Reverse osmosis, distillation, ion\n   exchange, or a new source may be needed. Get advice before buying a unit.\n\n8. **Record and retest.** Keep a log of results, dates, repairs, and treatments. Retest after any\n   fix. Share problem results with neighbors, and with any local health worker if one is already\n   nearby, when others use the same source.",
    "keywords": [
     "water",
     "source",
@@ -872,7 +872,7 @@
     "above"
    ],
    "id": "10-water-at-home-06-water-testing-troubleshooting-c03",
-   "chars": 1001
+   "chars": 1035
   },
   {
    "manual_id": "10-water-at-home/06-water-testing-troubleshooting",
@@ -880,21 +880,21 @@
    "category": "10-water-at-home",
    "category_name": "Water at Home and on the Land",
    "section": "Do not + Lesser-known",
-   "text": "## Do not\n\n- Do not trust clear, good-tasting water. Lead, nitrate, arsenic, and germs can have no taste or\n  smell.\n\n- Do not use a home test strip as a final answer. Strips are quick checks\n  only; confirm with a lab.\n\n- Do not boil or bleach water to fix chemical pollution. Boiling concentrates nitrate, arsenic, and\n  salts.\n\n- Do not drink from a source with E. coli, sewage, fuel, or pesticide contamination. Find another\n  source.\n\n- Do not assume one filter removes everything. Check what it is certified to remove and change\n  cartridges on time.\n\n- Do not ignore repeated stomach illness in a household or village. Get medical and public health\n  help.\n\n## Lesser-known\n\n- **Chlorine smell is not proof of safety.** A strong smell can mean too much chlorine; no smell\n  does not mean zero germs.\n\n- **Test kits expire.** Store them as the label says and note the expiry\n  date.\n\n- **Boiling kills germs, not chemicals.** If water is high in nitrate or salt, do not boil it to\n  make it safe.",
+   "text": "## Do not\n\n- Do not trust clear, good-tasting water. Lead, nitrate, arsenic, and germs can have no taste or\n  smell.\n\n- Do not use a home test strip as a final answer. Strips are quick checks\n  only; confirm with a lab.\n\n- Do not boil or bleach water to fix chemical pollution. Boiling concentrates nitrate, arsenic, and\n  salts.\n\n- Do not drink from a source with E. coli, sewage, fuel, or pesticide contamination. Find another\n  source.\n\n- Do not assume one filter removes everything. Check what it is certified to remove and change\n  cartridges on time.\n\n- Do not ignore repeated stomach illness in a household or village. Get skilled medical help if\n  one is already nearby, and treat the water while you look for the cause.\n\n## Lesser-known\n\n- **Chlorine smell is not proof of safety.** A strong smell can mean too much chlorine; no smell\n  does not mean zero germs.\n\n- **Test kits expire.** Store them as the label says and note the expiry\n  date.",
    "keywords": [
     "smell",
     "water",
-    "germs",
-    "nitrate",
     "arsenic",
-    "boil",
-    "boiling",
     "chlorine",
+    "germs",
     "lesser-known",
-    "mean"
+    "mean",
+    "nitrate",
+    "source",
+    "test"
    ],
    "id": "10-water-at-home-06-water-testing-troubleshooting-c04",
-   "chars": 1002
+   "chars": 953
   },
   {
    "manual_id": "10-water-at-home/06-water-testing-troubleshooting",
@@ -902,21 +902,43 @@
    "category": "10-water-at-home",
    "category_name": "Water at Home and on the Land",
    "section": "Lesser-known + 2 more",
-   "text": "- **Old pipes or solder can add lead.** Test tap water, especially for\n  children and pregnant people.\n\n- **Hard water is usually not a health risk.** White scale means minerals. It can still damage\n  equipment and waste soap.\n\n## Limits\n\nField tests cannot find every chemical. Lab methods and safe levels vary\nby country. If contamination is suspected, use\nbottled or delivered water and follow official notices. This guide does\nnot replace a health department, lab, or water engineer.\n\n## See also\n\n- [Drinking Water Disinfection](../02-water-sanitation/01-water-disinfection.md) — Water and\n  Sanitation\n\n- [Wells, Springs, and Hand Pumps](../10-water-at-home/01-wells-springs-handpumps.md) — Water at\n  Home and on the Land\n\n- [Hard-Condition Water — Desert, High Mountain, Frozen Ground, and Flood Water](../10-water-at-home/10-hard-condition-water.md)\n  — Water at Home and on the Land\n\n- [Water Storage and Emergency Supply](../02-water-sanitation/02-water-storage-supply.md) — Water\n  and Sanitation",
+   "text": "- **Boiling kills germs, not chemicals.** If water is high in nitrate or salt, do not boil it to\n  make it safe.\n\n- **Old pipes or solder can add lead.** Test tap water, especially for\n  children and pregnant people.\n\n- **Hard water is usually not a health risk.** White scale means minerals. It can still damage\n  equipment and waste soap.\n\n## Limits\n\nField tests cannot find every chemical. Lab methods and safe levels vary\nby country.\n\nIf contamination is suspected, stop drinking that water. Use another source\nyou can confirm is clean, such as bottled water, and follow any official\nnotice you can hear or read. This guide does not replace a health department,\nlab, or water engineer. Assume no outside service is coming.\n\n## See also\n\n- [Drinking Water Disinfection](../02-water-sanitation/01-water-disinfection.md) — Water and\n  Sanitation\n\n- [Wells, Springs, and Hand Pumps](../10-water-at-home/01-wells-springs-handpumps.md) — Water at\n  Home and on the Land",
    "keywords": [
     "water",
+    "drinking",
     "health",
-    "home",
-    "land",
-    "sanitation",
-    "water-at-home",
-    "water-sanitation",
+    "safe",
+    "another",
+    "assume",
+    "boil",
+    "boiling",
     "bottled",
-    "cannot",
-    "chemical"
+    "cannot"
    ],
    "id": "10-water-at-home-06-water-testing-troubleshooting-c05",
-   "chars": 1008
+   "chars": 967
+  },
+  {
+   "manual_id": "10-water-at-home/06-water-testing-troubleshooting",
+   "manual_title": "Water Testing and Troubleshooting",
+   "category": "10-water-at-home",
+   "category_name": "Water at Home and on the Land",
+   "section": "See also",
+   "text": "- [Hard-Condition Water — Desert, High Mountain, Frozen Ground, and Flood Water](../10-water-at-home/10-hard-condition-water.md)\n  — Water at Home and on the Land\n\n- [Water Storage and Emergency Supply](../02-water-sanitation/02-water-storage-supply.md) — Water\n  and Sanitation",
+   "keywords": [
+    "water",
+    "desert",
+    "emergency",
+    "flood",
+    "frozen",
+    "ground",
+    "hard-condition",
+    "hard-condition-water",
+    "high",
+    "home"
+   ],
+   "id": "10-water-at-home-06-water-testing-troubleshooting-c06",
+   "chars": 278
   },
   {
    "manual_id": "10-water-at-home/07-community-water-systems",

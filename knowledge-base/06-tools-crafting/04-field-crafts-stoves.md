@@ -1,7 +1,7 @@
 ---
 title: Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth
 category: 06-tools-crafting
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: medium
 sources:
   - "TC 21-3, Survival (Sep 2025)"
@@ -31,7 +31,8 @@ and the people near you. Start with the danger signs, then follow the actions in
 1. **Rocket stove (outdoors only).** Build an L-shaped feed and chimney from brick or stone. Feed
    dry pencil-thin sticks into the bottom. Insulate around the chimney for better combustion. Put
    the pot on top. Use only dry wood. It burns hot and clean but still makes CO.
-2. **Haybox (thermal cooker).** Boil rice, beans, or stew for 5-10 minutes. Put the lidded pot in a
+2. **Haybox (thermal cooker).** Boil rice or stew for 5-10 minutes. For beans, first boil at a
+   rolling boil for at least 10 minutes, and 30 minutes for kidney beans. Put the lidded pot in a
    box or bag packed with blankets, straw, or foam. Leave it closed for the cooking time. The food
    must stay above 60 C (140 F). If it drops below that for more than 2 hours, discard it. Reheat
    fully before eating.

@@ -1,7 +1,7 @@
 ---
 title: Bleeding and Trauma — First Actions
 category: 01-medical-tccc
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: high
 sources:
   - "TCCC Guidelines for Medical Personnel (2026-05-01), JSOM"
@@ -45,7 +45,8 @@ and the people near you. Start with the danger signs, then follow the actions in
 7. **Amputated part:** wrap it in clean gauze, seal it in a plastic bag, and keep it cool. Never
    place it directly on ice and never in water. Bring the part with the patient.
 8. **Organs out of the abdomen:** do not push them back. Cover with a clean dressing kept damp with
-   clean water and a loose cover. Get surgery fast.
+   clean water and a loose cover. This needs surgery; get skilled help if one is within reach and
+   do not wait.
 
 ## Do not
 
@@ -63,8 +64,8 @@ and the people near you. Start with the danger signs, then follow the actions in
   It is given by trained providers under protocol. It is not a home remedy; do not guess a dose.
 - **Tourniquets hurt and that is expected.** A working tourniquet stops
   the pulse below it.
-- **Keep a written log:** injury time, tourniquet time, medicine allergies, and what was given. Hand
-  it to responding medics.
+- **Keep a written log:** injury time, tourniquet time, medicine allergies, and what was given. Keep
+  it with the person for any trained helper.
 - **Head-to-toe check:** look for hidden bleeding under clothing, at the
   back, and at the groin.
 - **Permissive hypotension:** in major bleeding, a lower blood pressure can be safer until surgery.

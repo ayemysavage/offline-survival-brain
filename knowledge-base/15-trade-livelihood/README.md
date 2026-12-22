@@ -25,6 +25,6 @@ legal, tax, or financial advice.
 - **Never use threats or debt bondage.** Essential tools, seed, land, and
   food must not be taken to collect a small debt.
 - **Keep chemicals away from food.** Mold toxins and pesticides can harm
-  or kill. When food is suspect, discard it or get expert advice.
+  or kill. When food is suspect, discard it; get expert advice if one is already nearby.
 - **Start small and grow from profit.** Test a batch, know your true cost,
   label your goods, and keep business money separate.

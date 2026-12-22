@@ -3,12 +3,12 @@
   "id": "19-disaster-response",
   "folder": "19-disaster-response",
   "name": "Disaster Response",
-  "description": "What to do when a specific disaster hits and no fire crew, rescue team, aid convoy, or emergency service is coming. These guides cover natural hazards, hazardous materials, community firefighting, search and rescue, pandemics, temporary shelters, and printable hazard sheets. They assume no outside help and focus on wha",
+  "description": "What to do when a specific disaster hits and no fire crew, rescue team, aid convoy, or other outside help is coming. These guides cover natural hazards, hazardous materials, community firefighting, search and rescue, pandemics, temporary shelters, and printable hazard sheets. They assume no outside help and focus on wh",
   "guide_count": 8,
   "chunk_count": 60,
   "file": "categories/19-disaster-response.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 8,
  "chunk_count": 60,
  "manuals": [
@@ -65,7 +65,7 @@
    "title": "Chemical Spills, Radiation, and Hazardous Materials",
    "category": "19-disaster-response",
    "category_name": "Disaster Response",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/19-disaster-response/03-chemical-radiation-hazmat.md",
    "warnings": [
@@ -521,7 +521,7 @@
    "category": "19-disaster-response",
    "category_name": "Disaster Response",
    "section": "Do this now",
-   "text": "## Do this now\n\n1. **Get away from the source first.** Move upwind and uphill if you can. Stay clear of low spots\n   where heavy gas gathers. Do not walk through liquid, mist, or powder.\n\n2. **If you are outdoors and a cloud or dust is coming, enter a building.** Go to an interior room\n   on an upper floor if gas is heavier than air, or as high as is safe. Close and lock windows and\n   doors. Shut off fans, air conditioners, vents, and a fireplace if you can do it quickly.\n\n3. **If you are already indoors, shelter in place.** Move to a room with few or no windows. Seal\n   gaps around doors and windows with plastic sheeting and duct tape, and seal vents if needed.\n   Bring water, food, medicine, a torch, and a radio into the room.\n\n4. **For a chemical on the skin or clothes: remove and wash.** Take off contaminated clothes and\n   shoes. Put them in a plastic bag and tie it shut. Wash skin with plenty of lukewarm water and\n   soap for at least 15 minutes. Flush eyes with clean water for at least 15 minutes. Do not scrub\n   hard.",
+   "text": "## Do this now\n\n1. **Get away from the source first.** Move upwind and uphill if you can. Stay clear of low spots\n   where heavy gas gathers. Do not walk through liquid, mist, or powder.\n\n2. **If you are outdoors and a cloud or dust is coming, enter a building.** Go to an interior room\n   on an upper floor if gas is heavier than air, or as high as is safe. Close and lock windows and\n   doors. Shut off fans, air conditioners, vents, and a fireplace if you can do it quickly.\n\n3. **If you are already indoors, shelter in place.** Move to a room with few or no windows. Seal\n   gaps around doors and windows with plastic sheeting and duct tape, and seal vents if needed.\n   Bring water, food, medicine, a torch, and a radio into the room.\n\n4. **For a chemical on the skin or clothes: remove and wash.** Take off contaminated clothes and\n   shoes. Put them in a plastic bag and tie it shut. Wash skin with plenty of lukewarm water and\n   soap for at least 20 minutes. Flush eyes with clean water for at least 20 minutes. Do not scrub\n   hard.",
    "keywords": [
     "room",
     "water",

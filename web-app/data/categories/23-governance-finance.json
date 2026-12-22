@@ -8,7 +8,7 @@
   "chunk_count": 49,
   "file": "categories/23-governance-finance.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 7,
  "chunk_count": 49,
  "manuals": [
@@ -116,7 +116,7 @@
    "title": "Vital Records and Public Health Administration",
    "category": "23-governance-finance",
    "category_name": "Governance and Finance",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/23-governance-finance/05-vital-records-public-health-admin.md",
    "warnings": [
@@ -832,7 +832,7 @@
    "category": "23-governance-finance",
    "category_name": "Governance and Finance",
    "section": "Lesser-known + 2 more",
-   "text": "- **Plan for disruptions.** If a keeper dies or moves, a backup keeper and written rules keep the\n  register safe.\n\n## Limits\n\nThis guide is for community-level records when civil registries and health offices are closed or far\naway. It does not replace legal birth certificates, official death certificates, or medical\ndiagnosis. Local law may require reports to authorities, and formal documents remain useful if\nservices return. Assume no outside help is coming.\n\nKeep fair, private, and honest records, and protect the vulnerable first.\n\n## See also\n\n- [Community Forms and Records — Fill-In Templates](../23-governance-finance/07-community-forms-templates.md)\n  — Governance and Finance\n\n- [Land, Property, and Inheritance Records](../23-governance-finance/01-land-property-inheritance-records.md)\n  — Governance and Finance\n\n- [Death, Grief, and Burial](../17-community-safety/08-death-grief-burial.md) — Community Rules and\n  Safety",
+   "text": "- **Plan for disruptions.** If a keeper dies or moves, a backup keeper and written rules keep the\n  register safe.\n\n## Limits\n\nThis guide is for community-level records when civil registries and health offices are closed or far\naway. It does not replace legal birth certificates, official death certificates, or medical\ndiagnosis. Local law may require reports or records, and formal documents remain useful if\nservices return. Assume no outside help is coming.\n\nKeep fair, private, and honest records, and protect the vulnerable first.\n\n## See also\n\n- [Community Forms and Records — Fill-In Templates](../23-governance-finance/07-community-forms-templates.md)\n  — Governance and Finance\n\n- [Land, Property, and Inheritance Records](../23-governance-finance/01-land-property-inheritance-records.md)\n  — Governance and Finance\n\n- [Death, Grief, and Burial](../17-community-safety/08-death-grief-burial.md) — Community Rules and\n  Safety",
    "keywords": [
     "records",
     "certificates",
@@ -846,7 +846,7 @@
     "rules"
    ],
    "id": "23-governance-finance-05-vital-records-public-health-admin-c06",
-   "chars": 939
+   "chars": 935
   },
   {
    "manual_id": "23-governance-finance/05-vital-records-public-health-admin",

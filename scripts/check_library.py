@@ -16,6 +16,7 @@ ERRORS (exit code 1):
 - Danger signs section has no bullets
 - duplicate H2 headings
 - wording that tells the reader to call or contact outside help
+- unqualified wording that sends the reader to outside care or authorities
 - stale AI-assistant wording (not a line that clearly says no AI)
 - broken backticked guide references such as `01-medical-tccc/01-bleeding-trauma.md`
 
@@ -125,6 +126,77 @@ CALL_PATTERNS = [
     (
         "emergency number",
         re.compile(r"(?<![\w-])(?:911|112|999)(?![\w-])", re.I),
+    ),
+]
+
+# Wording that points the reader to outside care or authorities without a
+# nearby-help qualifier. These sentences are weaker than a direct call for
+# help, but they still assume outside services exist.
+QUALIFIED_HELP_RE = re.compile(
+    r"\b(?:if|when)\b[^.;]{0,80}\b(?:nearby|near|within reach|with you|with us|"
+    r"already with|already close|available|open)\b"
+    r"|\balready (?:nearby|close|with you|with us|with them)\b"
+    r"|\bwithin reach\b|\bif any help exists\b",
+    re.I,
+)
+
+WARNING_WAIT_RE = re.compile(
+    r"\b(?:makes?|tells?|told)\s+(?:you|them|him|her|the person|people)\s+(?:to\s+)?wait\b",
+    re.I,
+)
+
+HELP_PATTERNS = [
+    (
+        "unqualified instruction to get outside care",
+        re.compile(
+            r"\b(?:get|seek|find|obtain|receive)\s+"
+            r"(?:(?:urgent|skilled|medical|professional|trained|emergency)\s+){1,2}"
+            r"(?:care|help|advice|attention|treatment|review|evaluation)\b",
+            re.I,
+        ),
+    ),
+    (
+        "report or go to authorities",
+        re.compile(
+            r"\b(?:report|go)\s+to\s+(?:the\s+|trained\s+|local\s+)*(?:authorities|police|"
+            r"officials?|government offices?)\b",
+            re.I,
+        ),
+    ),
+    (
+        "contact health or protection services",
+        re.compile(
+            r"\bcontact\s+(?:the\s+|your\s+|local\s+)?(?:health services?|"
+            r"health (?:office|department|team|worker)|public health|child protection|"
+            r"social services)\b",
+            re.I,
+        ),
+    ),
+    (
+        "go or get to hospital, clinic, or surgery",
+        re.compile(
+            r"\b(?:go|get|take|bring|send)\s+(?:(?:the person|someone|them|him|her|a person)\s+)?"
+            r"(?:to\s+|for\s+)?(?:surgery|a hospital|the hospital|hospital|a clinic|the clinic|"
+            r"a dentist|the dentist|a doctor|the doctor|a pharmacy|the pharmacy|emergency care)\b",
+            re.I,
+        ),
+    ),
+    (
+        "wait for officials or rescue",
+        re.compile(
+            r"\bwait\s+for\s+(?:the\s+)?(?:officials?|authorities|medics?|paramedics?|"
+            r"rescue|an?\s+ambulance|outside help|outside services?|emergency services?)\b",
+            re.I,
+        ),
+    ),
+    (
+        "ask a medical worker without saying one is near",
+        re.compile(
+            r"\b(?:ask|tell)\s+(?:a|an|the|your|local)\s+(?:trained\s+|skilled\s+)?"
+            r"(?:doctor|nurse|midwife|dentist|surgeon|pharmacist|clinician|clinic|hospital|"
+            r"health worker|veterinarian|vet)\b",
+            re.I,
+        ),
     ),
 ]
 
@@ -535,6 +607,56 @@ def scan_call_wording(units, h2s, path, report):
                 )
 
 
+def scan_help_wording(units, h2s, path, report):
+    """Flag unqualified instructions to get outside care or authorities."""
+
+    def in_sources_section(lineno):
+        for idx, heading in enumerate(h2s):
+            if heading["norm"] in SOURCES_HEADING_NAMES:
+                end_line = h2s[idx + 1]["line"] if idx + 1 < len(h2s) else 10 ** 9
+                if heading["line"] <= lineno < end_line:
+                    return True
+        return False
+
+    for unit in units:
+        text = unit["text"]
+        for sent_start, sent_end in split_sentence_spans(text):
+            sentence = text[sent_start:sent_end]
+            if QUALIFIED_HELP_RE.search(sentence):
+                continue
+            candidates = []
+            for label, pattern in HELP_PATTERNS:
+                for match in pattern.finditer(sentence):
+                    candidates.append((
+                        match.start(),
+                        match.end(),
+                        match.group(0),
+                        label,
+                    ))
+            if not candidates:
+                continue
+            candidates.sort(key=lambda item: (item[0], -(item[1] - item[0])))
+            kept = []
+            for item in candidates:
+                if any(item[0] < other[1] and item[1] > other[0] for other in kept):
+                    continue
+                kept.append(item)
+            for start, end, matched, label in kept:
+                if is_call_negated(sentence, start, end, matched):
+                    continue
+                if label == "wait for officials or rescue" and WARNING_WAIT_RE.search(sentence):
+                    continue
+                lineno = line_for_offset(unit, sent_start + start)
+                if in_sources_section(lineno):
+                    continue
+                report.error(
+                    path,
+                    lineno,
+                    f"forbidden outside-help wording: \"{matched}\" "
+                    "(say 'if one is already nearby' or remove it)",
+                )
+
+
 def scan_ai_wording(units, path, report):
     for unit in units:
         text = unit["text"]
@@ -803,6 +925,7 @@ def check_guide(path, report, show_warnings):
     # Wording checks on the body.
     units = build_units(body_lines, body_start_line)
     scan_call_wording(units, h2s, path, report)
+    scan_help_wording(units, h2s, path, report)
     scan_ai_wording(units, path, report)
 
     # Broken backticked guide references in the whole guide.
@@ -939,6 +1062,8 @@ def main(argv=None):
         scan_ai_wording(units, doc, report)
         if doc.resolve().is_relative_to(KNOWLEDGE_BASE):
             check_broken_refs(text, doc, report)
+            scan_call_wording(units, [], doc, report)
+            scan_help_wording(units, [], doc, report)
 
     print("Offline Survival Brain - Library Check")
     print(f"Guides checked: {len(guides)}")

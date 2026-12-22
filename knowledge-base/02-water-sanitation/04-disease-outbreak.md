@@ -1,7 +1,7 @@
 ---
 title: Diarrhea, Cholera, and Outbreak Control
 category: 02-water-sanitation
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: high
 sources:
   - "WHO, Diarrhoea fact sheet and ORS guidance"
@@ -18,10 +18,10 @@ sources:
   hours.
 - Bloody diarrhea or high fever.
 - Confusion, very little urine, sunken eyes, no tears, slow skin pinch, or unable to drink: severe
-  dehydration. Get urgent IV care.
+  dehydration. This needs IV fluids; get skilled help if one is already nearby and do not wait.
 - A cluster of similar illness in one camp or street: report it.
 - Fever with rash and cough; yellow eyes with dark urine; fever with severe belly pain or bleeding:
-  get medical care.
+  get skilled help if one is already nearby and do not wait.
 
 ## If no help is coming
 
@@ -32,12 +32,13 @@ and the people near you. Start with the danger signs, then follow the actions in
 
 1. **Give ORS first.** Mix **1 liter of safe water + 6 level teaspoons of sugar + 1/2 level teaspoon
    of salt**. Stir well. Give small sips often. Make a fresh batch daily and keep it covered.
-2. **Keep feeding.** Continue breastfeeding and normal food. For children, health workers may add
-   zinc for 10-14 days. Ask them.
+2. **Keep feeding.** Continue breastfeeding and normal food. For children, a trained health worker
+   may add zinc for 10-14 days if one is already nearby.
 3. **Isolate the sick person** from the food and water area. Give them their own cup and latrine, or
    a separate container. Wash hands after contact.
-4. **Get urgent care** for severe dehydration, cholera signs, blood in stool, or a sick baby. ORS
-   saves lives, but severe cases also need IV fluids.
+4. **Get skilled help for severe dehydration, cholera signs, blood in stool, or a sick baby if
+   one is already nearby.** Do not wait. Give ORS by small sips if the person is alert and can
+   swallow. ORS saves lives, but severe cases also need IV fluids.
 5. **Record clusters and act at once.** Write down every case of diarrhea, fever, or death with date
    and household. Treat water, isolate sick people, and use strict hygiene when several cases
    appear. Cholera needs rapid action.
@@ -71,14 +72,14 @@ and the people near you. Start with the danger signs, then follow the actions in
   clammy skin. Treat them as a danger sign and give fluids only if the person is alert.
 - **Floodwater risk:** leptospirosis and other infections spread through wading. Avoid touching
   floodwater, wear waterproof boots, and wash after any contact.
-- **Measles spreads fast** among unvaccinated people. Isolate suspected cases and contact health
-  services for vaccination and vitamin A guidance.
+- **Measles spreads fast** among unvaccinated people. Isolate suspected cases and ask a trained
+  health worker if one is already nearby about vaccination and vitamin A.
 
 ## Limits
 
-Outbreaks require public health testing and treatment. This guide covers
-first steps only. Do not wait for a diagnosis if someone has cholera-like
-symptoms.
+Outbreaks need public health testing and treatment. This guide covers
+first steps only. Assume no outside service is coming. Do not wait for a
+diagnosis if someone has cholera-like symptoms.
 
 ## See also
 

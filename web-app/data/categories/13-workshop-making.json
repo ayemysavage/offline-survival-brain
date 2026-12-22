@@ -5,19 +5,19 @@
   "name": "Workshop and Making",
   "description": "Small-scale ways to make essential goods from local materials: soap and cleaners, salt and vinegar, lime and mortar, clay and bricks, ironwork, leather, candles, wooden tools and furniture, glass repair, glues, paints, paper, and simple field tools. Every guide puts burns, dust, fumes, and toxic chemicals first. Source",
   "guide_count": 13,
-  "chunk_count": 82,
+  "chunk_count": 83,
   "file": "categories/13-workshop-making.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 13,
- "chunk_count": 82,
+ "chunk_count": 83,
  "manuals": [
   {
    "id": "13-workshop-making/01-soap-cleaning",
    "title": "Making Soap and Cleaning Supplies",
    "category": "13-workshop-making",
    "category_name": "Workshop and Making",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "medium",
    "path": "knowledge-base/13-workshop-making/01-soap-cleaning.md",
    "warnings": [
@@ -63,7 +63,7 @@
    "title": "Lime, Mortar, and Cement",
    "category": "13-workshop-making",
    "category_name": "Workshop and Making",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "medium",
    "path": "knowledge-base/13-workshop-making/03-lime-mortar-cement.md",
    "warnings": [
@@ -111,7 +111,7 @@
    "title": "Blacksmithing and Basic Metalwork",
    "category": "13-workshop-making",
    "category_name": "Workshop and Making",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "medium",
    "path": "knowledge-base/13-workshop-making/05-blacksmithing-metalwork.md",
    "warnings": [
@@ -135,11 +135,11 @@
    "title": "Leather, Hides, and Tanning Safely",
    "category": "13-workshop-making",
    "category_name": "Workshop and Making",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "medium",
    "path": "knowledge-base/13-workshop-making/06-leather-hides-tanning.md",
    "warnings": [
-    "An animal that died suddenly, or a carcass with blood from the nose, mouth, or anus. Do not open it. This may be anthrax. Get official advice.",
+    "An animal that died suddenly, or a carcass with blood from the nose, mouth, or anus. Do not open, move, or skin it. This may be anthrax. Keep people and animals away and get skilled help if one is already nearby.",
     "Cuts on your hands while fleshing or scraping a hide.",
     "Raw hide left warm and wet in a pile. It rots fast and grows bacteria.",
     "Ammonia, lye, formaldehyde, or strong chemical smells in a closed space.",
@@ -159,7 +159,7 @@
    "title": "Candles, Oils, and Waxes",
    "category": "13-workshop-making",
    "category_name": "Workshop and Making",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/13-workshop-making/07-candles-oils-waxes.md",
    "warnings": [
@@ -176,7 +176,7 @@
     "National Candle Association, Candle Safety Rules",
     "CDC, Carbon Monoxide Poisoning Prevention"
    ],
-   "chunk_count": 5
+   "chunk_count": 6
   },
   {
    "id": "13-workshop-making/08-woodworking-hand-tools",
@@ -352,7 +352,7 @@
    "category": "13-workshop-making",
    "category_name": "Workshop and Making",
    "section": "Do this now",
-   "text": "2. **Keep water and vinegar nearby.** If lye touches skin, brush off dry granules, then rinse with\n   plenty of cool water for at least 15 minutes. Vinegar can help on small skin spills, but never\n   put vinegar in an eye. For an eye splash, rinse with clean water for 15-20 minutes and get\n   medical help.\n\n3. **Understand the basic recipe.** Bar soap is made from fat or oil plus sodium hydroxide (lye)\n   plus water. Each fat needs a different amount of lye. Use a tested beginner recipe or a soap\n   calculator. Do not guess. Weigh everything by weight with a digital scale.\n\n4. **Mix lye the safe way.** Slowly add lye to cool clean water, never water to lye. Stir gently.\n   The mixture gets very hot and gives off fumes. Stand upwind and let it cool. Use only heat-safe\n   glass, plastic, or stainless steel. Never use aluminum.",
+   "text": "2. **Keep water and vinegar nearby.** If lye touches skin, brush off dry granules, then rinse with\n   plenty of cool water for at least 20 minutes. Vinegar can help on small skin spills, but never\n   put vinegar in an eye. For an eye splash, rinse with clean water for at least 20 minutes and get\n   skilled help if one is already nearby; do not wait.\n\n3. **Understand the basic recipe.** Bar soap is made from fat or oil plus sodium hydroxide (lye)\n   plus water. Each fat needs a different amount of lye. Use a tested beginner recipe or a soap\n   calculator. Do not guess. Weigh everything by weight with a digital scale.\n\n4. **Mix lye the safe way.** Slowly add lye to cool clean water, never water to lye. Stir gently.\n   The mixture gets very hot and gives off fumes. Stand upwind and let it cool. Use only heat-safe\n   glass, plastic, or stainless steel. Never use aluminum.",
    "keywords": [
     "water",
     "cool",
@@ -361,12 +361,12 @@
     "vinegar",
     "clean",
     "help",
+    "least",
     "minutes",
-    "plus",
-    "recipe"
+    "nearby"
    ],
    "id": "13-workshop-making-01-soap-cleaning-c02",
-   "chars": 836
+   "chars": 880
   },
   {
    "manual_id": "13-workshop-making/01-soap-cleaning",
@@ -638,7 +638,7 @@
    "category": "13-workshop-making",
    "category_name": "Workshop and Making",
    "section": "Do this now + Do not",
-   "text": "5. **Work in small areas.** Dampen old masonry, press mortar firmly into joints, and tool the\n   surface before it sets. Clean tools before mortar hardens. Mix only what you can use in about\n   30-60 minutes.\n\n6. **Cure the work.** Cement mortar and concrete need moisture to gain strength. Keep them damp and\n   shaded for about 7 days, and protect them from freezing. Lime mortar hardens slowly in air. Keep\n   it damp and covered for several days, away from hot sun and strong wind.\n\n7. **Wash skin right away.** Rinse wet cement or mortar off skin with plenty of clean water. Remove\n   contaminated boots and clothes. For eye contact, flush with clean water for at least 15-20\n   minutes and get medical care.\n\n8. **Store binders dry.** Keep lime and cement off the ground in sealed, waterproof containers.\n   Lumps in cement mean it has taken in moisture. Use fresh material for important work.\n\n## Do not\n\n- Never mix lime or cement with bare hands. Wear gloves every time.",
+   "text": "5. **Work in small areas.** Dampen old masonry, press mortar firmly into joints, and tool the\n   surface before it sets. Clean tools before mortar hardens. Mix only what you can use in about\n   30-60 minutes.\n\n6. **Cure the work.** Cement mortar and concrete need moisture to gain strength. Keep them damp and\n   shaded for about 7 days, and protect them from freezing. Lime mortar hardens slowly in air. Keep\n   it damp and covered for several days, away from hot sun and strong wind.\n\n7. **Wash skin right away.** Rinse wet cement or mortar off skin with plenty of clean water. Remove\n   contaminated boots and clothes. For eye contact, flush with clean water for at least 20 minutes and get\n   skilled help if one is already nearby; do not wait.\n\n8. **Store binders dry.** Keep lime and cement off the ground in sealed, waterproof containers.\n   Lumps in cement mean it has taken in moisture. Use fresh material for important work.\n\n## Do not\n\n- Never mix lime or cement with bare hands. Wear gloves every time.",
    "keywords": [
     "cement",
     "mortar",
@@ -652,7 +652,7 @@
     "minutes"
    ],
    "id": "13-workshop-making-03-lime-mortar-cement-c03",
-   "chars": 979
+   "chars": 1014
   },
   {
    "manual_id": "13-workshop-making/03-lime-mortar-cement",
@@ -682,7 +682,7 @@
    "category": "13-workshop-making",
    "category_name": "Workshop and Making",
    "section": "Lesser-known + 2 more",
-   "text": "- **Lime can set under water.** Natural hydraulic lime and lime mixed with pozzolan (volcanic ash or\n  fired clay dust) set in damp conditions. Ordinary hydrated lime needs air.\n\n- **Sand shape matters.** Sharp, well-graded sand makes stronger mortar than\n  rounded or muddy sand.\n\n## Limits\n\nMasonry is structural. Chimneys, retaining walls, foundations, and load- bearing repairs need an\nengineer or experienced mason. This guide does not cover high-strength or reinforced concrete\ndesign. Cement and lime burns need medical care.\n\nLocal building rules override this guide.\n\n## See also\n\n- [Natural Building with Earth, Stone, and Masonry](../12-building-repair/03-natural-building-earth-masonry.md)\n  — Building and Repair\n\n- [Salvaging and Reusing Building Materials Safely](../12-building-repair/07-salvage-materials-safe-reuse.md)\n  — Building and Repair\n\n- [Paints, Pigments, Varnishes, and Wood Tar](../13-workshop-making/11-paints-pigments-varnishes-tar.md)\n  — Workshop and Making",
+   "text": "- **Lime can set under water.** Natural hydraulic lime and lime mixed with pozzolan (volcanic ash or\n  fired clay dust) set in damp conditions. Ordinary hydrated lime needs air.\n\n- **Sand shape matters.** Sharp, well-graded sand makes stronger mortar than\n  rounded or muddy sand.\n\n## Limits\n\nMasonry is structural. Chimneys, retaining walls, foundations, and load- bearing repairs need an\nengineer or experienced mason. This guide does not cover high-strength or reinforced concrete\ndesign. Cement and lime burns need skilled care; get help if one is already nearby\nand do not wait.\n\nLocal building rules override this guide.\n\n## See also\n\n- [Natural Building with Earth, Stone, and Masonry](../12-building-repair/03-natural-building-earth-masonry.md)\n  — Building and Repair\n\n- [Salvaging and Reusing Building Materials Safely](../12-building-repair/07-salvage-materials-safe-reuse.md)\n  — Building and Repair\n\n- [Paints, Pigments, Varnishes, and Wood Tar](../13-workshop-making/11-paints-pigments-varnishes-tar.md)\n  — Workshop and Making",
    "keywords": [
     "lime",
     "building",
@@ -696,7 +696,7 @@
     "repair"
    ],
    "id": "13-workshop-making-03-lime-mortar-cement-c05",
-   "chars": 990
+   "chars": 1041
   },
   {
    "manual_id": "13-workshop-making/03-lime-mortar-cement",
@@ -924,21 +924,21 @@
    "category": "13-workshop-making",
    "category_name": "Workshop and Making",
    "section": "Lesser-known + 2 more",
-   "text": "- **Hot metal looks like cold metal in sunlight.** Use tongs and mark where hot pieces rest. Keep a\n  dry place for them.\n\n- **Metal fume fever feels like flu.** It usually starts hours after breathing zinc or other metal\n  fumes. Get fresh air and medical advice if breathing is hard.\n\n## Limits\n\nBlacksmithing is a fire and burn hazard. Learn from an experienced smith if you can. This guide does\nnot cover welding, high-pressure gas, alloy identification, or heat treatment of unknown steels.\nDeep burns, eye injuries, and fume exposure need medical care.\n\nLocal fire rules override this guide.\n\n## See also\n\n- [Tool Kit, Sharpening, and Tool Care](../06-tools-crafting/01-tool-kit-care.md) — Tools and\n  Crafting\n\n- [Field Tool Making — Needles, Hooks, Scales, Rain Gauge, and Sun Clock](../13-workshop-making/13-field-tool-making.md)\n  — Workshop and Making\n\n- [Woodworking with Hand Tools](../13-workshop-making/08-woodworking-hand-tools.md) — Workshop and\n  Making",
+   "text": "- **Hot metal looks like cold metal in sunlight.** Use tongs and mark where hot pieces rest. Keep a\n  dry place for them.\n\n- **Metal fume fever feels like flu.** It usually starts hours after breathing zinc or other metal\n  fumes. Get fresh air. If breathing is hard, get skilled help if one is already\n  nearby and do not wait.\n\n## Limits\n\nBlacksmithing is a fire and burn hazard. Learn from an experienced smith if you can. This guide does\nnot cover welding, high-pressure gas, alloy identification, or heat treatment of unknown steels.\nDeep burns, eye injuries, and fume exposure need skilled care; get help if one\nis already nearby and do not wait.\n\nLocal fire rules override this guide.\n\n## See also\n\n- [Tool Kit, Sharpening, and Tool Care](../06-tools-crafting/01-tool-kit-care.md) — Tools and\n  Crafting\n\n- [Field Tool Making — Needles, Hooks, Scales, Rain Gauge, and Sun Clock](../13-workshop-making/13-field-tool-making.md)\n  — Workshop and Making",
    "keywords": [
     "metal",
-    "making",
     "tool",
+    "already",
     "blacksmithing",
     "breathing",
     "care",
     "fire",
     "fume",
     "guide",
-    "like"
+    "help"
    ],
    "id": "13-workshop-making-05-blacksmithing-metalwork-c05",
-   "chars": 971
+   "chars": 956
   },
   {
    "manual_id": "13-workshop-making/05-blacksmithing-metalwork",
@@ -946,7 +946,7 @@
    "category": "13-workshop-making",
    "category_name": "Workshop and Making",
    "section": "See also",
-   "text": "- [Charcoal, Briquettes, and Cooking Fuel](../11-energy-heat/02-charcoal-briquettes-cooking.md) —\n  Energy, Fuel, and Heat",
+   "text": "- [Woodworking with Hand Tools](../13-workshop-making/08-woodworking-hand-tools.md) — Workshop and\n  Making\n\n- [Charcoal, Briquettes, and Cooking Fuel](../11-energy-heat/02-charcoal-briquettes-cooking.md) —\n  Energy, Fuel, and Heat",
    "keywords": [
     "fuel",
     "basic",
@@ -957,10 +957,10 @@
     "cooking",
     "energy",
     "energy-heat",
-    "heat"
+    "hand"
    ],
    "id": "13-workshop-making-05-blacksmithing-metalwork-c06",
-   "chars": 122
+   "chars": 231
   },
   {
    "manual_id": "13-workshop-making/06-leather-hides-tanning",
@@ -968,21 +968,21 @@
    "category": "13-workshop-making",
    "category_name": "Workshop and Making",
    "section": "Danger signs + 2 more",
-   "text": "## Danger signs\n\n- An animal that died suddenly, or a carcass with blood from the nose, mouth, or anus. Do not open\n  it. This may be anthrax. Get official advice.\n\n- Cuts on your hands while fleshing or scraping a hide.\n\n- Raw hide left warm and wet in a pile. It rots fast and grows bacteria.\n\n- Ammonia, lye, formaldehyde, or strong chemical smells in a closed space.\n\n- Thick smoke from a smoldering fire in a poorly ventilated area.\n\n- Fuzzy mold, bad smell, or hair slipping from a stored hide.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Choose a safe project.** Use hides from healthy farm animals, hunted game, or supervised\n   butchery. Never use hides from sick animals or unknown deaths. Get permission for any wild animal\n   and follow local laws.",
+   "text": "## Danger signs\n\n- An animal that died suddenly, or a carcass with blood from the nose, mouth, or anus. Do not open,\n  move, or skin it. This may be anthrax. Keep people and animals away and get skilled help if one is\n  already nearby.\n\n- Cuts on your hands while fleshing or scraping a hide.\n\n- Raw hide left warm and wet in a pile. It rots fast and grows bacteria.\n\n- Ammonia, lye, formaldehyde, or strong chemical smells in a closed space.\n\n- Thick smoke from a smoldering fire in a poorly ventilated area.\n\n- Fuzzy mold, bad smell, or hair slipping from a stored hide.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Choose a safe project.** Use hides from healthy farm animals, hunted game, or supervised\n   butchery. Never use hides from sick animals or unknown deaths. Get permission for any wild animal\n   and follow local laws.",
    "keywords": [
+    "animals",
     "danger",
     "hide",
     "hides",
     "signs",
     "animal",
-    "animals",
     "follow",
-    "actions",
-    "advice",
-    "ammonia"
+    "help",
+    "people",
+    "actions"
    ],
    "id": "13-workshop-making-06-leather-hides-tanning-c01",
-   "chars": 951
+   "chars": 1023
   },
   {
    "manual_id": "13-workshop-making/06-leather-hides-tanning",
@@ -1166,21 +1166,43 @@
    "category": "13-workshop-making",
    "category_name": "Workshop and Making",
    "section": "Lesser-known + 2 more",
-   "text": "- **Drafts ruin candles.** Wind makes candles smoke, drip, and burn fast. Put them where the air is\n  still.\n\n- **Keep fat dry and cool.** Moisture makes tallow mold; warmth makes it rancid. Small sealed jars\n  are best.\n\n## Limits\n\nOpen flames are a major fire risk in tents, vehicles, and crowded shelters. Battery lights are\nsafer. This guide does not cover kerosene heaters, gas lamps, or fuel production. Cool burns with\nrunning water and get medical care for deep or large burns.\n\nLocal fire rules override this guide.\n\n## See also\n\n- [Lighting — Lamps, Candles, and Batteries](../11-energy-heat/06-lighting-candles-lamps.md) —\n  Energy, Fuel, and Heat\n\n- [Fuel Storage and Stove Safety](../11-energy-heat/08-fuel-storage-stove-safety.md) — Energy, Fuel,\n  and Heat\n\n- [Paints, Pigments, Varnishes, and Wood Tar](../13-workshop-making/11-paints-pigments-varnishes-tar.md)\n  — Workshop and Making\n\n- [Making Soap and Cleaning Supplies](../13-workshop-making/01-soap-cleaning.md) — Workshop and\n  Making",
+   "text": "- **Drafts ruin candles.** Wind makes candles smoke, drip, and burn fast. Put them where the air is\n  still.\n\n- **Keep fat dry and cool.** Moisture makes tallow mold; warmth makes it rancid. Small sealed jars\n  are best.\n\n## Limits\n\nOpen flames are a major fire risk in tents, vehicles, and crowded shelters. Battery lights are\nsafer. This guide does not cover kerosene heaters, gas lamps, or fuel production. Cool burns with cool\nrunning water for 20 minutes. For deep or large burns, get skilled help if one is already nearby\nand do not wait.\n\nLocal fire rules override this guide.\n\n## See also\n\n- [Lighting — Lamps, Candles, and Batteries](../11-energy-heat/06-lighting-candles-lamps.md) —\n  Energy, Fuel, and Heat\n\n- [Fuel Storage and Stove Safety](../11-energy-heat/08-fuel-storage-stove-safety.md) — Energy, Fuel,\n  and Heat\n\n- [Paints, Pigments, Varnishes, and Wood Tar](../13-workshop-making/11-paints-pigments-varnishes-tar.md)\n  — Workshop and Making",
    "keywords": [
     "candles",
     "fuel",
-    "making",
-    "burns",
     "cool",
+    "burns",
     "energy",
     "energy-heat",
     "fire",
     "guide",
-    "heat"
+    "heat",
+    "lamps"
    ],
    "id": "13-workshop-making-07-candles-oils-waxes-c05",
-   "chars": 1007
+   "chars": 960
+  },
+  {
+   "manual_id": "13-workshop-making/07-candles-oils-waxes",
+   "manual_title": "Candles, Oils, and Waxes",
+   "category": "13-workshop-making",
+   "category_name": "Workshop and Making",
+   "section": "See also",
+   "text": "- [Making Soap and Cleaning Supplies](../13-workshop-making/01-soap-cleaning.md) — Workshop and\n  Making",
+   "keywords": [
+    "making",
+    "candles",
+    "cleaning",
+    "oils",
+    "soap",
+    "soap-cleaning",
+    "supplies",
+    "waxes",
+    "workshop",
+    "workshop-making"
+   ],
+   "id": "13-workshop-making-07-candles-oils-waxes-c06",
+   "chars": 104
   },
   {
    "manual_id": "13-workshop-making/08-woodworking-hand-tools",

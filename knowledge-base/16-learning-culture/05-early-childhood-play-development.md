@@ -1,7 +1,7 @@
 ---
 title: "Early Childhood, Play, and Development"
 category: 16-learning-culture
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "WHO, Improving Early Childhood Development: WHO Guideline (2020)"
@@ -17,14 +17,15 @@ sources:
 
 - A baby or child has trouble breathing, turns blue, has a seizure, or is floppy or hard to wake.
   Start helping now and use the medical guides.
-- Signs of severe dehydration: no urine for many hours, no tears, dry mouth, sunken eyes, or unusual
-  sleepiness. Give ORS if alert and treat it as a danger sign.
+- Signs of severe dehydration: no urine for 6 hours or more, no tears, dry mouth, sunken eyes, or
+  unusual sleepiness. Give ORS if alert and treat it as a danger sign.
 - A child loses skills they once had, does not respond to sound or faces, or cannot move one side of
   the body. Treat it as a danger sign.
 - A baby has a fever in the first three months, or any age has a fever with rash, stiff neck, or
   trouble breathing. Treat it as a danger sign.
 - Bruises, burns, or injuries that do not match the story, or a child who is very afraid of a
-  caregiver. Protect the child and report to local child protection or health services.
+  caregiver. Protect the child and separate them from the person who may cause harm. Bring in the
+  group's trained safeguarding helpers. Assume no outside child protection service is coming.
 - A caregiver feels unable to cope or fears they may hurt the child. Ask for help and take a break
   before things get worse.
 
@@ -53,7 +54,7 @@ and the people near you. Start with the danger signs, then follow the actions in
 8. **Keep routines and comfort.** Regular meals, naps, songs, and bedtime help children feel safe
    after change or loss. Tell simple truth: "You are safe. I am here."
 9. **Check growth and development.** Use a growth card and immunization schedule when health
-   services are open. Ask a health worker about any worry about hearing, vision, speech, or
+   services are open. Ask a health worker if one is already nearby about any worry about hearing, vision, speech, or
    movement.
 10. **Care for the caregiver.** Share night duty, give breaks, and connect with other parents.
     Tired, supported caregivers give better care.
@@ -92,8 +93,8 @@ and the people near you. Start with the danger signs, then follow the actions in
 ## Limits
 
 This guide gives basic care and play ideas. It is not a medical textbook. A child with a fever, poor
-feeding, breathing trouble, a seizure, or lost skills needs urgent care. Assume no outside help is
-coming.
+feeding, breathing trouble, a seizure, or lost skills needs urgent skilled care if one is already
+nearby; do not wait. Assume no outside help is coming.
 
 Use this guide and the child health guide for development, disability, and feeding problems.
 

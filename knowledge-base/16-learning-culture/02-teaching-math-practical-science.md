@@ -1,7 +1,7 @@
 ---
 title: "Teaching Math and Practical Science"
 category: 16-learning-culture
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "UNESCO, education in emergencies and foundational learning guidance"
@@ -17,7 +17,7 @@ sources:
 - A learner cannot count change, measure a medicine dose, or read a simple table. Give more practice
   before they handle these tasks alone.
 - Anyone tastes, sniffs, or touches unknown chemicals or plants during a lesson. Stop and wash
-  hands. Get medical advice if needed.
+  hands. Get skilled help if one is already nearby when needed.
 - A learner is afraid to answer or is mocked for a wrong answer.
   Change the group culture at once.
 - A child handles flames, mains electricity, hot oil, or sharp tools without close adult

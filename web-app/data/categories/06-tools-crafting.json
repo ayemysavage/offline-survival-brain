@@ -8,7 +8,7 @@
   "chunk_count": 18,
   "file": "categories/06-tools-crafting.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 4,
  "chunk_count": 18,
  "manuals": [
@@ -86,7 +86,7 @@
    "title": "Lesser-Known Field Crafts — Stoves, WAPI, Haybox, Pitch, Charcloth",
    "category": "06-tools-crafting",
    "category_name": "Tools and Crafting",
-   "updated": "2026-12-16",
+   "updated": "2026-12-22",
    "confidence": "medium",
    "path": "knowledge-base/06-tools-crafting/04-field-crafts-stoves.md",
    "warnings": [
@@ -420,21 +420,21 @@
    "category": "06-tools-crafting",
    "category_name": "Tools and Crafting",
    "section": "Do this now",
-   "text": "2. **Haybox (thermal cooker).** Boil rice, beans, or stew for 5-10 minutes. Put the lidded pot in a\n   box or bag packed with blankets, straw, or foam. Leave it closed for the cooking time. The food\n   must stay above 60 C (140 F). If it drops below that for more than 2 hours, discard it. Reheat\n   fully before eating.\n\n3. **WAPI (water pasteurization indicator).** A clear tube with soy wax and a metal weight floats in\n   the pot. The wax melts near 70 C, and the weight makes the wax fall to the bottom. That shows the\n   water reached pasteurization heat. It does not make turbid or chemical water safe; filter first.\n\n4. **Charcloth.** Put 100% cotton squares in a sealed tin with a small hole. Heat gently over a\n   small outdoor fire until smoke stops. Let it cool plugged. It should be black, not gray. Catch a\n   spark on it with flint and steel or a ferro rod.",
+   "text": "2. **Haybox (thermal cooker).** Boil rice or stew for 5-10 minutes. For beans, first boil at a\n   rolling boil for at least 10 minutes, and 30 minutes for kidney beans. Put the lidded pot in a\n   box or bag packed with blankets, straw, or foam. Leave it closed for the cooking time. The food\n   must stay above 60 C (140 F). If it drops below that for more than 2 hours, discard it. Reheat\n   fully before eating.\n\n3. **WAPI (water pasteurization indicator).** A clear tube with soy wax and a metal weight floats in\n   the pot. The wax melts near 70 C, and the weight makes the wax fall to the bottom. That shows the\n   water reached pasteurization heat. It does not make turbid or chemical water safe; filter first.\n\n4. **Charcloth.** Put 100% cotton squares in a sealed tin with a small hole. Heat gently over a\n   small outdoor fire until smoke stops. Let it cool plugged. It should be black, not gray. Catch a\n   spark on it with flint and steel or a ferro rod.",
    "keywords": [
+    "boil",
+    "minutes",
     "water",
+    "beans",
     "charcloth",
     "haybox",
     "heat",
     "pasteurization",
     "small",
-    "wapi",
-    "weight",
-    "above",
-    "beans"
+    "wapi"
    ],
    "id": "06-tools-crafting-04-field-crafts-stoves-c02",
-   "chars": 872
+   "chars": 965
   },
   {
    "manual_id": "06-tools-crafting/04-field-crafts-stoves",

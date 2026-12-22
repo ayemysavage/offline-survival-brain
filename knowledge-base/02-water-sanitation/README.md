@@ -21,5 +21,6 @@ CDC, WHO, and U.S. Army public-domain guidance, including ATP 4-25.12
   (2,000 m)**.
 - ORS: **1 L safe water + 6 level teaspoons sugar + 1/2 level teaspoon
   salt**.
-- Cholera and severe dehydration are emergencies. Start ORS and get to a
-  clinic.
+- Cholera and severe dehydration are emergencies. Start ORS only if the
+  person is alert and can swallow. Get skilled help if one is already
+  nearby; do not wait.

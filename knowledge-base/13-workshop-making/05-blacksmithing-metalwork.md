@@ -1,7 +1,7 @@
 ---
 title: "Blacksmithing and Basic Metalwork"
 category: 13-workshop-making
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: medium
 sources:
   - "OSHA, Hot Work and Fire Prevention Guidance"
@@ -76,13 +76,15 @@ and the people near you. Start with the danger signs, then follow the actions in
 - **Hot metal looks like cold metal in sunlight.** Use tongs and mark where hot pieces rest. Keep a
   dry place for them.
 - **Metal fume fever feels like flu.** It usually starts hours after breathing zinc or other metal
-  fumes. Get fresh air and medical advice if breathing is hard.
+  fumes. Get fresh air. If breathing is hard, get skilled help if one is already
+  nearby and do not wait.
 
 ## Limits
 
 Blacksmithing is a fire and burn hazard. Learn from an experienced smith if you can. This guide does
 not cover welding, high-pressure gas, alloy identification, or heat treatment of unknown steels.
-Deep burns, eye injuries, and fume exposure need medical care.
+Deep burns, eye injuries, and fume exposure need skilled care; get help if one
+is already nearby and do not wait.
 
 Local fire rules override this guide.
 

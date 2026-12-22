@@ -1,7 +1,7 @@
 ---
 title: "Wells, Springs, and Hand Pumps"
 category: 10-water-at-home
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "WHO, Guidelines for Drinking-water Quality (4th ed., 2022)"
@@ -38,8 +38,8 @@ and the people near you. Start with the danger signs, then follow the actions in
    sloped away from the opening. Fix cracks, raise the casing 1 ft (0.3 m) above flood level, and
    keep a tight, screened cap.
 3. **Never enter a well or pit.** Wells can hold low oxygen, methane, or hydrogen sulfide gas, and
-   they collapse without warning. Use a trained professional for digging, deepening, or any work
-   below ground.
+   they collapse without warning. Use a trained professional if one is available for digging, deepening, or any work below ground;
+   never do this work alone.
 4. **Check for buried lines before you dig.** Assume no utility locator
 will come and no call will reach one. Learn where pipes, cables, and tanks
 run, keep a safe distance, and dig by hand with care. Buried lines can

@@ -1,7 +1,7 @@
 ---
 title: "Vital Records and Public Health Administration"
 category: 23-governance-finance
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "WHO, Civil Registration and Vital Statistics (CRVS) guidance and tools (current)"
@@ -97,7 +97,7 @@ protect private facts, and act early on outbreaks.
 
 This guide is for community-level records when civil registries and health offices are closed or far
 away. It does not replace legal birth certificates, official death certificates, or medical
-diagnosis. Local law may require reports to authorities, and formal documents remain useful if
+diagnosis. Local law may require reports or records, and formal documents remain useful if
 services return. Assume no outside help is coming.
 
 Keep fair, private, and honest records, and protect the vulnerable first.

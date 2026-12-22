@@ -1,7 +1,7 @@
 ---
 title: Sanitation, Hygiene, and Waste
 category: 02-water-sanitation
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: high
 sources:
   - "TC 4-02.3, Field Hygiene and Sanitation (May 2015)"
@@ -18,8 +18,8 @@ sources:
 - No handwashing station near toilets, food, or kitchens.
 - A latrine or animal waste is close to a well, stream, or kitchen.
 - Floodwater is near living or cooking areas.
-- Confusion, very little urine, sunken eyes, or unable to drink: severe dehydration. Get urgent
-  care.
+- Confusion, very little urine, sunken eyes, or unable to drink: severe dehydration. Get skilled
+  help if one is already nearby; do not wait.
 
 ## If no help is coming
 

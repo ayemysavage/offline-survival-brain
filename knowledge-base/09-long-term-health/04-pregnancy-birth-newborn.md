@@ -1,7 +1,7 @@
 ---
 title: "Pregnancy, Birth, and Newborn Emergencies"
 category: 09-long-term-health
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "WHO, WHO recommendations on maternal health: guidelines approved by the WHO Guidelines Review Committee, 2nd ed. (2025)"
@@ -33,9 +33,9 @@ and the people near you. Start with the danger signs, then follow the actions in
 
 ## Do this now
 
-1. **Plan birth with skilled help.** A midwife, doctor, or hospital is far safer than birth alone.
-   Go to antenatal visits, plan transport, and pack a clean kit: soap, water, cloths, sterile blade
-   or scissors, ties, gloves, blankets, hats, and pads.
+1. **Plan birth with skilled help if one is within reach.** A midwife, doctor, or hospital is far
+   safer than birth alone. Go to antenatal visits if you can, plan transport, and pack a clean kit:
+   soap, water, cloths, sterile blade or scissors, ties, gloves, blankets, hats, and pads.
 2. **If birth starts with no help coming,** prepare a clean, warm room, clean hands, and a clean
    surface. Stay calm and let the mother push when her body tells her to. Do not pull the baby.
 3. **Support the head as it comes out.** If a loose cord is around the neck, gently slip it over the

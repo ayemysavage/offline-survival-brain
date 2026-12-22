@@ -1,7 +1,7 @@
 ---
 title: "Transport Fuels, Oils, and Lubricants"
 category: 20-transport-cold-chain
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "NFPA 30, Flammable and Combustible Liquids Code (current edition)"
@@ -101,8 +101,8 @@ small stock lasts longer and hurts no one.
 This guide covers safe storage and simple care only. It does not cover
 refinery work, fuel production, engine repair, or large tank systems.
 Methanol, biodiesel, and welding need trained people and proper tools.
-If fuel touches your eyes or you swallow any, rinse or seek urgent
-skilled care and do not wait for outside help.
+If fuel touches your eyes, rinse with lots of clean water for at least 20 minutes. If you swallow
+any, get skilled help if one is already nearby and do not wait for outside help.
 
 ## See also
 

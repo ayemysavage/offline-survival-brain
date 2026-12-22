@@ -1,7 +1,7 @@
 ---
 title: Carbon Monoxide, Cold, and Heat
 category: 03-shelter-fire-cold
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: high
 sources:
   - "CDC, Carbon Monoxide Safety"
@@ -71,12 +71,12 @@ and the people near you. Start with the danger signs, then follow the actions in
   vents after storms.
 - **Hypothermia can happen above freezing** when someone is wet and
   windy.
-- **A severely cold person may look dead.** Start CPR if not breathing normally. Medical teams may
-  still revive a cold patient.
+- **A severely cold person may look dead.** Start CPR if not breathing normally. Cold patients can
+  sometimes be revived, so keep going until a trained helper takes over or you cannot continue.
 - **Cool first, transport second** for heat stroke. Every minute of
   cooling matters.
 - **Some medicines and health conditions** raise heat and cold risk. Ask a clinician or pharmacist
-  for a personal plan.
+  if one is already nearby for a personal plan.
 
 ## Limits
 

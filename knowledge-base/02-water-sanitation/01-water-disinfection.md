@@ -1,7 +1,7 @@
 ---
 title: Drinking Water Disinfection
 category: 02-water-sanitation
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: high
 sources:
   - "EPA, Emergency Disinfection of Drinking Water (2017)"
@@ -85,8 +85,9 @@ colored, or very cold water.
 ## Limits
 
 If officials suspect chemical or radiological contamination, follow
-their notice and use bottled or delivered water. No household method
-makes all chemicals safe.
+any notice you can hear or read. No household method makes all chemicals
+safe. Use another source you can confirm is clean, such as bottled water,
+or move to a safer place if you can.
 
 ## See also
 

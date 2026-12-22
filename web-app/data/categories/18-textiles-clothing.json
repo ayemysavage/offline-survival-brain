@@ -8,7 +8,7 @@
   "chunk_count": 36,
   "file": "categories/18-textiles-clothing.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 6,
  "chunk_count": 36,
  "manuals": [
@@ -89,7 +89,7 @@
    "title": "Laundry, Clothing Care, and Pests",
    "category": "18-textiles-clothing",
    "category_name": "Textiles and Clothing",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/18-textiles-clothing/04-laundry-clothing-pests.md",
    "warnings": [
@@ -604,7 +604,7 @@
    "category": "18-textiles-clothing",
    "category_name": "Textiles and Clothing",
    "section": "Do this now",
-   "text": "5. **Control head lice.** Check hair with a fine-tooth lice comb, especially behind ears and at the\n   neck. Wash clothes, hats, and bedding in hot water at 60 C (140 F) and dry on hot. Seal items\n   that cannot be washed in a tied plastic bag for two weeks. Comb hair with conditioner every two\n   to three days for two weeks and follow health guidance for treatment.\n\n6. **Control bedbugs.** Wash and dry bedding and clothes on the hottest safe setting. A hot dryer\n   for at least 30 minutes helps kill bugs and eggs. Vacuum mattress seams, headboards, and\n   baseboards, then empty the vacuum outside. Encase the mattress if possible. Bedbugs can live for\n   months without feeding, so a sealed bag alone is not a quick fix.\n\n7. **Control scabies.** Wash bedding, towels, and clothes worn during the past three days in hot\n   water and dry on hot. Seal items that cannot be washed in a bag for at least three days. Every\n   person in the household usually needs treatment at the same time; ask a health worker.",
+   "text": "5. **Control head lice.** Check hair with a fine-tooth lice comb, especially behind ears and at the\n   neck. Wash clothes, hats, and bedding in hot water at 60 C (140 F) and dry on hot. Seal items\n   that cannot be washed in a tied plastic bag for two weeks. Comb hair with conditioner every two\n   to three days for two weeks and follow health guidance for treatment.\n\n6. **Control bedbugs.** Wash and dry bedding and clothes on the hottest safe setting. A hot dryer\n   for at least 30 minutes helps kill bugs and eggs. Vacuum mattress seams, headboards, and\n   baseboards, then empty the vacuum outside. Encase the mattress if possible. Bedbugs can live for\n   months without feeding, so a sealed bag alone is not a quick fix.\n\n7. **Control scabies.** Wash bedding, towels, and clothes worn during the past three days in hot\n   water and dry on hot. Seal items that cannot be washed in a bag for at least three days. Every\n   person in the household usually needs treatment at the same time; ask a health worker if one is\n   already nearby.",
    "keywords": [
     "bedding",
     "clothes",
@@ -618,7 +618,7 @@
     "hair"
    ],
    "id": "18-textiles-clothing-04-laundry-clothing-pests-c03",
-   "chars": 1014
+   "chars": 1042
   },
   {
    "manual_id": "18-textiles-clothing/04-laundry-clothing-pests",
@@ -670,7 +670,7 @@
    "category": "18-textiles-clothing",
    "category_name": "Textiles and Clothing",
    "section": "Lesser-known + 2 more",
-   "text": "- **Check seams and folds.** Body lice and bedbugs hide in seams, collars, waistbands, and mattress\n  piping. Open and inspect them.\n\n## Limits\n\nPest infestations, skin infections, and severe allergic reactions need medical or pest-control help.\nPesticides and fumigants are dangerous; do not improvise with them. Follow local public health\nadvice when available, especially for children, pregnant people, and people with weak immune\nsystems.\n\n## See also\n\n- [Bedding, Quilts, and Sleeping Mats](../18-textiles-clothing/05-bedding-quilts-mats.md) — Textiles\n  and Clothing\n\n- [Home Infection Control and Isolation](../09-long-term-health/08-home-infection-control.md) —\n  Long-Term Health and Care\n\n- [Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies](../02-water-sanitation/05-sanitation-gaps.md)\n  — Water and Sanitation\n\n- [Natural Dyes and Fiber Care](../18-textiles-clothing/02-natural-dyes-fiber-care.md) — Textiles\n  and Clothing",
+   "text": "- **Check seams and folds.** Body lice and bedbugs hide in seams, collars, waistbands, and mattress\n  piping. Open and inspect them.\n\n## Limits\n\nPest infestations, skin infections, and severe allergic reactions need skilled\ncare; get help if one is already nearby.\nPesticides and fumigants are dangerous; do not improvise with them. Follow local public health\nadvice when available, especially for children, pregnant people, and people with weak immune\nsystems.\n\n## See also\n\n- [Bedding, Quilts, and Sleeping Mats](../18-textiles-clothing/05-bedding-quilts-mats.md) — Textiles\n  and Clothing\n\n- [Home Infection Control and Isolation](../09-long-term-health/08-home-infection-control.md) —\n  Long-Term Health and Care\n\n- [Sanitation Gaps — Menstrual Care, Baby Waste, Wet Latrines, Dead Animals, and Flies](../02-water-sanitation/05-sanitation-gaps.md)\n  — Water and Sanitation\n\n- [Natural Dyes and Fiber Care](../18-textiles-clothing/02-natural-dyes-fiber-care.md) — Textiles\n  and Clothing",
    "keywords": [
     "care",
     "clothing",
@@ -684,7 +684,7 @@
     "allergic"
    ],
    "id": "18-textiles-clothing-04-laundry-clothing-pests-c06",
-   "chars": 971
+   "chars": 990
   },
   {
    "manual_id": "18-textiles-clothing/05-bedding-quilts-mats",

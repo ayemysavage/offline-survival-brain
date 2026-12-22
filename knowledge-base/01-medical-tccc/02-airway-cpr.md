@@ -1,7 +1,7 @@
 ---
 title: Airway, Choking, and CPR
 category: 01-medical-tccc
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: high
 sources:
   - "AHA 2025 CPR and ECC Guidelines"
@@ -66,8 +66,8 @@ and the people near you. Start with the danger signs, then follow the actions in
   try again.
 - **Recovery position:** lower arm out, upper knee bent, upper hand under the cheek. Check breathing
   every few minutes.
-- **Hypothermia:** a cold, very slow person may need prolonged CPR. Keep going until medics take
-  over.
+- **Hypothermia:** a cold, very slow person may need prolonged CPR. Keep going until a trained
+  helper takes over, the person breathes normally, or you cannot continue.
 - **Naloxone** can be sprayed into one nostril. It wears off in 30-90
   minutes, so keep watching.
 

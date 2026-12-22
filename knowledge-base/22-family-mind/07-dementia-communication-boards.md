@@ -1,7 +1,7 @@
 ---
 title: "Dementia Care and Low-Tech Communication Boards"
 category: 22-family-mind
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "WHO, Dementia: Fact Sheet and Global Action Plan on the Public Health Response to Dementia 2017–2025"
@@ -20,7 +20,7 @@ sources:
   emergency.
 - Trouble swallowing, choking, a wet gurgly voice, or coughing with every sip. Stop thin drinks and
   get skilled help if one is near.
-- Not drinking, not eating, or no urine for a day. The person can dry out
+- Not drinking, not eating, or no urine for 6 hours or more. The person can dry out
   fast.
 - A fall with a head strike, a new weak side, face droop, or trouble speaking. These are stroke or
   injury signs.

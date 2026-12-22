@@ -1,7 +1,7 @@
 ---
 title: "Home Care for Older Adults and People with Disabilities"
 category: 09-long-term-health
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "WHO, Integrated Care for Older People (ICOPE): Guidance for Person-Centred Assessment and Pathways (2019)"
@@ -41,7 +41,7 @@ and the people near you. Start with the danger signs, then follow the actions in
    aids, and teeth.
 3. **Prevent falls.** Clear clutter and cords. Add night lights and grab bars by the toilet and
    shower. Use non-slip footwear. Keep the walker within reach. Ask a clinician to review medicines
-   that cause dizziness. After a fall, check for injury before lifting.
+   that cause dizziness if one is already nearby. After a fall, check for injury before lifting.
 4. **Make eating and drinking easy.** Offer small meals and fluids every few hours. Watch for dark
    urine, dry mouth, and new confusion. Sit upright for meals. If chewing or swallowing is hard,
    soften foods and ask for a swallowing check. Clean the mouth daily to lower pneumonia risk.

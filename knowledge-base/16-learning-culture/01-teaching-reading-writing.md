@@ -1,7 +1,7 @@
 ---
 title: "Teaching Reading and Writing"
 category: 16-learning-culture
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "UNESCO, Global Education Monitoring Report on literacy (2024)"
@@ -87,8 +87,8 @@ and the people near you. Start with the danger signs, then follow the actions in
 
 This guide is for basic reading and writing. It does not diagnose
 dyslexia, vision loss, hearing loss, or other learning disabilities.
-Ask a teacher, health worker, or specialist for help when progress is
-very slow or a learner loses skills. Local school rules and curriculum
+Ask a teacher, health worker, or specialist if one is already nearby for
+help when progress is very slow or a learner loses skills. Local school rules and curriculum
 come first.
 
 ## See also

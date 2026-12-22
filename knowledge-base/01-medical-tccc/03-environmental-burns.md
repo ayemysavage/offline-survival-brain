@@ -1,7 +1,7 @@
 ---
 title: Burns, Smoke, Heat, and Cold
 category: 01-medical-tccc
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: high
 sources:
   - "AHA 2025 CPR and ECC Guidelines (first aid)"
@@ -37,8 +37,8 @@ and the people near you. Start with the danger signs, then follow the actions in
    clothes before swelling. Cover loosely with clean plastic wrap or a nonstick dressing. Keep the
    rest of the person warm.
 3. **Chemical burn:** brush off dry powder first, then flush with lots of water for at least 20
-   minutes. Follow the product's safety data sheet. For eye splashes, flush with water and get eye
-   care now.
+   minutes. Follow the product's safety data sheet. For eye splashes, flush with clean, cool water for at least 20 minutes and get skilled eye care
+   if one is already nearby.
 4. **Smoke inhalation:** move to fresh air. Sit the person up. Watch closely even if they feel
    better, and keep them away from smoke. Carbon monoxide and cyanide can poison without warning.
 5. **Heat exhaustion:** move to shade, loosen clothing, give cool water if fully alert, cool with
@@ -65,14 +65,14 @@ and the people near you. Start with the danger signs, then follow the actions in
 
 - **Burns worsen over hours.** Recheck a burn after cooling and cover it
   cleanly.
-- **Electrical burns** can hide deep muscle damage. All electrical burns need medical review, even
-  small skin marks.
+- **Electrical burns** can hide deep muscle damage. All electrical burns need review by a trained
+  helper, even small skin marks; get skilled help if one is already nearby and do not wait.
 - **Hypothermia:** handle a severe case gently. Rough movement can trigger
   a dangerous heart rhythm.
 - **Cold water shock:** get the person horizontal and out of the water if safe. Keep them still,
   warm them slowly, and watch breathing.
 - **All burns in children and older adults** have a lower threshold for
-  medical review.
+  review by a trained helper; get skilled help if one is already nearby.
 - **Alternative warmers** such as hand warmers never touch bare skin; they can cause burns on numb
   skin.
 

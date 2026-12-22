@@ -16,8 +16,9 @@ outside help is coming, so start the steps with what you have.
 
 - Control life-threatening bleeding first. Pack the wound or use a
   tourniquet, and note the tourniquet time.
-- AHA 2025 adult BLS: activate the emergency response, then CPR at 30
-  compressions to 2 breaths. Switch compressors about every 2 minutes.
+- AHA 2025 adult BLS: start CPR at once and send for an AED if one is
+  close, with 30 compressions to 2 breaths. Switch compressors about every
+  2 minutes. Assume no ambulance is coming.
 - Adult choking: cycles of 5 back blows, then 5 abdominal thrusts.
 - Prevent hypothermia in every trauma patient. Keep them warm.
 - Tranexamic acid (TXA) helps selected bleeding trauma patients when given

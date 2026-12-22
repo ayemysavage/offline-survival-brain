@@ -1,7 +1,7 @@
 ---
 title: "Chronic Illness and Medicines Without a Pharmacy"
 category: 09-long-term-health
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "WHO, Package of Essential Noncommunicable (PEN) Disease Interventions for Primary Health Care (2020)"
@@ -37,10 +37,10 @@ and the people near you. Start with the danger signs, then follow the actions in
    dose, times, prescriber, and allergies. Keep one copy at home and one in a wallet or bag.
 2. **Do not stop medicines suddenly on your own.** Blood pressure, heart, seizure, thyroid,
    diabetes, mental health, and steroid medicines can cause a dangerous crisis. Ask a clinician
-   first.
+   first if one is already nearby, and do not stop the medicine on your own.
 3. **Refill early and rotate stock.** Build a 30 to 90 day supply when allowed. Use older packages
    first. Store medicines cool, dry, dark, and in labelled containers. Check expiry dates and ask a
-   pharmacist if an old medicine is still safe.
+   pharmacist if one is already nearby whether an old medicine is still safe.
 4. **Store insulin with care.** Unopened insulin stays at 2 to 8 C (36 to 46 F) and never freezes.
    In-use vials stay at room temperature as the label says, away from heat. Do not use insulin that
    was frozen, is clumpy, changed colour, or got very hot. A clay pot with a damp cloth helps in
@@ -74,8 +74,9 @@ and the people near you. Start with the danger signs, then follow the actions in
   change between countries.
 - **Heat cuts potency.** Many medicines and all insulin lose strength in a hot car or dark bag.
   Carry them in a shaded, insulated pouch.
-- **Keep a "sick day" plan.** Ask your clinician what to do about medicines, fluids, and sugar
-  during vomiting, fever, or diarrhea.
+- **Keep a "sick day" plan.** Ask your clinician if one is already nearby what to do about
+  medicines, fluids, and sugar during vomiting, fever, or diarrhea. Otherwise follow the medicine
+  label and drink safe fluids.
 - **Steroid cards matter.** People on steroids for more than a few weeks may need extra doses during
   serious illness or surgery.
 - **Cold can also harm.** Some liquids and injectables must not freeze.

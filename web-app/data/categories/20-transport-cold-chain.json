@@ -8,7 +8,7 @@
   "chunk_count": 48,
   "file": "categories/20-transport-cold-chain.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 7,
  "chunk_count": 48,
  "manuals": [
@@ -113,12 +113,12 @@
    "title": "Root Cellars, Ice Houses, and Cold Storage",
    "category": "20-transport-cold-chain",
    "category_name": "Transport and Cold Chain",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/20-transport-cold-chain/05-root-cellars-cold-storage.md",
    "warnings": [
     "Frozen or moldy food, or food with a bad smell, slime, or gas.",
-    "Milk, meat, fish, or cooked food kept above 4 C (40 F) for more than 2 hours.",
+    "Milk, meat, fish, or cooked food kept above 4 C (40 F) for more than 2 hours, or above 32 C (90 F) for more than 1 hour.",
     "A cellar with a strong musty smell, black mold, or no air movement.",
     "Gas, smoke, or dampness inside a cold room or ice house.",
     "Ice houses or old wells with weak roofs, deep water, or thin ice.",
@@ -161,7 +161,7 @@
    "title": "Transport Fuels, Oils, and Lubricants",
    "category": "20-transport-cold-chain",
    "category_name": "Transport and Cold Chain",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/20-transport-cold-chain/07-transport-fuels-lubricants.md",
    "warnings": [
@@ -782,21 +782,21 @@
    "category": "20-transport-cold-chain",
    "category_name": "Transport and Cold Chain",
    "section": "Danger signs + If no help is coming",
-   "text": "## Danger signs\n\n- Frozen or moldy food, or food with a bad smell, slime, or gas.\n\n- Milk, meat, fish, or cooked food kept above 4 C (40 F) for more than\n  2 hours.\n\n- A cellar with a strong musty smell, black mold, or no air movement.\n\n- Gas, smoke, or dampness inside a cold room or ice house.\n\n- Ice houses or old wells with weak roofs, deep water, or thin ice.\n\n- A cellar door or hatch that can trap someone inside.\n\n- Root vegetables that feel soft, wet, or sprouting.\n\n## If no help is coming\n\nAssume no grocery delivery, repair service, or power crew is on the way.\nBuild or use simple cold storage before you need it, keep a thermometer\ninside, and eat or preserve food as soon as it starts to spoil. Cold\nstorage slows decay; it does not make unsafe food safe.",
+   "text": "## Danger signs\n\n- Frozen or moldy food, or food with a bad smell, slime, or gas.\n\n- Milk, meat, fish, or cooked food kept above 4 C (40 F) for more than\n  2 hours, or above 32 C (90 F) for more than 1 hour.\n\n- A cellar with a strong musty smell, black mold, or no air movement.\n\n- Gas, smoke, or dampness inside a cold room or ice house.\n\n- Ice houses or old wells with weak roofs, deep water, or thin ice.\n\n- A cellar door or hatch that can trap someone inside.\n\n- Root vegetables that feel soft, wet, or sprouting.\n\n## If no help is coming\n\nAssume no grocery delivery, repair service, or power crew is on the way.\nBuild or use simple cold storage before you need it, keep a thermometer\ninside, and eat or preserve food as soon as it starts to spoil. Cold\nstorage slows decay; it does not make unsafe food safe.",
    "keywords": [
     "food",
     "cold",
     "inside",
     "storage",
+    "above",
     "cellar",
     "coming",
     "danger",
     "help",
-    "houses",
-    "root"
+    "houses"
    ],
    "id": "20-transport-cold-chain-05-root-cellars-cold-storage-c01",
-   "chars": 770
+   "chars": 813
   },
   {
    "manual_id": "20-transport-cold-chain/05-root-cellars-cold-storage",
@@ -870,21 +870,21 @@
    "category": "20-transport-cold-chain",
    "category_name": "Transport and Cold Chain",
    "section": "Do this now",
-   "text": "8. **Use a safe icebox.** Put ice or a sealed cold block in a top tray inside a well-insulated\n   wooden box lined with stainless steel, food-grade plastic, or intact enamel. Do not use zinc,\n   which can leach into food and meltwater. Keep the meltwater drain clear. Put a tray under the\n   drain. Keep the box in the coolest shade and open it as little as possible. Do not let food sit\n   in meltwater.\n\n9. **Handle outages safely.** Keep the fridge and freezer doors closed. A full fridge keeps food\n   cold for about 4 hours. A full freezer keeps food frozen for about 24 to 48 hours if the door\n   stays shut. Pack frozen water bottles or snow in the freezer to add cold. If meat, dairy, fish,\n   or cooked food stays above 4 C (40 F) for more than 2 hours, throw it away. If you are unsure,\n   throw it away.",
+   "text": "8. **Use a safe icebox.** Put ice or a sealed cold block in a top tray inside a well-insulated\n   wooden box lined with stainless steel, food-grade plastic, or intact enamel. Do not use zinc,\n   which can leach into food and meltwater. Keep the meltwater drain clear. Put a tray under the\n   drain. Keep the box in the coolest shade and open it as little as possible. Do not let food sit\n   in meltwater.\n\n9. **Handle outages safely.** Keep the fridge and freezer doors closed. A full fridge keeps food\n   cold for about 4 hours. A full freezer keeps food frozen for about 24 to 48 hours if the door\n   stays shut. Pack frozen water bottles or snow in the freezer to add cold. If meat, dairy, fish,\n   or cooked food stays above 4 C (40 F) for more than 2 hours, or above 32 C (90 F) for more than\n   1 hour, throw it away. If you are unsure,\n   throw it away.",
    "keywords": [
     "food",
     "cold",
     "freezer",
     "hours",
     "meltwater",
+    "above",
     "away",
     "drain",
     "fridge",
-    "frozen",
-    "full"
+    "frozen"
    ],
    "id": "20-transport-cold-chain-05-root-cellars-cold-storage-c05",
-   "chars": 814
+   "chars": 860
   },
   {
    "manual_id": "20-transport-cold-chain/05-root-cellars-cold-storage",
@@ -1199,22 +1199,22 @@
    "manual_title": "Transport Fuels, Oils, and Lubricants",
    "category": "20-transport-cold-chain",
    "category_name": "Transport and Cold Chain",
-   "section": "Lesser-known + 2 more",
-   "text": "- **Full metal cans rust less.** Keep a small air gap for expansion, but do not leave a can half\n  full for years.\n\n- **A drop of oil on a battery terminal** slows white corrosion.\n\n- **A clean, sharp chain and correct tire pressure** save more fuel than\n  most driving tricks.\n\n- **Diesel can grow microbes in water.** Keep water out and use a filter. Do not store diesel in a\n  galvanized steel tank; it can form sludge.\n\n- **Keep fuel records.** Write down how much you use each week. That shows how long your stock will\n  last and where you waste it.\n\n## Limits\n\nThis guide covers safe storage and simple care only. It does not cover\nrefinery work, fuel production, engine repair, or large tank systems.\nMethanol, biodiesel, and welding need trained people and proper tools.\nIf fuel touches your eyes or you swallow any, rinse or seek urgent\nskilled care and do not wait for outside help.\n\n## See also\n\n- [Fuel Storage and Stove Safety](../11-energy-heat/08-fuel-storage-stove-safety.md) — Energy, Fuel,\n  and Heat",
+   "section": "Lesser-known + Limits",
+   "text": "- **Full metal cans rust less.** Keep a small air gap for expansion, but do not leave a can half\n  full for years.\n\n- **A drop of oil on a battery terminal** slows white corrosion.\n\n- **A clean, sharp chain and correct tire pressure** save more fuel than\n  most driving tricks.\n\n- **Diesel can grow microbes in water.** Keep water out and use a filter. Do not store diesel in a\n  galvanized steel tank; it can form sludge.\n\n- **Keep fuel records.** Write down how much you use each week. That shows how long your stock will\n  last and where you waste it.\n\n## Limits\n\nThis guide covers safe storage and simple care only. It does not cover\nrefinery work, fuel production, engine repair, or large tank systems.\nMethanol, biodiesel, and welding need trained people and proper tools.\nIf fuel touches your eyes, rinse with lots of clean water for at least 20 minutes. If you swallow\nany, get skilled help if one is already nearby and do not wait for outside help.",
    "keywords": [
     "fuel",
-    "care",
+    "water",
+    "clean",
     "diesel",
     "full",
-    "storage",
+    "help",
+    "limits",
     "tank",
-    "water",
-    "battery",
-    "biodiesel",
-    "cans"
+    "already",
+    "battery"
    ],
    "id": "20-transport-cold-chain-07-transport-fuels-lubricants-c06",
-   "chars": 1018
+   "chars": 957
   },
   {
    "manual_id": "20-transport-cold-chain/07-transport-fuels-lubricants",
@@ -1222,21 +1222,21 @@
    "category": "20-transport-cold-chain",
    "category_name": "Transport and Cold Chain",
    "section": "See also",
-   "text": "- [Candles, Oils, and Waxes](../13-workshop-making/07-candles-oils-waxes.md) — Workshop and Making\n\n- [Bicycles, Carts, and Wheeled Repairs](../20-transport-cold-chain/01-bicycles-carts-repair.md) —\n  Transport and Cold Chain\n\n- [Root Cellars, Ice Houses, and Cold Storage](../20-transport-cold-chain/05-root-cellars-cold-storage.md)\n  — Transport and Cold Chain",
+   "text": "## See also\n\n- [Fuel Storage and Stove Safety](../11-energy-heat/08-fuel-storage-stove-safety.md) — Energy, Fuel,\n  and Heat\n\n- [Candles, Oils, and Waxes](../13-workshop-making/07-candles-oils-waxes.md) — Workshop and Making\n\n- [Bicycles, Carts, and Wheeled Repairs](../20-transport-cold-chain/01-bicycles-carts-repair.md) —\n  Transport and Cold Chain\n\n- [Root Cellars, Ice Houses, and Cold Storage](../20-transport-cold-chain/05-root-cellars-cold-storage.md)\n  — Transport and Cold Chain",
    "keywords": [
     "cold",
     "transport",
     "chain",
+    "fuel",
     "oils",
+    "storage",
     "transport-cold-chain",
     "bicycles",
     "bicycles-carts-repair",
-    "candles",
-    "candles-oils-waxes",
-    "carts"
+    "candles"
    ],
    "id": "20-transport-cold-chain-07-transport-fuels-lubricants-c07",
-   "chars": 362
+   "chars": 488
   }
  ]
 }

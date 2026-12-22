@@ -1,7 +1,7 @@
 ---
 title: "Leather, Hides, and Tanning Safely"
 category: 13-workshop-making
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: medium
 sources:
   - "FAO, Better Utilisation of Hides and Skins (FAO Animal Production and Health Papers)"
@@ -14,8 +14,9 @@ sources:
 
 ## Danger signs
 
-- An animal that died suddenly, or a carcass with blood from the nose, mouth, or anus. Do not open
-  it. This may be anthrax. Get official advice.
+- An animal that died suddenly, or a carcass with blood from the nose, mouth, or anus. Do not open,
+  move, or skin it. This may be anthrax. Keep people and animals away and get skilled help if one is
+  already nearby.
 - Cuts on your hands while fleshing or scraping a hide.
 - Raw hide left warm and wet in a pile. It rots fast and grows bacteria.
 - Ammonia, lye, formaldehyde, or strong chemical smells in a closed space.

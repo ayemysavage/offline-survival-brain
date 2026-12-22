@@ -1,7 +1,7 @@
 ---
 title: "Dental Pain, Tooth Injury, and Daily Care"
 category: 09-long-term-health
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "American Dental Association, MouthHealthy emergency dental care guidance"
@@ -71,10 +71,10 @@ and the people near you. Start with the danger signs, then follow the actions in
 
 - **Pain relief is not a cure.** A tooth that stops hurting can still have an infection that later
   spreads.
-- **Dry socket** causes severe pain 2 to 4 days after an extraction. It needs dental care, not more
-  pain pills alone.
-- **Pregnancy dental care is important.** Tell the dental worker if
-  the person is pregnant.
+- **Dry socket** causes severe pain 2 to 4 days after an extraction. It needs dental care if one
+  is already nearby, not more pain pills alone.
+- **Pregnancy dental care is important.** Tell the dental worker if one
+  is already nearby and the person is pregnant.
 - **Dry mouth raises decay risk.** Sip water often and avoid sugary
   drinks.
 - **Children need help brushing** until about age 8 or when their hands can manage well. Check their

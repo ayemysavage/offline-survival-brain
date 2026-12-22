@@ -1,7 +1,7 @@
 ---
 title: Wounds, Bites, and Austere Care
 category: 01-medical-tccc
-updated: 2026-12-16
+updated: 2026-12-22
 confidence: medium
 sources:
   - "TCCC Guidelines for Medical Personnel (2026-05-01)"
@@ -68,15 +68,16 @@ and the people near you. Start with the danger signs, then follow the actions in
 ## Lesser-known
 
 - **Tetanus:** a dirty wound needs a booster if it has been more than 5 years since your last dose,
-  or 10 years for a clean wound. Local rules vary; ask a clinic.
-- **Rabies:** a bat in a room with a sleeping person counts as a possible exposure. Get advice even
-  without a clear bite.
-- **Warm saltwater wounds** can carry Vibrio bacteria. Seek care early for rapidly spreading redness
-  or blisters.
+  or 10 years for a clean wound. Local rules vary; ask a trained health worker if one is already nearby.
+- **Rabies:** a bat in a room with a sleeping person counts as a possible exposure. Wash any bite
+  or scratch at once. Get rabies care if a trained health worker is already nearby, even without a
+  clear bite; do not wait for outside help.
+- **Warm saltwater wounds** can carry Vibrio bacteria. Wash the wound, and get skilled help early
+  if one is already nearby for rapidly spreading redness or blisters.
 - **Medical history matters:** diabetes, poor circulation, immune suppression, and malnutrition make
   infection more likely and faster.
 - **Open fracture** means bone is visible or the bone poked skin. Cover with a clean dressing, do
-  not push it back, and go to surgery.
+  not push it back, and get skilled help if one is within reach. It needs surgery; do not wait.
 - **Tourniquets and snakebites** do not mix in standard field care unless a local protocol says
   otherwise.
 
@@ -84,7 +85,7 @@ and the people near you. Start with the danger signs, then follow the actions in
 
 This guide does not cover stitches, abscess drainage, antibiotics,
 antivenom, or surgery. Those need trained professionals. In an austere
-setting, clean water, good dressings, splints, and early evacuation save
+setting, clean water, good dressings, splints, and early skilled care save
 more lives than improvised procedures.
 
 ## See also

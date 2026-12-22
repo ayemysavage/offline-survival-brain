@@ -8,7 +8,7 @@
   "chunk_count": 49,
   "file": "categories/12-building-repair.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 7,
  "chunk_count": 49,
  "manuals": [
@@ -41,7 +41,7 @@
    "title": "Roof Leaks, Windows, and Mold",
    "category": "12-building-repair",
    "category_name": "Building and Repair",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/12-building-repair/02-roof-leaks-windows-mold.md",
    "warnings": [
@@ -66,7 +66,7 @@
    "title": "Natural Building with Earth, Stone, and Masonry",
    "category": "12-building-repair",
    "category_name": "Building and Repair",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "medium",
    "path": "knowledge-base/12-building-repair/03-natural-building-earth-masonry.md",
    "warnings": [
@@ -435,21 +435,21 @@
    "category": "12-building-repair",
    "category_name": "Building and Repair",
    "section": "Lesser-known + 2 more",
-   "text": "- **Wash work clothes separately** after mold or sewage cleanup, and wash your hands and face before\n  eating.\n\n- **Cardboard, paper, and drywall feed mold.** Throw them out if they stayed\n  wet with floodwater.\n\n## Limits\n\nLarge mold areas, sewage backflow, asbestos, lead, and structural water damage\nneed a licensed professional and the local health department. Worsening\nbreathing problems need medical care. This guide cannot make a heavily\ncontaminated house safe, and roof work above one story is a job for trained\nworkers with fall protection.\n\n## See also\n\n- [Weatherize, Insulate, and Repair a Home](../12-building-repair/01-weatherize-insulate-repair.md)\n  — Building and Repair\n\n- [Salvaging and Reusing Building Materials Safely](../12-building-repair/07-salvage-materials-safe-reuse.md)\n  — Building and Repair\n\n- [Floods and Flash Floods](../14-weather-navigation/02-floods-flash-floods.md) — Weather,\n  Navigation, and Travel",
+   "text": "- **Wash work clothes separately** after mold or sewage cleanup, and wash your hands and face before\n  eating.\n\n- **Cardboard, paper, and drywall feed mold.** Throw them out if they stayed\n  wet with floodwater.\n\n## Limits\n\nLarge mold areas, sewage backflow, asbestos, lead, and structural water damage\nare beyond this guide. Assume no outside service is coming. Get skilled\nhelp if one is already nearby. For worsening breathing problems, move to\nfresh air and get skilled help if one is already nearby. This guide cannot\nmake a heavily contaminated house safe, and roof work above one story is a\njob for trained workers with fall protection.\n\n## See also\n\n- [Weatherize, Insulate, and Repair a Home](../12-building-repair/01-weatherize-insulate-repair.md)\n  — Building and Repair\n\n- [Salvaging and Reusing Building Materials Safely](../12-building-repair/07-salvage-materials-safe-reuse.md)\n  — Building and Repair\n\n- [Floods and Flash Floods](../14-weather-navigation/02-floods-flash-floods.md) — Weather,\n  Navigation, and Travel",
    "keywords": [
     "mold",
     "building",
     "repair",
+    "already",
     "building-repair",
     "floods",
-    "roof",
-    "sewage",
-    "wash",
-    "work",
-    "above"
+    "guide",
+    "help",
+    "nearby",
+    "roof"
    ],
    "id": "12-building-repair-02-roof-leaks-windows-mold-c06",
-   "chars": 941
+   "chars": 1033
   },
   {
    "manual_id": "12-building-repair/02-roof-leaks-windows-mold",
@@ -589,7 +589,7 @@
    "category": "12-building-repair",
    "category_name": "Building and Repair",
    "section": "Lesser-known + 2 more",
-   "text": "- **Stone foundations should rise visibly above grade.** Hidden bases rot, settle, and hide termite\n  paths.\n\n- **Lime mortar is repairable.** Small cracks can be raked and filled again instead of turning into\n  a wall-wide failure.\n\n- **Cure new masonry slowly.** Cover it from fast drying sun and wind, and keep it damp for the\n  first days if using lime or cement.\n\n## Limits\n\nThis guide gives principles, not structural plans. Building a home from\nearth, stone, or masonry needs local permits, a qualified builder or engineer,\nand extra care in earthquake, flood, and high-wind areas. Get professional\nadvice for foundations, reinforcement, and flues. Historic or old buildings\nmay contain lead or asbestos.\n\n## See also\n\n- [Lime, Mortar, and Cement](../13-workshop-making/03-lime-mortar-cement.md) — Workshop and Making\n\n- [Salvaging and Reusing Building Materials Safely](../12-building-repair/07-salvage-materials-safe-reuse.md)\n  — Building and Repair",
+   "text": "- **Stone foundations should rise visibly above grade.** Hidden bases rot, settle, and hide termite\n  paths.\n\n- **Lime mortar is repairable.** Small cracks can be raked and filled again instead of turning into\n  a wall-wide failure.\n\n- **Cure new masonry slowly.** Cover it from fast drying sun and wind, and keep it damp for the\n  first days if using lime or cement.\n\n## Limits\n\nThis guide gives principles, not structural plans. Building a home from\nearth, stone, or masonry needs local permits, a qualified builder or engineer,\nand extra care in earthquake, flood, and high-wind areas. Get professional\nadvice if one is already nearby for foundations, reinforcement, and flues;\notherwise keep to simple, low-risk work. Historic or old buildings\nmay contain lead or asbestos.\n\n## See also\n\n- [Lime, Mortar, and Cement](../13-workshop-making/03-lime-mortar-cement.md) — Workshop and Making\n\n- [Salvaging and Reusing Building Materials Safely](../12-building-repair/07-salvage-materials-safe-reuse.md)\n  — Building and Repair",
    "keywords": [
     "building",
     "lime",
@@ -603,7 +603,7 @@
     "advice"
    ],
    "id": "12-building-repair-03-natural-building-earth-masonry-c06",
-   "chars": 959
+   "chars": 1025
   },
   {
    "manual_id": "12-building-repair/03-natural-building-earth-masonry",

@@ -1,7 +1,7 @@
 ---
 title: "Chemical Spills, Radiation, and Hazardous Materials"
 category: 19-disaster-response
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "FEMA, Ready.gov: Hazardous Materials Incidents and Nuclear and Radiation Emergencies (current)"
@@ -46,7 +46,7 @@ contain the substance yourself.
    Bring water, food, medicine, a torch, and a radio into the room.
 4. **For a chemical on the skin or clothes: remove and wash.** Take off contaminated clothes and
    shoes. Put them in a plastic bag and tie it shut. Wash skin with plenty of lukewarm water and
-   soap for at least 15 minutes. Flush eyes with clean water for at least 15 minutes. Do not scrub
+   soap for at least 20 minutes. Flush eyes with clean water for at least 20 minutes. Do not scrub
    hard.
 5. **After a radiation or explosion event, shed dust.** Remove outer clothing and bag it. Wipe or
    wash skin with soap and water. Wash hair with shampoo or soap but do not use conditioner, which

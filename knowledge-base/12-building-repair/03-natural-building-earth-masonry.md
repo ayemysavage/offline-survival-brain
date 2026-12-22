@@ -1,7 +1,7 @@
 ---
 title: "Natural Building with Earth, Stone, and Masonry"
 category: 12-building-repair
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: medium
 sources:
   - "U.S. National Park Service, Preservation Brief 5: Preservation of Historic Adobe Buildings"
@@ -103,7 +103,8 @@ and the people near you. Start with the danger signs, then follow the actions in
 This guide gives principles, not structural plans. Building a home from
 earth, stone, or masonry needs local permits, a qualified builder or engineer,
 and extra care in earthquake, flood, and high-wind areas. Get professional
-advice for foundations, reinforcement, and flues. Historic or old buildings
+advice if one is already nearby for foundations, reinforcement, and flues;
+otherwise keep to simple, low-risk work. Historic or old buildings
 may contain lead or asbestos.
 
 ## See also

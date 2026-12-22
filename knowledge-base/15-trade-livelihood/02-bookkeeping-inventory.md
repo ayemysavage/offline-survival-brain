@@ -1,7 +1,7 @@
 ---
 title: "Bookkeeping, Records, and Inventory"
 category: 15-trade-livelihood
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "IFC, Small and Medium Enterprise Finance and Accounting guidance"
@@ -91,7 +91,7 @@ and the people near you. Start with the danger signs, then follow the actions in
 This guide teaches simple internal records, not formal accounting,
 tax filing, or audit. Local law may require specific books, receipts,
 or record-keeping periods. For a larger business or group, ask an
-accountant or a trained treasurer to check your system. Good records
+accountant or a trained treasurer if one is already nearby to check your system. Good records
 support fairness, but they cannot replace open discussion and honest
 leadership.
 

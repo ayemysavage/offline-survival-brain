@@ -1,7 +1,7 @@
 ---
 title: "Roof Leaks, Windows, and Mold"
 category: 12-building-repair
-updated: 2026-12-21
+updated: 2026-12-22
 confidence: high
 sources:
   - "U.S. EPA, A Brief Guide to Mold, Moisture, and Your Home (EPA 402-K-02-003)"
@@ -98,10 +98,11 @@ and the people near you. Start with the danger signs, then follow the actions in
 ## Limits
 
 Large mold areas, sewage backflow, asbestos, lead, and structural water damage
-need a licensed professional and the local health department. Worsening
-breathing problems need medical care. This guide cannot make a heavily
-contaminated house safe, and roof work above one story is a job for trained
-workers with fall protection.
+are beyond this guide. Assume no outside service is coming. Get skilled
+help if one is already nearby. For worsening breathing problems, move to
+fresh air and get skilled help if one is already nearby. This guide cannot
+make a heavily contaminated house safe, and roof work above one story is a
+job for trained workers with fall protection.
 
 ## See also
 

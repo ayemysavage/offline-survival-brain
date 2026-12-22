@@ -5,12 +5,12 @@
   "name": "Weather, Navigation, and Travel",
   "description": "Read the sky, move early when water or fire comes, and find your way when GPS, forecasts, and phones fail. These guides summarize NOAA, FEMA, CDC, EPA, USGS, and U.S. Army survival guidance, plus current avalanche and wildfire safety advice.",
   "guide_count": 8,
-  "chunk_count": 43,
+  "chunk_count": 46,
   "file": "categories/14-weather-navigation.json"
  },
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "manual_count": 8,
- "chunk_count": 43,
+ "chunk_count": 46,
  "manuals": [
   {
    "id": "14-weather-navigation/01-weather-without-forecasts",
@@ -65,7 +65,7 @@
    "title": "Wildfire, Smoke, and Evacuation",
    "category": "14-weather-navigation",
    "category_name": "Weather, Navigation, and Travel",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/14-weather-navigation/03-wildfire-smoke-evacuation.md",
    "warnings": [
@@ -83,14 +83,14 @@
     "U.S. EPA, Wildfire Smoke and Indoor Air Quality",
     "CDC, Wildfire Smoke and Your Health"
    ],
-   "chunk_count": 5
+   "chunk_count": 6
   },
   {
    "id": "14-weather-navigation/04-winter-storms-cold-travel",
    "title": "Winter Storms and Cold-Weather Travel",
    "category": "14-weather-navigation",
    "category_name": "Weather, Navigation, and Travel",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/14-weather-navigation/04-winter-storms-cold-travel.md",
    "warnings": [
@@ -108,18 +108,18 @@
     "USDA Forest Service National Avalanche Center, Avalanche Safety",
     "U.S. Army TC 21-3, Survival (Sep 2025)"
    ],
-   "chunk_count": 5
+   "chunk_count": 6
   },
   {
    "id": "14-weather-navigation/05-heat-waves-drought-dust",
    "title": "Heat Waves, Drought, and Dust Storms",
    "category": "14-weather-navigation",
    "category_name": "Weather, Navigation, and Travel",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "confidence": "high",
    "path": "knowledge-base/14-weather-navigation/05-heat-waves-drought-dust.md",
    "warnings": [
-    "Hot skin, confusion, fainting, seizure, or coma in hot weather. This is heat stroke and needs emergency care at once.",
+    "Hot skin, confusion, fainting, seizure, or coma in hot weather. This is heat stroke. Start cooling at once; do not wait for outside help.",
     "Heavy sweating, weakness, headache, nausea, dizziness, or muscle cramps in the heat.",
     "Dark urine, no urine, dry mouth, fast pulse, or confusion from dehydration.",
     "A brown wall of dust moving toward you, or visibility falling fast on a road.",
@@ -132,7 +132,7 @@
     "FEMA Ready.gov, Extreme Heat and Drought",
     "World Health Organization, Heat and Health"
    ],
-   "chunk_count": 5
+   "chunk_count": 6
   },
   {
    "id": "14-weather-navigation/06-navigation-map-compass",
@@ -478,43 +478,43 @@
    "category": "14-weather-navigation",
    "category_name": "Weather, Navigation, and Travel",
    "section": "Do this now",
-   "text": "2. **Create defensible space before fire season.** Keep the first 5 ft (1.5 m) from the house free\n   of dry grass, leaves, woodpiles, and flammable items. From 5 to 30 ft (1.5 to 9 m), keep grass\n   short, leaves cleared, and trees well spaced. From 30 to 100 ft (9 to 30 m), reduce dense brush\n   and stack firewood away from the house. Follow local rules.\n\n3. **Harden the home.** Clear gutters and roof edges. Cover vents and screens. Close windows and\n   doors. Move flammable furniture away from windows. Close the garage and pet doors.\n\n4. **Evacuate early.** When an order comes, leave at once. Do not wait for flames. Take your go bag,\n   pets, medicines, and phone. Tell someone where you are going. Check on neighbors who need help.\n\n5. **Keep smoke out of your lungs.** Stay indoors with windows closed. Use a clean-air room if you\n   can: a room with few windows, a door closed to the rest of the house, and a HEPA air cleaner or a\n   box fan with a clean MERV 13 filter. Do not use fans that pull outside air in.",
+   "text": "2. **Create defensible space before fire season.** Keep the first 5 ft (1.5 m) from the house free\n   of dry grass, leaves, woodpiles, and flammable items. From 5 to 30 ft (1.5 to 9 m), keep grass\n   short, leaves cleared, and trees well spaced. From 30 to 100 ft (9 to 30 m), reduce dense brush\n   and stack firewood away from the house. Follow local rules.\n\n3. **Harden the home.** Clear gutters and roof edges. Cover vents and screens. Close windows and\n   doors. Move flammable furniture away from windows. Close the garage and pet doors.\n\n4. **Evacuate early.** Leave at once if fire approaches or you are told to go. Do not wait for\n   flames or an official order. Take your go bag, pets, medicines, and phone. Tell someone where you\n   are going. Check on neighbors who need help.",
    "keywords": [
-    "windows",
-    "house",
     "away",
     "close",
-    "closed",
     "doors",
+    "fire",
     "flammable",
     "grass",
+    "house",
     "leaves",
-    "room"
+    "windows",
+    "approaches"
    ],
    "id": "14-weather-navigation-03-wildfire-smoke-evacuation-c02",
-   "chars": 1026
+   "chars": 787
   },
   {
    "manual_id": "14-weather-navigation/03-wildfire-smoke-evacuation",
    "manual_title": "Wildfire, Smoke, and Evacuation",
    "category": "14-weather-navigation",
    "category_name": "Weather, Navigation, and Travel",
-   "section": "Do this now + Do not",
-   "text": "6. **Use an N95 or similar respirator if you must go outside.** It must fit snugly over nose and\n   mouth. It does not protect against carbon monoxide or heat. Dust masks, cloth, and bandanas do\n   not filter fine smoke well.\n\n7. **If trapped in a vehicle, stay inside.** Close windows and vents. Set the climate control to\n   recirculate. Drive to a cleared area or a safe evacuation route only if it is passable. Do not\n   try to outrun a wall of flame on foot.\n\n8. **After the fire passes, watch for hotspots and ash.** Embers and ash can stay hot. Wear gloves,\n   long sleeves, and boots. Do not enter a damaged building until officials say it is safe.\n\n## Do not\n\n- Do not wait for a knock on the door or visible flames to evacuate.\n\n- Do not fight a wildfire yourself. Leave firefighting to trained crews.\n\n- Do not use a garden hose as your main defense. Water pressure often\n  drops during fires.\n\n- Do not run swamp coolers, whole-house fans, or open windows during\n  heavy smoke.",
+   "section": "Do this now",
+   "text": "5. **Keep smoke out of your lungs.** Stay indoors with windows closed. Use a clean-air room if you\n   can: a room with few windows, a door closed to the rest of the house, and a HEPA air cleaner or a\n   box fan with a clean MERV 13 filter. Do not use fans that pull outside air in.\n\n6. **Use an N95 or similar respirator if you must go outside.** It must fit snugly over nose and\n   mouth. It does not protect against carbon monoxide or heat. Dust masks, cloth, and bandanas do\n   not filter fine smoke well.\n\n7. **If trapped in a vehicle, stay inside.** Close windows and vents. Set the climate control to\n   recirculate. Drive to a cleared area or a safe evacuation route only if it is passable. Do not\n   try to outrun a wall of flame on foot.\n\n8. **After the fire passes, watch for hotspots and ash.** Embers and ash can stay hot. Wear gloves,\n   long sleeves, and boots. Do not enter a damaged building until you have checked that it\n   is safe; if officials are nearby, follow their advice.",
    "keywords": [
     "smoke",
-    "evacuation",
-    "safe",
     "stay",
-    "wildfire",
     "windows",
-    "against",
-    "area",
-    "bandanas",
-    "boots"
+    "closed",
+    "evacuation",
+    "filter",
+    "outside",
+    "room",
+    "safe",
+    "advice"
    ],
    "id": "14-weather-navigation-03-wildfire-smoke-evacuation-c03",
-   "chars": 989
+   "chars": 996
   },
   {
    "manual_id": "14-weather-navigation/03-wildfire-smoke-evacuation",
@@ -522,21 +522,21 @@
    "category": "14-weather-navigation",
    "category_name": "Weather, Navigation, and Travel",
    "section": "Do not + Lesser-known",
-   "text": "- Do not use an ozone generator in a home with people or pets present.\n\n- Do not re-enter burned areas until officials say it is safe. Hot spots, falling trees, and damaged\n  utilities remain dangerous.\n\n## Lesser-known\n\n- **Embers travel far ahead of the fire.** They can start new fires hundreds of feet or more ahead\n  of the flame front. Clear leaves from roofs and gutters.\n\n- **Smoke can harm you far from the fire.** Check local air-quality reports when online. If you\n  smell smoke, limit outdoor activity.\n\n- **Children, older adults, pregnant people, and people with heart or lung disease are at higher\n  risk.** Keep them in the cleanest air.\n\n- **A wet towel over the face is not a respirator.** It gives almost no protection against fine\n  smoke particles.\n\n- **Wildfire can move faster than you think.** Wind shifts can turn a distant fire toward you in\n  minutes. Leave when told, or earlier.",
+   "text": "## Do not\n\n- Do not wait for a knock on the door or visible flames to evacuate.\n\n- Do not fight a wildfire yourself. Leave firefighting to trained crews.\n\n- Do not use a garden hose as your main defense. Water pressure often\n  drops during fires.\n\n- Do not run swamp coolers, whole-house fans, or open windows during\n  heavy smoke.\n\n- Do not use an ozone generator in a home with people or pets present.\n\n- Do not re-enter burned areas until the ground is cool and you have checked for hot spots,\n  falling trees, and damaged utilities. If officials are nearby, follow their advice.\n\n## Lesser-known\n\n- **Embers travel far ahead of the fire.** They can start new fires hundreds of feet or more ahead\n  of the flame front. Clear leaves from roofs and gutters.\n\n- **Smoke can harm you far from the fire.** Check local air-quality reports when online. If you\n  smell smoke, limit outdoor activity.\n\n- **Children, older adults, pregnant people, and people with heart or lung disease are at higher\n  risk.** Keep them in the cleanest air.",
    "keywords": [
     "smoke",
-    "fire",
     "people",
     "ahead",
+    "fire",
+    "fires",
     "lesser-known",
     "wildfire",
     "activity",
     "adults",
-    "against",
-    "air-quality"
+    "advice"
    ],
    "id": "14-weather-navigation-03-wildfire-smoke-evacuation-c04",
-   "chars": 907
+   "chars": 1033
   },
   {
    "manual_id": "14-weather-navigation/03-wildfire-smoke-evacuation",
@@ -544,21 +544,43 @@
    "category": "14-weather-navigation",
    "category_name": "Weather, Navigation, and Travel",
    "section": "Lesser-known + 2 more",
-   "text": "- **Ash can be toxic.** Do not sweep it with a leaf blower. Dampen it lightly and clean it up with\n  gloves, or leave cleanup to professionals if the ash is thick or from burned structures.\n\n## Limits\n\nWildfire behavior is dangerous and fast-changing. Follow all evacuation\norders and local fire rules. This guide does not teach firefighting or\nstructural protection under direct flame. If you have heart or lung\ndisease and smoke is heavy, get medical advice and move to cleaner air.\n\n## See also\n\n- [Community Firefighting Without a Fire Service](../19-disaster-response/04-community-firefighting.md)\n  — Disaster Response\n\n- [Regional Hazard Sheets — Eight Printable Plans](../19-disaster-response/08-regional-hazard-sheets.md)\n  — Disaster Response\n\n- [Heat Waves, Drought, and Dust Storms](../14-weather-navigation/05-heat-waves-drought-dust.md) —\n  Weather, Navigation, and Travel\n\n- [Floods and Flash Floods](../14-weather-navigation/02-floods-flash-floods.md) — Weather,\n  Navigation, and Travel",
+   "text": "- **A wet towel over the face is not a respirator.** It gives almost no protection against fine\n  smoke particles.\n\n- **Wildfire can move faster than you think.** Wind shifts can turn a distant fire toward you in\n  minutes. Leave early on your own warning signs; do not wait for someone to tell you.\n\n- **Ash can be toxic.** Do not sweep it with a leaf blower. Dampen it lightly and clean up small\n  amounts with gloves. Do not clean thick ash from burned structures yourself, and keep children\n  away.\n\n## Limits\n\nWildfire behavior is dangerous and fast-changing. Follow any evacuation\norder you hear and local fire rules; do not wait for an order before you\nleave. This guide does not teach firefighting or structural protection under\ndirect flame. If you have heart or lung disease and smoke is heavy, move\nto cleaner air and get skilled help if one is already nearby.\n\n## See also\n\n- [Community Firefighting Without a Fire Service](../19-disaster-response/04-community-firefighting.md)\n  — Disaster Response",
    "keywords": [
-    "disaster",
-    "disaster-response",
-    "evacuation",
     "fire",
-    "firefighting",
-    "floods",
-    "navigation",
-    "response",
     "smoke",
-    "travel"
+    "wildfire",
+    "clean",
+    "evacuation",
+    "firefighting",
+    "leave",
+    "move",
+    "order",
+    "protection"
    ],
    "id": "14-weather-navigation-03-wildfire-smoke-evacuation-c05",
-   "chars": 1003
+   "chars": 1011
+  },
+  {
+   "manual_id": "14-weather-navigation/03-wildfire-smoke-evacuation",
+   "manual_title": "Wildfire, Smoke, and Evacuation",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "section": "See also",
+   "text": "- [Regional Hazard Sheets — Eight Printable Plans](../19-disaster-response/08-regional-hazard-sheets.md)\n  — Disaster Response\n\n- [Heat Waves, Drought, and Dust Storms](../14-weather-navigation/05-heat-waves-drought-dust.md) —\n  Weather, Navigation, and Travel\n\n- [Floods and Flash Floods](../14-weather-navigation/02-floods-flash-floods.md) — Weather,\n  Navigation, and Travel",
+   "keywords": [
+    "floods",
+    "navigation",
+    "travel",
+    "weather",
+    "weather-navigation",
+    "disaster",
+    "disaster-response",
+    "drought",
+    "dust",
+    "eight"
+   ],
+   "id": "14-weather-navigation-03-wildfire-smoke-evacuation-c06",
+   "chars": 377
   },
   {
    "manual_id": "14-weather-navigation/04-winter-storms-cold-travel",
@@ -654,7 +676,7 @@
    "category": "14-weather-navigation",
    "category_name": "Weather, Navigation, and Travel",
    "section": "Lesser-known + 2 more",
-   "text": "- **Warm drinks help only an alert person.** Never pour liquid into someone who is confused, very\n  sleepy, or unconscious.\n\n## Limits\n\nWinter travel and avalanche terrain need training and proper gear.\nThis guide does not replace a winter travel or avalanche course. For\nsevere hypothermia, confusion, stiff limbs, or frostbite with blisters,\ntreat them as life-threatening and act at once. Follow local road closures\nand evacuation orders.\n\n## See also\n\n- [Carbon Monoxide, Cold, and Heat](../03-shelter-fire-cold/03-cold-heat-co.md) — Shelter, Fire,\n  Cold, and Urban Disaster\n\n- [Emergency Shelter and Exposure Protection](../03-shelter-fire-cold/01-shelter-exposure.md) —\n  Shelter, Fire, Cold, and Urban Disaster\n\n- [Foot Travel, Loads, and River Crossing](../14-weather-navigation/08-foot-travel-river-crossing.md)\n  — Weather, Navigation, and Travel\n\n- [Heat Waves, Drought, and Dust Storms](../14-weather-navigation/05-heat-waves-drought-dust.md) —\n  Weather, Navigation, and Travel",
+   "text": "- **Warm drinks help only an alert person.** Never pour liquid into someone who is confused, very\n  sleepy, or unconscious.\n\n## Limits\n\nWinter travel and avalanche terrain need training and proper gear.\nThis guide does not replace a winter travel or avalanche course. For\nsevere hypothermia, confusion, stiff limbs, or frostbite with blisters,\ntreat them as life-threatening and act at once. Follow local road closures\nand evacuation orders if you hear them; do not wait for an order before you\nleave.\n\n## See also\n\n- [Carbon Monoxide, Cold, and Heat](../03-shelter-fire-cold/03-cold-heat-co.md) — Shelter, Fire,\n  Cold, and Urban Disaster\n\n- [Emergency Shelter and Exposure Protection](../03-shelter-fire-cold/01-shelter-exposure.md) —\n  Shelter, Fire, Cold, and Urban Disaster\n\n- [Foot Travel, Loads, and River Crossing](../14-weather-navigation/08-foot-travel-river-crossing.md)\n  — Weather, Navigation, and Travel",
    "keywords": [
     "travel",
     "cold",
@@ -663,34 +685,56 @@
     "avalanche",
     "disaster",
     "fire",
-    "heat",
-    "navigation",
-    "shelter-fire-cold"
+    "shelter-fire-cold",
+    "urban",
+    "alert"
    ],
    "id": "14-weather-navigation-04-winter-storms-cold-travel-c05",
-   "chars": 991
+   "chars": 917
+  },
+  {
+   "manual_id": "14-weather-navigation/04-winter-storms-cold-travel",
+   "manual_title": "Winter Storms and Cold-Weather Travel",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "section": "See also",
+   "text": "- [Heat Waves, Drought, and Dust Storms](../14-weather-navigation/05-heat-waves-drought-dust.md) —\n  Weather, Navigation, and Travel",
+   "keywords": [
+    "storms",
+    "travel",
+    "cold-weather",
+    "drought",
+    "dust",
+    "heat",
+    "heat-waves-drought-dust",
+    "navigation",
+    "waves",
+    "weather"
+   ],
+   "id": "14-weather-navigation-04-winter-storms-cold-travel-c06",
+   "chars": 132
   },
   {
    "manual_id": "14-weather-navigation/05-heat-waves-drought-dust",
    "manual_title": "Heat Waves, Drought, and Dust Storms",
    "category": "14-weather-navigation",
    "category_name": "Weather, Navigation, and Travel",
-   "section": "Danger signs + 2 more",
-   "text": "## Danger signs\n\n- Hot skin, confusion, fainting, seizure, or coma in hot weather. This is heat stroke and needs\n  emergency care at once.\n\n- Heavy sweating, weakness, headache, nausea, dizziness, or muscle cramps\n  in the heat.\n\n- Dark urine, no urine, dry mouth, fast pulse, or confusion from\n  dehydration.\n\n- A brown wall of dust moving toward you, or visibility falling fast on\n  a road.\n\n- Wells, springs, or tanks dropping below the level needed for drinking\n  and sanitation.\n\n- Wildfire smoke or fire danger rising during a drought.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.\n\n## Do this now\n\n1. **Treat heat stroke first.** Move the person to shade and cool them fast: cold water immersion is\n   best if it is safe, or put ice packs on the neck, armpits, and groin and fan the skin with cool\n   water. Do not wait for outside help or for the person to feel better.",
+   "section": "Danger signs + If no help is coming",
+   "text": "## Danger signs\n\n- Hot skin, confusion, fainting, seizure, or coma in hot weather. This is heat stroke. Start\n  cooling at once; do not wait for outside help.\n\n- Heavy sweating, weakness, headache, nausea, dizziness, or muscle cramps\n  in the heat.\n\n- Dark urine, no urine, dry mouth, fast pulse, or confusion from\n  dehydration.\n\n- A brown wall of dust moving toward you, or visibility falling fast on\n  a road.\n\n- Wells, springs, or tanks dropping below the level needed for drinking\n  and sanitation.\n\n- Wildfire smoke or fire danger rising during a drought.\n\n## If no help is coming\n\nAssume no outside service, supply, or expert is on the way. Use the steps below with what you have\nand the people near you. Start with the danger signs, then follow the actions in order.",
    "keywords": [
     "danger",
     "heat",
-    "fast",
+    "help",
     "signs",
     "below",
+    "coming",
     "confusion",
-    "cool",
     "drought",
     "dust",
-    "help"
+    "fast"
    ],
    "id": "14-weather-navigation-05-heat-waves-drought-dust-c01",
-   "chars": 1044
+   "chars": 774
   },
   {
    "manual_id": "14-weather-navigation/05-heat-waves-drought-dust",
@@ -698,21 +742,21 @@
    "category": "14-weather-navigation",
    "category_name": "Weather, Navigation, and Travel",
    "section": "Do this now",
-   "text": "2. **Prevent heat illness.** Drink water often, rest in shade during the hottest hours, and wear\n   loose, light clothing. Work in the cool morning and evening. Use a buddy system and check on\n   older adults, infants, pregnant people, and anyone who lives alone.\n\n3. **Never leave anyone in a parked car.** Cars heat up very fast, even with windows cracked. Check\n   the back seat before you lock up.\n\n4. **Know when fans are not enough.** Electric fans help in mild heat, but in very hot air they may\n   not cool you and can speed dehydration. Use shade, cool water, wet cloths, and airflow from a fan\n   or breeze.\n\n5. **Give fluids only to alert people.** For heat cramps or heat exhaustion, rest in shade and sip\n   water or an oral rehydration drink. Add salty foods or a sports drink if the person has been\n   sweating a lot. If the person is confused or unconscious, do not give anything by mouth.",
+   "text": "## Do this now\n\n1. **Treat heat stroke first.** Move the person to shade and cool them fast: cold water immersion is\n   best if it is safe, or put ice packs on the neck, armpits, and groin and fan the skin with cool\n   water. Do not wait for outside help or for the person to feel better.\n\n2. **Prevent heat illness.** Drink water often, rest in shade during the hottest hours, and wear\n   loose, light clothing. Work in the cool morning and evening. Use a buddy system and check on\n   older adults, infants, pregnant people, and anyone who lives alone.\n\n3. **Never leave anyone in a parked car.** Cars heat up very fast, even with windows cracked. Check\n   the back seat before you lock up.\n\n4. **Know when fans are not enough.** Electric fans help in mild heat, but in very hot air they may\n   not cool you and can speed dehydration. Use shade, cool water, wet cloths, and airflow from a fan\n   or breeze.",
    "keywords": [
-    "heat",
     "cool",
-    "drink",
-    "shade",
+    "heat",
     "water",
+    "shade",
     "anyone",
     "check",
     "fans",
-    "people",
+    "fast",
+    "help",
     "person"
    ],
    "id": "14-weather-navigation-05-heat-waves-drought-dust-c02",
-   "chars": 905
+   "chars": 907
   },
   {
    "manual_id": "14-weather-navigation/05-heat-waves-drought-dust",
@@ -720,21 +764,21 @@
    "category": "14-weather-navigation",
    "category_name": "Weather, Navigation, and Travel",
    "section": "Do this now + Do not",
-   "text": "6. **Plan for drought.** Rank water needs: drinking, cooking, sanitation, then livestock and crops.\n   Fix leaks, catch rainwater, reuse safe greywater, mulch gardens, and store water before taps run\n   low.\n\n7. **Prepare for dust storms.** Go indoors and close windows and doors. Seal gaps with damp towels.\n   If you must go out, wear a snug N95 respirator and goggles if you have them. Keep water with you.\n\n8. **If driving in a dust storm, pull off the road.** Get as far onto the shoulder as you can, stop,\n   turn off your lights, set the parking brake, and take your foot off the brake. Wait until\n   visibility returns.\n\n## Do not\n\n- Do not rely on a car trip or outdoor work to cool down. Plan around\n  the heat.\n\n- Do not drink alcohol or drinks with a lot of caffeine when overheated.\n\n- Do not give salt tablets. They can harm people with heart or kidney problems and do not fix\n  dehydration.\n\n- Do not pour water into an unconscious person's mouth.",
+   "text": "5. **Give fluids only to alert people.** For heat cramps or heat exhaustion, rest in shade and sip\n   water or an oral rehydration drink. Add salty foods or a sports drink if the person has been\n   sweating a lot. If the person is confused or unconscious, do not give anything by mouth.\n\n6. **Plan for drought.** Rank water needs: drinking, cooking, sanitation, then livestock and crops.\n   Fix leaks, catch rainwater, reuse safe greywater, mulch gardens, and store water before taps run\n   low.\n\n7. **Prepare for dust storms.** Go indoors and close windows and doors. Seal gaps with damp towels.\n   If you must go out, wear a snug N95 respirator and goggles if you have them. Keep water with you.\n\n8. **If driving in a dust storm, pull off the road.** Get as far onto the shoulder as you can, stop,\n   turn off your lights, set the parking brake, and take your foot off the brake. Wait until\n   visibility returns.\n\n## Do not\n\n- Do not rely on a car trip or outdoor work to cool down. Plan around\n  the heat.",
    "keywords": [
+    "heat",
     "water",
     "dust",
     "brake",
+    "drink",
     "drought",
-    "heat",
+    "person",
     "plan",
     "storms",
-    "alcohol",
-    "around",
-    "caffeine"
+    "alert"
    ],
    "id": "14-weather-navigation-05-heat-waves-drought-dust-c03",
-   "chars": 962
+   "chars": 1009
   },
   {
    "manual_id": "14-weather-navigation/05-heat-waves-drought-dust",
@@ -742,21 +786,21 @@
    "category": "14-weather-navigation",
    "category_name": "Weather, Navigation, and Travel",
    "section": "Do not + Lesser-known",
-   "text": "- Do not drive through blowing dust. Pull over, stop, and turn off your lights so other drivers do\n  not follow your taillights off the road.\n\n- Do not ignore a dry well or muddy tap water. Assume it may be unsafe\n  until treated or tested.\n\n## Lesser-known\n\n- **Heat stroke is a race against time.** Cool the person at once, without waiting for help. Every\n  minute of high body temperature increases the danger.\n\n- **Some medicines and health conditions raise heat risk.** People with heart, kidney, or mental\n  health conditions and those taking some prescription drugs need extra care. Ask a clinician or\n  pharmacist.\n\n- **Drought concentrates contaminants.** Shallow wells and slow rivers can become more polluted.\n  Boil, filter, or test drinking water.\n\n- **Dust can carry germs and irritants.** After a dust storm, clean surfaces with damp cloths and\n  wash hands before eating.\n\n- **Drought raises wildfire risk.** Keep dry grass short near buildings, clear gutters, and save\n  water for drinking first.",
+   "text": "- Do not drink alcohol or drinks with a lot of caffeine when overheated.\n\n- Do not give salt tablets. They can harm people with heart or kidney problems and do not fix\n  dehydration.\n\n- Do not pour water into an unconscious person's mouth.\n\n- Do not drive through blowing dust. Pull over, stop, and turn off your lights so other drivers do\n  not follow your taillights off the road.\n\n- Do not ignore a dry well or muddy tap water. Assume it may be unsafe\n  until treated or tested.\n\n## Lesser-known\n\n- **Heat stroke is a race against time.** Cool the person at once, without waiting for help. Every\n  minute of high body temperature increases the danger.\n\n- **Some medicines and health conditions raise heat risk.** People with heart, kidney, or mental\n  health conditions and those taking some prescription drugs need extra care. Ask a clinician or pharmacist\n  if one is already nearby.\n\n- **Drought concentrates contaminants.** Shallow wells and slow rivers can become more polluted.\n  Boil, filter, or test drinking water.",
    "keywords": [
-    "dust",
-    "drought",
     "heat",
     "water",
     "conditions",
-    "drinking",
+    "drought",
+    "dust",
     "health",
+    "heart",
+    "kidney",
     "lesser-known",
-    "risk",
-    "against"
+    "people"
    ],
    "id": "14-weather-navigation-05-heat-waves-drought-dust-c04",
-   "chars": 1013
+   "chars": 1026
   },
   {
    "manual_id": "14-weather-navigation/05-heat-waves-drought-dust",
@@ -764,21 +808,43 @@
    "category": "14-weather-navigation",
    "category_name": "Weather, Navigation, and Travel",
    "section": "Lesser-known + 2 more",
-   "text": "- **Check on isolated neighbors twice a day in extreme heat.** Older adults may not feel thirsty and\n  can become confused quickly.\n\n## Limits\n\nHeat stroke, severe dehydration, and breathing problems from dust are life-threatening. Assume no\noutside help is coming. Cool the person, rehydrate only if alert, and move away from dust and heat\nat once. This guide does not cover livestock drought plans, water rights, or large-scale farm\ndecisions.\n\nFollow local heat warnings, burn bans, water restrictions, and emergency orders.\n\n## See also\n\n- [Carbon Monoxide, Cold, and Heat](../03-shelter-fire-cold/03-cold-heat-co.md) — Shelter, Fire,\n  Cold, and Urban Disaster\n\n- [Burns, Smoke, Heat, and Cold](../01-medical-tccc/03-environmental-burns.md) — Medical and Trauma\n\n- [Wildfire, Smoke, and Evacuation](../14-weather-navigation/03-wildfire-smoke-evacuation.md) —\n  Weather, Navigation, and Travel\n\n- [Winter Storms and Cold-Weather Travel](../14-weather-navigation/04-winter-storms-cold-travel.md)\n  — Weather, Navigation, and Travel",
+   "text": "- **Dust can carry germs and irritants.** After a dust storm, clean surfaces with damp cloths and\n  wash hands before eating.\n\n- **Drought raises wildfire risk.** Keep dry grass short near buildings, clear gutters, and save\n  water for drinking first.\n\n- **Check on isolated neighbors twice a day in extreme heat.** Older adults may not feel thirsty and\n  can become confused quickly.\n\n## Limits\n\nHeat stroke, severe dehydration, and breathing problems from dust are life-threatening. Assume no\noutside help is coming. Cool the person, rehydrate only if alert, and move away from dust and heat\nat once. This guide does not cover livestock drought plans, water rights, or large-scale farm\ndecisions.\n\nFollow local heat warnings, burn bans, water restrictions, and emergency orders.\n\n## See also\n\n- [Carbon Monoxide, Cold, and Heat](../03-shelter-fire-cold/03-cold-heat-co.md) — Shelter, Fire,\n  Cold, and Urban Disaster\n\n- [Burns, Smoke, Heat, and Cold](../01-medical-tccc/03-environmental-burns.md) — Medical and Trauma",
    "keywords": [
     "heat",
-    "cold",
     "dust",
-    "travel",
+    "cold",
     "drought",
-    "navigation",
-    "smoke",
-    "storms",
     "water",
-    "weather"
+    "adults",
+    "alert",
+    "assume",
+    "away",
+    "bans"
    ],
    "id": "14-weather-navigation-05-heat-waves-drought-dust-c05",
-   "chars": 1034
+   "chars": 1019
+  },
+  {
+   "manual_id": "14-weather-navigation/05-heat-waves-drought-dust",
+   "manual_title": "Heat Waves, Drought, and Dust Storms",
+   "category": "14-weather-navigation",
+   "category_name": "Weather, Navigation, and Travel",
+   "section": "See also",
+   "text": "- [Wildfire, Smoke, and Evacuation](../14-weather-navigation/03-wildfire-smoke-evacuation.md) —\n  Weather, Navigation, and Travel\n\n- [Winter Storms and Cold-Weather Travel](../14-weather-navigation/04-winter-storms-cold-travel.md)\n  — Weather, Navigation, and Travel",
+   "keywords": [
+    "travel",
+    "navigation",
+    "storms",
+    "weather",
+    "weather-navigation",
+    "cold-weather",
+    "drought",
+    "dust",
+    "evacuation",
+    "heat"
+   ],
+   "id": "14-weather-navigation-05-heat-waves-drought-dust-c06",
+   "chars": 266
   },
   {
    "manual_id": "14-weather-navigation/06-navigation-map-compass",
