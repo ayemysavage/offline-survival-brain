@@ -1,0 +1,38 @@
+name: rebuild
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check guides and safety numbers
+        run: python3 scripts/check_library.py
+      - name: Rebuild all generated copies
+        run: |
+          python3 scripts/build_survival_index.py
+          python3 scripts/build_single_file.py
+          python3 scripts/build_print_master.py
+          python3 scripts/build_field_handbook.py
+          python3 scripts/build_share_pack.py
+      - name: Commit changed generated files
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Rebuild generated copies [skip ci]"
+            git push
+          else
+            echo "No generated files changed."
+          fi

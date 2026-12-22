@@ -1,0 +1,27 @@
+name: verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check guides and safety numbers
+        run: python3 scripts/check_library.py
+      - name: Run checker self-tests
+        run: python3 -m unittest discover -s scripts -p "test_*.py" -v
+      - name: Verify generated files match sources
+        run: python3 scripts/verify_build.py
