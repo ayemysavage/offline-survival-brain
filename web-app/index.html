@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#0b100e">
   <meta name="color-scheme" content="dark light">
   <meta name="description" content="Offline Survival Brain: search 177 survival and thriving manuals offline. No AI, no accounts, no network.">
   <title>Offline Survival Brain</title>
@@ -26,16 +26,28 @@
     <header class="app-header">
       <div class="header-row">
         <div class="brand">
-          <img class="brand-icon" src="./icon-192.png" alt="" width="48" height="48">
+          <img class="brand-icon" src="./icon-192.png" alt="" width="44" height="44">
           <div class="brand-copy">
-            <h1>Offline Survival Brain</h1>
+            <h1><span class="brand-prefix">Offline </span>Survival Brain</h1>
           </div>
         </div>
-        <nav class="header-actions" aria-label="Library tools">
-          <button type="button" id="browse-open" class="action-btn secondary small">Browse all</button>
-          <button type="button" id="offline-open" class="action-btn secondary small">Offline check</button>
-          <button type="button" id="display-open" class="action-btn secondary small">Display &amp; data</button>
-        </nav>
+        <details class="menu" id="main-menu">
+          <summary class="menu-button" aria-label="Open library menu">Menu</summary>
+          <nav class="menu-panel" aria-label="Library tools">
+            <button type="button" id="browse-open" class="menu-item">
+              <span class="menu-item-title">Browse all manuals</span>
+              <span class="menu-item-note">177 guides in 25 categories</span>
+            </button>
+            <button type="button" id="offline-open" class="menu-item">
+              <span class="menu-item-title">Offline check</span>
+              <span class="menu-item-note">See what is saved on this device</span>
+            </button>
+            <button type="button" id="display-open" class="menu-item">
+              <span class="menu-item-title">Display &amp; data</span>
+              <span class="menu-item-note">Text size, theme, and backups</span>
+            </button>
+          </nav>
+        </details>
       </div>
     </header>
 
@@ -44,194 +56,223 @@
       <button type="button" id="banner-close" class="icon-btn banner-close" aria-label="Dismiss message">✕</button>
     </div>
 
-    <section class="first-card" id="first-card" aria-labelledby="first-heading">
-      <div class="first-head">
-        <div>
-          <p class="eyebrow">Pinned card</p>
-          <h2 id="first-heading">First 5 minutes</h2>
-        </div>
-        <button type="button" class="link-btn" data-open-guide="24-reference-tools/04-pocket-cards-first-5-minutes">All pocket cards</button>
-      </div>
-      <p class="first-intro">Do these first. Tap a step to open its guide.</p>
-      <ol class="first-steps">
-        <li>
-          <button type="button" class="first-step" data-open-guide="01-medical-tccc/01-bleeding-trauma">
-            <span class="first-num" aria-hidden="true">1</span>
-            <span><strong>Stop severe bleeding</strong><span class="first-note">Press hard on the wound. Add layers. Do not remove soaked dressings.</span></span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="first-step" data-open-guide="01-medical-tccc/02-airway-cpr">
-            <span class="first-num" aria-hidden="true">2</span>
-            <span><strong>Open the airway or start CPR</strong><span class="first-note">Not breathing or choking? Start compressions and follow the guide.</span></span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="first-step" data-open-guide="03-shelter-fire-cold/03-cold-heat-co">
-            <span class="first-num" aria-hidden="true">3</span>
-            <span><strong>Get away from fire, smoke, or fumes</strong><span class="first-note">Move to clean air. Never burn charcoal or run a generator indoors.</span></span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="first-step" data-open-guide="02-water-sanitation/01-water-disinfection">
-            <span class="first-num" aria-hidden="true">4</span>
-            <span><strong>Make water safe</strong><span class="first-note">Boil, filter, or disinfect before anyone drinks.</span></span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="first-step" data-open-guide="07-people-community/04-mutual-aid-reunification-vulnerable">
-            <span class="first-num" aria-hidden="true">5</span>
-            <span><strong>Check people and count supplies</strong><span class="first-note">Children, older adults, disabled people, and pregnant people first.</span></span>
-          </button>
-        </li>
-      </ol>
-    </section>
-
     <main class="main-grid">
-      <section class="panel start-panel" id="start-panel" aria-labelledby="start-heading">
-        <div class="panel-head">
-          <div>
-            <p class="eyebrow">Start here</p>
-            <h2 id="start-heading">Survive first. Then thrive.</h2>
-          </div>
-          <span id="start-progress" class="pill" role="status" aria-live="polite">0 of 20 practiced</span>
-        </div>
-        <p class="start-intro">Assume no outside help is coming and no way to call anyone. Tick each task after you practice it with your own hands. Progress is saved in this browser only.</p>
-        <div class="start-controls">
-          <button type="button" id="start-print" class="action-btn">Print checklist</button>
-          <button type="button" id="start-reset" class="action-btn secondary">Reset ticks</button>
-        </div>
-        <div id="start-stages" class="start-stages"></div>
-        <p class="start-foot">Pick at least two tasks each week. Repeat the list every season. <button type="button" class="link-btn" data-prompt="household plan template one page">Open the household plan</button></p>
-      </section>
-
       <section class="panel search-panel" id="search-panel" aria-labelledby="search-heading">
-        <div class="panel-head">
-          <div>
-            <p class="eyebrow">Offline field library</p>
-            <h2 id="search-heading">Find help in the manuals</h2>
-          </div>
+        <div class="hero-head">
+          <p class="eyebrow">Offline field library</p>
+          <h2 id="search-heading">What do you need help with?</h2>
+          <p class="search-intro">Search 177 field guides. Works offline. No AI, no accounts, no network.</p>
         </div>
 
-        <p class="search-intro">Search 177 field guides by word or question. Everything works offline. No AI, no accounts, no network. Assume no outside help is coming: use what you have and what you can make.</p>
+        <div class="search-row">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+            </span>
+            <label class="sr-only" for="search-input">Search survival manuals</label>
+            <input id="search-input" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Search manuals…">
+            <button type="button" id="search-clear" class="icon-btn clear-btn" aria-label="Clear search" hidden>✕</button>
+          </div>
+          <button type="button" id="filters-toggle" class="filter-toggle" aria-expanded="false" aria-controls="filter-drawer">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"></path><path d="M7 12h10"></path><path d="M10 17h4"></path></svg>
+            <span>Filters</span>
+            <span id="filters-count" class="filter-count" hidden></span>
+          </button>
+        </div>
 
-        <section class="helper" id="helper" aria-labelledby="helper-heading">
-          <div class="helper-head">
-            <div>
-              <p class="eyebrow">Fixed question tree · no AI</p>
-              <h3 id="helper-heading">Emergency helper</h3>
+        <div id="filter-drawer" class="filter-drawer" hidden>
+          <div class="filter-grid">
+            <div class="filter-row">
+              <label class="filter-label" for="category-select">Category</label>
+              <select id="category-select" class="category-select">
+                <option value="all">All manuals</option>
+              </select>
             </div>
-            <button type="button" id="helper-reset" class="action-btn secondary small" hidden>Start over</button>
-          </div>
-          <p id="helper-question" class="helper-question" aria-live="polite">What is the main problem now?</p>
-          <div id="helper-options" class="helper-options" role="group" aria-labelledby="helper-question"></div>
-          <div id="helper-result" class="helper-result" hidden></div>
-        </section>
-
-        <div class="search-box">
-          <span class="search-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
-          </span>
-          <label class="sr-only" for="search-input">Search survival manuals</label>
-          <input id="search-input" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Search manuals: bleeding, bleach drops, snakebite…">
-          <button type="button" id="search-clear" class="icon-btn clear-btn" aria-label="Clear search" hidden>✕</button>
-        </div>
-
-        <div class="filter-grid">
-          <div class="filter-row">
-            <label class="filter-label" for="category-select">Category</label>
-            <select id="category-select" class="category-select">
-              <option value="all">All manuals</option>
-            </select>
-          </div>
-          <div class="filter-row">
-            <label class="filter-label" for="confidence-select">Confidence</label>
-            <select id="confidence-select" class="category-select">
-              <option value="all">All confidence levels</option>
-              <option value="high">High</option>
-              <option value="medium">Medium</option>
-              <option value="low">Low</option>
-            </select>
-          </div>
-          <div class="filter-row">
-            <label class="filter-label" for="section-select">Section</label>
-            <select id="section-select" class="category-select">
-              <option value="all">All sections</option>
-              <option value="danger signs">Danger signs</option>
-              <option value="if no help is coming">If no help is coming</option>
-              <option value="do this now">Do this now</option>
-              <option value="do not">Do not</option>
-              <option value="lesser-known">Lesser-known</option>
-              <option value="limits">Limits</option>
-              <option value="see also">See also</option>
-            </select>
+            <div class="filter-row">
+              <label class="filter-label" for="confidence-select">Confidence</label>
+              <select id="confidence-select" class="category-select">
+                <option value="all">All confidence levels</option>
+                <option value="high">High</option>
+                <option value="medium">Medium</option>
+                <option value="low">Low</option>
+              </select>
+            </div>
+            <div class="filter-row">
+              <label class="filter-label" for="section-select">Section</label>
+              <select id="section-select" class="category-select">
+                <option value="all">All sections</option>
+                <option value="danger signs">Danger signs</option>
+                <option value="if no help is coming">If no help is coming</option>
+                <option value="do this now">Do this now</option>
+                <option value="do not">Do not</option>
+                <option value="lesser-known">Lesser-known</option>
+                <option value="limits">Limits</option>
+                <option value="see also">See also</option>
+              </select>
+            </div>
           </div>
         </div>
 
         <div id="active-filters" class="active-filters" hidden></div>
 
-        <div class="quick-prompts-wrap" id="quick-area">
-          <p class="quick-label" id="quick-label">Quick questions</p>
-          <div id="quick-prompts" class="quick-prompts" role="group" aria-labelledby="quick-label">
-            <button type="button" class="quick-btn" data-prompt="How do I stop severe bleeding?">Stop severe bleeding</button>
-            <button type="button" class="quick-btn" data-prompt="How do I disinfect drinking water?">Clean drinking water</button>
-            <button type="button" class="quick-btn" data-prompt="How do I do CPR on an adult?">Adult CPR</button>
-            <button type="button" class="quick-btn" data-prompt="How do I plan a survival garden for food and calories?">Grow food</button>
-            <button type="button" class="quick-btn" data-prompt="What should I do for a toothache or dental pain?">Toothache</button>
-            <button type="button" class="quick-btn" data-prompt="What should I do for a snakebite?">Snakebite</button>
-            <button type="button" class="quick-btn" data-prompt="Generator fumes in the house — carbon monoxide danger?">Generator fumes</button>
-            <button type="button" class="quick-btn" data-prompt="How do I stay warm in wet cold conditions?">Wet cold</button>
-            <button type="button" class="quick-btn" data-prompt="What should I do during an earthquake?">Earthquake safety</button>
-            <button type="button" class="quick-btn" data-prompt="What should I do for a child with fever?">Child fever</button>
-            <button type="button" class="quick-btn" data-prompt="How do I build and use a root cellar for cold storage?">Root cellar</button>
-            <button type="button" class="quick-btn" data-prompt="How do we keep a community treasury fair and honest?">Community money</button>
+        <details class="helper-card" id="helper">
+          <summary class="helper-summary">
+            <span class="helper-mark" aria-hidden="true">?</span>
+            <span class="helper-summary-text">
+              <strong>Emergency helper</strong>
+              <small>Not sure what to ask? Answer a few quick questions.</small>
+            </span>
+            <span class="helper-chevron" aria-hidden="true">▾</span>
+          </summary>
+          <div class="helper-body">
+            <div class="helper-top">
+              <p id="helper-question" class="helper-question" aria-live="polite">What is the main problem now?</p>
+              <button type="button" id="helper-reset" class="ghost-btn small" hidden>Start over</button>
+            </div>
+            <div id="helper-options" class="helper-options" role="group" aria-labelledby="helper-question"></div>
+            <div id="helper-result" class="helper-result" hidden></div>
           </div>
-          <button type="button" id="more-prompts-toggle" class="link-btn more-toggle" aria-expanded="false" aria-controls="more-prompts">More questions</button>
-          <div id="more-prompts" class="more-prompts" hidden>
-            <div class="quick-group">
-              <p class="quick-group-label">Life threat</p>
-              <div class="quick-prompts">
-                <button type="button" class="quick-btn" data-prompt="How do I help a choking adult?">Choking adult</button>
-                <button type="button" class="quick-btn" data-prompt="What should I do for a seizure?">Seizure</button>
-                <button type="button" class="quick-btn" data-prompt="Signs of stroke and what to do">Stroke signs</button>
-                <button type="button" class="quick-btn" data-prompt="What should I do for a severe allergic reaction?">Allergic reaction</button>
-                <button type="button" class="quick-btn" data-prompt="How do I help someone who took too much drug or alcohol?">Overdose</button>
-              </div>
-            </div>
-            <div class="quick-group">
-              <p class="quick-group-label">Daily needs</p>
-              <div class="quick-prompts">
-                <button type="button" class="quick-btn" data-prompt="How do I make oral rehydration drink for diarrhea?">Rehydration drink</button>
-                <button type="button" class="quick-btn" data-prompt="How do I read a medicine label safely?">Read medicine label</button>
-                <button type="button" class="quick-btn" data-prompt="How do I find and treat water in a desert, snow, or flood?">Hard-condition water</button>
-                <button type="button" class="quick-btn" data-prompt="How do I care for a person with dementia?">Dementia care</button>
-                <button type="button" class="quick-btn" data-prompt="How do I care for chickens and treat parasites?">Chicken care</button>
-                <button type="button" class="quick-btn" data-prompt="How do I manage menstrual hygiene and baby waste without water?" data-topic="sanitation gaps">Sanitation gaps</button>
-              </div>
-            </div>
-            <div class="quick-group">
-              <p class="quick-group-label">Thrive and prepare</p>
-              <div class="quick-prompts">
-                <button type="button" class="quick-btn" data-prompt="What plants, mushrooms, snakes, or chemicals are dangerous lookalikes?">Dangerous lookalikes</button>
-                <button type="button" class="quick-btn" data-prompt="How do I write a will, census, or community agreement?">Forms and records</button>
-                <button type="button" class="quick-btn" data-prompt="How do I make fish hooks, needles, scales, and a rain gauge?">Field tool making</button>
-                <button type="button" class="quick-btn" data-prompt="How do I press cooking oil and use honey or edible insects?">Oil and insects</button>
-                <button type="button" class="quick-btn" data-prompt="How do we plan a safe festival, sports day, or craft club?">Festival and sports</button>
-                <button type="button" class="quick-btn" data-prompt="What should I do for a landslide, wildfire, volcano, or winter storm?">Hazard sheets</button>
-              </div>
-            </div>
-          </div>
-        </div>
+        </details>
 
-        <div id="search-meta" class="search-meta" role="status" aria-live="polite">Loading manuals…</div>
+        <div id="search-meta" class="search-meta" role="status" aria-live="polite" hidden></div>
         <div id="search-results" class="results"></div>
         <div id="search-empty" class="empty-state" hidden></div>
         <div id="index-error" class="error-state" hidden></div>
       </section>
+
+      <section class="first-card" id="first-card" aria-labelledby="first-heading">
+        <div class="section-head first-head">
+          <div>
+            <p class="eyebrow">Do these first</p>
+            <h2 id="first-heading">First 5 minutes</h2>
+            <p class="first-intro">Tap a card to open its guide.</p>
+          </div>
+          <button type="button" class="link-btn" data-open-guide="24-reference-tools/04-pocket-cards-first-5-minutes">All pocket cards</button>
+        </div>
+        <ol class="first-steps">
+          <li>
+            <button type="button" class="first-step" data-open-guide="01-medical-tccc/01-bleeding-trauma">
+              <span class="first-num" aria-hidden="true">1</span>
+              <span class="first-copy"><strong>Stop severe bleeding</strong><span class="first-note">Press hard. Add layers. Do not remove soaked dressings.</span></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="first-step" data-open-guide="01-medical-tccc/02-airway-cpr">
+              <span class="first-num" aria-hidden="true">2</span>
+              <span class="first-copy"><strong>Open the airway or start CPR</strong><span class="first-note">Not breathing or choking? Start compressions and follow the guide.</span></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="first-step" data-open-guide="03-shelter-fire-cold/03-cold-heat-co">
+              <span class="first-num" aria-hidden="true">3</span>
+              <span class="first-copy"><strong>Get away from fire, smoke, or fumes</strong><span class="first-note">Move to clean air. Never burn charcoal or run a generator indoors.</span></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="first-step" data-open-guide="02-water-sanitation/01-water-disinfection">
+              <span class="first-num" aria-hidden="true">4</span>
+              <span class="first-copy"><strong>Make water safe</strong><span class="first-note">Boil, filter, or disinfect before anyone drinks.</span></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="first-step" data-open-guide="07-people-community/04-mutual-aid-reunification-vulnerable">
+              <span class="first-num" aria-hidden="true">5</span>
+              <span class="first-copy"><strong>Check people and count supplies</strong><span class="first-note">Children, older adults, disabled people, and pregnant people first.</span></span>
+            </button>
+          </li>
+        </ol>
+      </section>
+
+      <section class="quick-section" id="quick-area" aria-labelledby="quick-label">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Common questions</p>
+            <h2 id="quick-label">Quick questions</h2>
+          </div>
+        </div>
+        <div id="quick-prompts" class="quick-prompts" role="group" aria-labelledby="quick-label">
+          <button type="button" class="quick-btn" data-prompt="How do I stop severe bleeding?">Stop severe bleeding</button>
+          <button type="button" class="quick-btn" data-prompt="How do I disinfect drinking water?">Clean drinking water</button>
+          <button type="button" class="quick-btn" data-prompt="How do I do CPR on an adult?">Adult CPR</button>
+          <button type="button" class="quick-btn" data-prompt="How do I plan a survival garden for food and calories?">Grow food</button>
+          <button type="button" class="quick-btn" data-prompt="What should I do for a toothache or dental pain?">Toothache</button>
+          <button type="button" class="quick-btn" data-prompt="What should I do for a snakebite?">Snakebite</button>
+        </div>
+        <button type="button" id="more-prompts-toggle" class="more-toggle" aria-expanded="false" aria-controls="more-prompts">More questions</button>
+        <div id="more-prompts" class="more-prompts" hidden>
+          <div class="quick-group">
+            <p class="quick-group-label">Life threat</p>
+            <div class="quick-prompts">
+              <button type="button" class="quick-btn" data-prompt="How do I help a choking adult?">Choking adult</button>
+              <button type="button" class="quick-btn" data-prompt="What should I do for a seizure?">Seizure</button>
+              <button type="button" class="quick-btn" data-prompt="Signs of stroke and what to do">Stroke signs</button>
+              <button type="button" class="quick-btn" data-prompt="What should I do for a severe allergic reaction?">Allergic reaction</button>
+              <button type="button" class="quick-btn" data-prompt="How do I help someone who took too much drug or alcohol?">Overdose</button>
+            </div>
+          </div>
+          <div class="quick-group">
+            <p class="quick-group-label">Daily needs</p>
+            <div class="quick-prompts">
+              <button type="button" class="quick-btn" data-prompt="How do I make oral rehydration drink for diarrhea?">Rehydration drink</button>
+              <button type="button" class="quick-btn" data-prompt="How do I read a medicine label safely?">Read medicine label</button>
+              <button type="button" class="quick-btn" data-prompt="How do I find and treat water in a desert, snow, or flood?">Hard-condition water</button>
+              <button type="button" class="quick-btn" data-prompt="How do I care for a person with dementia?">Dementia care</button>
+              <button type="button" class="quick-btn" data-prompt="How do I care for chickens and treat parasites?">Chicken care</button>
+              <button type="button" class="quick-btn" data-prompt="What should I do for a child with fever?">Child fever</button>
+              <button type="button" class="quick-btn" data-prompt="How do I manage menstrual hygiene and baby waste without water?" data-topic="sanitation gaps">Sanitation gaps</button>
+            </div>
+          </div>
+          <div class="quick-group">
+            <p class="quick-group-label">Hazards</p>
+            <div class="quick-prompts">
+              <button type="button" class="quick-btn" data-prompt="Generator fumes in the house — carbon monoxide danger?">Generator fumes</button>
+              <button type="button" class="quick-btn" data-prompt="How do I stay warm in wet cold conditions?">Wet cold</button>
+              <button type="button" class="quick-btn" data-prompt="What should I do during an earthquake?">Earthquake safety</button>
+            </div>
+          </div>
+          <div class="quick-group">
+            <p class="quick-group-label">Thrive and prepare</p>
+            <div class="quick-prompts">
+              <button type="button" class="quick-btn" data-prompt="What plants, mushrooms, snakes, or chemicals are dangerous lookalikes?">Dangerous lookalikes</button>
+              <button type="button" class="quick-btn" data-prompt="How do I write a will, census, or community agreement?">Forms and records</button>
+              <button type="button" class="quick-btn" data-prompt="How do I make fish hooks, needles, scales, and a rain gauge?">Field tool making</button>
+              <button type="button" class="quick-btn" data-prompt="How do I press cooking oil and use honey or edible insects?">Oil and insects</button>
+              <button type="button" class="quick-btn" data-prompt="How do we plan a safe festival, sports day, or craft club?">Festival and sports</button>
+              <button type="button" class="quick-btn" data-prompt="How do I build and use a root cellar for cold storage?">Root cellar</button>
+              <button type="button" class="quick-btn" data-prompt="How do we keep a community treasury fair and honest?">Community money</button>
+              <button type="button" class="quick-btn" data-prompt="What should I do for a landslide, wildfire, volcano, or winter storm?">Hazard sheets</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel start-panel" id="start-panel" aria-labelledby="start-heading">
+        <div class="start-head">
+          <div>
+            <p class="eyebrow">Start here</p>
+            <h2 id="start-heading">Survive first. Then thrive.</h2>
+            <p class="start-intro">Practice these tasks with your own hands. Progress stays in this browser only.</p>
+          </div>
+          <span id="start-progress" class="pill" role="status" aria-live="polite">0 of 20 practiced</span>
+        </div>
+        <button type="button" id="start-toggle" class="start-toggle" aria-expanded="false" aria-controls="start-body">
+          <span id="start-toggle-label">Open practice checklist</span>
+          <span class="toggle-chevron" aria-hidden="true">▾</span>
+        </button>
+        <div id="start-body" hidden>
+          <p class="start-note">Assume no outside help is coming and no way to call anyone. Tick each task after you practice it.</p>
+          <div class="start-controls">
+            <button type="button" id="start-print" class="action-btn">Print checklist</button>
+            <button type="button" id="start-reset" class="action-btn secondary">Reset ticks</button>
+          </div>
+          <div id="start-stages" class="start-stages"></div>
+          <p class="start-foot">Pick at least two tasks each week. Repeat the list every season. <button type="button" class="link-btn" data-prompt="household plan template one page">Open the household plan</button></p>
+        </div>
+      </section>
     </main>
 
     <footer class="app-footer">
-      <p>Educational backup only. Assume no outside help is coming. Check important facts before you rely on them.</p>
+      <p>Educational backup only. Check important facts before you rely on them.</p>
       <p id="footer-storage"></p>
     </footer>
   </div>
@@ -370,7 +411,7 @@
         <p id="data-status" class="form-note" role="status" aria-live="polite"></p>
       </section>
 
-      <p class="form-note">Version <span id="display-version">offline-survival-v19</span>. No network calls, no accounts, no AI.</p>
+      <p class="form-note">Version <span id="display-version">offline-survival-v20</span>. No network calls, no accounts, no AI.</p>
     </div>
   </div>
 

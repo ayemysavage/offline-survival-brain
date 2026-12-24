@@ -405,11 +405,21 @@ guides in 19 categories), then 48 more (157 guides in 24 categories), then
 16 more for 173 guides in 25 categories. On **2026-12-22** a safety review fixed
 older guides, and then four gap-filling guides and tooling updates brought the
 library to **177 guides in 25 categories** and **1175 search chunks**. On
-**2026-12-24** a search and filter update improved app search results without
+**2026-12-24** a search and filter update improved app search results, and a
+design refresh simplified the app with cards and less visible clutter, without
 changing the guide count. Guides fixed or added on 2026-12-22 carry
 `updated: 2026-12-22`. Every guide has an `## If no help is coming` section
 right after its danger signs, and avoids wording that tells the reader to call
 emergency services or wait for outside help.
+
+### New in the 2026-12-24 design refresh
+
+- **Calm, simpler home screen:** a warm dark green and amber theme with soft cards, rounded corners, and more space. The default page no longer lists all 177 guides. It shows one **Browse all 177 guides** card instead.
+- **Search first:** the search box is in the top card with one **Filters** button. Category, confidence, and section dropdowns open only when needed, and a small badge shows how many filters are on. The **Filter on** bar still shows active filters below.
+- **Cards for urgent steps:** **First 5 minutes** is a row of five compact numbered cards. **Quick questions** shows six main cards and hides the other 23 behind **More questions**. The **Emergency helper** is folded behind one line.
+- **Less clutter:** **Browse all manuals**, **Offline check**, and **Display & data** sit in one **Menu** button. The **Practice checklist** is folded behind **Open practice checklist**; its progress still shows in the card header. The row of header buttons and the tall all-guide list are gone.
+- **Same features:** search ranking, guide pins, filters, low-memory mode, themes, print, notes, bookmarks, backup, and offline cache work as before. The light theme uses a warm paper palette; high contrast keeps strong black, white, and yellow borders. Print styles were kept.
+- **App and cache:** `offline-survival-v20` is in `web-app/sw.js`, `web-app/app.js`, and `web-app/index.html`; all generated copies were rebuilt. `TESTING.md` records the v20 checks.
 
 ### New in the 2026-12-24 search and filter update
 
@@ -418,7 +428,7 @@ emergency services or wait for outside help.
 - **Clear filters:** a new **Filter on** bar shows the active category, confidence, and section filters. It has a one-tap **Show all manuals** button, or **Clear other filters** inside low-memory mode. Turning low-memory mode off now resets the category picker to **All manuals** and searches all 177 guides at once. This works from the checkbox, a language pack, and a backup import. The bar is not a live region, and it is not rebuilt while the same filters stay on.
 - **Screen-reader result counts:** the result list no longer uses `aria-live`; the status line above it still announces the match count, so a long list of cards is not read aloud on every search.
 - **Rule checks:** `scripts/verify_build.py` now checks every pinned guide ID against the index and runs 63 query-to-guide cases from `scripts/search_regressions.json`; a wrong or missing pin fails the build.
-- **App and cache:** `offline-survival-v19` is in `web-app/sw.js`, `web-app/app.js`, and `web-app/index.html`; all generated copies were rebuilt. `TESTING.md` records the v19 browser checks.
+- **App and cache:** `offline-survival-v19` was the build for this search update; the design refresh above is `offline-survival-v20`. `TESTING.md` records the v19 search checks.
 
 ### New in the 2026-12-22 gap, numbers, and tooling update
 
@@ -441,7 +451,7 @@ emergency services or wait for outside help.
 - **Older-guide review (2026-12-22):** the 157 older guides and category indexes were checked again for unsafe outside-help wording and number clashes with the core guides. Fixes removed unqualified instructions to get medical care, report to authorities, contact health services, or wait for officials; made "skilled help if one is already nearby" wording consistent; and matched core numbers for kidney beans (30 minutes hard boil), heavy bleeding (2 pads an hour for 2 hours), chemical and eye flushes (at least 20 minutes), dehydration (no urine for 6 hours), food safety (1 hour above 32 C / 90 F), and bean cooking in a haybox. All guides pass `scripts/check_library.py` with 0 errors and 0 warnings.
 - **App changes:** a fixed **Emergency helper** question tree (no AI); **First 5 minutes** pinned card; **29 quick questions** in groups; typo-tolerant search plus category, confidence, and section filters; nearest-topic suggestions and one-tap clear filters when nothing matches; **Browse all** with A-Z, By category (25), and My shelf (bookmarks, practiced dates, notes); per-guide notes that reopen with the guide; table of contents and See also guide links; **Display & data** with text sizes, light and high-contrast themes, narrow column, **low-memory mode** (loads one category at a time from split category files), language pack menu, and JSON **export/import** for ticks, bookmarks, notes, and settings; an **Offline check** that tests the app shell, full index, and all 25 category files; print support for pocket cards, a category index, blank forms, the full book, and one guide.
 - **New copies and data:** `offline-survival-brain.html` single-file app (now 177 guides), `print-master.html` numbered book, `offline-survival-share-pack.zip`, split `web-app/data/index-manifest.json` and `web-app/data/categories/*.json`, and a language pack registry with `scripts/build_language_pack.py` (English only shipped; human review required before adding translations).
-- **Service worker:** the cache was `offline-survival-v16` at that rebuild, then `offline-survival-v17` (now `offline-survival-v19`; see the 2026-12-24 update above). It pre-caches the app shell, full index, manifest, all 25 category files, and any installed language packs.
+- **Service worker:** the cache was `offline-survival-v16` at that rebuild, then `offline-survival-v17` (now `offline-survival-v20`; see the 2026-12-24 updates above). It pre-caches the app shell, full index, manifest, all 25 category files, and any installed language packs.
 
 ### New in the second 2026-12-21 expansion: survive, then thrive
 

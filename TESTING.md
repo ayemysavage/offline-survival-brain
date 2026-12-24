@@ -5,7 +5,7 @@ updates, including the browser checks done in a cloud VM. It also lists the
 checks that must be done on real phones and with real new users before we can
 call them done.
 
-Last updated: 2026-12-24. App version: `offline-survival-v19`.
+Last updated: 2026-12-24. App version: `offline-survival-v20`.
 Library: 177 guides, 25 categories, 1175 search chunks.
 
 ## 1. Automated checks (run and passed)
@@ -26,12 +26,38 @@ python3 scripts/verify_build.py
 | Version agreement | `scripts/verify_build.py` | `offline-survival-v17` agrees in `web-app/sw.js`, `web-app/app.js`, and `web-app/index.html`. |
 | Build outputs | Builder commands in README | Index: 177 manuals, 25 categories, 1175 chunks. Single file: 177 guides. Print master: 177 guides. Field handbook: 14 of 177 guides, builder reports about 12,229 words. Share pack: 44 files, with handbook listed in `START-HERE.txt`. |
 
-Re-run for `offline-survival-v19` on 2026-12-24: guide checker exit 0
+Re-run for `offline-survival-v20` on 2026-12-24: guide checker exit 0
 (`PASS`, `ERRORS: 0`, `WARNINGS: 0`); checker self-tests `Ran 10 tests`, `OK`;
 `scripts/verify_build.py` exit 0 (`PASS: generated files match a fresh rebuild;
-app version offline-survival-v19 agrees everywhere.`). `verify_build.py` also
+app version offline-survival-v20 agrees everywhere.`). `verify_build.py` also
 checked that all 18 pinned guide IDs in `QUERY_GUIDE_RULES` exist in the index
 and that all 63 query-to-guide cases in `scripts/search_regressions.json` pass.
+
+### Design refresh checks (2026-12-24, v20)
+
+These checks ran in the cloud preview browser (headless Chromium) at 1280 × 1000
+and 390 × 844, with one extra check at 320 × 720.
+
+| Check | Observed result |
+| --- | --- |
+| First load at 1280 × 1000 | Page height was 1,486 px (the v19 idle page was 24,720 px tall). The results area held one **Browse all 177 guides** card, the status line was hidden, 6 quick-question cards showed, and **More questions**, **Emergency helper**, **Filters**, and the practice checklist were closed. |
+| Type `dirty water` | 67 matches with **Drinking Water Disinfection** first. Results showed in two columns at 1280 px. Clear search returned to the single browse card and hid the status line. |
+| Filters | **Filters** opened the category, confidence, and section picker. Picking `Medical and Trauma` showed 6 manuals, the **Filter on** bar, and a `1` badge on the Filters button. Search `seizure` gave 9 matches. **Show all manuals** cleared the bar and badge and returned the idle browse card. |
+| Emergency helper | The folded row opened the question tree. Choosing `Heavy bleeding` showed a tip and `Open: Bleeding and Trauma — First Actions`. That button opened the guide. **Start over** returned to the first question. |
+| First 5 minutes | Five numbered cards showed. The first card opened `Bleeding and Trauma — First Actions`; the close button returned to the page. |
+| Quick questions | 6 cards showed. **More questions** revealed 23 more cards in 4 groups and changed to **Fewer questions**. All 29 buttons placed the expected guide first. |
+| Practice checklist | **Open practice checklist** revealed 20 tasks in 4 stage cards. Ticking one showed `1 of 20 practiced`; **Reset ticks** returned to `0 of 20`. **Find guide** for `severe bleeding CPR` searched the library and led with `Bleeding and Trauma — First Actions`. |
+| Menu and dialogs | **Menu** opened a panel with **Browse all manuals**, **Offline check**, and **Display & data**. **Browse all manuals** closed the menu and opened a dialog with 177 A–Z cards. **Offline check** reached ready with the v20 cache. **Display & data** showed `offline-survival-v20`; choosing **Light** changed the page to the warm paper theme and the browser theme color to `#f5f1e8`; Dark restored it. |
+| Low-memory mode | Turning it on showed 25 category cards. Loading `Medical and Trauma` showed 6 manuals and a `1` filter badge. Search `seizure` gave 9 matches. Turning it off returned to **All manuals (177)**, hid the badge and bar, and showed the idle browse card. |
+| Mobile width | At 390 × 844 there was no sideways scroll. Search `bleach drops in water` gave 60 matches with **Drinking Water Disinfection** first. At 320 × 720 there was still no sideways scroll; the header showed `Survival Brain` on one line, the filters drawer fit, and the browse dialog fit from 12 px to 308 px inside the 320 px viewport. |
+| Print emulation | In print media with the guide print class on, the app shell was hidden, the guide dialog was shown as a block, the action row was hidden, and the guide text was visible. This is CSS emulation, not a physical print test. |
+| Idle browse card | Clicking the **Browse all 177 guides** card opened the library dialog with 177 items. |
+| Keyboard focus | After closing the library dialog with Escape, the offline dialog with its close button, and Display & data with its close button, focus went back to the Menu button. While the menu was open its label was `Close library menu`; after close it was `Open library menu`. |
+| Light theme contrast | Light theme tokens were `--dim: #5f6b62` and `--eyebrow: #56645a`. Their contrast was 5.58:1 and 6.24:1 on white, and 4.94:1 and 5.52:1 on `--surface-2`. Both pass 4.5:1. |
+| Small-screen placeholder | The search placeholder was `Search manuals…` and fit inside the 320 px search box. |
+
+After the design audit pass, the light theme dim and eyebrow colors were
+darkened and focus return from Menu dialogs was fixed and rechecked.
 
 ### Handbook print measurement
 
@@ -40,13 +66,13 @@ size. Observed: 14 guide articles, 14 contents entries, a print button, and a
 **35-page A4 PDF** (about 480 KB). This is a software print preview, not a
 physical printer test.
 
-### Search and filter checks (2026-12-24, v19)
+### Search and filter checks (2026-12-24, v19 search logic)
 
 These checks ran in the cloud preview browser (headless Chromium) against the
 local preview server. Match counts are for this build.
 
 **Plain-language and urgent queries.** Each row shows the first result card in
-v19. Before this update, the queries marked *fixed* led with the wrong guide.
+v19 (same search logic as v20). Before this update, the queries marked *fixed* led with the wrong guide.
 
 | Query | First result in v19 | Matches |
 | --- | --- | --- |
@@ -91,7 +117,7 @@ v19. Before this update, the queries marked *fixed* led with the wrong guide.
 | `choking baby` (fixed) | Airway, Choking, and CPR | 35 |
 
 All 29 quick-question buttons and all 20 **Start here** "Find guide" links were
-run in the browser in v19. Each placed the expected guide first. Before this
+run in the browser in v19, and all 29 were run again in v20. Each placed the expected guide first. Before this
 update, three quick questions led with the wrong guide: severe allergic
 reaction (Medicine Labels first), overdose (Addiction, Alcohol, and Substance
 Use first), and earthquake (Regional Hazard Sheets first).
@@ -100,31 +126,31 @@ Use first), and earthquake (Regional Hazard Sheets first).
 
 | Step | Observed result |
 | --- | --- |
-| Clear search, pick category `Medical and Trauma` | Status: `6 manuals in Medical and Trauma`. **Filter on** bar showed `Filter on: category: Medical and Trauma` with a `Show all manuals` button. |
-| Press `Show all manuals` | Picker returned to `All manuals (177)`. Status: `177 manuals in all categories`. Bar hidden. |
+| Open **Filters**, pick category `Medical and Trauma` | Status: `6 manuals in Medical and Trauma`. **Filter on** bar showed `Filter on: category: Medical and Trauma` with a `Show all manuals` button. The Filters button showed a `1` badge. |
+| Press `Show all manuals` | Picker returned to `All manuals (177)`. Bar and badge hidden; with an empty search, the idle **Browse all 177 guides** card showed. (This row was rechecked in v20.) |
 | Pick confidence `High`, search `seizure` | Status: `36 matches for “seizure” (high confidence)`. Bar showed `Filter on: confidence: high`. |
 | Press `Show all manuals` | Confidence returned to all. Status: `38 matches for “seizure”`. Bar hidden. |
 | Turn on **Low-memory mode** | Picker showed 25 category cards. Bar hidden. |
 | Open `Medical and Trauma`, search `seizure` | Status: `9 matches for “seizure” (in Medical and Trauma)`. Bar showed `Filter on: category: Medical and Trauma` with no clear button (the category stays loaded in this mode). |
-| Turn off **Low-memory mode** | Status: `38 matches for “seizure”`. Category picker showed `All manuals (177)`. Bar hidden. |
+| Turn off **Low-memory mode** | With an empty search, the idle browse card showed; category picker showed `All manuals (177)` and the badge and bar were hidden. (Rechecked in v20.) |
 | In low-memory mode with `Medical and Trauma` loaded, import a backup with low-memory mode off | After the full index finished loading: status `38 matches for “seizure”`, category picker `All manuals (177)`, low-memory checkbox off, bar hidden. |
 
 With a category filter on, an observer on the **Filter on** bar recorded 0
 changes while two queries were typed. The bar has no `role` attribute; the
 status line above the results is still the live region.
 
-**Offline check after the v19 update.**
+**Offline check after the v20 update.**
 
-- **Offline check** showed: `Ready offline. The app, full index, and all category files are saved.` Rows showed cache `offline-survival-v19-shell`, app shell cached, full index cached, low-memory files `25 of 25`, app version `offline-survival-v19`, and `177 guides`.
-- A seeded old `offline-survival-v18-shell` cache was removed after the v19 worker activated; only `offline-survival-v19-shell` remained (35 cached entries).
-- With network blocked (`context.setOffline(true)`) and a reload, the app loaded at `offline-survival-v19`, controlled by the service worker, and a direct fetch to `https://example.com/` failed. Search `dirty water` returned 67 matches with **Drinking Water Disinfection** first. Opening that guide showed 3,656 characters of text and the sections `Danger signs`, `If no help is coming`, `Do this now`, `Do not`, `Lesser-known`, and `Limits`.
-- The result list no longer has `aria-live`; the status line above it still announces match counts.
+- **Offline check** showed: `Ready offline. The app, full index, and all category files are saved.` Rows showed cache `offline-survival-v20-shell`, app shell cached, full index cached, low-memory files `25 of 25`, app version `offline-survival-v20`, and `177 guides`.
+- A seeded old `offline-survival-v19-shell` cache was removed after the v20 worker activated; only `offline-survival-v20-shell` remained (35 cached entries).
+- With network blocked (`context.setOffline(true)`) and a reload, the app loaded at `offline-survival-v20`, controlled by the service worker, and a direct fetch to `https://example.com/` failed. Search `dirty water` returned 67 matches with **Drinking Water Disinfection** first. Opening that guide showed 3,656 characters of text and the sections `Danger signs`, `If no help is coming`, `Do this now`, `Do not`, `Lesser-known`, and `Limits`.
+- The result list still has no `aria-live`; the status line above it still announces match counts.
 
 ## 2. Mobile-size and offline browser check
 
 These checks ran on 2026-12-22 for v17 in the cloud preview browser (headless
 Chromium through the Freebuff preview tools) against the local preview server,
-not on a physical phone. The v19 checks are in Section 1.
+not on a physical phone. The v20 checks are in Section 1.
 
 | Step | Mode | Observed result |
 | --- | --- | --- |
@@ -176,7 +202,7 @@ Android phone and, if possible, one iPhone.
    Open the installed copy once online and run **Offline check** again.
 3. Turn on Airplane Mode. Turn off Wi-Fi and mobile data. Close the browser or
    app completely, then reopen it.
-4. Record whether the app opens, the version text shows `offline-survival-v19`,
+4. Record whether the app opens, the version text shows `offline-survival-v20`,
    and **Offline check** shows the cache, app shell, full index, and 25 of 25
    category files.
 5. With Airplane Mode still on, search `severe bleeding`, `burn`, and

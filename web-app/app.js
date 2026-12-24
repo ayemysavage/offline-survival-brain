@@ -382,7 +382,7 @@ const START_STAGES = [
   }
 ];
 
-const APP_VERSION = "offline-survival-v19";
+const APP_VERSION = "offline-survival-v20";
 const PERSONAL_STORAGE_KEY = "osb.personal.v1";
 const SETTINGS_STORAGE_KEY = "osb.settings.v1";
 const DEFAULT_SETTINGS = {
@@ -523,12 +523,19 @@ function cacheElements() {
   els.banner = byId("banner");
   els.bannerText = byId("banner-text");
   els.bannerClose = byId("banner-close");
+  els.mainMenu = byId("main-menu");
   els.browseOpen = byId("browse-open");
   els.offlineOpen = byId("offline-open");
   els.displayOpen = byId("display-open");
+  els.filtersToggle = byId("filters-toggle");
+  els.filtersDrawer = byId("filter-drawer");
+  els.filtersCount = byId("filters-count");
   els.startPanel = byId("start-panel");
   els.startProgress = byId("start-progress");
   els.startStages = byId("start-stages");
+  els.startToggle = byId("start-toggle");
+  els.startToggleLabel = byId("start-toggle-label");
+  els.startBody = byId("start-body");
   els.startPrint = byId("start-print");
   els.startReset = byId("start-reset");
   els.helperReset = byId("helper-reset");
@@ -935,7 +942,9 @@ function applySettings() {
   }
   if (els.displayVersion) els.displayVersion.textContent = APP_VERSION;
   const themeMeta = document.querySelector('meta[name="theme-color"]');
-  if (themeMeta) themeMeta.setAttribute("content", state.settings.theme === "light" ? "#ffffff" : "#000000");
+  if (themeMeta) {
+    themeMeta.setAttribute("content", state.settings.theme === "light" ? "#f5f1e8" : (state.settings.theme === "contrast" ? "#000000" : "#0b100e"));
+  }
   renderLanguageOptions();
   if (els.languageNote) {
     const active = state.languages.find((language) => language.code === state.settings.language);
@@ -1059,7 +1068,11 @@ function closeModal(modal, restoreFocus = true) {
   document.body.style.overflow = "";
   if (modal === els.manualModal) document.title = "Offline Survival Brain";
   if (restoreFocus) {
-    if (state.lastFocused && typeof state.lastFocused.focus === "function") state.lastFocused.focus();
+    let target = state.lastFocused;
+    const menuSummary = els.mainMenu ? els.mainMenu.querySelector("summary") : null;
+    if (target && els.mainMenu && els.mainMenu.contains(target) && !els.mainMenu.open) target = menuSummary;
+    if (target && target.offsetParent === null && menuSummary) target = menuSummary;
+    if (target && typeof target.focus === "function") target.focus();
     state.lastFocused = null;
   }
 }
@@ -1414,7 +1427,7 @@ function updateIndexLabels() {
   const categoryCount = state.index.categories ? state.index.categories.length : 0;
   const manualLabel = `${count} manual${count === 1 ? "" : "s"}`;
   const categoryLabel = `${categoryCount} categor${categoryCount === 1 ? "y" : "ies"}`;
-  els.searchInput.placeholder = `Search ${manualLabel}: bleeding, bleach drops, snakebite…`;
+  els.searchInput.placeholder = "Search manuals…";
   if (state.manifest && !state.singleFile) {
     els.footerStorage.textContent = `${manualLabel} · ${categoryLabel} · low-memory mode`;
   } else if (state.singleFile) {
@@ -1606,9 +1619,11 @@ async function loadIndex() {
 
 function showIndexError() {
   els.searchResults.innerHTML = "";
+  els.searchResults.classList.remove("results-lite");
   els.searchEmpty.hidden = true;
   els.indexError.hidden = false;
   els.indexError.textContent = "Could not load the survival manuals. Refresh the page and try again.";
+  els.searchMeta.hidden = false;
   els.searchMeta.textContent = "Manuals unavailable.";
 }
 
@@ -1634,10 +1649,12 @@ function renderCategoryFilter() {
 function renderLitePicker() {
   els.searchEmpty.hidden = true;
   els.indexError.hidden = true;
+  els.searchMeta.hidden = false;
   els.searchMeta.textContent = state.query.trim()
     ? "Low-memory mode: choose a category to search inside it."
     : "Low-memory mode: choose a category to load its guides.";
   els.searchResults.innerHTML = "";
+  els.searchResults.classList.add("results-lite");
   const intro = document.createElement("p");
   intro.className = "lite-intro";
   intro.textContent = `Only one category loads at a time to save memory. Turn off low-memory mode in Display & data to search all ${state.index.manual_count || ""} manuals at once.`;
@@ -1955,7 +1972,21 @@ function renderNoMatch(query, queryInfo, filterLabel) {
   els.searchEmpty.appendChild(actions);
 }
 
+function updateFiltersToggle() {
+  if (!els.filtersToggle) return;
+  const count = (state.activeCategory !== "all" ? 1 : 0)
+    + (state.activeConfidence !== "all" ? 1 : 0)
+    + (state.activeSection !== "all" ? 1 : 0);
+  if (els.filtersCount) {
+    els.filtersCount.textContent = String(count);
+    els.filtersCount.hidden = count === 0;
+  }
+  els.filtersToggle.classList.toggle("has-filters", count > 0);
+  els.filtersToggle.setAttribute("aria-label", count ? `Filters, ${count} active` : "Filters");
+}
+
 function hideActiveFilters() {
+  updateFiltersToggle();
   if (!els.activeFilters || els.activeFilters.dataset.signature === "hidden") return;
   els.activeFilters.hidden = true;
   els.activeFilters.innerHTML = "";
@@ -1964,6 +1995,7 @@ function hideActiveFilters() {
 
 function renderActiveFilters() {
   if (!els.activeFilters) return;
+  updateFiltersToggle();
   const parts = [];
   const activeCategory = state.activeCategory === "all"
     ? null
@@ -2045,9 +2077,18 @@ function runSearch() {
   }
   renderActiveFilters();
   els.searchResults.innerHTML = "";
+  els.searchResults.classList.remove("results-lite");
   els.indexError.hidden = true;
+  els.searchMeta.hidden = false;
 
   if (!query) {
+    const hasActiveFilters = state.activeCategory !== "all"
+      || state.activeConfidence !== "all"
+      || state.activeSection !== "all";
+    if (!hasActiveFilters && !state.manifest) {
+      renderIdleBrowse();
+      return;
+    }
     renderBrowseResults();
     return;
   }
@@ -2082,12 +2123,40 @@ function runSearch() {
   els.searchResults.appendChild(fragment);
 }
 
+function renderIdleBrowse() {
+  els.searchEmpty.hidden = true;
+  els.indexError.hidden = true;
+  els.searchMeta.hidden = true;
+  els.searchMeta.textContent = "";
+  const manualCount = state.index.manual_count || state.index.manuals.length;
+  const categoryCount = state.index.categories.length;
+  const card = document.createElement("button");
+  card.type = "button";
+  card.className = "browse-cta";
+  card.dataset.openBrowse = "true";
+  const eyebrow = document.createElement("span");
+  eyebrow.className = "browse-cta-eyebrow";
+  eyebrow.textContent = "Full library";
+  const title = document.createElement("span");
+  title.className = "browse-cta-title";
+  title.textContent = `Browse all ${manualCount} guides`;
+  const note = document.createElement("span");
+  note.className = "browse-cta-note";
+  note.textContent = `${categoryCount} categories · A–Z or by category · saved bookmarks and notes`;
+  const action = document.createElement("span");
+  action.className = "browse-cta-action";
+  action.textContent = "Open library →";
+  card.append(eyebrow, title, note, action);
+  els.searchResults.appendChild(card);
+}
+
 function renderBrowseResults() {
   els.searchEmpty.hidden = true;
   if (state.manifest && !state.loadedCategoryId) {
     renderLitePicker();
     return;
   }
+  els.searchMeta.hidden = false;
   const manuals = state.index.manuals.filter((manual) => manualPassesFilters(manual) && manualPassesSection(manual.id));
   const labelParts = [];
   const activeCategory = state.activeCategory === "all"
@@ -2871,6 +2940,10 @@ function bindEvents() {
   });
 
   els.searchResults.addEventListener("click", (event) => {
+    if (event.target.closest("[data-open-browse]")) {
+      openBrowse("az");
+      return;
+    }
     const categoryCard = event.target.closest("[data-category-id]");
     if (categoryCard) {
       selectCategory(categoryCard.dataset.categoryId);
@@ -2925,6 +2998,46 @@ function bindEvents() {
     els.morePromptsToggle.setAttribute("aria-expanded", String(show));
     els.morePromptsToggle.textContent = show ? "Fewer questions" : "More questions";
   });
+
+  if (els.filtersToggle && els.filtersDrawer) {
+    els.filtersToggle.addEventListener("click", () => {
+      const show = els.filtersDrawer.hidden;
+      els.filtersDrawer.hidden = !show;
+      els.filtersToggle.setAttribute("aria-expanded", String(show));
+    });
+  }
+
+  if (els.startToggle && els.startBody) {
+    els.startToggle.addEventListener("click", () => {
+      const show = els.startBody.hidden;
+      els.startBody.hidden = !show;
+      els.startToggle.setAttribute("aria-expanded", String(show));
+      if (els.startToggleLabel) els.startToggleLabel.textContent = show ? "Close practice checklist" : "Open practice checklist";
+    });
+  }
+
+  if (els.mainMenu) {
+    const menuSummary = els.mainMenu.querySelector("summary");
+    const closeMainMenu = () => {
+      if (state.lastFocused && els.mainMenu.contains(state.lastFocused)) state.lastFocused = menuSummary;
+      els.mainMenu.open = false;
+    };
+    if (menuSummary) {
+      els.mainMenu.addEventListener("toggle", () => {
+        menuSummary.setAttribute("aria-label", els.mainMenu.open ? "Close library menu" : "Open library menu");
+      });
+    }
+    [els.browseOpen, els.offlineOpen, els.displayOpen].forEach((button) => button.addEventListener("click", closeMainMenu));
+    document.addEventListener("click", (event) => {
+      if (els.mainMenu.open && !els.mainMenu.contains(event.target)) closeMainMenu();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && els.mainMenu.open) {
+        closeMainMenu();
+        if (menuSummary) menuSummary.focus();
+      }
+    });
+  }
 
   els.helperReset.addEventListener("click", () => {
     state.helperNode = "root";
