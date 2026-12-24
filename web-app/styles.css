@@ -1333,6 +1333,25 @@ html[data-theme="contrast"] .first-num { color: #000000; }
 }
 
 .more-toggle { display: inline-block; margin-top: 9px; font-size: 0.8rem; }
+
+.active-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 10px;
+  margin-top: 10px;
+  padding: 8px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+.active-filters[hidden] { display: none; }
+.active-filters-text { font-weight: 650; }
+.active-filters-clear { min-height: 32px; font-size: 0.8rem; }
 .more-prompts { display: grid; gap: 12px; margin-top: 10px; }
 .quick-group-label {
   margin: 0 0 6px;

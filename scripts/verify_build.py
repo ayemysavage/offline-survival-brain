@@ -102,10 +102,29 @@ def check_versions():
     return problems, next(iter(values)) if len(values) == 1 else None
 
 
+def check_search_rules():
+    problems = []
+    app = (ROOT / "web-app" / "app.js").read_text(encoding="utf-8")
+    index = json.loads((ROOT / "web-app" / "data" / "survival-index.json").read_text(encoding="utf-8"))
+    guide_ids = {manual.get("id") for manual in index.get("manuals", [])}
+    block = re.search(r"const QUERY_GUIDE_RULES = \[(.*?)\n\];", app, re.S)
+    if not block:
+        problems.append("web-app/app.js: QUERY_GUIDE_RULES table not found")
+        return problems
+    pinned = sorted(set(re.findall(r'guides: \["([^"]+)"\]', block.group(1))))
+    if not pinned:
+        problems.append("web-app/app.js: QUERY_GUIDE_RULES has no guide pins")
+    for guide_id in pinned:
+        if guide_id not in guide_ids:
+            problems.append(f"web-app/app.js: search guide pin not in index: {guide_id}")
+    return problems
+
+
 def main():
     problems = []
     version_problems, version = check_versions()
     problems.extend(version_problems)
+    problems.extend(check_search_rules())
 
     with tempfile.TemporaryDirectory(prefix="osb-verify-") as tmp_name:
         tmp = Path(tmp_name)

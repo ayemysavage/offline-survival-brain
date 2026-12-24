@@ -1,11 +1,11 @@
 # Testing and offline acceptance record
 
-This page records what was actually checked for the 2026-12-22 update,
-including the browser checks done in a cloud VM. It also lists the checks that
-must be done on real phones and with real new users before we can call them
-done.
+This page records what was actually checked for the 2026-12-22 and 2026-12-24
+updates, including the browser checks done in a cloud VM. It also lists the
+checks that must be done on real phones and with real new users before we can
+call them done.
 
-Last updated: 2026-12-22. App version: `offline-survival-v17`.
+Last updated: 2026-12-24. App version: `offline-survival-v18`.
 Library: 177 guides, 25 categories, 1175 search chunks.
 
 ## 1. Automated checks (run and passed)
@@ -26,6 +26,12 @@ python3 scripts/verify_build.py
 | Version agreement | `scripts/verify_build.py` | `offline-survival-v17` agrees in `web-app/sw.js`, `web-app/app.js`, and `web-app/index.html`. |
 | Build outputs | Builder commands in README | Index: 177 manuals, 25 categories, 1175 chunks. Single file: 177 guides. Print master: 177 guides. Field handbook: 14 of 177 guides, builder reports about 12,229 words. Share pack: 44 files, with handbook listed in `START-HERE.txt`. |
 
+Re-run for `offline-survival-v18` on 2026-12-24: guide checker exit 0
+(`PASS`, `ERRORS: 0`, `WARNINGS: 0`); checker self-tests `Ran 10 tests`, `OK`;
+`scripts/verify_build.py` exit 0 (`PASS: generated files match a fresh rebuild;
+app version offline-survival-v18 agrees everywhere.`). `verify_build.py` also
+checked that all 14 pinned guide IDs in `QUERY_GUIDE_RULES` exist in the index.
+
 ### Handbook print measurement
 
 The field handbook was opened in headless Chromium and printed to PDF at A4
@@ -33,11 +39,70 @@ size. Observed: 14 guide articles, 14 contents entries, a print button, and a
 **35-page A4 PDF** (about 480 KB). This is a software print preview, not a
 physical printer test.
 
+### Search and filter checks (2026-12-24, v18)
+
+These checks ran in the cloud preview browser (headless Chromium) against the
+local preview server. Match counts are for this build.
+
+**Plain-language and urgent queries.** Each row shows the first result card in
+v18. Before this update, the queries marked *fixed* led with the wrong guide.
+
+| Query | First result in v18 | Matches |
+| --- | --- | --- |
+| `how to make dirty water safe` (fixed) | Drinking Water Disinfection | 67 |
+| `dirty water` (fixed) | Drinking Water Disinfection | 67 |
+| `how much bleach to put in water` (fixed) | Drinking Water Disinfection | 71 |
+| `boil water` (fixed) | Drinking Water Disinfection | 69 |
+| `how do I store water` (fixed) | Water Storage and Emergency Supply | 144 |
+| `How do I find and treat water in a desert, snow, or flood?` | Hard-Condition Water — Desert, High Mountain, Frozen Ground, and Flood Water | 105 |
+| `took too many pills` (fixed) | Swallowed Poisons and Medicine Overdose — First Aid | 47 |
+| `How do I help someone who took too much drug or alcohol?` (fixed) | Swallowed Poisons and Medicine Overdose — First Aid | 80 |
+| `allergic reaction` (fixed) | Wounds, Bites, and Austere Care | 43 |
+| `What should I do for a severe allergic reaction?` (fixed) | Wounds, Bites, and Austere Care | 34 |
+| `heat stroke` (fixed) | Burns, Smoke, Heat, and Cold | 94 |
+| `sunstroke` (fixed) | Burns, Smoke, Heat, and Cold | 95 |
+| `dehydration` (fixed) | Medicine Labels, Rehydration, and Pain Care Without a Pharmacy | 104 |
+| `heart attack` (fixed) | Chronic Illness and Medicines Without a Pharmacy | 50 |
+| `sepsis` (fixed) | Home Infection Control and Isolation | 97 |
+| `blood poisoning` (fixed) | Home Infection Control and Isolation | 64 |
+| `dog bite` (fixed) | Wounds, Bites, and Austere Care | 15 |
+| `knife wound` (fixed) | Bleeding and Trauma — First Actions | 42 |
+| `fever in baby` (fixed) | Child Health, Common Illness, and Warning Signs | 133 |
+| `What should I do during an earthquake?` (fixed) | Earthquakes, Tsunamis, and Landslides | 77 |
+| `flood safety` (fixed) | Floods and Flash Floods | 87 |
+| `What should I do for a landslide, wildfire, volcano, or winter storm?` | Regional Hazard Sheets — Eight Printable Plans | 118 |
+| `choking baby` (fixed) | Airway, Choking, and CPR | 35 |
+
+All 29 quick-question buttons and all 20 **Start here** "Find guide" links were
+run in the browser. Each placed the expected guide first. Before v18, three
+quick questions led with the wrong guide: severe allergic reaction (Medicine
+Labels first), overdose (Addiction, Alcohol, and Substance Use first), and
+earthquake (Regional Hazard Sheets first).
+
+**Filter bar and low-memory reset.**
+
+| Step | Observed result |
+| --- | --- |
+| Clear search, pick category `Medical and Trauma` | Status: `6 manuals in Medical and Trauma`. **Filter on** bar showed `Filter on: category: Medical and Trauma` with a `Show all manuals` button. |
+| Press `Show all manuals` | Picker returned to `All manuals (177)`. Status: `177 manuals in all categories`. Bar hidden. |
+| Pick confidence `High`, search `seizure` | Status: `36 matches for “seizure” (high confidence)`. Bar showed `Filter on: confidence: high`. |
+| Press `Show all manuals` | Confidence returned to all. Status: `38 matches for “seizure”`. Bar hidden. |
+| Turn on **Low-memory mode** | Picker showed 25 category cards. Bar hidden. |
+| Open `Medical and Trauma`, search `seizure` | Status: `9 matches for “seizure” (in Medical and Trauma)`. Bar showed `Filter on: category: Medical and Trauma` with no clear button (the category stays loaded in this mode). |
+| Turn off **Low-memory mode** | Status: `38 matches for “seizure”`. Category picker showed `All manuals (177)`. Bar hidden. |
+
+**Offline check after the v18 update.**
+
+- **Offline check** showed: `Ready offline. The app, full index, and all category files are saved.` Rows showed cache `offline-survival-v18-shell`, app shell cached, full index cached, low-memory files `25 of 25`, app version `offline-survival-v18`, and `177 guides`.
+- A seeded old `offline-survival-v17-shell` cache was removed after the v18 worker activated; only `offline-survival-v18-shell` remained (35 cached entries).
+- With network blocked (`context.setOffline(true)`) and a reload, the app loaded at `offline-survival-v18`, controlled by the service worker. Search `dirty water` returned 67 matches with **Drinking Water Disinfection** first. Opening that guide showed 3,656 characters of text and the sections `Danger signs`, `If no help is coming`, `Do this now`, `Do not`, `Lesser-known`, and `Limits`.
+- The result list no longer has `aria-live`; the status line above it still announces match counts.
+
 ## 2. Mobile-size and offline browser check
 
-These checks ran in the cloud preview browser (headless Chromium through the
-Freebuff preview tools) against the local preview server, not on a physical
-phone.
+These checks ran on 2026-12-22 for v17 in the cloud preview browser (headless
+Chromium through the Freebuff preview tools) against the local preview server,
+not on a physical phone. The v18 checks are in Section 1.
 
 | Step | Mode | Observed result |
 | --- | --- | --- |
@@ -67,15 +132,15 @@ with real people.
 | --- | --- | --- | --- |
 | Find first aid for severe bleeding | `what to do for heavy bleeding` | 38 matches | Top result `Bleeding and Trauma — First Actions`; opened offline and showed danger signs. Good path. |
 | Find what to do for a burn | `how to treat a burn` | 141 matches (top 50 shown) | Top result `Burns, Smoke, Heat, and Cold`; opened offline and showed danger signs. Good path. |
-| Find how to make dirty water safe | `how to make dirty water safe` | 250 matches (top 50 shown) | Top result was `Community and Village Water Systems`, not the direct treatment guide. A second query, `drinking water disinfection boil`, put `Drinking Water Disinfection` first, and it opened offline. Finding: plain `dirty water` words do not point straight to the disinfection guide; add a search phrase later or point users to `make water safe`. |
+| Find how to make dirty water safe | `how to make dirty water safe` | 250 matches (top 50 shown) | Top result was `Community and Village Water Systems`, not the direct treatment guide. A second query, `drinking water disinfection boil`, put `Drinking Water Disinfection` first, and it opened offline. Finding (fixed in v18): plain `dirty water` words now lead with `Drinking Water Disinfection`; see the v18 checks in Section 1. |
 
 Observed search behavior to keep in mind:
 
 - Search is term-based and returns many related guides. Showing `top 50` for
   common words is expected.
-- After low-memory mode, the category dropdown keeps its old choice. A user
-  must set it back to `All manuals` to search everything again. This is worth
-  making clearer in the UI later.
+- After low-memory mode, the category dropdown kept its old choice in v17.
+  Fixed in v18: turning low-memory mode off resets the picker to `All manuals`,
+  and the `Filter on` bar shows active filters with a one-tap clear.
 - Counts are for the current build and can change when guides are edited.
 
 ## 4. Real-phone Airplane Mode checklist (pending)
@@ -89,14 +154,16 @@ Android phone and, if possible, one iPhone.
    Open the installed copy once online and run **Offline check** again.
 3. Turn on Airplane Mode. Turn off Wi-Fi and mobile data. Close the browser or
    app completely, then reopen it.
-4. Record whether the app opens, the version text shows `offline-survival-v17`,
+4. Record whether the app opens, the version text shows `offline-survival-v18`,
    and **Offline check** shows the cache, app shell, full index, and 25 of 25
    category files.
 5. With Airplane Mode still on, search `severe bleeding`, `burn`, and
-   `drinking water disinfection`. Open each guide. Check that text and headings
-   load and that no network error appears.
+   `dirty water`. Open each guide. Check that text and headings load and that no
+   network error appears. `dirty water` should lead with
+   `Drinking Water Disinfection`.
 6. Turn on **Low-memory mode**, pick a category, search inside it, open a guide,
-   then turn it off and set the category back to `All manuals`.
+   then turn it off and check that the category picker returns to
+   `All manuals`.
 7. Test one save action: mark a guide practiced or bookmark it, close the app,
    reopen it offline, and confirm the mark is still there. Export a backup from
    **Display & data** and check that a file is created.

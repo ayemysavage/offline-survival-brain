@@ -103,14 +103,14 @@ confidence tag in its frontmatter.
 ## What the PWA does
 
 - **First 5 minutes card:** five pinned steps (bleeding, airway/CPR, fire or fumes, safe water, check people). Tap a step to open its guide. A pocket-cards button opens the printable cards.
-- **Offline search across all 177 guides** using `web-app/data/survival-index.json`. Matching uses whole words, so "eat" does not match "heat" or "leather". Typo-tolerant search catches small spelling errors; built-in synonym groups and urgent-phrase rules lead plain questions such as "broken arm", "passed out", "baby not breathing", or "land records" to the right guide.
-- **Filters and no-match help:** filter by category, confidence level, or guide section (Danger signs, Do not, Limits, and more). When nothing matches, the app suggests nearest topics and offers one-tap **Clear filters** and **Browse all guides**.
+- **Offline search across all 177 guides** using `web-app/data/survival-index.json`. Matching uses whole words, so "eat" does not match "heat" or "leather". Typo-tolerant search catches small spelling errors; built-in synonym groups, urgent-phrase rules, and curated best-guide pins lead plain questions such as "broken arm", "passed out", "baby not breathing", "dirty water", "heat stroke", "took too many pills", "severe allergic reaction", "store water", or "earthquake" to the right guide.
+- **Filters and no-match help:** filter by category, confidence level, or guide section (Danger signs, Do not, Limits, and more). A **Filter on** bar shows active filters and clears them in one tap. When nothing matches, the app suggests nearest topics and offers one-tap **Clear filters** and **Browse all guides**.
 - **Emergency helper and quick questions:** a fixed question tree (no AI) asks what is happening and opens the right guide. 29 quick-question buttons in life-threat, daily-needs, and thrive groups fill the search box using the same local search.
 - **Start here checklist** with four stages: Today, First Week, First Month, and First Year. Ticks, bookmarks, practiced dates, notes, and display settings stay in this browser only, never on a server. **Print checklist** makes a clean paper sheet; every task has a **Find guide** button.
 - **Browse all:** list all guides A-Z, browse the 25 categories, and open **My shelf** to see bookmarks, practiced dates, and notes. Search, quick questions, and manual reading work in any modern browser with no network.
 - **Manual reader:** danger warnings, source metadata, a section table of contents, bookmark and practiced buttons, per-guide notes (they reopen with the guide), See also links to related guides, tables, task boxes, and printable forms.
 - **Display & data:** small, normal, large, and extra-large text; dark, light, and high-contrast themes; narrow text column; **low-memory mode**; language pack menu; and JSON **export/import** to back up ticks, bookmarks, notes, and settings.
-- **Low-memory mode for old phones:** loads a small manifest and one category file at a time from `web-app/data/categories/`. Turn it off to search all 177 guides at once. The single-file copy does not use low-memory mode.
+- **Low-memory mode for old phones:** loads a small manifest and one category file at a time from `web-app/data/categories/`. Turn it off to search all 177 guides at once; the category picker returns to **All manuals**. The single-file copy does not use low-memory mode.
 - **Language packs:** the app can load a translated library with the same shell. English is the only pack shipped; see [`web-app/lang/README.md`](web-app/lang/README.md) and `scripts/build_language_pack.py`. Safety text needs fluent human review.
 - **Offline check:** shows whether the network is online, the service worker is active, the app shell, full index, and all 25 category files are cached, plus the app version, guide count, and storage used. Use it before an Airplane Mode test.
 - **Printing:** print a pocket card, one guide, a category index list, the full field index, blank fill-in forms, or the full book with numbered guides and a table of contents. Separate files `print-master.html` and `offline-survival-brain.html` give a paper book and a one-file app.
@@ -397,18 +397,28 @@ python3 scripts/fetch_public_manuals.py --verify
   failures and continues; open the link in a browser and download manually
   if needed. Only public-domain or clearly reusable sources are allowlisted.
 
-## What is current (dated 2026-12-22)
+## What is current (dated 2026-12-24)
 
 The original 28 guides were written or reviewed on **2026-12-16**. On
 **2026-12-21** the library grew in three steps: first 81 new guides (109
 guides in 19 categories), then 48 more (157 guides in 24 categories), then
 16 more for 173 guides in 25 categories. On **2026-12-22** a safety review fixed
 older guides, and then four gap-filling guides and tooling updates brought the
-library to **177 guides in 25 categories** and **1175 search chunks**. Guides
-fixed or added on 2026-12-22 carry `updated: 2026-12-22`. Every guide has an
-`## If no help is coming` section right after its danger signs, and avoids
-wording that tells the reader to call emergency services or wait for outside
-help.
+library to **177 guides in 25 categories** and **1175 search chunks**. On
+**2026-12-24** a search and filter update improved app search results without
+changing the guide count. Guides fixed or added on 2026-12-22 carry
+`updated: 2026-12-22`. Every guide has an `## If no help is coming` section
+right after its danger signs, and avoids wording that tells the reader to call
+emergency services or wait for outside help.
+
+### New in the 2026-12-24 search and filter update
+
+- **Search fixes for safety questions:** a new `QUERY_GUIDE_RULES` table pins the best matching section of 14 named guides to the first result card. Plain or urgent queries now lead with the right guide: dirty, unsafe, or cloudy water and bleach or boiling questions to **Drinking Water Disinfection**; water storage questions to **Water Storage and Emergency Supply**; overdose, "took too many pills", and "took too much medicine" to **Swallowed Poisons and Medicine Overdose**; severe allergic reaction, anaphylaxis, hives, and bites to **Wounds, Bites, and Austere Care**; heat stroke and sunstroke to **Burns, Smoke, Heat, and Cold**; dehydration to **Medicine Labels, Rehydration, and Pain Care**; heart attack and chest pain to **Chronic Illness and Medicines Without a Pharmacy**; sepsis and blood poisoning to **Home Infection Control and Isolation**; knife, stab, and gunshot wounds to **Bleeding and Trauma**; and child or baby fever to **Child Health, Common Illness, and Warning Signs**. Single-hazard earthquake, flood, wildfire, and winter storm queries lead with their own guides, while multi-hazard lists still lead with **Regional Hazard Sheets**. The same rules fix two quick-question buttons that opened the wrong guide: severe allergic reaction and overdose.
+- **Better plain-language matching:** new built-in phrase rules cover dirty water, water storage, overdose, heat illness, heart warning signs, sepsis, dehydration, and sharp-force wounds. The child breathing and choking phrase now matches in either word order, so "choking baby" and "baby choking" both lead with **Airway, Choking, and CPR**. Synonyms now include sunstroke, heat exhaustion, and sepsis. No AI or network call is added.
+- **Clear filters:** a new **Filter on** bar shows the active category, confidence, and section filters. It has a one-tap **Show all manuals** button, or **Clear other filters** inside low-memory mode. Turning low-memory mode off now resets the category picker to **All manuals** and searches all 177 guides at once.
+- **Screen-reader result counts:** the result list no longer uses `aria-live`; the status line above it still announces the match count, so a long list of cards is not read aloud on every search.
+- **Rule check:** `scripts/verify_build.py` now fails if a pinned guide ID in `QUERY_GUIDE_RULES` is missing from the index.
+- **App and cache:** `offline-survival-v18` is in `web-app/sw.js`, `web-app/app.js`, and `web-app/index.html`; all generated copies were rebuilt. `TESTING.md` records the v18 browser checks.
 
 ### New in the 2026-12-22 gap, numbers, and tooling update
 
@@ -431,7 +441,7 @@ help.
 - **Older-guide review (2026-12-22):** the 157 older guides and category indexes were checked again for unsafe outside-help wording and number clashes with the core guides. Fixes removed unqualified instructions to get medical care, report to authorities, contact health services, or wait for officials; made "skilled help if one is already nearby" wording consistent; and matched core numbers for kidney beans (30 minutes hard boil), heavy bleeding (2 pads an hour for 2 hours), chemical and eye flushes (at least 20 minutes), dehydration (no urine for 6 hours), food safety (1 hour above 32 C / 90 F), and bean cooking in a haybox. All guides pass `scripts/check_library.py` with 0 errors and 0 warnings.
 - **App changes:** a fixed **Emergency helper** question tree (no AI); **First 5 minutes** pinned card; **29 quick questions** in groups; typo-tolerant search plus category, confidence, and section filters; nearest-topic suggestions and one-tap clear filters when nothing matches; **Browse all** with A-Z, By category (25), and My shelf (bookmarks, practiced dates, notes); per-guide notes that reopen with the guide; table of contents and See also guide links; **Display & data** with text sizes, light and high-contrast themes, narrow column, **low-memory mode** (loads one category at a time from split category files), language pack menu, and JSON **export/import** for ticks, bookmarks, notes, and settings; an **Offline check** that tests the app shell, full index, and all 25 category files; print support for pocket cards, a category index, blank forms, the full book, and one guide.
 - **New copies and data:** `offline-survival-brain.html` single-file app (now 177 guides), `print-master.html` numbered book, `offline-survival-share-pack.zip`, split `web-app/data/index-manifest.json` and `web-app/data/categories/*.json`, and a language pack registry with `scripts/build_language_pack.py` (English only shipped; human review required before adding translations).
-- **Service worker:** the cache was `offline-survival-v16` at that rebuild; the current cache is `offline-survival-v17`. It pre-caches the app shell, full index, manifest, all 25 category files, and any installed language packs.
+- **Service worker:** the cache was `offline-survival-v16` at that rebuild, then `offline-survival-v17` (now `offline-survival-v18`; see the 2026-12-24 update above). It pre-caches the app shell, full index, manifest, all 25 category files, and any installed language packs.
 
 ### New in the second 2026-12-21 expansion: survive, then thrive
 
