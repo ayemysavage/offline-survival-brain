@@ -1808,7 +1808,7 @@ html[data-theme="contrast"] .first-num { color: #000000; }
           </div>
         </div>
 
-        <div id="active-filters" class="active-filters" role="status" hidden></div>
+        <div id="active-filters" class="active-filters" hidden></div>
 
         <div class="quick-prompts-wrap" id="quick-area">
           <p class="quick-label" id="quick-label">Quick questions</p>
@@ -2010,7 +2010,7 @@ html[data-theme="contrast"] .first-num { color: #000000; }
         <p id="data-status" class="form-note" role="status" aria-live="polite"></p>
       </section>
 
-      <p class="form-note">Version <span id="display-version">offline-survival-v18</span>. No network calls, no accounts, no AI.</p>
+      <p class="form-note">Version <span id="display-version">offline-survival-v19</span>. No network calls, no accounts, no AI.</p>
     </div>
   </div>
 
@@ -2049,9 +2049,9 @@ const QUERY_TERM_GROUPS = [
   ["water", "drink", "drinks", "drinking", "thirst", "thirsty", "dehydration", "dehydrated", "hydrate", "hydration", "boil", "boiling", "purify", "purifying", "purification", "filter", "filtration", "disinfect", "disinfection", "bleach"],
   ["fire", "fires", "burn", "burns", "burning", "scald", "scalds", "smoke", "flame", "flames", "stove", "stoves", "campfire"],
   ["cold", "freezing", "hypothermia", "frostbite", "frozen", "shelter", "warm", "warmth", "blanket", "blankets", "fire", "dry", "wet", "clothes", "shivering", "wind", "rain", "snow", "insulation", "sleeping"],
-  ["heat", "hot", "heatstroke", "heat stroke", "sunstroke", "sun stroke", "heat exhaustion", "heat illness", "overheating", "sunburn", "cooling", "cool"],
+  ["heat", "hot", "heatstroke", "sunstroke", "overheating", "sunburn", "cooling", "cool"],
   ["smoke", "carbon", "monoxide", "fumes", "fume", "co", "ventilation", "ventilate", "generator", "generators", "detector"],
-  ["sick", "sickness", "ill", "illness", "vomit", "vomiting", "diarrhea", "fever", "infect", "infected", "infection", "infections", "disease", "poison", "poisoning", "poisoned", "nausea", "sepsis", "septic", "blood poisoning"],
+  ["sick", "sickness", "ill", "illness", "vomit", "vomiting", "diarrhea", "fever", "infect", "infected", "infection", "infections", "disease", "poison", "poisoning", "poisoned", "nausea", "sepsis", "septicemia"],
   ["hurt", "injured", "injury", "injuries", "pain", "fracture", "broken", "sprain"],
   ["breathe", "breathing", "breath", "airway", "choking", "cpr", "rescue", "respiration"],
   ["snake", "snakebite", "snakes", "bite", "bites", "bitten", "spider", "scorpion", "rabies", "animal", "animals"],
@@ -2138,6 +2138,28 @@ const QUERY_TERM_GROUPS = [
 
 ];
 
+// Shared query patterns feed both synonym expansion (QUERY_PHRASE_GROUPS) and
+// curated guide pins (QUERY_GUIDE_RULES), so the two lists stay in step.
+const QUERY_PATTERNS = {
+  allergic: /\b(anaphylaxis|anaphylactic|anaphylactic shock|allergic reaction|severe allergy|severe allergic reaction|throat closing|throat tight|throat swelling|swollen throat|swelling of (the )?(lips|tongue|throat)|lip or tongue swelling|hives)\b/,
+  cardiacArrest: /\b(cardiac arrest|cardiac(?! (symptoms?|pain|problem))|heart (has )?stopped( beating)?|no pulse|pulseless|not breathing|stopped breathing|not breathing normally)\b/,
+  poisoning: /\b(overdose|overdosed|drug overdose|medicine overdose|alcohol overdose|took too (much|many)|too many (pills|tablets|capsules|medicines|drugs)|swallowed (pills|tablets|medicine|medicines|drugs|poison|poisons|bleach|chemicals?|antifreeze)|poisoning|poisoned)\b/,
+  heatIllness: /\b(heat stroke|heatstroke|sunstroke|sun stroke|heat exhaustion|heat illness|overheated|overheating)\b/,
+  heart: /\b(heart attack|heart problem|heart pain|chest pain|chest tightness|chest pressure|crushing chest|cardiac symptoms?|cardiac pain|cardiac problem)\b/,
+  sepsis: /\b(sepsis|septic shock|septicemia|blood poisoning)\b/,
+  dehydration: /\b(dehydrated|dehydration|rehydrate|rehydration|oral rehydration|fluid loss)\b/,
+  waterTreatment: /\b(dirty|unsafe|contaminated|polluted|cloudy|muddy|murky|smelly)\s+water\b|\bwater\b.{0,20}\b(dirty|unsafe|contaminated|polluted|not safe|looks bad|smells bad|smells odd)\b|\b(bleach|chlorine|iodine|boil|boiling|purify|purifying|purification|disinfect|disinfecting|disinfection|filter|filtering|treat|treating|clean|cleaning|sterilize|make|making|safe)\b.{0,25}\bwater\b|\bwater\b.{0,20}\b(disinfection|disinfect|treatment|purify|purification|filter|boil|bleach|chlorine|safe to drink)\b/,
+  waterStorage: /\b(store|storing|storage|save|saving|keep|keeping|supply|supplies|reserve|reserves)\b.{0,20}\bwater\b|\bwater\b.{0,15}\b(storage|supply|supplies|reserves?|containers?|barrels?|tanks?)\b/,
+  childIllness: /\b(?=.*\b(baby|babies|infant|infants|newborn|newborns|child|children|kid|kids|toddler|toddlers)\b)(?=.*\b(fever|sick|ill|illness|diarrhea|diarrhoea|vomiting|cough|not eating|not drinking|malnutrition)\b)/,
+  childBreathing: /\b(?=.*\b(baby|babies|infant|infants|newborn|newborns|child|children|kid|kids)\b)(?=.*\b(not breathing|stopped breathing|choking|choke|lifeless|blue lips|turning blue)\b)/,
+  sharpWound: /\b(knife|stab|stabbed|gunshot|machete|penetrating|deep)\s*(wound|wounds|injury|cut)\b|\b(stabbed|cut|shot)\b.{0,15}\b(knife|gun|machete)\b/,
+  cutBodyPart: /\b(cut|cuts|cutting|sliced|slashed|gashed)\b.{0,25}\b(hand|hands|finger|fingers|thumb|arm|arms|leg|legs|foot|feet|toe|toes|head|face|scalp|lip|ear|nose)\b|\b(hand|hands|finger|fingers|arm|arms|leg|legs|foot|feet|head|face)\b.{0,15}\b(cut|cuts|sliced|slashed|gash)\b/,
+  animal: /\b(dog|dogs|cat|cats|chicken|chickens|poultry|hen|hens|rooster|roosters|livestock|cattle|cow|cows|goat|goats|sheep|pig|pigs|horse|horses|donkey|donkeys|mule|mules|animal|animals|bee|bees|rabbit|rabbits)\b/,
+  dogIllness: /\b(?=.*\b(dog|dogs|puppy|puppies|canine)\b)(?=.*\b(heat stroke|heatstroke|heat stress|heat exhaustion|dehydration|dehydrated|overheating|allergic reaction|anaphylaxis|poisoning|poisoned|vomiting|diarrhea|sick|illness|injury|wound|wounds|shock|not eating|collapse|collapsed)\b)/,
+  birdIllness: /\b(?=.*\b(chicken|chickens|hen|hens|rooster|roosters|poultry|chick|chicks|duck|ducks|goose|geese|bird|birds)\b)(?=.*\b(heat stroke|heatstroke|heat stress|heat exhaustion|dehydration|dehydrated|overheating|allergic reaction|anaphylaxis|poisoning|poisoned|vomiting|diarrhea|sick|illness|injury|wound|wounds|shock|not eating|collapse|collapsed)\b)/,
+  livestockIllness: /\b(?=.*\b(livestock|cattle|cow|cows|goat|goats|sheep|pig|pigs|horse|horses|donkey|donkeys|mule|mules|animal|animals|rabbit|rabbits)\b)(?=.*\b(heat stroke|heatstroke|heat stress|heat exhaustion|dehydration|dehydrated|overheating|allergic reaction|anaphylaxis|poisoning|poisoned|vomiting|diarrhea|sick|illness|injury|wound|wounds|shock|not eating|collapse|collapsed)\b)/
+};
+
 // Emergency and everyday phrases that should point at the right guide even
 // when the manuals use different words. These terms get a strong weight, but
 // never replace the exact words the user typed.
@@ -2148,11 +2170,11 @@ const QUERY_PHRASE_GROUPS = [
   { pattern: /\b(deep cut|knife cut|cut hand|hand cut|cut myself|cut my (hand|finger|arm|leg|foot)|deep wound|stab wound|glass cut)\b/, terms: ["bleeding", "wound", "wounds", "pressure", "tourniquet", "dressing", "bandage", "laceration", "trauma", "heavy"] },
   { pattern: /\b(cut|cuts|cutting|sliced|slashed)\b.{0,25}\b(hand|hands|finger|fingers|arm|arms|leg|legs|foot|feet|head|face|deep|knife|glass)\b/, terms: ["bleeding", "wound", "wounds", "pressure", "tourniquet", "dressing", "bandage", "laceration", "trauma"] },
   { pattern: /\b(heavy bleeding|bleeding heavily|severe bleeding|bleeding a lot|bleeding won't stop|won't stop bleeding)\b/, terms: ["bleeding", "bleed", "wound", "pressure", "tourniquet", "dressing", "trauma"] },
-  { pattern: /\b(allergic reaction|anaphylaxis|anaphylactic|severe allergy|swollen throat|throat swelling|throat closing)\b/, terms: ["anaphylaxis", "allergic", "epinephrine", "hives", "swelling", "breathing", "airway", "wounds"] },
+  { pattern: QUERY_PATTERNS.allergic, terms: ["anaphylaxis", "allergic", "epinephrine", "hives", "swelling", "breathing", "airway", "wounds"] },
   { pattern: /\b(electric shock|electrocuted|electrocution|electrical shock)\b/, terms: ["burns", "burn", "electrical", "electrocution", "shock", "unconscious", "breathing", "cpr"] },
   { pattern: /\b(electric|electrical|electrocution)\b.{0,15}\b(burn|burns|shock|injury)\b/, terms: ["burns", "burn", "electrical", "electrocution", "shock", "unconscious", "breathing", "cpr"] },
   { pattern: /\b(stroke|face droop|arm weakness|trouble speaking|slurred speech)\b/, terms: ["stroke", "droop", "weakness", "speaking", "sudden", "face", "arm", "brain"] },
-  { pattern: /\b(?=.*\b(baby|babies|infant|infants|newborn|newborns|child|children|kid|kids)\b)(?=.*\b(not breathing|stopped breathing|choking|choke|lifeless|blue lips|turning blue)\b)/, terms: ["cpr", "choking", "infant", "baby", "breathing", "airway", "rescue"] },
+  { pattern: QUERY_PATTERNS.childBreathing, terms: ["cpr", "choking", "infant", "baby", "breathing", "airway", "rescue"] },
   { pattern: /\b(latrine|latrines|outhouse|pit toilet|toilet|toilets|human waste|feces|poop|sewage|sewer|sewers|blackwater|handwashing)\b/, terms: ["sanitation", "latrine", "toilet", "waste", "hygiene", "soap", "disposal", "sewage", "composting"] },
   { pattern: /\b(generator fumes|fumes from (a |the )?generator|carbon monoxide|charcoal indoors|generator indoors|generator inside|generator in the house)\b/, terms: ["carbon", "monoxide", "co", "detector", "ventilation", "generator", "fumes", "poisoning"] },
   { pattern: /\b(build|make|start|light|kindle)\b.{0,20}\b(fire|campfire|stove)\b/, terms: ["fire", "campfire", "tinder", "kindling", "ignite", "flame", "firewood", "safety", "making", "stove"] },
@@ -2177,7 +2199,7 @@ const QUERY_PHRASE_GROUPS = [
   { pattern: /\b(draft animal|working animal|draft horse|ox team|plow with oxen|working ox)\b/, terms: ["draft", "working", "ox", "oxen", "horse", "harness", "plow", "training"] },
   { pattern: /\b(fish pond|fish ponds|aquaculture|raise fish|fish farming|tilapia pond)\b/, terms: ["fish", "pond", "aquaculture", "tilapia", "stocking", "oxygen", "harvest"] },
   { pattern: /\b(working dog|guard dog|livestock guardian|guardian dog|sheepdog)\b/, terms: ["dog", "dogs", "working", "guardian", "livestock", "training", "rabies"] },
-  { pattern: /\b(?=.*\b(baby|babies|infant|infants|newborn|newborns|child|children|kid|kids|toddler|toddlers)\b)(?=.*\b(fever|sick|ill|illness|diarrhea|diarrhoea|vomiting|cough|not eating|not drinking|malnutrition)\b)/, terms: ["child", "children", "fever", "diarrhea", "vomiting", "cough", "oral", "rehydration", "illness", "danger"] },
+  { pattern: QUERY_PATTERNS.childIllness, terms: ["child", "children", "fever", "diarrhea", "vomiting", "cough", "oral", "rehydration", "illness", "danger"] },
   { pattern: /\b(contraception|birth control|family planning|condom|condoms|sti|stis|std|sexually transmitted|reproductive health|menstrual|period supplies)\b/, terms: ["reproductive", "health", "contraception", "family", "planning", "sti", "condom", "menstrual", "period"] },
   { pattern: /\b(miscarriage|pregnancy loss|lost the baby|stillbirth|bleeding in pregnancy)\b/, terms: ["miscarriage", "pregnancy", "loss", "bleeding", "grief", "support", "warning"] },
   { pattern: /\b(depressed|depression|anxiety|panic attack|ptsd|trauma|suicide|suicidal|kill myself|self harm|mental health)\b/, terms: ["mental", "health", "depression", "trauma", "suicide", "safety", "support", "grief"] },
@@ -2218,15 +2240,16 @@ const QUERY_PHRASE_GROUPS = [
   { pattern: /\b(faith|ritual|worship|prayer|festival|festivals|holiday|holidays|sports day|sports|games day|craft club|craft clubs|guild|celebration|community event|harvest meal)\b/, terms: ["faith", "ritual", "worship", "festival", "holiday", "sports", "games", "craft", "club", "guild", "celebration", "event"] },
   { pattern: /\b(hazard sheet|hazard sheets|regional hazard|earthquake|flood|storm|wildfire|landslide|volcano|volcanic|extreme cold|extreme heat|winter storm|hurricane|typhoon|tornado)\b/, terms: ["hazard", "sheet", "earthquake", "flood", "storm", "wildfire", "landslide", "volcano", "cold", "heat", "plan"] },
   { pattern: /\b(glossary|plain language|definition|definitions|coverage map|library gaps|what is missing|pocket card|pocket cards|first 5 minutes|first five minutes|cheat sheet|quick card)\b/, terms: ["glossary", "coverage", "gaps", "pocket", "card", "cards", "first", "minutes", "reference", "terms"] },
-  // Water treatment, overdose, heat illness, heart warning signs, and child illness.
-  { pattern: /\b(dirty|unsafe|contaminated|polluted|cloudy|muddy|murky|smelly)\s+water\b|\bwater\b.{0,20}\b(dirty|unsafe|contaminated|polluted|not safe|looks bad|smells bad|smells odd)\b|\b(bleach|chlorine|iodine|boil|boiling|purify|purifying|purification|disinfect|disinfecting|disinfection|filter|filtering|treat|treating|clean|cleaning|sterilize|make|making|safe)\b.{0,25}\bwater\b|\bwater\b.{0,20}\b(disinfection|disinfect|treatment|purify|purification|filter|boil|bleach|chlorine|safe to drink)\b/, terms: ["water", "disinfection", "disinfect", "boil", "boiling", "drinking", "chlorine", "bleach", "filter", "filtering", "settle", "straining", "pasteurize", "safe"] },
-  { pattern: /\b(store|storing|storage|save|saving|keep|keeping|supply|supplies|reserve|reserves)\b.{0,20}\bwater\b|\bwater\b.{0,15}\b(storage|supply|supplies|reserves?|containers?|barrels?|tanks?)\b/, terms: ["storage", "store", "stored", "supply", "supplies", "container", "containers", "reserve", "reserves", "water", "emergency", "rotate"] },
-  { pattern: /\b(overdose|overdosed|drug overdose|medicine overdose|alcohol overdose|took too (much|many)|too many (pills|tablets|capsules|medicines|drugs)|swallowed (pills|tablets|medicine|medicines|drugs|poison|poisons|bleach|chemicals?|antifreeze)|poisoning|poisoned)\b/, terms: ["poisoning", "overdose", "swallowed", "pills", "tablets", "medicine", "poison", "breathing", "cpr", "vomit", "container", "label"] },
-  { pattern: /\b(heat stroke|heatstroke|sunstroke|sun stroke|heat exhaustion|heat illness|overheated|overheating)\b/, terms: ["heat", "stroke", "heatstroke", "heat exhaustion", "cooling", "cool", "hot", "ice", "shade", "confusion"] },
-  { pattern: /\b(heart attack|chest pain|chest tightness|chest pressure|crushing chest|cardiac)\b/, terms: ["heart", "chest", "pain", "breathing", "fainting", "stroke", "blood", "pressure", "medicine", "chronic"] },
-  { pattern: /\b(sepsis|septic|blood poisoning)\b/, terms: ["infection", "fever", "confusion", "breathing", "blood", "pressure", "sick"] },
-  { pattern: /\b(dehydrated|dehydration|rehydrate|rehydration|oral rehydration|fluid loss)\b/, terms: ["rehydration", "dehydration", "diarrhea", "vomiting", "fluid", "sips", "medicine", "danger"] },
-  { pattern: /\b(knife|stab|stabbed|gunshot|machete|penetrating|deep)\s*(wound|wounds|injury|cut)\b|\b(stabbed|cut|shot)\b.{0,15}\b(knife|gun|machete|glass)\b/, terms: ["bleeding", "bleed", "wound", "pressure", "tourniquet", "dressing", "bandage", "trauma", "heavy"] }
+  // Water treatment, water storage, overdose, heat illness, heart, and wounds.
+  { pattern: QUERY_PATTERNS.waterTreatment, terms: ["water", "disinfection", "disinfect", "boil", "boiling", "drinking", "chlorine", "bleach", "filter", "filtering", "settle", "straining", "pasteurize", "safe"] },
+  { pattern: QUERY_PATTERNS.waterStorage, terms: ["storage", "store", "stored", "supply", "supplies", "container", "containers", "reserve", "reserves", "water", "emergency", "rotate"] },
+  { pattern: QUERY_PATTERNS.poisoning, terms: ["poisoning", "overdose", "swallowed", "pills", "tablets", "medicine", "poison", "breathing", "cpr", "vomit", "container", "label"] },
+  { pattern: QUERY_PATTERNS.cardiacArrest, terms: ["cpr", "compressions", "breathing", "airway", "unconscious", "unresponsive", "rescue", "respiration"] },
+  { pattern: QUERY_PATTERNS.heatIllness, terms: ["heat", "stroke", "heatstroke", "cooling", "cool", "hot", "ice", "shade", "confusion"] },
+  { pattern: QUERY_PATTERNS.heart, terms: ["heart", "chest", "pain", "breathing", "fainting", "stroke", "blood", "pressure", "medicine", "chronic"] },
+  { pattern: QUERY_PATTERNS.sepsis, terms: ["infection", "fever", "confusion", "breathing", "blood", "pressure", "sick"] },
+  { pattern: QUERY_PATTERNS.dehydration, terms: ["rehydration", "dehydration", "diarrhea", "vomiting", "fluid", "sips", "medicine", "danger"] },
+  { pattern: QUERY_PATTERNS.sharpWound, terms: ["bleeding", "bleed", "wound", "pressure", "tourniquet", "dressing", "bandage", "trauma", "heavy"] }
 ];
 
 // Curated best-guide pins for plain-language and urgent queries. They do not
@@ -2234,41 +2257,64 @@ const QUERY_PHRASE_GROUPS = [
 // guide to the first result card. Search stays local, fixed, and deterministic.
 const QUERY_GUIDE_RULES = [
   {
-    pattern: /\b(anaphylaxis|anaphylactic|anaphylactic shock|allergic reaction|severe allergy|severe allergic reaction|throat closing|throat tight|throat swelling|swollen throat|swelling of (the )?(lips|tongue|throat)|lip or tongue swelling|hives)\b/,
+    pattern: QUERY_PATTERNS.dogIllness,
+    guides: ["21-animal-health-feed/06-working-dogs-livestock-guardians"]
+  },
+  {
+    pattern: QUERY_PATTERNS.birdIllness,
+    guides: ["21-animal-health-feed/07-poultry-care-parasites"]
+  },
+  {
+    pattern: QUERY_PATTERNS.livestockIllness,
+    guides: ["21-animal-health-feed/01-livestock-health-vet-kit"]
+  },
+  {
+    pattern: QUERY_PATTERNS.allergic,
+    unless: QUERY_PATTERNS.animal,
     guides: ["01-medical-tccc/04-wounds-bites-austere"]
   },
   {
-    pattern: /\b(overdose|overdosed|drug overdose|medicine overdose|alcohol overdose|took too much|took too many|too many (pills|tablets|capsules|medicines|drugs)|swallowed (pills|tablets|medicine|medicines|drugs|poison|poisons|bleach|chemicals?|antifreeze)|poisoning|poisoned)\b/,
-    unless: /\bblood poisoning\b/,
+    pattern: QUERY_PATTERNS.cardiacArrest,
+    guides: ["01-medical-tccc/02-airway-cpr"]
+  },
+  {
+    pattern: QUERY_PATTERNS.poisoning,
+    unless: [QUERY_PATTERNS.animal, /\bblood poisoning\b/],
     guides: ["01-medical-tccc/06-poisoning-overdose"]
   },
   {
-    pattern: /\b(heat stroke|heatstroke|sunstroke|sun stroke)\b/,
+    pattern: QUERY_PATTERNS.heatIllness,
+    unless: QUERY_PATTERNS.animal,
     guides: ["01-medical-tccc/03-environmental-burns"]
   },
   {
-    pattern: /\b(heart attack|chest pain|chest tightness|chest pressure|crushing chest|cardiac)\b/,
+    pattern: QUERY_PATTERNS.heart,
+    unless: QUERY_PATTERNS.animal,
     guides: ["09-long-term-health/01-chronic-illness-medicines"]
   },
   {
-    pattern: /\b(sepsis|septic|blood poisoning)\b/,
+    pattern: QUERY_PATTERNS.sepsis,
+    unless: QUERY_PATTERNS.animal,
     guides: ["09-long-term-health/08-home-infection-control"]
   },
   {
-    pattern: /\b(dehydrated|dehydration|rehydrate|rehydration|oral rehydration|fluid loss)\b/,
+    pattern: QUERY_PATTERNS.dehydration,
+    unless: QUERY_PATTERNS.animal,
     guides: ["09-long-term-health/09-medicine-label-rehydration-pain"]
   },
   {
-    pattern: /\b(dirty|unsafe|contaminated|polluted|cloudy|muddy|murky|smelly)\s+water\b|\bwater\b.{0,20}\b(dirty|unsafe|contaminated|polluted|not safe|looks bad|smells bad|smells odd)\b|\b(bleach|chlorine|iodine|boil|boiling|purify|purifying|purification|disinfect|disinfecting|disinfection|filter|filtering|treat|treating|clean|cleaning|sterilize|make|making|safe)\b.{0,25}\bwater\b|\bwater\b.{0,20}\b(disinfection|disinfect|treatment|purify|purification|filter|boil|bleach|chlorine|safe to drink)\b/,
-    unless: /\b(desert|snow|snowpack|ice|frozen|flood|floods|floodwater|seawater|saltwater|salt water|coastal|high altitude|mountain|rainwater|rain water)\b/,
+    pattern: QUERY_PATTERNS.waterTreatment,
+    // Hard-condition water, storage, and animal water questions use other guides.
+    unless: [QUERY_PATTERNS.animal, /\b(desert|snow|snowpack|ice|frozen|flood|floods|floodwater|seawater|saltwater|salt water|coastal|high altitude|mountain|rainwater|rain water|store|storing|storage|supply|supplies|reserve|reserves|container|containers|barrel|barrels|tank|tanks)\b/],
     guides: ["02-water-sanitation/01-water-disinfection"]
   },
   {
-    pattern: /\b(store|storing|storage|save|saving|keep|keeping|supply|supplies|reserve|reserves)\b.{0,20}\bwater\b|\bwater\b.{0,15}\b(storage|supply|supplies|reserves?|containers?|barrels?|tanks?)\b/,
+    pattern: QUERY_PATTERNS.waterStorage,
+    unless: QUERY_PATTERNS.animal,
     guides: ["02-water-sanitation/02-water-storage-supply"]
   },
   {
-    pattern: /\b(?=.*\b(baby|babies|infant|infants|newborn|newborns|child|children|kid|kids|toddler|toddlers)\b)(?=.*\b(fever|sick|ill|illness|diarrhea|diarrhoea|vomiting|cough|not eating|not drinking|malnutrition)\b)/,
+    pattern: QUERY_PATTERNS.childIllness,
     guides: ["22-family-mind/01-child-health-illness"]
   },
   {
@@ -2276,7 +2322,11 @@ const QUERY_GUIDE_RULES = [
     guides: ["01-medical-tccc/04-wounds-bites-austere"]
   },
   {
-    pattern: /\b(knife|stab|stabbed|gunshot|machete|penetrating|deep)\s*(wound|wounds|injury|cut)\b|\b(stabbed|cut|shot)\b.{0,15}\b(knife|gun|machete|glass)\b/,
+    pattern: QUERY_PATTERNS.sharpWound,
+    guides: ["01-medical-tccc/01-bleeding-trauma"]
+  },
+  {
+    pattern: QUERY_PATTERNS.cutBodyPart,
     guides: ["01-medical-tccc/01-bleeding-trauma"]
   },
   {
@@ -2354,7 +2404,7 @@ const START_STAGES = [
   }
 ];
 
-const APP_VERSION = "offline-survival-v18";
+const APP_VERSION = "offline-survival-v19";
 const PERSONAL_STORAGE_KEY = "osb.personal.v1";
 const SETTINGS_STORAGE_KEY = "osb.settings.v1";
 const DEFAULT_SETTINGS = {
@@ -2738,7 +2788,8 @@ function buildQueryInfo(query) {
   const pinGuides = [];
   QUERY_GUIDE_RULES.forEach((rule) => {
     if (!rule.pattern.test(normalized)) return;
-    if (rule.unless && rule.unless.test(normalized)) return;
+    const unlessPatterns = rule.unless ? (Array.isArray(rule.unless) ? rule.unless : [rule.unless]) : [];
+    if (unlessPatterns.some((pattern) => pattern.test(normalized))) return;
     rule.guides.forEach((guideId) => {
       if (!pinGuides.includes(guideId)) pinGuides.push(guideId);
     });
@@ -3444,8 +3495,16 @@ function buildSearchState(manuals, chunks) {
 
 function applyFullIndex(data) {
   state.index = data;
+  // Leaving low-memory mode (by checkbox, language pack, or backup import)
+  // returns to the whole library. Otherwise a category picked inside
+  // low-memory mode stays active and hides results.
+  const leavingLite = Boolean(state.manifest);
   state.manifest = null;
   state.loadedCategoryId = null;
+  if (leavingLite && state.activeCategory !== "all") {
+    state.activeCategory = "all";
+    if (els.categorySelect) els.categorySelect.value = "all";
+  }
   buildSearchState(data.manuals, data.chunks);
   updateIndexLabels();
   renderCategoryFilter();
@@ -3918,6 +3977,13 @@ function renderNoMatch(query, queryInfo, filterLabel) {
   els.searchEmpty.appendChild(actions);
 }
 
+function hideActiveFilters() {
+  if (!els.activeFilters || els.activeFilters.dataset.signature === "hidden") return;
+  els.activeFilters.hidden = true;
+  els.activeFilters.innerHTML = "";
+  els.activeFilters.dataset.signature = "hidden";
+}
+
 function renderActiveFilters() {
   if (!els.activeFilters) return;
   const parts = [];
@@ -3928,16 +3994,17 @@ function renderActiveFilters() {
   if (state.activeConfidence !== "all") parts.push(`confidence: ${state.activeConfidence}`);
   if (state.activeSection !== "all") parts.push(`section: ${state.activeSection}`);
   if (!parts.length) {
-    els.activeFilters.hidden = true;
-    els.activeFilters.innerHTML = "";
+    hideActiveFilters();
     return;
   }
+  const clearable = state.activeConfidence !== "all" || state.activeSection !== "all" || (!state.settings.lite && state.activeCategory !== "all");
+  const signature = `${parts.join("|")}|${state.settings.lite ? "lite" : "full"}|${clearable ? "clear" : "locked"}`;
+  if (els.activeFilters.dataset.signature === signature) return;
   els.activeFilters.innerHTML = "";
   const text = document.createElement("span");
   text.className = "active-filters-text";
   text.textContent = `Filter on: ${parts.join(" · ")}`;
   els.activeFilters.appendChild(text);
-  const clearable = state.activeConfidence !== "all" || state.activeSection !== "all" || (!state.settings.lite && state.activeCategory !== "all");
   if (clearable) {
     const clear = document.createElement("button");
     clear.type = "button";
@@ -3947,15 +4014,13 @@ function renderActiveFilters() {
     els.activeFilters.appendChild(clear);
   }
   els.activeFilters.hidden = false;
+  els.activeFilters.dataset.signature = signature;
 }
 
 function runSearch() {
   if (!state.index) return;
   if (state.manifest && !state.loadedCategoryId) {
-    if (els.activeFilters) {
-      els.activeFilters.hidden = true;
-      els.activeFilters.innerHTML = "";
-    }
+    hideActiveFilters();
     renderLitePicker();
     return;
   }
@@ -5035,14 +5100,7 @@ function bindEvents() {
       els.settingLite.checked = false;
       return;
     }
-    const wasLite = state.settings.lite;
     state.settings.lite = els.settingLite.checked;
-    // Leaving low-memory mode returns to the whole library. Without this, a
-    // category picked inside low-memory mode stays active and hides results.
-    if (wasLite && !state.settings.lite) {
-      state.activeCategory = "all";
-      if (els.categorySelect) els.categorySelect.value = "all";
-    }
     saveSettings();
     applySettings();
     announce(state.settings.lite ? "Low-memory mode on. Pick one category." : "Low-memory mode off. Searching all categories.");

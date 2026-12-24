@@ -18,6 +18,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import unicodedata
 import zipfile
 from pathlib import Path
 
@@ -102,21 +103,105 @@ def check_versions():
     return problems, next(iter(values)) if len(values) == 1 else None
 
 
+QUERY_PATTERN_RE = re.compile(r"\b(\w+): /([^/\n]+)/")
+
+
+def read_query_pattern_refs(text, patterns):
+    refs = []
+    for match in re.finditer(r"QUERY_PATTERNS\.(\w+)|/([^/\n]+)/", text):
+        if match.group(1):
+            name = match.group(1)
+            if name not in patterns:
+                raise ValueError(f"unknown pattern {name}")
+            refs.append(patterns[name])
+        else:
+            refs.append(match.group(2))
+    return refs
+
+
+def parse_search_rules(app):
+    patterns_block = re.search(r"const QUERY_PATTERNS = \{(.*?)\n\};", app, re.S)
+    if not patterns_block:
+        raise ValueError("QUERY_PATTERNS table not found")
+    patterns = {name: source for name, source in QUERY_PATTERN_RE.findall(patterns_block.group(1))}
+    guide_block = re.search(r"const QUERY_GUIDE_RULES = \[(.*?)\n\];", app, re.S)
+    if not guide_block:
+        raise ValueError("QUERY_GUIDE_RULES table not found")
+    rules = []
+    for rule_text in re.findall(r"\n  \{(.*?)\n  \}", guide_block.group(1), re.S):
+        guides_match = re.search(r"guides: \[([^\]]*)\]", rule_text)
+        guides = re.findall(r'"([^"]+)"', guides_match.group(1)) if guides_match else []
+        if not guides:
+            raise ValueError("guide rule without guides")
+        pattern_refs = read_query_pattern_refs(rule_text.split("unless:")[0], patterns)
+        if len(pattern_refs) != 1:
+            raise ValueError(f"guide rule needs one pattern: {rule_text.strip()[:80]}")
+        unless_sources = []
+        if "unless:" in rule_text:
+            unless_part = rule_text.split("unless:", 1)[1].split("guides:")[0]
+            unless_sources = read_query_pattern_refs(unless_part, patterns)
+        rules.append(
+            {
+                "pattern": re.compile(pattern_refs[0]),
+                "unless": [re.compile(source) for source in unless_sources],
+                "guides": guides,
+            }
+        )
+    if not rules:
+        raise ValueError("QUERY_GUIDE_RULES has no rules")
+    return rules
+
+
+def normalize_query(query):
+    text = unicodedata.normalize("NFKD", str(query).lower())
+    text = "".join(char for char in text if not unicodedata.combining(char))
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def match_query_pins(rules, query):
+    normalized = normalize_query(query)
+    pins = []
+    for rule in rules:
+        if not rule["pattern"].search(normalized):
+            continue
+        if any(pattern.search(normalized) for pattern in rule["unless"]):
+            continue
+        for guide_id in rule["guides"]:
+            if guide_id not in pins:
+                pins.append(guide_id)
+    return pins
+
+
 def check_search_rules():
     problems = []
     app = (ROOT / "web-app" / "app.js").read_text(encoding="utf-8")
     index = json.loads((ROOT / "web-app" / "data" / "survival-index.json").read_text(encoding="utf-8"))
     guide_ids = {manual.get("id") for manual in index.get("manuals", [])}
-    block = re.search(r"const QUERY_GUIDE_RULES = \[(.*?)\n\];", app, re.S)
-    if not block:
-        problems.append("web-app/app.js: QUERY_GUIDE_RULES table not found")
+    try:
+        rules = parse_search_rules(app)
+    except (ValueError, re.error) as error:
+        problems.append(f"web-app/app.js: search rules could not be parsed ({error})")
         return problems
-    pinned = sorted(set(re.findall(r'guides: \["([^"]+)"\]', block.group(1))))
-    if not pinned:
-        problems.append("web-app/app.js: QUERY_GUIDE_RULES has no guide pins")
+    pinned = sorted({guide_id for rule in rules for guide_id in rule["guides"]})
     for guide_id in pinned:
         if guide_id not in guide_ids:
             problems.append(f"web-app/app.js: search guide pin not in index: {guide_id}")
+    regressions_path = ROOT / "scripts" / "search_regressions.json"
+    if not regressions_path.is_file():
+        problems.append("missing scripts/search_regressions.json")
+        return problems
+    regressions = json.loads(regressions_path.read_text(encoding="utf-8"))
+    if not isinstance(regressions, dict) or len(regressions) < 20:
+        problems.append("scripts/search_regressions.json must map at least 20 queries to guide IDs or null")
+        return problems
+    for query, expected in regressions.items():
+        if expected is not None and expected not in guide_ids:
+            problems.append(f"search regression expects unknown guide: {query!r} -> {expected}")
+            continue
+        pins = match_query_pins(rules, query)
+        actual = pins[0] if pins else None
+        if actual != expected:
+            problems.append(f"search pin regression: {query!r} -> {actual}, expected {expected}")
     return problems
 
 
